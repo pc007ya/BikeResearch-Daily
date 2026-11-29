@@ -1,8 +1,16 @@
 {
-  "latest_date": "2026-11-28",
+  "latest_date": "2026-11-29",
   "retention_days": 7,
-  "window_start_cst": "2026-11-22",
+  "window_start_cst": "2026-11-23",
   "archives": [
+    {
+      "date": "2026-11-29",
+      "generated_at_cst": "2026-11-29 11:26 CST",
+      "total_articles": 89,
+      "complete_bikes": 5,
+      "new_articles": 22,
+      "file": "data/archive/2026-11-29.json"
+    },
     {
       "date": "2026-11-28",
       "generated_at_cst": "2026-11-28 12:28 CST",
@@ -50,14 +58,6 @@
       "complete_bikes": 7,
       "new_articles": 16,
       "file": "data/archive/2026-11-23.json"
-    },
-    {
-      "date": "2026-11-22",
-      "generated_at_cst": "2026-11-22 18:22 CST",
-      "total_articles": 115,
-      "complete_bikes": 12,
-      "new_articles": 0,
-      "file": "data/archive/2026-11-22.json"
     }
   ]
 }

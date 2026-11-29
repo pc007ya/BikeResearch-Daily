@@ -1,15 +1,15 @@
 {
   "schema_version": "1.2",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "retention_days": 7,
-  "window_start_cst": "2026-11-22",
-  "window_end_cst": "2026-11-28",
-  "compared_with_date": "2026-11-27",
-  "new_articles_count": 45,
+  "window_start_cst": "2026-11-23",
+  "window_end_cst": "2026-11-29",
+  "compared_with_date": "2026-11-28",
+  "new_articles_count": 22,
   "new_bikes_count": 2,
-  "generated_at_utc": "2026-11-28T04:28:01.852282+00:00",
-  "generated_at_cst": "2026-11-28 12:28 CST",
-  "pptx_file": "data/archive/2026-11-28_briefing.pptx",
+  "generated_at_utc": "2026-11-29T03:26:39.677685+00:00",
+  "generated_at_cst": "2026-11-29 11:26 CST",
+  "pptx_file": "data/archive/2026-11-29_briefing.pptx",
   "sources": [
     {
       "id": "bikerumor",
@@ -21,7 +21,7 @@
       "error": null,
       "item_count": 10,
       "raw_item_count": 10,
-      "elapsed_sec": 0.44
+      "elapsed_sec": 0.08
     },
     {
       "id": "pinkbike",
@@ -31,9 +31,9 @@
       "lang": "en",
       "status": "ok",
       "error": null,
-      "item_count": 20,
+      "item_count": 19,
       "raw_item_count": 20,
-      "elapsed_sec": 0.12
+      "elapsed_sec": 0.11
     },
     {
       "id": "cyclingnews",
@@ -45,7 +45,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 0.4
+      "elapsed_sec": 0.22
     },
     {
       "id": "emtb_news",
@@ -57,7 +57,7 @@
       "error": null,
       "item_count": 0,
       "raw_item_count": 20,
-      "elapsed_sec": 1.35
+      "elapsed_sec": 1.18
     },
     {
       "id": "ebike_mtb",
@@ -69,7 +69,7 @@
       "error": null,
       "item_count": 0,
       "raw_item_count": 15,
-      "elapsed_sec": 1.24
+      "elapsed_sec": 1.23
     },
     {
       "id": "road_cc",
@@ -81,7 +81,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 0.89
+      "elapsed_sec": 0.87
     },
     {
       "id": "biketo",
@@ -93,82 +93,90 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 1.68
+      "elapsed_sec": 2.99
     }
   ],
   "summary": {
     "conclusions": [
       {
         "tag": "整車與 3D 逆向工程",
-        "title": "本期辨識 4 款重點整車，全部完成參數表格化與參數化 3D 逆向建模",
-        "detail": "涵蓋車款：The Gen 6 Santa Cruz Tallboy is VPP-Free and Thriving、Favero has huge discounts across the entire Assioma PRO range of、ENVO Announces Their First Full Suspension eMTB、The Scott Spark DC is a Lot More Than a Downcountry Bike。每款均已輸出真實比例 GLB 3D 模型、幾何驗證清單（區分實測與推估參數）及 Blender 4.x 棚拍重建腳本。"
+        "title": "本期辨識 5 款重點整車，全部完成參數表格化與參數化 3D 逆向建模",
+        "detail": "涵蓋車款：Black Friday Rapha 2026、Oakley Meta Vanguard AI glasses may be the future, but the iconi、The Gen 6 Santa Cruz Tallboy is VPP-Free and Thriving、Favero has huge discounts across the entire Assioma PRO range of、ENVO Announces Their First Full Suspension eMTB。每款均已輸出真實比例 GLB 3D 模型、幾何驗證清單（區分實測與推估參數）及 Blender 4.x 棚拍重建腳本。"
       },
       {
         "tag": "品牌焦點動向",
-        "title": "今日高聲量品牌：Garmin、Shimano、Continental、Specialized、Wahoo、Trek",
+        "title": "今日高聲量品牌：Specialized、Shimano、Wahoo、Garmin、Continental、Rapha",
         "detail": "跨 7 大媒體共追蹤 25 個活躍品牌，涵蓋電輔系統升級、碳纖礫石越野與公路競賽車、長行程 e-MTB 評測與車隊合作動態。"
       },
       {
         "tag": "賽事與產業活動",
-        "title": "共收錄 9 項賽事與展會動態",
-        "detail": "焦點活動：NICA 青少年山地車聯盟賽事、UCI 公路越野世界盃 (Cyclo-cross World Cup)、UCI 世巡賽／國際賽事、Pinkbike Field Test 年度實測企劃。包含職業公路賽陣容公布、CX 公路越野世界盃戰報以及歐洲自行車展會進度。"
+        "title": "共收錄 11 項賽事與展會動態",
+        "detail": "焦點活動：NICA 青少年山地車聯盟賽事、五大古典賽 (Monuments)、比利時 CX 巡迴賽、UCI 世巡賽／國際賽事。包含職業公路賽陣容公布、CX 公路越野世界盃戰報以及歐洲自行車展會進度。"
       },
       {
         "tag": "評測與新品總覽",
-        "title": "今日共彙整 90 則情報（評測 9 則、新品動態 15 則）",
+        "title": "今日共彙整 89 則情報（評測 7 則、新品動態 14 則）",
         "detail": "各站抓取健康度：7/7 站成功連線並完成結構化索引。"
       }
     ],
     "top_brands": [
       {
-        "name": "Garmin",
-        "type": "車錶/電子",
-        "mentions": 4,
-        "signals": [
-          "影音/社群",
-          "產業資訊"
-        ],
-        "articles": [
-          {
-            "title": "Garmin's brilliant Varia rearview radar is usually pricey, but you can now grab the RTL515 for less than $150 in this Black Friday deal",
-            "title_zh": "Garmin 出色的 Varia 後視雷達通常價格昂貴，但您現在可以在這個黑色星期五優惠中以不到 150 美元的價格購買 RTL515",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/garmins-brilliant-varia-rearview-radar-is-usually-pricey-but-you-can-now-grab-the-rtl515-for-less-than-usd150-in-this-black-friday-deal/",
-            "source": "Cyclingnews",
-            "signal": "產業資訊"
-          },
-          {
-            "title": "Apple AirPods Pro 3 hit their lowest-ever price this Black Friday in the UK and US",
-            "title_zh": "蘋果 AirPods Pro 3 這個黑色星期五在英國和美國創下歷史最低價格",
-            "url": "https://www.cyclingnews.com/cycling-kit-accessories/apple-airpods-pro-3-hit-their-lowest-ever-price-in-the-black-friday-sale/",
-            "source": "Cyclingnews",
-            "signal": "產業資訊"
-          },
-          {
-            "title": "Black Friday smart trainer deals 2026: Upgrade your indoor cycling set-up with a top spec turbo",
-            "title_zh": "2026 年黑色星期五智慧騎行台優惠：使用頂級規格 Turbo 升級您的室內騎乘裝備",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/black-friday-smart-trainer-deals-2026-upgrade-your-indoor-cycling-set-up-with-a-top-spec-turbo/",
-            "source": "Cyclingnews",
-            "signal": "產業資訊"
-          },
-          {
-            "title": "Black Friday Garmin deals: Massive savings on Edge computers, smartwatches, power meters and more",
-            "title_zh": "黑色星期五 Garmin 特惠：Edge 電腦、智慧手錶、功率計等產品大幅優惠",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/black-friday-garmin-deals-massive-deals-on-edge-computers-smartwatches-power-meters-and-more/",
-            "source": "Cyclingnews",
-            "signal": "影音/社群"
-          }
-        ]
-      },
-      {
-        "name": "Shimano",
-        "type": "傳動/電輔系統",
-        "mentions": 4,
+        "name": "Specialized",
+        "type": "整車品牌",
+        "mentions": 5,
         "signals": [
           "新品/動態",
           "產業資訊",
           "賽事/車隊"
         ],
         "articles": [
+          {
+            "title": "Remco Evenepoel reportedly considering Omloop Het Nieuwsblad debut to start 2027 season",
+            "title_zh": "據報導，雷姆科·伊內普爾 (Remco Evenepoel) 正在考慮在 Omloop Het Nieuwsblad 上首次亮相，以開啟 2027 賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-reportedly-considering-omloop-het-nieuwsblad-debut-to-start-2027-season/",
+            "source": "Cyclingnews",
+            "signal": "新品/動態"
+          },
+          {
+            "title": "I'm a winter cycling kit expert and I absolutely love this Specialized Prime Alpha jacket: It's now got a crazy 63% off in the Black Friday sales",
+            "title_zh": "我是冬季騎行裝備專家，我非常喜歡這款 Specialized Prime Alpha 夾克：現在黑色星期五促銷中有 63% 的瘋狂折扣",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/im-a-winter-cycling-kit-expert-and-i-absolutely-love-this-specialized-prime-alpha-jacket-its-now-got-a-crazy-63-percent-off-in-the-black-friday-sales/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "Best Black Friday / Cyber Monday Cycling Deals",
+            "title_zh": "黑色星期五/网络星期一最佳自行车优惠",
+            "url": "https://bikerumor.com/black-friday-cyber-monday-cycling-deals-cyclist-bike-outdoor-gear/",
+            "source": "Bikerumor",
+            "signal": "產業資訊"
+          }
+        ]
+      },
+      {
+        "name": "Shimano",
+        "type": "傳動/電輔系統",
+        "mentions": 5,
+        "signals": [
+          "新品/動態",
+          "產業資訊",
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
           {
             "title": "MPs urge Amazon to provide more clarity on whether e-bikes meet legal regs for UK roads; more ‘Pope bike’ details; Shimano hit by PCB shortage + more",
             "title_zh": "議員們敦促亞馬遜更明確地說明電輔車 (e-Bike)是否符合英國道路的法律規定；更多「教宗自行車」細節；禧瑪諾 (Shimano) 遭遇 PCB 短缺等問題",
@@ -189,13 +197,83 @@
             "url": "https://bikerumor.com/envo-announces-their-first-full-suspension-emtb-the-affordable-m50/",
             "source": "Bikerumor",
             "signal": "新品/動態"
+          }
+        ]
+      },
+      {
+        "name": "Wahoo",
+        "type": "車錶/訓練台",
+        "mentions": 5,
+        "signals": [
+          "產業資訊",
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "HBO Max is a must-have for US and UK cycling fans. Black Friday offers are in play; here are all the ways you can save and what you need for the coming season",
+            "title_zh": "HBO Max 是美國和英國自行車愛好者的必備節目。黑色星期五優惠活動正在進行中；以下是您可以節省的所有方法以及下一季所需的物品",
+            "url": "https://www.cyclingnews.com/cycling-culture/streaming/hbo-max-is-a-must-have-for-us-and-uk-cycling-fans-black-friday-offers-are-in-play-here-are-all-the-ways-you-can-save-and-what-you-need-for-the-coming-season/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
           },
           {
-            "title": "Mazda Teams Up with NICA as the Youth Cycling Organization’s First Non-Endemic Partner",
-            "title_zh": "馬自達與 NICA 合作，成為青年自行車組織的首個非地方合作夥伴",
-            "url": "https://bikerumor.com/mazda-teams-up-with-nica-as-the-youth-cycling-organizations-first-non-endemic-partner/",
-            "source": "Bikerumor",
-            "signal": "賽事/車隊"
+            "title": "Wahoo Black Friday deals 2026: All the day two discounts on Kickr trainers, Elemnt computers and more",
+            "title_zh": "Wahoo 2026 年黑色星期五優惠：Kickr 訓練器、Elemnt 電腦等全天兩次折扣",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/wahoo-black-friday-deals-2026-all-the-day-two-discounts-on-kickr-trainers-elemnt-computers-and-more/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "Black Friday Bike Deals LIVE: Fresh cycling deals in the wake of the big day",
+            "title_zh": "黑色星期五自行車優惠直播：重要日子過後的新自行車優惠",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/live/black-friday-bike-deals-day-two/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "The road.cc Dealclincher Black Friday live blog: 25% off everything at Victory Chimp, Sub-£10 Pirelli TPU, 50% off Rapha jerseys, save over £30 on the Prestacycle GO, plus huge deals from Hunt, Wheeltop, Balfe’s, Wahoo, Zwift, The Outsiders app + more",
+            "title_zh": "Road.cc Dealclincher 黑色星期五直播部落格：Victory Chimp 商品 25% 折扣、低於 10 英鎊的 Pirelli TPU、Rapha 球衣 50% 折扣、Prestacycle GO 節省超過 30 英鎊，還有 Hunt、Wheeltop、Balfe’s、Wahoo、Zwift、The Outsiders 應用程式等的巨額優惠程序等的巨額優惠",
+            "url": "https://road.cc/news/the-road-cc-dealclincher-black-friday-live-blog-save-over-30-on-the-award-winning-prestacycle-go-electric-pump-save-over-40-on-wheeltop-groupsets-plus-huge-deals-from-hunt-victory-chimp-balfes",
+            "source": "road.cc",
+            "signal": "產業資訊"
+          }
+        ]
+      },
+      {
+        "name": "Garmin",
+        "type": "車錶/電子",
+        "mentions": 4,
+        "signals": [
+          "產業資訊"
+        ],
+        "articles": [
+          {
+            "title": "HBO Max is a must-have for US and UK cycling fans. Black Friday offers are in play; here are all the ways you can save and what you need for the coming season",
+            "title_zh": "HBO Max 是美國和英國自行車愛好者的必備節目。黑色星期五優惠活動正在進行中；以下是您可以節省的所有方法以及下一季所需的物品",
+            "url": "https://www.cyclingnews.com/cycling-culture/streaming/hbo-max-is-a-must-have-for-us-and-uk-cycling-fans-black-friday-offers-are-in-play-here-are-all-the-ways-you-can-save-and-what-you-need-for-the-coming-season/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "Garmin Black Friday - Day 2: Up to 30% off Edge GPS computers",
+            "title_zh": "Garmin 黑色星期五 - 第 2 天：Edge GPS 電腦最高可享 30% 的折扣",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/garmin-black-friday-day-2-up-to-30-percent-off-edge-gps-computers/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "Black Friday Bike Deals LIVE: Fresh cycling deals in the wake of the big day",
+            "title_zh": "黑色星期五自行車優惠直播：重要日子過後的新自行車優惠",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/live/black-friday-bike-deals-day-two/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "Garmin's brilliant Varia rearview radar is usually pricey, but you can now grab the RTL515 for less than $150 in this Black Friday deal",
+            "title_zh": "Garmin 出色的 Varia 後視雷達通常價格昂貴，但您現在可以在這個黑色星期五優惠中以不到 150 美元的價格購買 RTL515",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/garmins-brilliant-varia-rearview-radar-is-usually-pricey-but-you-can-now-grab-the-rtl515-for-less-than-usd150-in-this-black-friday-deal/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
           }
         ]
       },
@@ -210,18 +288,18 @@
         ],
         "articles": [
           {
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
             "title": "World Cup Ostrava: Thibau Nys surges ahead of Tibor Del Grosso to triumph in elite men's snowy first round",
             "title_zh": "俄斯特拉發世界盃：蒂博·尼斯 (Thibau Nys) 領先蒂博爾·德爾·格羅索 (Tibor Del Grosso) 在男子精英雪地首輪比賽中獲勝",
             "url": "https://www.cyclingnews.com/pro-cycling/racing/world-cup-ostrava-thibau-nys-surges-ahead-of-tibor-del-grosso-to-triumph-in-elite-mens-snowy-first-round/",
             "source": "Cyclingnews",
             "signal": "賽事/車隊"
-          },
-          {
-            "title": "Huge tire deals on GP5000, Dubnital and Kryptotal as Continental's range-topping rubber gets the Black Friday treatment at Competitive Cyclist",
-            "title_zh": "大陸集團的頂級橡膠在 Competitive Cyclist 上獲得黑色星期五待遇，GP5000、Dubnital 和 Kryptotal 輪胎大促銷",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/tools/huge-tire-deals-on-gp5000-dubnital-and-kryptoal-as-continentals-range-topping-rubber-gets-the-black-friday-treatment-at-competitive-cyclist/",
-            "source": "Cyclingnews",
-            "signal": "產業資訊"
           },
           {
             "title": "Continental Grand Prix 5000S TR review – performance race tyres offering speed, grip and durability",
@@ -233,50 +311,24 @@
         ]
       },
       {
-        "name": "Specialized",
-        "type": "整車品牌",
+        "name": "Rapha",
+        "type": "人身部品",
         "mentions": 3,
         "signals": [
-          "產業資訊",
-          "賽事/車隊"
+          "產業資訊"
         ],
         "articles": [
           {
-            "title": "World Cup Ostrava: Marie Schreiber cruises to first round elite women's victory on snow-packed course in Czech Republic",
-            "title_zh": "俄斯特拉發世界盃：瑪麗·施賴伯在捷克共和國積雪的球場上奪得首輪精英女子冠軍",
-            "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/world-cup-ostrava-marie-schreiber-cruises-to-first-round-elite-womens-victory-on-snow-packed-course-in-czech-republic/",
+            "title": "Black Friday Rapha 2026: Get 50% off a wide range of winter kit",
+            "title_zh": "黑色星期五 Rapha 2026：多種冬季套裝 50% 折扣",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/black-friday-rapha-2026-get-50-percent-off-a-wide-range-of-winter-kit/",
             "source": "Cyclingnews",
-            "signal": "賽事/車隊"
-          },
-          {
-            "title": "Best Black Friday / Cyber Monday Cycling Deals",
-            "title_zh": "黑色星期五/网络星期一最佳自行车优惠",
-            "url": "https://bikerumor.com/black-friday-cyber-monday-cycling-deals-cyclist-bike-outdoor-gear/",
-            "source": "Bikerumor",
             "signal": "產業資訊"
           },
           {
-            "title": "Mazda Teams Up with NICA as the Youth Cycling Organization’s First Non-Endemic Partner",
-            "title_zh": "馬自達與 NICA 合作，成為青年自行車組織的首個非地方合作夥伴",
-            "url": "https://bikerumor.com/mazda-teams-up-with-nica-as-the-youth-cycling-organizations-first-non-endemic-partner/",
-            "source": "Bikerumor",
-            "signal": "賽事/車隊"
-          }
-        ]
-      },
-      {
-        "name": "Wahoo",
-        "type": "車錶/訓練台",
-        "mentions": 3,
-        "signals": [
-          "產業資訊",
-          "賽事/車隊"
-        ],
-        "articles": [
-          {
-            "title": "Black Friday smart trainer deals 2026: Upgrade your indoor cycling set-up with a top spec turbo",
-            "title_zh": "2026 年黑色星期五智慧騎行台優惠：使用頂級規格 Turbo 升級您的室內騎乘裝備",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/black-friday-smart-trainer-deals-2026-upgrade-your-indoor-cycling-set-up-with-a-top-spec-turbo/",
+            "title": "Black Friday Bike Deals LIVE: Fresh cycling deals in the wake of the big day",
+            "title_zh": "黑色星期五自行車優惠直播：重要日子過後的新自行車優惠",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/live/black-friday-bike-deals-day-two/",
             "source": "Cyclingnews",
             "signal": "產業資訊"
           },
@@ -286,13 +338,6 @@
             "url": "https://road.cc/news/the-road-cc-dealclincher-black-friday-live-blog-save-over-30-on-the-award-winning-prestacycle-go-electric-pump-save-over-40-on-wheeltop-groupsets-plus-huge-deals-from-hunt-victory-chimp-balfes",
             "source": "road.cc",
             "signal": "產業資訊"
-          },
-          {
-            "title": "The Wahoo ELEMNT BOLT 3 sets the GPS standard for road cyclists — and with the price slashed for Black Friday, now is the perfect time to upgrade your bike computer",
-            "title_zh": "Wahoo ELEMNT BOLT 3 為公路騎乘者設定了 GPS 標準 - 隨著黑色星期五的降價，現在是升級自行車電腦的最佳時機",
-            "url": "https://road.cc/feature/the-wahoo-elemnt-bolt-3-sets-the-gps-standard-for-road-cyclists-and-with-the-price-slashed-for-black-friday-now-is-the-perfect-time-to-upgrade-your-bike-computer",
-            "source": "road.cc",
-            "signal": "賽事/車隊"
           }
         ]
       },
@@ -328,25 +373,24 @@
         ]
       },
       {
-        "name": "Canyon",
+        "name": "Pinarello",
         "type": "整車品牌",
         "mentions": 2,
         "signals": [
-          "產業資訊",
-          "賽事/車隊"
+          "產業資訊"
         ],
         "articles": [
           {
-            "title": "World Cup Ostrava: Marie Schreiber cruises to first round elite women's victory on snow-packed course in Czech Republic",
-            "title_zh": "俄斯特拉發世界盃：瑪麗·施賴伯在捷克共和國積雪的球場上奪得首輪精英女子冠軍",
-            "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/world-cup-ostrava-marie-schreiber-cruises-to-first-round-elite-womens-victory-on-snow-packed-course-in-czech-republic/",
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
             "source": "Cyclingnews",
-            "signal": "賽事/車隊"
+            "signal": "產業資訊"
           },
           {
-            "title": "Best Black Friday / Cyber Monday Cycling Deals",
-            "title_zh": "黑色星期五/网络星期一最佳自行车优惠",
-            "url": "https://bikerumor.com/black-friday-cyber-monday-cycling-deals-cyclist-bike-outdoor-gear/",
+            "title": "eBike Popemobile for Leo XIV, from Scott",
+            "title_zh": "史考特為利奧十四世設計的電輔車 (e-Bike)教宗專車",
+            "url": "https://bikerumor.com/ebike-popemobile-for-leo-xiv-from-scott/",
             "source": "Bikerumor",
             "signal": "產業資訊"
           }
@@ -357,15 +401,16 @@
         "type": "傳動/避震系統",
         "mentions": 2,
         "signals": [
+          "產業資訊",
           "賽事/車隊"
         ],
         "articles": [
           {
-            "title": "World Cup Ostrava: Marie Schreiber cruises to first round elite women's victory on snow-packed course in Czech Republic",
-            "title_zh": "俄斯特拉發世界盃：瑪麗·施賴伯在捷克共和國積雪的球場上奪得首輪精英女子冠軍",
-            "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/world-cup-ostrava-marie-schreiber-cruises-to-first-round-elite-womens-victory-on-snow-packed-course-in-czech-republic/",
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
             "source": "Cyclingnews",
-            "signal": "賽事/車隊"
+            "signal": "產業資訊"
           },
           {
             "title": "Mazda Teams Up with NICA as the Youth Cycling Organization’s First Non-Endemic Partner",
@@ -377,17 +422,17 @@
         ]
       },
       {
-        "name": "Rapha",
-        "type": "人身部品",
+        "name": "Pirelli",
+        "type": "輪胎",
         "mentions": 2,
         "signals": [
           "產業資訊"
         ],
         "articles": [
           {
-            "title": "Black Friday Rapha: Big discounts on winter jackets, bibtights, jerseys and more",
-            "title_zh": "黑色星期五 Rapha：冬季夾克、緊身褲、運動衫等大折扣",
-            "url": "https://www.cyclingnews.com/cycling-kit-accessories/black-friday-rapha-big-discounts-on-winter-jackets-bibtights-jerseys-and-more/",
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
             "source": "Cyclingnews",
             "signal": "產業資訊"
           },
@@ -396,6 +441,30 @@
             "title_zh": "Road.cc Dealclincher 黑色星期五直播部落格：Victory Chimp 商品 25% 折扣、低於 10 英鎊的 Pirelli TPU、Rapha 球衣 50% 折扣、Prestacycle GO 節省超過 30 英鎊，還有 Hunt、Wheeltop、Balfe’s、Wahoo、Zwift、The Outsiders 應用程式等的巨額優惠程序等的巨額優惠",
             "url": "https://road.cc/news/the-road-cc-dealclincher-black-friday-live-blog-save-over-30-on-the-award-winning-prestacycle-go-electric-pump-save-over-40-on-wheeltop-groupsets-plus-huge-deals-from-hunt-victory-chimp-balfes",
             "source": "road.cc",
+            "signal": "產業資訊"
+          }
+        ]
+      },
+      {
+        "name": "Oakley",
+        "type": "人身部品",
+        "mentions": 2,
+        "signals": [
+          "產業資訊"
+        ],
+        "articles": [
+          {
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          },
+          {
+            "title": "Oakley Meta Vanguard AI glasses may be the future, but the iconic Jawbreaker is our favourite Black Friday weekend sunglasses deal",
+            "title_zh": "Oakley Meta Vanguard AI 眼鏡可能是未來，但標誌性的 Jawbreaker 是我們最喜歡的黑色星期五週末太陽眼鏡優惠",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/oakley-meta-vanguard-ai-glasses-may-be-the-future-but-the-iconic-jawbreaker-is-our-favourite-black-friday-weekend-sunglasses-deal/",
+            "source": "Cyclingnews",
             "signal": "產業資訊"
           }
         ]
@@ -451,27 +520,104 @@
         ]
       },
       {
-        "name": "Scott",
-        "type": "整車品牌",
-        "mentions": 2,
+        "name": "Red Bull-Bora",
+        "type": "職業車隊",
+        "mentions": 1,
         "signals": [
-          "產品評測",
+          "新品/動態"
+        ],
+        "articles": [
+          {
+            "title": "Remco Evenepoel reportedly considering Omloop Het Nieuwsblad debut to start 2027 season",
+            "title_zh": "據報導，雷姆科·伊內普爾 (Remco Evenepoel) 正在考慮在 Omloop Het Nieuwsblad 上首次亮相，以開啟 2027 賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-reportedly-considering-omloop-het-nieuwsblad-debut-to-start-2027-season/",
+            "source": "Cyclingnews",
+            "signal": "新品/動態"
+          }
+        ]
+      },
+      {
+        "name": "Cervelo",
+        "type": "整車品牌",
+        "mentions": 1,
+        "signals": [
           "產業資訊"
         ],
         "articles": [
           {
-            "title": "eBike Popemobile for Leo XIV, from Scott",
-            "title_zh": "史考特為利奧十四世設計的電輔車 (e-Bike)教宗專車",
-            "url": "https://bikerumor.com/ebike-popemobile-for-leo-xiv-from-scott/",
-            "source": "Bikerumor",
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+            "source": "Cyclingnews",
             "signal": "產業資訊"
-          },
+          }
+        ]
+      },
+      {
+        "name": "Vittoria",
+        "type": "輪胎",
+        "mentions": 1,
+        "signals": [
+          "產業資訊"
+        ],
+        "articles": [
           {
-            "title": "Review: The Scott Spark DC is a Lot More Than a Downcountry Bike",
-            "title_zh": "評測：Scott Spark DC 不只是一輛鄉村自行車",
-            "url": "https://www.pinkbike.com/news/field-test-scott-spark-dc-is-a-lot-more-than-a-downcountry-bike.html",
-            "source": "Pinkbike",
-            "signal": "產品評測"
+            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          }
+        ]
+      },
+      {
+        "name": "Focus",
+        "type": "整車品牌",
+        "mentions": 1,
+        "signals": [
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "Toon Aerts ruled out for entire cyclo-cross season after fourth knee surgery",
+            "title_zh": "托恩艾茨在第四次膝蓋手術後缺席整個越野賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/toon-aerts-ruled-out-for-entire-cyclo-cross-season-after-fourth-knee-surgery/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
+          }
+        ]
+      },
+      {
+        "name": "Black Diamond",
+        "type": "照明/裝備",
+        "mentions": 1,
+        "signals": [
+          "產業資訊"
+        ],
+        "articles": [
+          {
+            "title": "Black Friday Rapha 2026: Get 50% off a wide range of winter kit",
+            "title_zh": "黑色星期五 Rapha 2026：多種冬季套裝 50% 折扣",
+            "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/black-friday-rapha-2026-get-50-percent-off-a-wide-range-of-winter-kit/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
+          }
+        ]
+      },
+      {
+        "name": "Visma-Lease a Bike",
+        "type": "職業車隊",
+        "mentions": 1,
+        "signals": [
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "Wout van Aert to make cyclo-cross return in Antwerp, with World Championships tilt on the cards",
+            "title_zh": "沃特·範阿爾特 (Wout van Aert) 重返安特衛普，預計將獲得世錦賽冠軍",
+            "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-to-make-cyclocross-return-in-antwerp-with-world-championships-tilt-on-the-cards/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
           }
         ]
       },
@@ -489,57 +635,6 @@
             "url": "https://bikerumor.com/santa-cruz-tallboy-6-review/",
             "source": "Bikerumor",
             "signal": "產品評測"
-          }
-        ]
-      },
-      {
-        "name": "Muc-Off",
-        "type": "保養清潔",
-        "mentions": 1,
-        "signals": [
-          "產業資訊"
-        ],
-        "articles": [
-          {
-            "title": "'The Kärcher OC3 pressure washer is so useful that I can’t imagine life without it' – It's got 28% off in the Black Friday Amazon deal",
-            "title_zh": "“Kärcher OC3 高压清洗机非常有用，我无法想象没有它的生活” - 在亚马逊黑色星期五促销中可享受 28% 的折扣",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/the-karcher-oc3-pressure-washer-is-so-useful-that-i-cant-imagine-life-without-it-its-got-28-percent-off-in-the-black-friday-amazon-deal/",
-            "source": "Cyclingnews",
-            "signal": "產業資訊"
-          }
-        ]
-      },
-      {
-        "name": "Red Bull-Bora",
-        "type": "職業車隊",
-        "mentions": 1,
-        "signals": [
-          "賽事/車隊"
-        ],
-        "articles": [
-          {
-            "title": "Mark Cavendish’s former coach joins Ben Swift among the staff reinforcements at Netcompany Ineos",
-            "title_zh": "馬克·卡文迪什 (Mark Cavendish) 的前教練與本·斯威夫特 (Ben Swift) 一起加入 Netcompany Ineos 的員工增援行列",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/mark-cavendishs-former-coach-joins-ben-swift-among-the-staff-reinforcements-at-netcompany-ineos/",
-            "source": "Cyclingnews",
-            "signal": "賽事/車隊"
-          }
-        ]
-      },
-      {
-        "name": "Black Diamond",
-        "type": "照明/裝備",
-        "mentions": 1,
-        "signals": [
-          "產業資訊"
-        ],
-        "articles": [
-          {
-            "title": "Black Friday Rapha: Big discounts on winter jackets, bibtights, jerseys and more",
-            "title_zh": "黑色星期五 Rapha：冬季夾克、緊身褲、運動衫等大折扣",
-            "url": "https://www.cyclingnews.com/cycling-kit-accessories/black-friday-rapha-big-discounts-on-winter-jackets-bibtights-jerseys-and-more/",
-            "source": "Cyclingnews",
-            "signal": "產業資訊"
           }
         ]
       },
@@ -595,24 +690,7 @@
         ]
       },
       {
-        "name": "Pirelli",
-        "type": "輪胎",
-        "mentions": 1,
-        "signals": [
-          "產業資訊"
-        ],
-        "articles": [
-          {
-            "title": "The road.cc Dealclincher Black Friday live blog: 25% off everything at Victory Chimp, Sub-£10 Pirelli TPU, 50% off Rapha jerseys, save over £30 on the Prestacycle GO, plus huge deals from Hunt, Wheeltop, Balfe’s, Wahoo, Zwift, The Outsiders app + more",
-            "title_zh": "Road.cc Dealclincher 黑色星期五直播部落格：Victory Chimp 商品 25% 折扣、低於 10 英鎊的 Pirelli TPU、Rapha 球衣 50% 折扣、Prestacycle GO 節省超過 30 英鎊，還有 Hunt、Wheeltop、Balfe’s、Wahoo、Zwift、The Outsiders 應用程式等的巨額優惠程序等的巨額優惠",
-            "url": "https://road.cc/news/the-road-cc-dealclincher-black-friday-live-blog-save-over-30-on-the-award-winning-prestacycle-go-electric-pump-save-over-40-on-wheeltop-groupsets-plus-huge-deals-from-hunt-victory-chimp-balfes",
-            "source": "road.cc",
-            "signal": "產業資訊"
-          }
-        ]
-      },
-      {
-        "name": "Pinarello",
+        "name": "Scott",
         "type": "整車品牌",
         "mentions": 1,
         "signals": [
@@ -644,64 +722,13 @@
             "signal": "產業資訊"
           }
         ]
-      },
-      {
-        "name": "Schwalbe",
-        "type": "輪胎",
-        "mentions": 1,
-        "signals": [
-          "產業資訊"
-        ],
-        "articles": [
-          {
-            "title": "eBike Popemobile for Leo XIV, from Scott",
-            "title_zh": "史考特為利奧十四世設計的電輔車 (e-Bike)教宗專車",
-            "url": "https://bikerumor.com/ebike-popemobile-for-leo-xiv-from-scott/",
-            "source": "Bikerumor",
-            "signal": "產業資訊"
-          }
-        ]
-      },
-      {
-        "name": "Aventon",
-        "type": "整車品牌",
-        "mentions": 1,
-        "signals": [
-          "產業資訊"
-        ],
-        "articles": [
-          {
-            "title": "Best Black Friday / Cyber Monday Cycling Deals",
-            "title_zh": "黑色星期五/网络星期一最佳自行车优惠",
-            "url": "https://bikerumor.com/black-friday-cyber-monday-cycling-deals-cyclist-bike-outdoor-gear/",
-            "source": "Bikerumor",
-            "signal": "產業資訊"
-          }
-        ]
-      },
-      {
-        "name": "Ridley",
-        "type": "整車品牌",
-        "mentions": 1,
-        "signals": [
-          "產業資訊"
-        ],
-        "articles": [
-          {
-            "title": "Best Black Friday / Cyber Monday Cycling Deals",
-            "title_zh": "黑色星期五/网络星期一最佳自行车优惠",
-            "url": "https://bikerumor.com/black-friday-cyber-monday-cycling-deals-cyclist-bike-outdoor-gear/",
-            "source": "Bikerumor",
-            "signal": "產業資訊"
-          }
-        ]
       }
     ],
     "events": [
       {
         "name": "NICA 青少年山地車聯盟賽事",
         "kind": "青少年賽事",
-        "mentions": 6,
+        "mentions": 5,
         "sources": [
           "Bikerumor",
           "Cyclingnews",
@@ -721,17 +748,103 @@
             "source": "Cyclingnews"
           },
           {
-            "title": "Huge tire deals on GP5000, Dubnital and Kryptotal as Continental's range-topping rubber gets the Black Friday treatment at Competitive Cyclist",
-            "title_zh": "大陸集團的頂級橡膠在 Competitive Cyclist 上獲得黑色星期五待遇，GP5000、Dubnital 和 Kryptotal 輪胎大促銷",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/tools/huge-tire-deals-on-gp5000-dubnital-and-kryptoal-as-continentals-range-topping-rubber-gets-the-black-friday-treatment-at-competitive-cyclist/",
+            "title": "Pinkbike Poll: Carbon vs Aluminum, Electric vs Mechanical - All the Debates in One Place",
+            "title_zh": "Pinkbike 民意調查：碳纖維 vs 鋁製、電動 vs 機械 - 所有爭論都集中在一處",
+            "url": "https://www.pinkbike.com/news/pinkbike-poll-would-you-rather-debates.html",
+            "source": "Pinkbike"
+          }
+        ]
+      },
+      {
+        "name": "五大古典賽 (Monuments)",
+        "kind": "公路古典賽",
+        "mentions": 4,
+        "sources": [
+          "Bikerumor",
+          "Cyclingnews"
+        ],
+        "headlines": [
+          {
+            "title": "Remco Evenepoel reportedly considering Omloop Het Nieuwsblad debut to start 2027 season",
+            "title_zh": "據報導，雷姆科·伊內普爾 (Remco Evenepoel) 正在考慮在 Omloop Het Nieuwsblad 上首次亮相，以開啟 2027 賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-reportedly-considering-omloop-het-nieuwsblad-debut-to-start-2027-season/",
             "source": "Cyclingnews"
+          },
+          {
+            "title": "HBO Max is a must-have for US and UK cycling fans. Black Friday offers are in play; here are all the ways you can save and what you need for the coming season",
+            "title_zh": "HBO Max 是美國和英國自行車愛好者的必備節目。黑色星期五優惠活動正在進行中；以下是您可以節省的所有方法以及下一季所需的物品",
+            "url": "https://www.cyclingnews.com/cycling-culture/streaming/hbo-max-is-a-must-have-for-us-and-uk-cycling-fans-black-friday-offers-are-in-play-here-are-all-the-ways-you-can-save-and-what-you-need-for-the-coming-season/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "Toon Aerts ruled out for entire cyclo-cross season after fourth knee surgery",
+            "title_zh": "托恩艾茨在第四次膝蓋手術後缺席整個越野賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/toon-aerts-ruled-out-for-entire-cyclo-cross-season-after-fourth-knee-surgery/",
+            "source": "Cyclingnews"
+          }
+        ]
+      },
+      {
+        "name": "比利時 CX 巡迴賽",
+        "kind": "公路越野賽",
+        "mentions": 4,
+        "sources": [
+          "Cyclingnews"
+        ],
+        "headlines": [
+          {
+            "title": "HBO Max is a must-have for US and UK cycling fans. Black Friday offers are in play; here are all the ways you can save and what you need for the coming season",
+            "title_zh": "HBO Max 是美國和英國自行車愛好者的必備節目。黑色星期五優惠活動正在進行中；以下是您可以節省的所有方法以及下一季所需的物品",
+            "url": "https://www.cyclingnews.com/cycling-culture/streaming/hbo-max-is-a-must-have-for-us-and-uk-cycling-fans-black-friday-offers-are-in-play-here-are-all-the-ways-you-can-save-and-what-you-need-for-the-coming-season/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "Wout van Aert to make cyclo-cross return in Antwerp, with World Championships tilt on the cards",
+            "title_zh": "沃特·範阿爾特 (Wout van Aert) 重返安特衛普，預計將獲得世錦賽冠軍",
+            "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-to-make-cyclocross-return-in-antwerp-with-world-championships-tilt-on-the-cards/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "'It's always sour to lose' admits Tibor Del Grosso after going second to Thibau Nys in Ostrava at World Cup opener",
+            "title_zh": "蒂博爾·德爾·格羅索在世界杯揭幕戰中在俄斯特拉發輸給蒂鮑·尼斯後承認，“輸球總是讓人難過”",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-always-sour-to-lose-admits-tibor-del-grosso-after-going-second-to-thibau-nys-in-ostrava-at-world-cup-opener/",
+            "source": "Cyclingnews"
+          }
+        ]
+      },
+      {
+        "name": "UCI 世巡賽／國際賽事",
+        "kind": "UCI 國際賽事",
+        "mentions": 3,
+        "sources": [
+          "Bikerumor",
+          "Cyclingnews"
+        ],
+        "headlines": [
+          {
+            "title": "Wout van Aert to make cyclo-cross return in Antwerp, with World Championships tilt on the cards",
+            "title_zh": "沃特·範阿爾特 (Wout van Aert) 重返安特衛普，預計將獲得世錦賽冠軍",
+            "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-to-make-cyclocross-return-in-antwerp-with-world-championships-tilt-on-the-cards/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "UCI CX World Cup Debuts in Czechia with Ostrava’s Snow & Industrial Night Racing",
+            "title_zh": "UCI CX 世界盃首次在捷克亮相，俄斯特拉發的雪地和工業夜間賽車",
+            "url": "https://bikerumor.com/uci-cx-world-cup-debuts-in-czechia-with-ostravas-snow-industrial-night-racing/",
+            "source": "Bikerumor"
+          },
+          {
+            "title": "Forget the Skis: UCI Snow Bike World Championships Return to France in 2027",
+            "title_zh": "忘掉滑雪板吧：UCI 雪地自行車世界錦標賽將於 2027 年重返法國",
+            "url": "https://bikerumor.com/2027-uci-snow-bike-world-championships-chatel/",
+            "source": "Bikerumor"
           }
         ]
       },
       {
         "name": "UCI 公路越野世界盃 (Cyclo-cross World Cup)",
         "kind": "CX 世界盃",
-        "mentions": 4,
+        "mentions": 3,
         "sources": [
           "Bikerumor",
           "Cyclingnews"
@@ -750,38 +863,9 @@
             "source": "Cyclingnews"
           },
           {
-            "title": "World Cup Ostrava: Marie Schreiber cruises to first round elite women's victory on snow-packed course in Czech Republic",
-            "title_zh": "俄斯特拉發世界盃：瑪麗·施賴伯在捷克共和國積雪的球場上奪得首輪精英女子冠軍",
-            "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/world-cup-ostrava-marie-schreiber-cruises-to-first-round-elite-womens-victory-on-snow-packed-course-in-czech-republic/",
-            "source": "Cyclingnews"
-          }
-        ]
-      },
-      {
-        "name": "UCI 世巡賽／國際賽事",
-        "kind": "UCI 國際賽事",
-        "mentions": 3,
-        "sources": [
-          "Bikerumor",
-          "Cyclingnews"
-        ],
-        "headlines": [
-          {
-            "title": "World Cup Ostrava: Marie Schreiber cruises to first round elite women's victory on snow-packed course in Czech Republic",
-            "title_zh": "俄斯特拉發世界盃：瑪麗·施賴伯在捷克共和國積雪的球場上奪得首輪精英女子冠軍",
-            "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/world-cup-ostrava-marie-schreiber-cruises-to-first-round-elite-womens-victory-on-snow-packed-course-in-czech-republic/",
-            "source": "Cyclingnews"
-          },
-          {
             "title": "UCI CX World Cup Debuts in Czechia with Ostrava’s Snow & Industrial Night Racing",
             "title_zh": "UCI CX 世界盃首次在捷克亮相，俄斯特拉發的雪地和工業夜間賽車",
             "url": "https://bikerumor.com/uci-cx-world-cup-debuts-in-czechia-with-ostravas-snow-industrial-night-racing/",
-            "source": "Bikerumor"
-          },
-          {
-            "title": "Forget the Skis: UCI Snow Bike World Championships Return to France in 2027",
-            "title_zh": "忘掉滑雪板吧：UCI 雪地自行車世界錦標賽將於 2027 年重返法國",
-            "url": "https://bikerumor.com/2027-uci-snow-bike-world-championships-chatel/",
             "source": "Bikerumor"
           }
         ]
@@ -809,46 +893,45 @@
         ]
       },
       {
-        "name": "五大古典賽 (Monuments)",
-        "kind": "公路古典賽",
+        "name": "環法自由車賽 (Tour de France)",
+        "kind": "公路大環賽",
         "mentions": 2,
         "sources": [
-          "Bikerumor",
           "Cyclingnews"
         ],
         "headlines": [
           {
-            "title": "Cobbled Classics reveal revamped routes as E3 Saxo Classic and Dwars door Vlaanderen make changes for 2027",
-            "title_zh": "隨著 E3 Saxo Classic 和 Dwarsdoor Vlaanderen 為 2027 年做出改變，Cobbled Classics 公佈了改造後的路線",
-            "url": "https://www.cyclingnews.com/pro-cycling/racing/cobbled-classics-reveal-revamped-routes-as-e3-saxo-classic-and-dwars-door-vlaanderen-make-changes-for-2027/",
+            "title": "Remco Evenepoel reportedly considering Omloop Het Nieuwsblad debut to start 2027 season",
+            "title_zh": "據報導，雷姆科·伊內普爾 (Remco Evenepoel) 正在考慮在 Omloop Het Nieuwsblad 上首次亮相，以開啟 2027 賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-reportedly-considering-omloop-het-nieuwsblad-debut-to-start-2027-season/",
             "source": "Cyclingnews"
           },
           {
-            "title": "Scicon Sports Unveils New Aeronda Cycling Sunglasses With Patented Multispherical Lens",
-            "title_zh": "Scicon Sports 推出配備專利多球鏡片的新款 Aeronda 騎乘太陽眼鏡",
-            "url": "https://bikerumor.com/scicon-sports-unveils-new-aeronda-cycling-sunglasses-with-patented-multispherical-lens/",
-            "source": "Bikerumor"
+            "title": "'A complete surprise' - XDS-Astana respond to biological passport anti-doping investigation into Harold Tejada",
+            "title_zh": "「完全令人驚訝」—XDS-阿斯塔納回應哈羅德·特哈達的生物護照反興奮劑調查",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/a-complete-surprise-xds-astana-respond-to-harold-tejada-biological-passport-abnormalities/",
+            "source": "Cyclingnews"
           }
         ]
       },
       {
-        "name": "比利時 CX 巡迴賽",
-        "kind": "公路越野賽",
+        "name": "環義自由車賽 (Giro d'Italia)",
+        "kind": "公路大環賽",
         "mentions": 2,
         "sources": [
           "Cyclingnews"
         ],
         "headlines": [
           {
-            "title": "'It's always sour to lose' admits Tibor Del Grosso after going second to Thibau Nys in Ostrava at World Cup opener",
-            "title_zh": "蒂博爾·德爾·格羅索在世界杯揭幕戰中在俄斯特拉發輸給蒂鮑·尼斯後承認，“輸球總是讓人難過”",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-always-sour-to-lose-admits-tibor-del-grosso-after-going-second-to-thibau-nys-in-ostrava-at-world-cup-opener/",
+            "title": "HBO Max is a must-have for US and UK cycling fans. Black Friday offers are in play; here are all the ways you can save and what you need for the coming season",
+            "title_zh": "HBO Max 是美國和英國自行車愛好者的必備節目。黑色星期五優惠活動正在進行中；以下是您可以節省的所有方法以及下一季所需的物品",
+            "url": "https://www.cyclingnews.com/cycling-culture/streaming/hbo-max-is-a-must-have-for-us-and-uk-cycling-fans-black-friday-offers-are-in-play-here-are-all-the-ways-you-can-save-and-what-you-need-for-the-coming-season/",
             "source": "Cyclingnews"
           },
           {
-            "title": "World Cup Ostrava: Thibau Nys surges ahead of Tibor Del Grosso to triumph in elite men's snowy first round",
-            "title_zh": "俄斯特拉發世界盃：蒂博·尼斯 (Thibau Nys) 領先蒂博爾·德爾·格羅索 (Tibor Del Grosso) 在男子精英雪地首輪比賽中獲勝",
-            "url": "https://www.cyclingnews.com/pro-cycling/racing/world-cup-ostrava-thibau-nys-surges-ahead-of-tibor-del-grosso-to-triumph-in-elite-mens-snowy-first-round/",
+            "title": "Toon Aerts ruled out for entire cyclo-cross season after fourth knee surgery",
+            "title_zh": "托恩艾茨在第四次膝蓋手術後缺席整個越野賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/toon-aerts-ruled-out-for-entire-cyclo-cross-season-after-fourth-knee-surgery/",
             "source": "Cyclingnews"
           }
         ]
@@ -870,23 +953,23 @@
         ]
       },
       {
-        "name": "環法自由車賽 (Tour de France)",
-        "kind": "公路大環賽",
+        "name": "環澳自由車賽 (Tour Down Under)",
+        "kind": "UCI WorldTour",
         "mentions": 1,
         "sources": [
           "Cyclingnews"
         ],
         "headlines": [
           {
-            "title": "Mark Cavendish’s former coach joins Ben Swift among the staff reinforcements at Netcompany Ineos",
-            "title_zh": "馬克·卡文迪什 (Mark Cavendish) 的前教練與本·斯威夫特 (Ben Swift) 一起加入 Netcompany Ineos 的員工增援行列",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/mark-cavendishs-former-coach-joins-ben-swift-among-the-staff-reinforcements-at-netcompany-ineos/",
+            "title": "Two Mexican races postponed, adding to disrupted start of 2027 season",
+            "title_zh": "兩場墨西哥比賽被推遲，導致 2027 年賽季開局受到干擾",
+            "url": "https://www.cyclingnews.com/pro-cycling/racing/two-mexican-races-postponed-adding-to-disrupted-start-of-2027-season/",
             "source": "Cyclingnews"
           }
         ]
       },
       {
-        "name": "環義自由車賽 (Giro d'Italia)",
+        "name": "環西自由車賽 (La Vuelta)",
         "kind": "公路大環賽",
         "mentions": 1,
         "sources": [
@@ -894,9 +977,9 @@
         ],
         "headlines": [
           {
-            "title": "Mark Cavendish’s former coach joins Ben Swift among the staff reinforcements at Netcompany Ineos",
-            "title_zh": "馬克·卡文迪什 (Mark Cavendish) 的前教練與本·斯威夫特 (Ben Swift) 一起加入 Netcompany Ineos 的員工增援行列",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/mark-cavendishs-former-coach-joins-ben-swift-among-the-staff-reinforcements-at-netcompany-ineos/",
+            "title": "'A complete surprise' - XDS-Astana respond to biological passport anti-doping investigation into Harold Tejada",
+            "title_zh": "「完全令人驚訝」—XDS-阿斯塔納回應哈羅德·特哈達的生物護照反興奮劑調查",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/a-complete-surprise-xds-astana-respond-to-harold-tejada-biological-passport-abnormalities/",
             "source": "Cyclingnews"
           }
         ]
@@ -920,7 +1003,7 @@
         "en": "Fork",
         "ebike_only": false,
         "sample_count": 1,
-        "eligible_count": 4,
+        "eligible_count": 5,
         "brands": [
           {
             "brand": "X-Fusion",
@@ -943,7 +1026,7 @@
         "en": "Drivetrain",
         "ebike_only": false,
         "sample_count": 1,
-        "eligible_count": 4,
+        "eligible_count": 5,
         "brands": [
           {
             "brand": "microSHIFT",
@@ -966,7 +1049,7 @@
         "en": "Tires",
         "ebike_only": false,
         "sample_count": 2,
-        "eligible_count": 4,
+        "eligible_count": 5,
         "brands": [
           {
             "brand": "Maxxis",
@@ -1001,7 +1084,7 @@
         "en": "Wheels",
         "ebike_only": false,
         "sample_count": 1,
-        "eligible_count": 4,
+        "eligible_count": 5,
         "brands": [
           {
             "brand": "Race Face",
@@ -1024,29 +1107,505 @@
         "en": "Brakes",
         "ebike_only": false,
         "sample_count": 0,
-        "eligible_count": 4,
+        "eligible_count": 5,
         "brands": []
       }
     ],
     "counts": {
-      "total_articles": 90,
-      "complete_bikes": 4,
+      "total_articles": 89,
+      "complete_bikes": 5,
       "brands_tracked": 25,
-      "events_tracked": 9,
-      "reviews": 9,
-      "launches": 15,
+      "events_tracked": 11,
+      "reviews": 7,
+      "launches": 14,
       "recalls": 0,
       "by_bucket": {
-        "gear_tech": 47,
-        "race_event": 32,
-        "complete_bike": 4,
-        "component_edrive": 7
+        "race_event": 33,
+        "gear_tech": 43,
+        "component_edrive": 8,
+        "complete_bike": 5
       },
-      "new_articles": 45,
+      "new_articles": 22,
       "new_bikes": 2
     }
   },
   "complete_bikes": [
+    {
+      "slug": "cyclingnews-black-friday-rapha-2026",
+      "brand": "Rapha",
+      "model_name": "Black Friday Rapha 2026",
+      "title": "Black Friday Rapha 2026: Get 50% off a wide range of winter kit",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/black-friday-rapha-2026-get-50-percent-off-a-wide-range-of-winter-kit/",
+      "published_at": "2026-11-28T15:08:59+00:00",
+      "category_key": "mtb_trail",
+      "category_zh": "全避震林道山地車 (Trail MTB)",
+      "frame_arch": "low_slung_emtb",
+      "suspension_type": "horst_vertical_front",
+      "has_belt_drive": false,
+      "has_fenders": false,
+      "has_rear_rack": false,
+      "has_front_rack": false,
+      "has_headlight": false,
+      "two_tone_lower": false,
+      "secondary_rgb": [
+        0.14,
+        0.15,
+        0.17
+      ],
+      "is_ebike": false,
+      "full_suspension": true,
+      "handlebar_type": "riser",
+      "kashima_gold": false,
+      "accent_rgb": [
+        0.741,
+        0.741,
+        0.757
+      ],
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/8CzfhTaYHXKLVVm9vCZDWm-1920-80.jpg",
+      "gallery": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/8CzfhTaYHXKLVVm9vCZDWm-1920-80.jpg",
+          "alt": "Black Friday Rapha 2026: Get 50% off a wide range of winter kit"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/8CzfhTaYHXKLVVm9vCZDWm.jpg",
+          "alt": "Rapha Black Friday hub"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/jBWY8WuNzGzcW83X9J3QVn-200-80.jpg.webp",
+          "alt": "Rapha  Women's Pro Team Insulated GORE-TEX Rain Jacket"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/qDRvbdHT82eWAtb3ruG67U-200-80.jpg.webp",
+          "alt": "Rapha  Women's Thermal Base Layer"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/WeRZ2PS2kpq2j2HTjdPA9D-200-80.jpg.webp",
+          "alt": "Rapha  Women's Pro Team Lightweight Tights"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/gMbWM289M9qbCAa9DMz4k-200-80.jpg.webp",
+          "alt": "Rapha  Men's Pro Team Bib Shorts III - Long"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/SQrzF53sNhxqKKmwGVjez8-200-80.jpg.webp",
+          "alt": "Rapha  Men's Core Cargo Winter Tights with Pad"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/RfWr9T3nfVKF6dbfKDWAYZ-200-80.jpg.webp",
+          "alt": "Rapha  Classic Bar Tape"
+        }
+      ],
+      "specs": {
+        "price": "$420"
+      },
+      "components": {},
+      "geometry_resolved": {
+        "head_angle_deg": 65.5,
+        "seat_angle_deg": 76.5,
+        "reach_mm": 470.0,
+        "stack_mm": 620.0,
+        "wheelbase_mm": 1218.5,
+        "chainstay_mm": 435.0,
+        "bb_drop_mm": 35.0,
+        "head_tube_mm": 115.0,
+        "seat_tube_mm": 430.0,
+        "fork_offset_mm": 44.0,
+        "travel_front_mm": 140.0,
+        "travel_rear_mm": 130.0,
+        "wheel_front_in": 29.0,
+        "wheel_rear_in": 29.0,
+        "tire_width_mm": 60.0,
+        "rotor_front_mm": 180.0,
+        "rotor_rear_mm": 180.0
+      },
+      "geometry_provenance": {
+        "head_angle_deg": "inferred_category",
+        "seat_angle_deg": "inferred_category",
+        "reach_mm": "inferred_category",
+        "stack_mm": "inferred_category",
+        "wheelbase_mm": "inferred_category",
+        "chainstay_mm": "inferred_category",
+        "bb_drop_mm": "inferred_category",
+        "head_tube_mm": "inferred_category",
+        "seat_tube_mm": "inferred_category",
+        "fork_offset_mm": "inferred_category",
+        "travel_front_mm": "inferred_category",
+        "travel_rear_mm": "inferred_category",
+        "wheel_size": "inferred_category",
+        "tire_width_mm": "inferred_category",
+        "rotors_mm": "inferred_category"
+      },
+      "geometry_table": {},
+      "measured_ratio": 0.0,
+      "default_size": "L",
+      "title_zh": "黑色星期五 Rapha 2026：多種冬季套裝 50% 折扣",
+      "model_3d": {
+        "glb_file": "models/archive/27c07d1426e529833281cb3804b0fa4d1b4f5098ae9c1659bd3218b28c75e18c/cyclingnews-black-friday-rapha-2026.glb",
+        "preview_image": "models/archive/27c07d1426e529833281cb3804b0fa4d1b4f5098ae9c1659bd3218b28c75e18c/cyclingnews-black-friday-rapha-2026_preview.png",
+        "photo_calibration": null,
+        "glb_sha256": "3b4648935d5050d4759d1d8a2325b5abb7c6a029b212a71dcfbfeb192c58bd11",
+        "glb_bytes": 333832,
+        "manifest_file": "models/archive/27c07d1426e529833281cb3804b0fa4d1b4f5098ae9c1659bd3218b28c75e18c/cyclingnews-black-friday-rapha-2026_qa_manifest.json",
+        "blender_script": "models/archive/27c07d1426e529833281cb3804b0fa4d1b4f5098ae9c1659bd3218b28c75e18c/cyclingnews-black-friday-rapha-2026_blender_rebuild.py",
+        "frame_arch": "low_slung_emtb",
+        "frame_arch_zh": "低重心斜上管越野／SUV 車架",
+        "suspension_type": "horst_vertical_front",
+        "suspension_type_zh": "前立管直立避震四連桿 (Horst / Beamer 4-Bar)",
+        "object_count": 40,
+        "total_vertices": 10542,
+        "total_faces": 20228,
+        "anchors_3d": {
+          "rear_axle": [
+            -0.6092,
+            0.3635,
+            0.0
+          ],
+          "front_axle": [
+            0.6092,
+            0.3635,
+            0.0
+          ],
+          "bb": [
+            -0.1757,
+            0.3285,
+            0.0
+          ],
+          "headtube_top": [
+            0.2943,
+            0.9485,
+            0.0
+          ],
+          "headtube_bottom": [
+            0.342,
+            0.8439,
+            0.0
+          ],
+          "seattube_top": [
+            -0.276,
+            0.7466,
+            0.0
+          ],
+          "saddle_center": [
+            -0.3131,
+            0.9868,
+            0.0
+          ],
+          "bar_center": [
+            0.3266,
+            0.9931,
+            0.0
+          ]
+        },
+        "qa_checks": [
+          {
+            "check": "輪胎接地平面驗證 (Y_min)",
+            "target": "0.00 mm",
+            "measured": "0.00 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "前後軸距公差 (Wheelbase)",
+            "target": "1218.5 mm",
+            "measured": "1218.5 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架前伸量座標 (Reach)",
+            "target": "470.0 mm",
+            "measured": "470.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架堆疊高度座標 (Stack)",
+            "target": "620.0 mm",
+            "measured": "620.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "頭管角度與前叉同軸 (HTA)",
+            "target": "65.50°",
+            "measured": "65.50°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "立管角度 (STA)",
+            "target": "76.50°",
+            "measured": "76.50°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "後下叉有效長度 (Chainstay)",
+            "target": "435.0 mm",
+            "measured": "435.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "五通／曲柄離地淨高 (170mm)",
+            "target": "> 95.0 mm",
+            "measured": "158.5 mm",
+            "delta": "正常",
+            "status": "通過"
+          }
+        ],
+        "qa_pass_count": 8,
+        "qa_total_count": 8,
+        "scope_qualifications": [
+          "車架拓撲辨識為「低重心斜上管越野／SUV 車架」，後避震機構採用「前立管直立避震四連桿 (Horst / Beamer 4-Bar)」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
+          "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
+          "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
+          "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
+        ]
+      },
+      "is_new": true
+    },
+    {
+      "slug": "cyclingnews-oakley-meta-vanguard-ai-glasses-may-",
+      "brand": "Oakley",
+      "model_name": "Oakley Meta Vanguard AI glasses may be the future, but the iconi",
+      "title": "Oakley Meta Vanguard AI glasses may be the future, but the iconic Jawbreaker is our favourite Black Friday weekend sunglasses deal",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/oakley-meta-vanguard-ai-glasses-may-be-the-future-but-the-iconic-jawbreaker-is-our-favourite-black-friday-weekend-sunglasses-deal/",
+      "published_at": "2026-11-28T14:48:52+00:00",
+      "category_key": "mtb_trail",
+      "category_zh": "全避震林道山地車 (Trail MTB)",
+      "frame_arch": "low_slung_emtb",
+      "suspension_type": "horst_horizontal_toptube",
+      "has_belt_drive": false,
+      "has_fenders": false,
+      "has_rear_rack": false,
+      "has_front_rack": false,
+      "has_headlight": false,
+      "two_tone_lower": false,
+      "secondary_rgb": [
+        0.14,
+        0.15,
+        0.17
+      ],
+      "is_ebike": false,
+      "full_suspension": true,
+      "handlebar_type": "riser",
+      "kashima_gold": false,
+      "accent_rgb": [
+        0.525,
+        0.282,
+        0.204
+      ],
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/ZtdrS76mxDomjyPWHjQR7Z-1920-80.webp",
+      "gallery": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ZtdrS76mxDomjyPWHjQR7Z-1920-80.webp",
+          "alt": "Oakley Meta Vanguard AI glasses may be the future, but the iconic Jawbreaker is our favourite Black Friday weekend sunglasses deal"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/HsuUeog4JvVVN3ZEBRZqvc.jpg",
+          "alt": "Oakley Mens Oo9290 Jawbreaker Rectangular Sunglasses, Matte Black/prizm Road, 31 Mm"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/w3JFuLkP6nFSgzmZDfKtkn.jpg",
+          "alt": "Oakley Unisex Sunglasses Grey Ink Frame, Prizm Road Jade Lenses, 0mm"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/3MrHRgtHSM7eazBjp6JVKN.jpg",
+          "alt": "Oakley Mens Oo9290 Jawbreaker Rectangular Sunglasses, Polished White/prizm Snow Sapphire Iridium, 31 Mm"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/oVhURPEqXBdDFyMPsmZcva.webp",
+          "alt": "Oakley, Jawbreaker Sunglasses, White/Prizm Road"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/dy8RFe2EBCUeoQnBPBzhCH.jpg",
+          "alt": "Meta Oakley, Vanguard Ai Glasses | Sports Performance, Wrap Around, 12mp Camera, 3k Uhd Video, Ip67, Strava, Garmin, Men, Women, Changeable Lenses"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/PFFMem5NEGBcjsS5SNjgJL.jpg",
+          "alt": "Oakley Sutro S Oo9462 Shield Shape Sunglasses With Official Eyewear Kit | Men and Women • Semi-Rimless Shield Design • Improved Ventilation • O Matter Frame • Unobtainium Grip • Wide Field of View"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/HbjQCfRRjmjAM4kCFjMVL7.jpg",
+          "alt": "Oakley Mens Oo9208 Radar Ev Path Rectangular Sunglasses, Matte Black/prizm Road, 38 Mm"
+        }
+      ],
+      "specs": {
+        "price": "$80"
+      },
+      "components": {},
+      "geometry_resolved": {
+        "head_angle_deg": 65.5,
+        "seat_angle_deg": 76.5,
+        "reach_mm": 470.0,
+        "stack_mm": 620.0,
+        "wheelbase_mm": 1218.5,
+        "chainstay_mm": 435.0,
+        "bb_drop_mm": 35.0,
+        "head_tube_mm": 115.0,
+        "seat_tube_mm": 430.0,
+        "fork_offset_mm": 44.0,
+        "travel_front_mm": 140.0,
+        "travel_rear_mm": 130.0,
+        "wheel_front_in": 29.0,
+        "wheel_rear_in": 29.0,
+        "tire_width_mm": 60.0,
+        "rotor_front_mm": 180.0,
+        "rotor_rear_mm": 180.0
+      },
+      "geometry_provenance": {
+        "head_angle_deg": "inferred_category",
+        "seat_angle_deg": "inferred_category",
+        "reach_mm": "inferred_category",
+        "stack_mm": "inferred_category",
+        "wheelbase_mm": "inferred_category",
+        "chainstay_mm": "inferred_category",
+        "bb_drop_mm": "inferred_category",
+        "head_tube_mm": "inferred_category",
+        "seat_tube_mm": "inferred_category",
+        "fork_offset_mm": "inferred_category",
+        "travel_front_mm": "inferred_category",
+        "travel_rear_mm": "inferred_category",
+        "wheel_size": "inferred_category",
+        "tire_width_mm": "inferred_category",
+        "rotors_mm": "inferred_category"
+      },
+      "geometry_table": {},
+      "measured_ratio": 0.0,
+      "default_size": "L",
+      "title_zh": "Oakley Meta Vanguard AI 眼鏡可能是未來，但標誌性的 Jawbreaker 是我們最喜歡的黑色星期五週末太陽眼鏡優惠",
+      "model_3d": {
+        "glb_file": "models/archive/7be443d496da5fa8d77b55b79dd7218942b5036eadbf3d9a896cf8fd35c6f2d0/cyclingnews-oakley-meta-vanguard-ai-glasses-may-.glb",
+        "preview_image": "models/archive/7be443d496da5fa8d77b55b79dd7218942b5036eadbf3d9a896cf8fd35c6f2d0/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_preview.png",
+        "photo_calibration": null,
+        "glb_sha256": "b9f12042b1e6dc475f2eb6f9982298888860f151eafd0d291105ca1f86fa93e3",
+        "glb_bytes": 335440,
+        "manifest_file": "models/archive/7be443d496da5fa8d77b55b79dd7218942b5036eadbf3d9a896cf8fd35c6f2d0/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_qa_manifest.json",
+        "blender_script": "models/archive/7be443d496da5fa8d77b55b79dd7218942b5036eadbf3d9a896cf8fd35c6f2d0/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_blender_rebuild.py",
+        "frame_arch": "low_slung_emtb",
+        "frame_arch_zh": "低重心斜上管越野／SUV 車架",
+        "suspension_type": "horst_horizontal_toptube",
+        "suspension_type_zh": "上管水平連桿＋直推 Yoke 四連桿",
+        "object_count": 40,
+        "total_vertices": 10588,
+        "total_faces": 20316,
+        "anchors_3d": {
+          "rear_axle": [
+            -0.6092,
+            0.3635,
+            0.0
+          ],
+          "front_axle": [
+            0.6092,
+            0.3635,
+            0.0
+          ],
+          "bb": [
+            -0.1757,
+            0.3285,
+            0.0
+          ],
+          "headtube_top": [
+            0.2943,
+            0.9485,
+            0.0
+          ],
+          "headtube_bottom": [
+            0.342,
+            0.8439,
+            0.0
+          ],
+          "seattube_top": [
+            -0.276,
+            0.7466,
+            0.0
+          ],
+          "saddle_center": [
+            -0.3131,
+            0.9868,
+            0.0
+          ],
+          "bar_center": [
+            0.3266,
+            0.9931,
+            0.0
+          ]
+        },
+        "qa_checks": [
+          {
+            "check": "輪胎接地平面驗證 (Y_min)",
+            "target": "0.00 mm",
+            "measured": "0.00 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "前後軸距公差 (Wheelbase)",
+            "target": "1218.5 mm",
+            "measured": "1218.5 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架前伸量座標 (Reach)",
+            "target": "470.0 mm",
+            "measured": "470.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架堆疊高度座標 (Stack)",
+            "target": "620.0 mm",
+            "measured": "620.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "頭管角度與前叉同軸 (HTA)",
+            "target": "65.50°",
+            "measured": "65.50°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "立管角度 (STA)",
+            "target": "76.50°",
+            "measured": "76.50°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "後下叉有效長度 (Chainstay)",
+            "target": "435.0 mm",
+            "measured": "435.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "五通／曲柄離地淨高 (170mm)",
+            "target": "> 95.0 mm",
+            "measured": "158.5 mm",
+            "delta": "正常",
+            "status": "通過"
+          }
+        ],
+        "qa_pass_count": 8,
+        "qa_total_count": 8,
+        "scope_qualifications": [
+          "車架拓撲辨識為「低重心斜上管越野／SUV 車架」，後避震機構採用「上管水平連桿＋直推 Yoke 四連桿」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
+          "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
+          "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
+          "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
+        ]
+      },
+      "is_new": true
+    },
     {
       "slug": "bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr",
       "brand": "Santa Cruz",
@@ -1174,13 +1733,13 @@
       "default_size": "L",
       "title_zh": "評測：第 6 代 Santa Cruz Tallboy 不含 VPP，並且正在蓬勃發展",
       "model_3d": {
-        "glb_file": "models/archive/4adf15525c4db2091cb9b2bb843d179c44b445e66ee4e2817c75020719613a5e/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr.glb",
-        "preview_image": "models/archive/4adf15525c4db2091cb9b2bb843d179c44b445e66ee4e2817c75020719613a5e/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_preview.png",
+        "glb_file": "models/archive/8d8ab6b90d4184c296635f0f92bebc09d6a826cf616d206309c16ed6b7c145a6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr.glb",
+        "preview_image": "models/archive/8d8ab6b90d4184c296635f0f92bebc09d6a826cf616d206309c16ed6b7c145a6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_preview.png",
         "photo_calibration": null,
         "glb_sha256": "0ee83efaf16491fbad866d8a385a0437cdf66f5e58610b150f4a8b4e8761cdff",
         "glb_bytes": 333848,
-        "manifest_file": "models/archive/4adf15525c4db2091cb9b2bb843d179c44b445e66ee4e2817c75020719613a5e/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_qa_manifest.json",
-        "blender_script": "models/archive/4adf15525c4db2091cb9b2bb843d179c44b445e66ee4e2817c75020719613a5e/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_blender_rebuild.py",
+        "manifest_file": "models/archive/8d8ab6b90d4184c296635f0f92bebc09d6a826cf616d206309c16ed6b7c145a6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_qa_manifest.json",
+        "blender_script": "models/archive/8d8ab6b90d4184c296635f0f92bebc09d6a826cf616d206309c16ed6b7c145a6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_vertical_front",
@@ -1297,7 +1856,7 @@
           "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
         ]
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "slug": "road-cc-favero-has-huge-discounts-across-the-ent",
@@ -1414,13 +1973,13 @@
       "default_size": "L",
       "title_zh": "Favero 在黑色星期五對整個 Assioma PRO 系列領先的功率計踏板提供大幅折扣：踏板起價為 299 英鎊，最高可節省 150 英鎊！",
       "model_3d": {
-        "glb_file": "models/archive/740a19b67f45d30be81baf160b756f3c74cd47d2d2c8706174e18f9e7d5c0965/road-cc-favero-has-huge-discounts-across-the-ent.glb",
-        "preview_image": "models/archive/740a19b67f45d30be81baf160b756f3c74cd47d2d2c8706174e18f9e7d5c0965/road-cc-favero-has-huge-discounts-across-the-ent_preview.png",
+        "glb_file": "models/archive/f3aba0f20a84d25adb7e5bd230aa54d6e3bd1d214872e9ab7d577accca991507/road-cc-favero-has-huge-discounts-across-the-ent.glb",
+        "preview_image": "models/archive/f3aba0f20a84d25adb7e5bd230aa54d6e3bd1d214872e9ab7d577accca991507/road-cc-favero-has-huge-discounts-across-the-ent_preview.png",
         "photo_calibration": null,
         "glb_sha256": "39c03126bd909f26911ec360238a46e255f8acfe9537f956e39d11d2b05a3eb7",
         "glb_bytes": 282684,
-        "manifest_file": "models/archive/740a19b67f45d30be81baf160b756f3c74cd47d2d2c8706174e18f9e7d5c0965/road-cc-favero-has-huge-discounts-across-the-ent_qa_manifest.json",
-        "blender_script": "models/archive/740a19b67f45d30be81baf160b756f3c74cd47d2d2c8706174e18f9e7d5c0965/road-cc-favero-has-huge-discounts-across-the-ent_blender_rebuild.py",
+        "manifest_file": "models/archive/f3aba0f20a84d25adb7e5bd230aa54d6e3bd1d214872e9ab7d577accca991507/road-cc-favero-has-huge-discounts-across-the-ent_qa_manifest.json",
+        "blender_script": "models/archive/f3aba0f20a84d25adb7e5bd230aa54d6e3bd1d214872e9ab7d577accca991507/road-cc-favero-has-huge-discounts-across-the-ent_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -1537,7 +2096,7 @@
           "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
         ]
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "slug": "bikerumor-envo-announces-their-first-full-suspen",
@@ -1673,13 +2232,13 @@
       "default_size": "L",
       "title_zh": "ENVO 宣布首款全避震 eMTB – 經濟實惠的 M50",
       "model_3d": {
-        "glb_file": "models/archive/3ee9c63cd18f068f7975f77147062fe21b4b9a70ce00a6d9917b659a5258577f/bikerumor-envo-announces-their-first-full-suspen.glb",
-        "preview_image": "models/archive/3ee9c63cd18f068f7975f77147062fe21b4b9a70ce00a6d9917b659a5258577f/bikerumor-envo-announces-their-first-full-suspen_preview.png",
+        "glb_file": "models/archive/5f61bba1073b01c7e5e4d6055a84750776706dbb24dfdf457d2831f25b69533b/bikerumor-envo-announces-their-first-full-suspen.glb",
+        "preview_image": "models/archive/5f61bba1073b01c7e5e4d6055a84750776706dbb24dfdf457d2831f25b69533b/bikerumor-envo-announces-their-first-full-suspen_preview.png",
         "photo_calibration": null,
         "glb_sha256": "32517a1bb828a256392212de59c3d2c13ed94a408a62e48c94347e886682319b",
         "glb_bytes": 342512,
-        "manifest_file": "models/archive/3ee9c63cd18f068f7975f77147062fe21b4b9a70ce00a6d9917b659a5258577f/bikerumor-envo-announces-their-first-full-suspen_qa_manifest.json",
-        "blender_script": "models/archive/3ee9c63cd18f068f7975f77147062fe21b4b9a70ce00a6d9917b659a5258577f/bikerumor-envo-announces-their-first-full-suspen_blender_rebuild.py",
+        "manifest_file": "models/archive/5f61bba1073b01c7e5e4d6055a84750776706dbb24dfdf457d2831f25b69533b/bikerumor-envo-announces-their-first-full-suspen_qa_manifest.json",
+        "blender_script": "models/archive/5f61bba1073b01c7e5e4d6055a84750776706dbb24dfdf457d2831f25b69533b/bikerumor-envo-announces-their-first-full-suspen_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_vertical_front",
@@ -1797,214 +2356,6 @@
         ]
       },
       "is_new": false
-    },
-    {
-      "slug": "pinkbike-the-scott-spark-dc-is-a-lot-more-than-a",
-      "brand": "Scott",
-      "model_name": "The Scott Spark DC is a Lot More Than a Downcountry Bike",
-      "title": "Review: The Scott Spark DC is a Lot More Than a Downcountry Bike",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "url": "https://www.pinkbike.com/news/field-test-scott-spark-dc-is-a-lot-more-than-a-downcountry-bike.html",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "category_key": "mtb_trail",
-      "category_zh": "全避震林道山地車 (Trail MTB)",
-      "frame_arch": "low_slung_emtb",
-      "suspension_type": "horst_horizontal_toptube",
-      "has_belt_drive": false,
-      "has_fenders": false,
-      "has_rear_rack": false,
-      "has_front_rack": false,
-      "has_headlight": false,
-      "two_tone_lower": false,
-      "secondary_rgb": [
-        0.14,
-        0.15,
-        0.17
-      ],
-      "is_ebike": false,
-      "full_suspension": true,
-      "handlebar_type": "riser",
-      "kashima_gold": false,
-      "accent_rgb": [
-        0.69,
-        0.765,
-        0.788
-      ],
-      "hero_image": "https://ep1.pinkbike.org/p2pb30560763/p2pb30560763.jpg",
-      "gallery": [
-        {
-          "url": "https://ep1.pinkbike.org/p2pb30560763/p2pb30560763.jpg",
-          "alt": "Review: The Scott Spark DC is a Lot More Than a Downcountry Bike"
-        }
-      ],
-      "specs": {},
-      "components": {},
-      "geometry_resolved": {
-        "head_angle_deg": 65.5,
-        "seat_angle_deg": 76.5,
-        "reach_mm": 470.0,
-        "stack_mm": 620.0,
-        "wheelbase_mm": 1218.5,
-        "chainstay_mm": 435.0,
-        "bb_drop_mm": 35.0,
-        "head_tube_mm": 115.0,
-        "seat_tube_mm": 430.0,
-        "fork_offset_mm": 44.0,
-        "travel_front_mm": 140.0,
-        "travel_rear_mm": 130.0,
-        "wheel_front_in": 29.0,
-        "wheel_rear_in": 29.0,
-        "tire_width_mm": 60.0,
-        "rotor_front_mm": 180.0,
-        "rotor_rear_mm": 180.0
-      },
-      "geometry_provenance": {
-        "head_angle_deg": "inferred_category",
-        "seat_angle_deg": "inferred_category",
-        "reach_mm": "inferred_category",
-        "stack_mm": "inferred_category",
-        "wheelbase_mm": "inferred_category",
-        "chainstay_mm": "inferred_category",
-        "bb_drop_mm": "inferred_category",
-        "head_tube_mm": "inferred_category",
-        "seat_tube_mm": "inferred_category",
-        "fork_offset_mm": "inferred_category",
-        "travel_front_mm": "inferred_category",
-        "travel_rear_mm": "inferred_category",
-        "wheel_size": "inferred_category",
-        "tire_width_mm": "inferred_category",
-        "rotors_mm": "inferred_category"
-      },
-      "geometry_table": {},
-      "measured_ratio": 0.0,
-      "default_size": "L",
-      "title_zh": "評測：Scott Spark DC 不只是一輛鄉村自行車",
-      "model_3d": {
-        "glb_file": "models/archive/72e3c6ebe19c25acefc31e0ca3410690b33a4a36397cffc0c56c965e6be74ed6/pinkbike-the-scott-spark-dc-is-a-lot-more-than-a.glb",
-        "preview_image": "models/archive/72e3c6ebe19c25acefc31e0ca3410690b33a4a36397cffc0c56c965e6be74ed6/pinkbike-the-scott-spark-dc-is-a-lot-more-than-a_preview.png",
-        "photo_calibration": null,
-        "glb_sha256": "b8209c29c94979f61a6f4f4f99dd57a8ed23f7f2feee4d2a32883de300ec8501",
-        "glb_bytes": 335440,
-        "manifest_file": "models/archive/72e3c6ebe19c25acefc31e0ca3410690b33a4a36397cffc0c56c965e6be74ed6/pinkbike-the-scott-spark-dc-is-a-lot-more-than-a_qa_manifest.json",
-        "blender_script": "models/archive/72e3c6ebe19c25acefc31e0ca3410690b33a4a36397cffc0c56c965e6be74ed6/pinkbike-the-scott-spark-dc-is-a-lot-more-than-a_blender_rebuild.py",
-        "frame_arch": "low_slung_emtb",
-        "frame_arch_zh": "低重心斜上管越野／SUV 車架",
-        "suspension_type": "horst_horizontal_toptube",
-        "suspension_type_zh": "上管水平連桿＋直推 Yoke 四連桿",
-        "object_count": 40,
-        "total_vertices": 10588,
-        "total_faces": 20316,
-        "anchors_3d": {
-          "rear_axle": [
-            -0.6092,
-            0.3635,
-            0.0
-          ],
-          "front_axle": [
-            0.6092,
-            0.3635,
-            0.0
-          ],
-          "bb": [
-            -0.1757,
-            0.3285,
-            0.0
-          ],
-          "headtube_top": [
-            0.2943,
-            0.9485,
-            0.0
-          ],
-          "headtube_bottom": [
-            0.342,
-            0.8439,
-            0.0
-          ],
-          "seattube_top": [
-            -0.276,
-            0.7466,
-            0.0
-          ],
-          "saddle_center": [
-            -0.3131,
-            0.9868,
-            0.0
-          ],
-          "bar_center": [
-            0.3266,
-            0.9931,
-            0.0
-          ]
-        },
-        "qa_checks": [
-          {
-            "check": "輪胎接地平面驗證 (Y_min)",
-            "target": "0.00 mm",
-            "measured": "0.00 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "前後軸距公差 (Wheelbase)",
-            "target": "1218.5 mm",
-            "measured": "1218.5 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "車架前伸量座標 (Reach)",
-            "target": "470.0 mm",
-            "measured": "470.0 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "車架堆疊高度座標 (Stack)",
-            "target": "620.0 mm",
-            "measured": "620.0 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "頭管角度與前叉同軸 (HTA)",
-            "target": "65.50°",
-            "measured": "65.50°",
-            "delta": "0.00°",
-            "status": "通過"
-          },
-          {
-            "check": "立管角度 (STA)",
-            "target": "76.50°",
-            "measured": "76.50°",
-            "delta": "0.00°",
-            "status": "通過"
-          },
-          {
-            "check": "後下叉有效長度 (Chainstay)",
-            "target": "435.0 mm",
-            "measured": "435.0 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "五通／曲柄離地淨高 (170mm)",
-            "target": "> 95.0 mm",
-            "measured": "158.5 mm",
-            "delta": "正常",
-            "status": "通過"
-          }
-        ],
-        "qa_pass_count": 8,
-        "qa_total_count": 8,
-        "scope_qualifications": [
-          "車架拓撲辨識為「低重心斜上管越野／SUV 車架」，後避震機構採用「上管水平連桿＋直推 Yoke 四連桿」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
-          "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
-          "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
-          "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
-        ]
-      },
-      "is_new": false
     }
   ],
   "articles": [
@@ -2013,10 +2364,37 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
+      "title": "拉博银行取代Visma冠名，但仅限沃斯与宝琳所在女子车队",
+      "title_zh": "拉博銀行取代Visma冠名，但僅限沃斯與寶琳所在女子車隊",
+      "url": "https://www.biketo.com/news/57202.html",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "資訊"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "biketo_01",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
       "title": "Garmin推出“带狗骑行”功能",
       "title_zh": "Garmin推出「帶狗騎車」功能",
       "url": "https://www.biketo.com/news/57201.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -2033,17 +2411,17 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "biketo_01",
+      "id": "biketo_02",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "DARIMO发布SIGMA碳纤维曲柄以及原型盘片",
       "title_zh": "DARIMO發表SIGMA碳纖維曲柄以及原型盤片",
       "url": "https://www.biketo.com/product/57200.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產品"
@@ -2060,17 +2438,17 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "biketo_02",
+      "id": "biketo_03",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "32英寸期货？Bike Ahead联合Stoll打造32寸瓜车项目！Polygon全能瓜改款成竞技瓜！XDS继续赞助阿斯塔纳车队？",
       "title_zh": "32吋期貨？Bike Ahead聯合Stoll打造32吋瓜車專案！Polygon全能瓜改款成競技瓜！XDS繼續贊助阿斯塔納車隊？",
       "url": "https://www.biketo.com/news/57199.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -2087,17 +2465,17 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "biketo_03",
+      "id": "biketo_04",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "Visma退居二线：车队冠名权虚位以待",
       "title_zh": "Visma退居二線：車隊冠名權虛位以待",
       "url": "https://www.biketo.com/racing/57198.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -2114,17 +2492,17 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "biketo_04",
+      "id": "biketo_05",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "自行车行业资讯周报 |Campagnolo在亏损2400万欧元后将目标瞄准OEM市场增长",
       "title_zh": "自行車產業資訊週報 |Campagnolo在虧損2400萬歐元後將目標瞄準OEM市場成長",
       "url": "https://www.biketo.com/industry/57196.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -2141,17 +2519,17 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "biketo_05",
+      "id": "biketo_06",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "自行车行业可能面临新的关税， 引发本土自行车行业担忧",
       "title_zh": "自行車產業可能面臨新的關稅，引發本土自行車產業擔憂",
       "url": "https://www.biketo.com/news/57195.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -2168,17 +2546,17 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "biketo_06",
+      "id": "biketo_07",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "业界拟终结三大环赛最后时刻中立化争议",
       "title_zh": "業界擬終結三大環賽最後時刻中立化爭議",
       "url": "https://www.biketo.com/news/57194.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -2203,14 +2581,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_07",
+      "id": "biketo_08",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "新款Canyon Inflite公路越野车曝光：或引入UDH后尾钩，前叉间隙加大",
       "title_zh": "全新Canyon Inflite公路越野車曝光：或引進UDH後尾鉤，前叉間隙加大",
       "url": "https://www.biketo.com/news/57191.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -2230,41 +2608,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_08",
+      "id": "biketo_09",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "罗格里奇：直视过退役，最后两周闪电签约",
       "title_zh": "羅格里奇：直視退役，最後兩週閃電簽約",
       "url": "https://www.biketo.com/racing/57190.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
-      "author": "美騎網 Biketo",
-      "categories": [
-        "賽事"
-      ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "biketo_09",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "携手Visma与Nimbl 耐克重返职业自行车赛场",
-      "title_zh": "攜手Visma與Nimbl 耐吉重返職業自行車賽場",
-      "url": "https://www.biketo.com/racing/57189.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -2288,10 +2639,10 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
-      "title": "波加查：兴奋剂问题已经不复存在",
-      "title_zh": "波加查：興奮劑問題已經不存在",
-      "url": "https://www.biketo.com/racing/57188.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "title": "携手Visma与Nimbl 耐克重返职业自行车赛场",
+      "title_zh": "攜手Visma與Nimbl 耐吉重返職業自行車賽場",
+      "url": "https://www.biketo.com/racing/57189.html",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -2315,10 +2666,37 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
+      "title": "波加查：兴奋剂问题已经不复存在",
+      "title_zh": "波加查：興奮劑問題已經不存在",
+      "url": "https://www.biketo.com/racing/57188.html",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "賽事"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": false
+    },
+    {
+      "id": "biketo_12",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
       "title": "欧盟2027年起将强制要求电助力自行车电池配备数字护照",
       "title_zh": "歐盟2027年起將強制要求電力輔助自行車電池配備數位護照",
       "url": "https://www.biketo.com/industry/57187.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -2338,41 +2716,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_12",
+      "id": "biketo_13",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "Storck再称“全球最快自行车”：Aerfast.5风阻降至191.5瓦",
       "title_zh": "Storck再稱「全球最快自行車」：Aerfast.5風阻降至191.5瓦",
       "url": "https://www.biketo.com/product/57186.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
-      "author": "美騎網 Biketo",
-      "categories": [
-        "產品"
-      ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "biketo_13",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "教皇的\"座驾\"：Scott为良十四世定制的电助力车揭晓",
-      "title_zh": "教宗的《座駕》：Scott為良十四世訂製的電助力車揭曉",
-      "url": "https://www.biketo.com/product/57185.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產品"
@@ -2396,13 +2747,13 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
-      "title": "老牌BMX品牌Haro申请破产保护 被代工厂追讨286万美元",
-      "title_zh": "老牌BMX品牌Haro申請破產保護 被代工廠追討286萬美元",
-      "url": "https://www.biketo.com/industry/57184.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "title": "教皇的\"座驾\"：Scott为良十四世定制的电助力车揭晓",
+      "title_zh": "教宗的《座駕》：Scott為良十四世訂製的電助力車揭曉",
+      "url": "https://www.biketo.com/product/57185.html",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
-        "產業"
+        "產品"
       ],
       "summary_raw": "",
       "summary_zh": "",
@@ -2423,13 +2774,13 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
-      "title": "福特设计可充电车顶行李架：运输途中为电助力自行车充电",
-      "title_zh": "福特設計可充電車頂行李架：運送途中為電助力自行車充電",
-      "url": "https://www.biketo.com/news/57183.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "title": "老牌BMX品牌Haro申请破产保护 被代工厂追讨286万美元",
+      "title_zh": "老牌BMX品牌Haro申請破產保護 被代工廠追討286萬美元",
+      "url": "https://www.biketo.com/industry/57184.html",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
-        "資訊"
+        "產業"
       ],
       "summary_raw": "",
       "summary_zh": "",
@@ -2450,13 +2801,13 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
-      "title": "把「请让一让」说成自己喜欢的样子｜明升铂METIS 智能铃声车灯，来了",
-      "title_zh": "把「請讓一讓」說成自己喜歡的樣子｜明昇鉑METIS 智慧鈴聲車燈，來了",
-      "url": "https://www.biketo.com/product/57182.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "title": "福特设计可充电车顶行李架：运输途中为电助力自行车充电",
+      "title_zh": "福特設計可充電車頂行李架：運送途中為電助力自行車充電",
+      "url": "https://www.biketo.com/news/57183.html",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
-        "產品"
+        "資訊"
       ],
       "summary_raw": "",
       "summary_zh": "",
@@ -2477,10 +2828,37 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
+      "title": "把「请让一让」说成自己喜欢的样子｜明升铂METIS 智能铃声车灯，来了",
+      "title_zh": "把「請讓一讓」說成自己喜歡的樣子｜明昇鉑METIS 智慧鈴聲車燈，來了",
+      "url": "https://www.biketo.com/product/57182.html",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "產品"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": false
+    },
+    {
+      "id": "biketo_18",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
       "title": "教皇接见百位车坛传奇：良十四世获赠定制彩虹衫与Scott电助力车",
       "title_zh": "教宗接見百位車壇傳奇：良十四世獲贈訂製彩虹衫與Scott電助力車",
       "url": "https://www.biketo.com/racing/57181.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -2500,14 +2878,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_18",
+      "id": "biketo_19",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "危机解除？喜德盛确认2027继续冠名阿斯塔纳",
       "title_zh": "危機解除？喜德盛確認2027繼續冠名阿斯塔納",
       "url": "https://www.biketo.com/news/57180.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
+      "published_at": "2026-11-29T03:26:46.364961+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -2527,22 +2905,719 @@
       "is_new": false
     },
     {
-      "id": "biketo_19",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "Lapierre与Raleigh寻得买家：前爱尔兰车手拟接手，Accell破产后品牌重组提速",
-      "title_zh": "Lapierre與Raleigh尋得買家：前愛爾蘭車手擬接手，Accell破產後品牌重組加速",
-      "url": "https://www.biketo.com/industry/57179.html",
-      "published_at": "2026-11-28T04:28:07.991741+00:00",
-      "author": "美騎網 Biketo",
+      "id": "cyclingnews_00",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Remco Evenepoel reportedly considering Omloop Het Nieuwsblad debut to start 2027 season",
+      "title_zh": "據報導，雷姆科·伊內普爾 (Remco Evenepoel) 正在考慮在 Omloop Het Nieuwsblad 上首次亮相，以開啟 2027 賽季",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-reportedly-considering-omloop-het-nieuwsblad-debut-to-start-2027-season/",
+      "published_at": "2026-11-28T17:54:15+00:00",
+      "author": "Lyne Lamoureux",
       "categories": [
-        "產業"
+        "Teams & Riders",
+        "Pro Cycling"
       ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "summary_raw": "Belgian media report that double Olympic champion could make his first appearance at the cobbled Classic on February 27",
+      "summary_zh": "比利時媒體報導稱，雙料奧運冠軍可能會在 2 月 27 日首次亮相鵝卵石精英賽",
+      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France)、五大古典賽 (Monuments) 相關車隊、選手與備戰情報（Specialized、Red Bull-Bora）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/4HLbkrWdeFgAdXd2t6ZXfR-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Specialized",
+          "type": "整車品牌"
+        },
+        {
+          "name": "Red Bull-Bora",
+          "type": "職業車隊"
+        }
+      ],
+      "events": [
+        {
+          "name": "環法自由車賽 (Tour de France)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "五大古典賽 (Monuments)",
+          "kind": "公路古典賽"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "新品/動態"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_01",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "I'm a winter cycling kit expert and I absolutely love this Specialized Prime Alpha jacket: It's now got a crazy 63% off in the Black Friday sales",
+      "title_zh": "我是冬季騎行裝備專家，我非常喜歡這款 Specialized Prime Alpha 夾克：現在黑色星期五促銷中有 63% 的瘋狂折扣",
+      "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/im-a-winter-cycling-kit-expert-and-i-absolutely-love-this-specialized-prime-alpha-jacket-its-now-got-a-crazy-63-percent-off-in-the-black-friday-sales/",
+      "published_at": "2026-11-28T17:46:51+00:00",
+      "author": "Tom Wieckowski",
+      "categories": [
+        "Clothing & Shoes",
+        "Cycling Kit & Accessories"
+      ],
+      "summary_raw": "If you are in the UK, grab one of these jackets for £55",
+      "summary_zh": "如果你在英國，請花 55 英鎊買一件這樣的夾克",
+      "takeaway_zh": "【產業情報】Specialized 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/t5TR2v9vi3i2swzjtPErB3-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Specialized",
+          "type": "整車品牌"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_02",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
+      "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
+      "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+      "published_at": "2026-11-28T17:42:20+00:00",
+      "author": "Josh Croxton",
+      "categories": [
+        "Cycling Kit & Accessories"
+      ],
+      "summary_raw": "Deals on bikes, wheels, tyres and helmets that have proven themselves in the CN Labs empirical testing",
+      "summary_zh": "自行車、車輪、輪胎和頭盔的優惠已在 CN 實驗室的實證實測得到證明",
+      "takeaway_zh": "【產業情報】Specialized、Pinarello、Cervelo 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/7BbXwMxPB2eEn5fjYUPoCh-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Specialized",
+          "type": "整車品牌"
+        },
+        {
+          "name": "Pinarello",
+          "type": "整車品牌"
+        },
+        {
+          "name": "Cervelo",
+          "type": "整車品牌"
+        },
+        {
+          "name": "Shimano",
+          "type": "傳動/電輔系統"
+        },
+        {
+          "name": "SRAM",
+          "type": "傳動/避震系統"
+        },
+        {
+          "name": "Continental",
+          "type": "輪胎"
+        },
+        {
+          "name": "Vittoria",
+          "type": "輪胎"
+        },
+        {
+          "name": "Pirelli",
+          "type": "輪胎"
+        },
+        {
+          "name": "Oakley",
+          "type": "人身部品"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_03",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "HBO Max is a must-have for US and UK cycling fans. Black Friday offers are in play; here are all the ways you can save and what you need for the coming season",
+      "title_zh": "HBO Max 是美國和英國自行車愛好者的必備節目。黑色星期五優惠活動正在進行中；以下是您可以節省的所有方法以及下一季所需的物品",
+      "url": "https://www.cyclingnews.com/cycling-culture/streaming/hbo-max-is-a-must-have-for-us-and-uk-cycling-fans-black-friday-offers-are-in-play-here-are-all-the-ways-you-can-save-and-what-you-need-for-the-coming-season/",
+      "published_at": "2026-11-28T16:57:18+00:00",
+      "author": "Rich Owen",
+      "categories": [
+        "Streaming",
+        "Cycling Culture"
+      ],
+      "summary_raw": "HBO Max is the place to watch a host of top cycling action, sign up and save with these Black Friday streaming deals",
+      "summary_zh": "HBO Max 是觀看一系列頂級自行車比賽的地方，註冊並享受這些黑色星期五串流優惠",
+      "takeaway_zh": "【賽事動態】環義自由車賽 (Giro d'Italia)、比利時 CX 巡迴賽 相關車隊、選手與備戰情報（Garmin、Wahoo）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/ZTGWgUMjVqtkRHrwARN2z7-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Garmin",
+          "type": "車錶/電子"
+        },
+        {
+          "name": "Wahoo",
+          "type": "車錶/訓練台"
+        }
+      ],
+      "events": [
+        {
+          "name": "環義自由車賽 (Giro d'Italia)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "比利時 CX 巡迴賽",
+          "kind": "公路越野賽"
+        },
+        {
+          "name": "五大古典賽 (Monuments)",
+          "kind": "公路古典賽"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_04",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Toon Aerts ruled out for entire cyclo-cross season after fourth knee surgery",
+      "title_zh": "托恩艾茨在第四次膝蓋手術後缺席整個越野賽季",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/toon-aerts-ruled-out-for-entire-cyclo-cross-season-after-fourth-knee-surgery/",
+      "published_at": "2026-11-28T16:26:27+00:00",
+      "author": "Lyne Lamoureux",
+      "categories": [
+        "Teams & Riders",
+        "Pro Cycling"
+      ],
+      "summary_raw": "Belgian's hopes of returning in December and targeting the World Championships are over after infection complicated his recovery from double kneecap fracture in August crash",
+      "summary_zh": "比利時人在 8 月的車禍中雙膝蓋骨骨折後，感染使他的康復變得更加困難，他在 12 月回歸並瞄準世界錦標賽的希望已經破滅。",
+      "takeaway_zh": "【賽事動態】環義自由車賽 (Giro d'Italia)、五大古典賽 (Monuments) 相關車隊、選手與備戰情報（Focus）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/jBp42DPXkfVNkHGtpJcao7-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Focus",
+          "type": "整車品牌"
+        }
+      ],
+      "events": [
+        {
+          "name": "環義自由車賽 (Giro d'Italia)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "五大古典賽 (Monuments)",
+          "kind": "公路古典賽"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_05",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Two Mexican races postponed, adding to disrupted start of 2027 season",
+      "title_zh": "兩場墨西哥比賽被推遲，導致 2027 年賽季開局受到干擾",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/two-mexican-races-postponed-adding-to-disrupted-start-of-2027-season/",
+      "published_at": "2026-11-28T15:34:41+00:00",
+      "author": "Lyne Lamoureux",
+      "categories": [
+        "Racing",
+        "Pro Cycling"
+      ],
+      "summary_raw": "Five events gone from January-February UCI road calendar as Mex Tour and Clásica de la República rescheduled to second half of year",
+      "summary_zh": "由於墨西哥巡迴賽和共和賽重新安排到下半年，UCI 公路賽 1 月至 2 月的五場賽事取消",
+      "takeaway_zh": "【賽事動態】環澳自由車賽 (Tour Down Under) 相關車隊、選手與備戰情報（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/jhezn3oALM2piLfEWYZmCn-1920-80.jpg",
+      "brands": [],
+      "events": [
+        {
+          "name": "環澳自由車賽 (Tour Down Under)",
+          "kind": "UCI WorldTour"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "新品/動態"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_06",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Black Friday Rapha 2026: Get 50% off a wide range of winter kit",
+      "title_zh": "黑色星期五 Rapha 2026：多種冬季套裝 50% 折扣",
+      "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/black-friday-rapha-2026-get-50-percent-off-a-wide-range-of-winter-kit/",
+      "published_at": "2026-11-28T15:08:59+00:00",
+      "author": "Josh Croxton",
+      "categories": [
+        "Clothing & Shoes",
+        "Cycling Kit & Accessories"
+      ],
+      "summary_raw": "A surprising collection of cut-price cold-weather kit, just as winter takes hold",
+      "summary_zh": "冬季來臨之際，一系列令人驚喜的寒冷天氣降價套裝",
+      "takeaway_zh": "【整車逆向建模】Rapha、Black Diamond — Black Friday Rapha 2026（全避震林道山地車 (Trail MTB)；定價 $420）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/8CzfhTaYHXKLVVm9vCZDWm-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Rapha",
+          "type": "人身部品"
+        },
+        {
+          "name": "Black Diamond",
+          "type": "照明/裝備"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "complete_bike",
+        "bucket_zh": "整車發布/評測",
+        "signal": "產業資訊"
+      },
+      "bike_slug": "cyclingnews-black-friday-rapha-2026",
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_07",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Oakley Meta Vanguard AI glasses may be the future, but the iconic Jawbreaker is our favourite Black Friday weekend sunglasses deal",
+      "title_zh": "Oakley Meta Vanguard AI 眼鏡可能是未來，但標誌性的 Jawbreaker 是我們最喜歡的黑色星期五週末太陽眼鏡優惠",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/oakley-meta-vanguard-ai-glasses-may-be-the-future-but-the-iconic-jawbreaker-is-our-favourite-black-friday-weekend-sunglasses-deal/",
+      "published_at": "2026-11-28T14:48:52+00:00",
+      "author": "Paul Brett",
+      "categories": [
+        "Cycling Tech & Components"
+      ],
+      "summary_raw": "The Oakley Jawbreaker has been around forever, but they are still some of the best cycling sunglasses you could ever want, with up to $80 off",
+      "summary_zh": "Oakley Jawbreaker 一直存在，但它們仍然是您想要的最好的騎行太陽眼鏡之一，最高可享受 80 美元折扣",
+      "takeaway_zh": "【整車逆向建模】Oakley — Oakley Meta Vanguard AI glasses may be the future, but the iconi（全避震林道山地車 (Trail MTB)；定價 $80）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/ZtdrS76mxDomjyPWHjQR7Z-1920-80.webp",
+      "brands": [
+        {
+          "name": "Oakley",
+          "type": "人身部品"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "complete_bike",
+        "bucket_zh": "整車發布/評測",
+        "signal": "產業資訊"
+      },
+      "bike_slug": "cyclingnews-oakley-meta-vanguard-ai-glasses-may-",
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_08",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Garmin Black Friday - Day 2: Up to 30% off Edge GPS computers",
+      "title_zh": "Garmin 黑色星期五 - 第 2 天：Edge GPS 電腦最高可享 30% 的折扣",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/garmin-black-friday-day-2-up-to-30-percent-off-edge-gps-computers/",
+      "published_at": "2026-11-28T13:04:55+00:00",
+      "author": "Josh Croxton",
+      "categories": [
+        "Cycling Tech & Components"
+      ],
+      "summary_raw": "Handpicked Black Friday deals on Garmin, Tacx and TrainingPeaks",
+      "summary_zh": "Garmin、Tacx 和 TrainingPeaks 精心挑選的黑色星期五優惠",
+      "takeaway_zh": "【產業情報】Garmin 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/BgHTH68dwXhrHoyhXUEqkk-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Garmin",
+          "type": "車錶/電子"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "road_cc_00",
+      "source_id": "road_cc",
+      "source_name": "road.cc",
+      "source_lang": "en",
+      "title": "Oxford Mint Cleaning Brush Set review – four well-judged options to cover all parts of your bike",
+      "title_zh": "牛津薄荷清潔刷套裝評論 - 四個經過精心挑選的選項，可覆蓋自行車的所有部件",
+      "url": "https://road.cc/review_v2/oxford-mint-cleaning-brush-set-review-four-well-judged-options-to-cover-all-parts-of-your-bike",
+      "published_at": "2026-11-28T13:00:07+00:00",
+      "author": "Stu Kerton",
+      "categories": [],
+      "summary_raw": "Well designed and finished to a high quality for a decent price",
+      "summary_zh": "精心設計完成，品質優良，價格合理",
+      "takeaway_zh": "【實測評鑑】road.cc 對 road.cc 產品進行實地測試與優缺點評比。",
       "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產品評測"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_09",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "I’ve found more insulated work gloves that are great for winter cycling, and these ones are under £10",
+      "title_zh": "我找到了更多適合冬季騎行的隔熱工作手套，這些手套的價格不到 10 英鎊",
+      "url": "https://www.cyclingnews.com/cycling-kit-accessories/ive-found-more-insulated-work-gloves-that-are-perfect-for-winter-cycling-and-these-ones-are-under-gbp10/",
+      "published_at": "2026-11-28T12:56:38+00:00",
+      "author": "Tom Wieckowski",
+      "categories": [
+        "Cycling Kit & Accessories"
+      ],
+      "summary_raw": "Our second workwear gloves deal comes in at less than the cost of a latex tube.",
+      "summary_zh": "我們的第二筆工作服手套的價格低於乳膠管的成本。",
+      "takeaway_zh": "【產業情報】Cyclingnews 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/atYtRaBSmRVKFEiKgqDYB4-1920-80.png",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_10",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "'I have no idea what happened' - junior rider Robrecht Viaene involved in serious training incident in Spain",
+      "title_zh": "「我不知道發生了什麼事」——少年車手羅布雷希特·維埃內在西班牙遭遇嚴重訓練事故",
+      "url": "https://www.cyclingnews.com/pro-cycling/i-have-no-idea-what-happened-junior-rider-robrecht-viaene-involved-in-serious-training-incident-in-spain/",
+      "published_at": "2026-11-28T12:39:19+00:00",
+      "author": "Katy Madgwick",
+      "categories": [
+        "Pro Cycling"
+      ],
+      "summary_raw": "16-year-old Belgian riding for Remco Evenepoel's development team sustains numerous serious injuries but is in stable condition",
+      "summary_zh": "Remco Evenepoel 開發團隊的 16 歲比利時騎士受多處重傷，但目前情況穩定",
+      "takeaway_zh": "【產業情報】Cyclingnews 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/pCpzTaDNd9UHS3bD95GYdU-1920-80.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_11",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "'A complete surprise' - XDS-Astana respond to biological passport anti-doping investigation into Harold Tejada",
+      "title_zh": "「完全令人驚訝」—XDS-阿斯塔納回應哈羅德·特哈達的生物護照反興奮劑調查",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/a-complete-surprise-xds-astana-respond-to-harold-tejada-biological-passport-abnormalities/",
+      "published_at": "2026-11-28T12:28:53+00:00",
+      "author": "Katy Madgwick",
+      "categories": [
+        "Teams & Riders",
+        "Pro Cycling"
+      ],
+      "summary_raw": "Colombian rider's move to Netcompany-Ineos terminated as a result of ongoing investigation",
+      "summary_zh": "由於調查仍在進行中，哥倫比亞車手終止了向 Netcompany-Ineos 的轉會",
+      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France)、環西自由車賽 (La Vuelta) 相關車隊、選手與備戰情報（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/AHKdGe6RtCeWytoaHgj3WP-1920-80.jpg",
+      "brands": [],
+      "events": [
+        {
+          "name": "環法自由車賽 (Tour de France)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "環西自由車賽 (La Vuelta)",
+          "kind": "公路大環賽"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_12",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Wahoo Black Friday deals 2026: All the day two discounts on Kickr trainers, Elemnt computers and more",
+      "title_zh": "Wahoo 2026 年黑色星期五優惠：Kickr 訓練器、Elemnt 電腦等全天兩次折扣",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/wahoo-black-friday-deals-2026-all-the-day-two-discounts-on-kickr-trainers-elemnt-computers-and-more/",
+      "published_at": "2026-11-28T11:21:52+00:00",
+      "author": "Josh Croxton",
+      "categories": [
+        "Cycling Tech & Components"
+      ],
+      "summary_raw": "The latest and greatest Wahoo tech from the Black Friday sales",
+      "summary_zh": "黑色星期五促銷中最新、最棒的 Wahoo 技術",
+      "takeaway_zh": "【產業情報】Wahoo 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/cvPWWX24DZc34mBZkrxzSi-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Wahoo",
+          "type": "車錶/訓練台"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_13",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Wout van Aert to make cyclo-cross return in Antwerp, with World Championships tilt on the cards",
+      "title_zh": "沃特·範阿爾特 (Wout van Aert) 重返安特衛普，預計將獲得世錦賽冠軍",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-to-make-cyclocross-return-in-antwerp-with-world-championships-tilt-on-the-cards/",
+      "published_at": "2026-11-28T10:31:02+00:00",
+      "author": "Katy Madgwick",
+      "categories": [
+        "Racing",
+        "Pro Cycling"
+      ],
+      "summary_raw": "Expanded winter programme looks increasingly likely to bring Belgian to Ostend for run at rainbow jersey",
+      "summary_zh": "擴大的冬季計畫看起來越來越有可能將比利時人帶到奧斯坦德參加彩虹球衣跑步",
+      "takeaway_zh": "【賽事動態】比利時 CX 巡迴賽、UCI 世巡賽／國際賽事 相關車隊、選手與備戰情報（Visma-Lease a Bike）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/CbjWFpDwt8NMroQyUVczAW-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Visma-Lease a Bike",
+          "type": "職業車隊"
+        }
+      ],
+      "events": [
+        {
+          "name": "比利時 CX 巡迴賽",
+          "kind": "公路越野賽"
+        },
+        {
+          "name": "UCI 世巡賽／國際賽事",
+          "kind": "UCI 國際賽事"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_14",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Black Friday Bike Deals LIVE: Fresh cycling deals in the wake of the big day",
+      "title_zh": "黑色星期五自行車優惠直播：重要日子過後的新自行車優惠",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/live/black-friday-bike-deals-day-two/",
+      "published_at": "2026-11-28T09:51:56+00:00",
+      "author": "Tom Wieckowski",
+      "categories": [
+        "Cycling Tech & Components"
+      ],
+      "summary_raw": "Everything from discount groupsets to Japanese fishing gloves; it's all here!",
+      "summary_zh": "從折扣套件到日本釣魚手套，應有盡有；都在這裡！",
+      "takeaway_zh": "【產業情報】Garmin、Wahoo、Rapha 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/Wj5YjJaRu3PJ4dvteE2y7d-1920-80.png",
+      "brands": [
+        {
+          "name": "Garmin",
+          "type": "車錶/電子"
+        },
+        {
+          "name": "Wahoo",
+          "type": "車錶/訓練台"
+        },
+        {
+          "name": "Rapha",
+          "type": "人身部品"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "road_cc_01",
+      "source_id": "road_cc",
+      "source_name": "road.cc",
+      "source_lang": "en",
+      "title": "Chinese brands take the next step: high-end Seka framesets and ultra-light Avian wheels get wider UK availability",
+      "title_zh": "中國品牌邁出下一步：高端 Seka 車架和超輕 Avian 車輪在英國獲得更廣泛的供應",
+      "url": "https://road.cc/tech-news/chinese-brands-take-next-step-high-end-seka-framesets-ultra-light-avian-wheels-uk-availability",
+      "published_at": "2026-11-28T09:00:34+00:00",
+      "author": "Mat Brett",
+      "categories": [],
+      "summary_raw": "Take a closer look at the latest products from Seka and Avian, and why you might prefer to buy through a UK supplier",
+      "summary_zh": "仔細了解 Seka 和 Avian 的最新產品，以及為什麼您可能更喜歡透過英國供應商購買",
+      "takeaway_zh": "【產業情報】road.cc 相關最新報導（road.cc）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_00",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "Slack Randoms: Homemade Duracell Derailleur Battery, Valtteri Bottas' 419km Gravel Ride & More",
+      "title_zh": "Slack Randoms：自製金霸王變速箱電池、Valtteri Bottas 的 419 公里礫石騎行等等",
+      "url": "https://www.pinkbike.com/news/slack-randoms-homemade-duracell-derailleur-battery-valtteri-bottas-419km-gravel-ride-and-more.html",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "Videos and stories from all corners of the cycling world and beyond. ( Comments: 25 )",
+      "summary_zh": "來自自行車界內外各個角落的影片和故事。（评论数：25）",
+      "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb30569160/p2pb30569160.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_01",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "7 Takeaways from the 2027 UCI Rule Changes",
+      "title_zh": "2027 年 UCI 規則變更的 7 個要點",
+      "url": "https://www.pinkbike.com/news/7-takeaways-from-the-2027-uci-rule-changes.html",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "Changes to policies around XC results counting towards road team rankings, World Series team status perks and more. ( Photos: 1, Comments: 23 )",
+      "summary_zh": "與公路車隊排名、世界大賽車隊地位福利等相關的 XC 成績政策發生變化。（圖：1，評測：23）",
+      "takeaway_zh": "【新品/品牌動態】Pinkbike 公布新產品線、技術合作或品牌回歸消息。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb22881812/p2pb22881812.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "新品/動態"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_03",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "Video: Chasing Alpine Lines & Ancient History on Norway's Mount Tron in 'Lines Through Time'",
+      "title_zh": "影片：在挪威特隆山的「穿越時空的線條」中追逐阿爾卑斯山脈的線條和古代歷史",
+      "url": "https://www.pinkbike.com/news/video-chasing-alpine-lines-and-ancient-history-on-norways-mount-tron-in-lines-through-time.html",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "An attempt to connect different sides of a mountain in one day of riding. ( Photos: 6, Comments: 2 )",
+      "summary_zh": "嘗試在一天的騎行中連接山的不同側面。（圖：6，評測：2）",
+      "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb30553670/p2pb30553670.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "影音/社群"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_04",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "Photo Story: A Freeride Mission Deep in the Indian Himalayas",
+      "title_zh": "照片故事：印度喜馬拉雅山深處的自由騎 (Freeride)行任務",
+      "url": "https://www.pinkbike.com/news/photo-story-a-freeride-mission-deep-in-the-indian-himalayas.html",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "Some impressive lines far off the beaten path. ( Photos: 28, Comments: 10 )",
+      "summary_zh": "一些令人印象深刻的線路遠離人跡罕至的地方。（圖：28，評測：10）",
+      "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb30530762/p2pb30530762.jpg",
       "brands": [],
       "events": [],
       "classification": {
@@ -2551,10 +3626,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "cyclingnews_00",
+      "id": "cyclingnews_15",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -2588,7 +3663,7 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bikerumor_00",
@@ -2624,10 +3699,10 @@
         "signal": "產品評測"
       },
       "bike_slug": "bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_01",
+      "id": "cyclingnews_16",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -2662,10 +3737,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_02",
+      "id": "cyclingnews_17",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -2704,10 +3779,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_03",
+      "id": "cyclingnews_18",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -2733,10 +3808,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_04",
+      "id": "cyclingnews_19",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -2765,89 +3840,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_05",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Mini-pumps begone! The Cycplus AS2 electric inflator is a third off this Black Friday, making it cheaper than many hand pumps",
-      "title_zh": "迷你幫浦消失了！Cycplus AS2 電動充氣機在黑色星期五降價三分之一，比許多手動打氣筒便宜",
-      "url": "https://www.cyclingnews.com/cycling-tech-components/tools/mini-pumps-begone-the-cycplus-as2-electric-inflator-is-a-third-off-this-black-friday-making-it-cheaper-than-many-hand-pumps/",
-      "published_at": "2026-11-27T18:36:31+00:00",
-      "author": "Paul Norman",
-      "categories": [
-        "Tools",
-        "Cycling Tech & Components"
-      ],
-      "summary_raw": "Who wants to stand by the side of the road in the rain, when this tiny pump will get you riding again in next to no time?",
-      "summary_zh": "誰願意在雨中站在路邊，而這個微型泵可以讓您很快再次騎行？",
-      "takeaway_zh": "【產業情報】Cyclingnews 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/gsJAeD5M5ZbECV2CTrzQfb-1920-80.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_06",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "World Cup Ostrava: Marie Schreiber cruises to first round elite women's victory on snow-packed course in Czech Republic",
-      "title_zh": "俄斯特拉發世界盃：瑪麗·施賴伯在捷克共和國積雪的球場上奪得首輪精英女子冠軍",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/world-cup-ostrava-marie-schreiber-cruises-to-first-round-elite-womens-victory-on-snow-packed-course-in-czech-republic/",
-      "published_at": "2026-11-27T18:36:27+00:00",
-      "author": "Kirsten Frattini",
-      "categories": [
-        "Women's Cycling",
-        "Pro Cycling",
-        "Racing"
-      ],
-      "summary_raw": "Aniek van Alphen goes second and Manon Bakker third from tightly-contested front group",
-      "summary_zh": "阿涅克·範·阿爾芬 (Aniek van Alphen) 獲得第二名，曼農·巴克 (Manon Bakker) 在競爭激烈的前組中獲得第三名",
-      "takeaway_zh": "【賽事戰報】UCI 公路越野世界盃 (Cyclo-cross World Cup)、UCI 世巡賽／國際賽事 最新賽果與選手焦點更新（來源：Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/Hieksd4GYrrTL7QPhworHg-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Specialized",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Canyon",
-          "type": "整車品牌"
-        },
-        {
-          "name": "SRAM",
-          "type": "傳動/避震系統"
-        }
-      ],
-      "events": [
-        {
-          "name": "UCI 公路越野世界盃 (Cyclo-cross World Cup)",
-          "kind": "CX 世界盃"
-        },
-        {
-          "name": "UCI 世巡賽／國際賽事",
-          "kind": "UCI 國際賽事"
-        }
-      ],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "road_cc_00",
+      "id": "road_cc_02",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -2869,175 +3865,7 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_07",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Huge tire deals on GP5000, Dubnital and Kryptotal as Continental's range-topping rubber gets the Black Friday treatment at Competitive Cyclist",
-      "title_zh": "大陸集團的頂級橡膠在 Competitive Cyclist 上獲得黑色星期五待遇，GP5000、Dubnital 和 Kryptotal 輪胎大促銷",
-      "url": "https://www.cyclingnews.com/cycling-tech-components/tools/huge-tire-deals-on-gp5000-dubnital-and-kryptoal-as-continentals-range-topping-rubber-gets-the-black-friday-treatment-at-competitive-cyclist/",
-      "published_at": "2026-11-27T17:49:26+00:00",
-      "author": "Paul Norman",
-      "categories": [
-        "Wheels & Tyres",
-        "Cycling Tech & Components"
-      ],
-      "summary_raw": "Stay rubber side down for less with discounts on Continental's road, gravel and MTB tyres this Black Friday",
-      "summary_zh": "黑色星期五，大陸集團公路、礫石和登山車輪胎可享折扣，保持橡膠面朝下，價格更低",
-      "takeaway_zh": "【賽事動態】NICA 青少年山地車聯盟賽事 相關車隊、選手與備戰情報（Continental）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/UCKFHfRHAUov8rkiChBdZ6-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Continental",
-          "type": "輪胎"
-        }
-      ],
-      "events": [
-        {
-          "name": "NICA 青少年山地車聯盟賽事",
-          "kind": "青少年賽事"
-        }
-      ],
-      "classification": {
-        "bucket": "component_edrive",
-        "bucket_zh": "零組件與電輔",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_08",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "'The Kärcher OC3 pressure washer is so useful that I can’t imagine life without it' – It's got 28% off in the Black Friday Amazon deal",
-      "title_zh": "“Kärcher OC3 高压清洗机非常有用，我无法想象没有它的生活” - 在亚马逊黑色星期五促销中可享受 28% 的折扣",
-      "url": "https://www.cyclingnews.com/cycling-tech-components/the-karcher-oc3-pressure-washer-is-so-useful-that-i-cant-imagine-life-without-it-its-got-28-percent-off-in-the-black-friday-amazon-deal/",
-      "published_at": "2026-11-27T17:40:18+00:00",
-      "author": "Paul Brett",
-      "categories": [
-        "Cycling Tech & Components",
-        "Tools"
-      ],
-      "summary_raw": "We loved the convenient portability and bike-friendly low pressure of the Kärcher OC3; its OC3 Foldable sibling builds on that functionality and has 29% off",
-      "summary_zh": "我们喜欢 Kärcher OC3 方便的便携性和适合自行车的低压；它的 OC3 Foldable 兄弟产品以该功能为基础，并且有 29% 的折扣",
-      "takeaway_zh": "【產業情報】Muc-Off 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/xtS4WeT3zcfdBr92sh9CZd-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Muc-Off",
-          "type": "保養清潔"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_09",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Netcompany Ineos cancel new transfer Harold Tejada before 2027 season amid biological passport anti-doping investigation",
-      "title_zh": "由于生物护照反兴奋剂调查，网络公司英力士 (Ineos) 在 2027 年赛季前取消了哈罗德·特哈达 (Harold Tejada) 的新转会",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/netcompany-ineos-cancel-new-transfer-harold-tejada-before-2027-season-amid-biological-passport-anti-doping-investigation/",
-      "published_at": "2026-11-27T17:11:52+00:00",
-      "author": "James Moultrie",
-      "categories": [
-        "Teams & Riders",
-        "Pro Cycling"
-      ],
-      "summary_raw": "Colombian climber was set to be one of nine new transfers but is provisionally suspended",
-      "summary_zh": "哥倫比亞登山者原定成為九名新轉會球員之一，但已暫時停賽",
-      "takeaway_zh": "【新品/品牌動態】Cyclingnews 公布新產品線、技術合作或品牌回歸消息。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/hF9N8C42avfveTrkbvggzP-1920-80.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_10",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "It's only just been launched and Castelli's flagship jacket is already 25% off for Black Friday",
-      "title_zh": "Castelli 旗艦夾克剛剛推出，黑色星期五已有 25% 折扣",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/its-only-just-been-launched-and-castellis-flagship-jacket-is-already-25-percent-off-for-black-friday/",
-      "published_at": "2026-11-27T16:42:13+00:00",
-      "author": "Emily Tillett",
-      "categories": [
-        "Cycling Kit & Accessories"
-      ],
-      "summary_raw": "Castelli's latest Perfetto 4 jacket has already received a discount, with 20% off in the UK and 25% off in the US across selected men's and women's sizes and colourways.",
-      "summary_zh": "Castelli 最新的 Perfetto 4 夹克已享受折扣，部分男女尺码和配色在英国可享受 20% 的折扣，在美国可享受 25% 的折扣。",
-      "takeaway_zh": "【新品/品牌動態】Cyclingnews 公布新產品線、技術合作或品牌回歸消息。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/g4jtjakZ5xfQWR9GwtMwn8-1920-80.png",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_11",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Mark Cavendish’s former coach joins Ben Swift among the staff reinforcements at Netcompany Ineos",
-      "title_zh": "馬克·卡文迪什 (Mark Cavendish) 的前教練與本·斯威夫特 (Ben Swift) 一起加入 Netcompany Ineos 的員工增援行列",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/mark-cavendishs-former-coach-joins-ben-swift-among-the-staff-reinforcements-at-netcompany-ineos/",
-      "published_at": "2026-11-27T16:40:16+00:00",
-      "author": "Owen Rogers",
-      "categories": [
-        "Teams & Riders",
-        "Pro Cycling"
-      ],
-      "summary_raw": "Professor Asker Jeukendrup enlists from Red Bull-Bora-Hansgrohe",
-      "summary_zh": "Asker Jeukendrup 教授從 Red Bull-Bora-Hansgrohe 入伍",
-      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France)、環義自由車賽 (Giro d'Italia) 相關車隊、選手與備戰情報（Red Bull-Bora）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/87nnYGDwXyDukkVw6SmZTV-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Red Bull-Bora",
-          "type": "職業車隊"
-        }
-      ],
-      "events": [
-        {
-          "name": "環法自由車賽 (Tour de France)",
-          "kind": "公路大環賽"
-        },
-        {
-          "name": "環義自由車賽 (Giro d'Italia)",
-          "kind": "公路大環賽"
-        }
-      ],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bikerumor_01",
@@ -3075,10 +3903,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_01",
+      "id": "road_cc_03",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3105,10 +3933,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_02",
+      "id": "road_cc_04",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3130,262 +3958,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_12",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Black Friday Rapha: Big discounts on winter jackets, bibtights, jerseys and more",
-      "title_zh": "黑色星期五 Rapha：冬季夾克、緊身褲、運動衫等大折扣",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/black-friday-rapha-big-discounts-on-winter-jackets-bibtights-jerseys-and-more/",
-      "published_at": "2026-11-27T15:54:09+00:00",
-      "author": "Tom Wieckowski",
-      "categories": [
-        "Cycling Kit & Accessories"
-      ],
-      "summary_raw": "The best deals from the Rapha Black Friday sales",
-      "summary_zh": "Rapha 黑色星期五促銷的最佳優惠",
-      "takeaway_zh": "【產業情報】Rapha、Black Diamond 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/DAnjRowY69vDZEfZyJvGD7-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Rapha",
-          "type": "人身部品"
-        },
-        {
-          "name": "Black Diamond",
-          "type": "照明/裝備"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_13",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Apple AirPods Pro 3 hit their lowest-ever price this Black Friday in the UK and US",
-      "title_zh": "蘋果 AirPods Pro 3 這個黑色星期五在英國和美國創下歷史最低價格",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/apple-airpods-pro-3-hit-their-lowest-ever-price-in-the-black-friday-sale/",
-      "published_at": "2026-11-27T15:42:57+00:00",
-      "author": "Emily Tillett",
-      "categories": [
-        "Cycling Kit & Accessories"
-      ],
-      "summary_raw": "Apple's AirPods Pro 3 are at their lowest-ever price in the UK and US, with discounts also available on the AirPods 5.",
-      "summary_zh": "Apple 的 AirPods Pro 3 在英國和美國處於有史以來最低價格，AirPods 5 也有折扣。",
-      "takeaway_zh": "【產業情報】Garmin 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/YZaMmXPSY7nqcf6d6Ys4x3-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Garmin",
-          "type": "車錶/電子"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_14",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Is now the time to get into health tracking? Enjoy big discounts on both Whoop and Oura this Black Friday",
-      "title_zh": "現在是進入健康追蹤的時候了嗎？這個黑色星期五享受 Whoop 和 Oura 的大折扣",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/is-now-the-time-to-get-into-health-tracking-enjoy-big-discounts-on-both-whoop-and-oura-this-black-friday/",
-      "published_at": "2026-11-27T15:33:38+00:00",
-      "author": "Emily Tillett",
-      "categories": [
-        "Cycling Kit & Accessories"
-      ],
-      "summary_raw": "Save on the latest Whoop and Oura Ring this Black Friday, with discounts of up to $100/£100 on these wearable health and fitness trackers.",
-      "summary_zh": "在這個黑色星期五購買最新的 Whoop 和 Oura Ring，購買這些可穿戴健康和健身追蹤器可享受高達 100 美元/100 英鎊的折扣。",
-      "takeaway_zh": "【產業情報】Cyclingnews 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/K9PgxNDtEqWVe8Cgrvzrqb-1920-80.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_15",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Cobbled Classics reveal revamped routes as E3 Saxo Classic and Dwars door Vlaanderen make changes for 2027",
-      "title_zh": "隨著 E3 Saxo Classic 和 Dwarsdoor Vlaanderen 為 2027 年做出改變，Cobbled Classics 公佈了改造後的路線",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/cobbled-classics-reveal-revamped-routes-as-e3-saxo-classic-and-dwars-door-vlaanderen-make-changes-for-2027/",
-      "published_at": "2026-11-27T14:39:09+00:00",
-      "author": "Dani Ostanek",
-      "categories": [
-        "Racing",
-        "Women's Cycling",
-        "Pro Cycling"
-      ],
-      "summary_raw": "'We received a request from the peloton to adjust the course in terms of elevation gain. Our E3 DNA remains the same'",
-      "summary_zh": "“我們收到了主部隊的請求，要求根據海拔增益調整路線。我們的 E3 DNA 保持不變”",
-      "takeaway_zh": "【賽事動態】五大古典賽 (Monuments) 相關車隊、選手與備戰情報（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/jYCDAX7e2swN29JaeJcFTA-1920-80.jpg",
-      "brands": [],
-      "events": [
-        {
-          "name": "五大古典賽 (Monuments)",
-          "kind": "公路古典賽"
-        }
-      ],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_16",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Black Friday smart trainer deals 2026: Upgrade your indoor cycling set-up with a top spec turbo",
-      "title_zh": "2026 年黑色星期五智慧騎行台優惠：使用頂級規格 Turbo 升級您的室內騎乘裝備",
-      "url": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/black-friday-smart-trainer-deals-2026-upgrade-your-indoor-cycling-set-up-with-a-top-spec-turbo/",
-      "published_at": "2026-11-27T13:57:57+00:00",
-      "author": "Paul Norman",
-      "categories": [
-        "Smart Trainers",
-        "Cycling Tech & Components"
-      ],
-      "summary_raw": "Score a bargain on smart trainers and accessories this Black Friday, just in time for indoor training season",
-      "summary_zh": "今年黑色星期五，正好趕上室內訓練季節，以便宜的價格購買智慧運動鞋和配件",
-      "takeaway_zh": "【產業情報】Garmin、Wahoo 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/4ATMPwC6rcStjiYhMb4z4M-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Garmin",
-          "type": "車錶/電子"
-        },
-        {
-          "name": "Wahoo",
-          "type": "車錶/訓練台"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_17",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "We’ve tested these $8.99 Chinese aero socks and they’re faster than big brands and WAY cheaper too thanks to Black Friday markdowns",
-      "title_zh": "我們測試了這些 8.99 美元的中國航空襪，它們比大品牌更快，而且由於黑色星期五降價，價格也便宜得多",
-      "url": "https://www.cyclingnews.com/cycling-tech-components/weve-tested-these-usd8-99-chinese-aero-socks-and-theyre-faster-than-big-brands-and-way-cheaper-too-thanks-to-black-friday-markdowns/",
-      "published_at": "2026-11-27T13:52:53+00:00",
-      "author": "Emily Tillett",
-      "categories": [
-        "Cycling Tech & Components"
-      ],
-      "summary_raw": "These budget-friendly aero socks impressed in wind-tunnel testing, outperforming some big-name brands at a fraction of the price. They're now up to half price this Black Friday.",
-      "summary_zh": "這些經濟實惠的空氣動力襪子在風洞實測給人留下了深刻的印象，以低廉的價格超越了一些大牌品牌。現在這個黑色星期五他們的價格高達半價。",
-      "takeaway_zh": "【實測評鑑】Cyclingnews 對 Cyclingnews 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/jpfa2PAJwH7fKZZeSLg9iS-1920-80.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_18",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Black Friday Garmin deals: Massive savings on Edge computers, smartwatches, power meters and more",
-      "title_zh": "黑色星期五 Garmin 特惠：Edge 電腦、智慧手錶、功率計等產品大幅優惠",
-      "url": "https://www.cyclingnews.com/cycling-tech-components/black-friday-garmin-deals-massive-deals-on-edge-computers-smartwatches-power-meters-and-more/",
-      "published_at": "2026-11-27T13:39:45+00:00",
-      "author": "Tom Wieckowski",
-      "categories": [
-        "Cycling Tech & Components"
-      ],
-      "summary_raw": "All the best Black Friday Garmin deals in one place",
-      "summary_zh": "Garmin 黑色星期五所有最佳優惠盡在一處",
-      "takeaway_zh": "【影音精選】Cyclingnews 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/D6bqAKMo8vhQnBXeHjguLR-1920-80.png",
-      "brands": [
-        {
-          "name": "Garmin",
-          "type": "車錶/電子"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "影音/社群"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_19",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "These brilliant bike lights are the most eye-catching I've ever tested. You can now save up to 40% off the usual price in this Black Friday deal",
-      "title_zh": "這些絢麗的自行車燈是我測試過的最引人注目的。現在，您可以在本次黑色星期五優惠中比平常價格節省高達 40% 的費用",
-      "url": "https://www.cyclingnews.com/cycling-kit-accessories/these-brilliant-bike-lights-are-the-most-eye-catching-ive-ever-tested-you-can-now-save-up-to-40-percent-off-the-usual-price-in-this-black-friday-deal/",
-      "published_at": "2026-11-27T13:31:24+00:00",
-      "author": "Rich Owen",
-      "categories": [
-        "Cycling Kit & Accessories"
-      ],
-      "summary_raw": "Other road users won't be able to miss you with a pair of Knog Cobber Reflex lights fitted to your bike",
-      "summary_zh": "在您的自行車上安裝一對 Knog Cobber Reflex 車燈後，其他道路使用者將不會錯過您",
-      "takeaway_zh": "【實測評鑑】Cyclingnews 對 Cyclingnews 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/dsxFar79iALdYF3j2sAwam-1920-80.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "road_cc_03",
+      "id": "road_cc_05",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3407,10 +3983,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_04",
+      "id": "road_cc_06",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3445,10 +4021,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_05",
+      "id": "road_cc_07",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3470,10 +4046,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_00",
+      "id": "pinkbike_02",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3483,8 +4059,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Gift ideas for every mountain biker on your list. Bonus, lots of these things are on sale right now for Black Friday. ( Photos: 47, Comments: 23 )",
-      "summary_zh": "為您清單上的每位登山車 (MTB)手提供禮物創意。獎金，很多這樣的東西現在都在黑色星期五打折。（照片：47，评论：23）",
+      "summary_raw": "Gift ideas for every mountain biker on your list. Bonus, lots of these things are on sale right now for Black Friday. ( Photos: 47, Comments: 55 )",
+      "summary_zh": "為您清單上的每位登山車 (MTB)手提供禮物創意。獎金，很多這樣的東西現在都在黑色星期五打折。（圖：47，評測：55）",
       "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb27431030/p2pb27431030.jpg",
       "brands": [],
@@ -3495,10 +4071,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_01",
+      "id": "pinkbike_06",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3508,8 +4084,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Time to settle the age-old questions. ( Photos: 10, Comments: 142 )",
-      "summary_zh": "是時候解決這些古老的問題了。（照片：10，评论：142）",
+      "summary_raw": "Time to settle the age-old questions. ( Photos: 10, Comments: 206 )",
+      "summary_zh": "是時候解決這些古老的問題了。（圖：10，評測：206）",
       "takeaway_zh": "【賽事動態】NICA 青少年山地車聯盟賽事 相關車隊、選手與備戰情報（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30462266/p2pb30462266.jpg",
       "brands": [],
@@ -3525,10 +4101,10 @@
         "signal": "產業展會"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_02",
+      "id": "pinkbike_07",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3538,8 +4114,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "The Element was ahead of its time when it first launched, and still holds up today. ( Photos: 12, Comments: 53 )",
-      "summary_zh": "The Element 首次推出時就處於領先地位，至今仍保持領先地位。（圖：12，評測：53）",
+      "summary_raw": "The Element was ahead of its time when it first launched, and still holds up today. ( Photos: 12, Comments: 71 )",
+      "summary_zh": "The Element 首次推出時就處於領先地位，至今仍保持領先地位。（圖：12，評測：71）",
       "takeaway_zh": "【賽事動態】Pinkbike Field Test 年度實測企劃 相關車隊、選手與備戰情報（Rocky Mountain）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30564588/p2pb30564588.jpg",
       "brands": [
@@ -3560,10 +4136,10 @@
         "signal": "產品評測"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_03",
+      "id": "pinkbike_08",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3573,8 +4149,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Matt Walker is heading somewhere new after two years with Trek. ( Photos: 1, Comments: 7 )",
-      "summary_zh": "在 Trek 工作兩年後，馬特沃克 (Matt Walker) 將前往新的地方。（照片：1，评论：7）",
+      "summary_raw": "Matt Walker is heading somewhere new after two years with Trek. ( Photos: 1, Comments: 12 )",
+      "summary_zh": "在 Trek 工作兩年後，馬特沃克 (Matt Walker) 將前往新的地方。（圖：1，評測：12）",
       "takeaway_zh": "【產業情報】Trek 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb29956469/p2pb29956469.jpg",
       "brands": [
@@ -3590,10 +4166,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_04",
+      "id": "pinkbike_09",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3603,8 +4179,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Join Paul Brodie for an in-depth look at designing a bicycle. ( Comments: 6 )",
-      "summary_zh": "與 Paul Brodie 一起深入了解自行車設計。（评论数：6）",
+      "summary_raw": "Join Paul Brodie for an in-depth look at designing a bicycle. ( Comments: 11 )",
+      "summary_zh": "與 Paul Brodie 一起深入了解自行車設計。（評論數：11）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30566192/p2pb30566192.jpg",
       "brands": [],
@@ -3615,10 +4191,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_05",
+      "id": "pinkbike_10",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3628,8 +4204,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Celebrate Friday with some of the best fails of the week. ( Comments: 5 )",
-      "summary_zh": "用本週最失敗的一些事情來慶祝週五。（评论数：5）",
+      "summary_raw": "Celebrate Friday with some of the best fails of the week. ( Comments: 10 )",
+      "summary_zh": "用本週最失敗的一些事情來慶祝週五。（評論數：10）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30564168/p2pb30564168.jpg",
       "brands": [],
@@ -3640,10 +4216,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_06",
+      "id": "pinkbike_11",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3653,8 +4229,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Fast and stylish riding from the Jewett brothers. ( Comments: 12 )",
-      "summary_zh": "來自 Jewett 兄弟的快速而時尚的騎行。（評論數：12）",
+      "summary_raw": "Fast and stylish riding from the Jewett brothers. ( Comments: 15 )",
+      "summary_zh": "來自 Jewett 兄弟的快速而時尚的騎行。（評論數：15）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30565638/p2pb30565638.jpg",
       "brands": [],
@@ -3665,10 +4241,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_07",
+      "id": "pinkbike_12",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3678,8 +4254,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "700 pages of print covering the 2026 race season. ( Photos: 5, Comments: 2 )",
-      "summary_zh": "700 頁印刷品涵蓋 2026 年賽季。（圖：5，評測：2）",
+      "summary_raw": "700 pages of print covering the 2026 race season. ( Photos: 5, Comments: 8 )",
+      "summary_zh": "700 頁印刷品涵蓋 2026 年賽季。（圖：5，評測：8）",
       "takeaway_zh": "【新品/品牌動態】Pinkbike 公布新產品線、技術合作或品牌回歸消息。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30566724/p2pb30566724.jpg",
       "brands": [],
@@ -3690,10 +4266,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_06",
+      "id": "road_cc_08",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3728,10 +4304,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_07",
+      "id": "road_cc_09",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3758,10 +4334,10 @@
         "signal": "產品評測"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_08",
+      "id": "road_cc_10",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3783,10 +4359,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": "road-cc-favero-has-huge-discounts-across-the-ent",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_09",
+      "id": "road_cc_11",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3811,7 +4387,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_10",
+      "id": "road_cc_12",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3836,7 +4412,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_11",
+      "id": "road_cc_13",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3866,7 +4442,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_12",
+      "id": "road_cc_14",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3891,7 +4467,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_13",
+      "id": "road_cc_15",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3916,7 +4492,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_14",
+      "id": "road_cc_16",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3941,7 +4517,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_15",
+      "id": "road_cc_17",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3966,7 +4542,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_08",
+      "id": "pinkbike_13",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -3991,7 +4567,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_09",
+      "id": "pinkbike_14",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4001,8 +4577,8 @@
       "published_at": "2026-11-26T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Gee Atherton takes Ridgeline above 6,300 metres in Bolivia. ( Comments: 62 )",
-      "summary_zh": "Gee Atherton 在玻利維亞攀登海拔 6,300 公尺以上的山脊線。（評論數：62）",
+      "summary_raw": "Gee Atherton takes Ridgeline above 6,300 metres in Bolivia. ( Comments: 64 )",
+      "summary_zh": "Gee Atherton 在玻利維亞攀登海拔 6,300 公尺以上的山脊線。（評論數：64）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30558727/p2pb30558727.jpg",
       "brands": [],
@@ -4016,7 +4592,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_10",
+      "id": "pinkbike_15",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4026,8 +4602,8 @@
       "published_at": "2026-11-26T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "If you could pick one of the eight bikes to be your own, which one would it be? ( Photos: 8, Comments: 111 )",
-      "summary_zh": "如果您可以從八輛自行車中選擇一輛屬於您自己，您會選擇哪一輛？（圖：8，評測：111）",
+      "summary_raw": "If you could pick one of the eight bikes to be your own, which one would it be? ( Photos: 8, Comments: 116 )",
+      "summary_zh": "如果您可以從八輛自行車中選擇一輛屬於您自己，您會選擇哪一輛？（圖：8，評測：116）",
       "takeaway_zh": "【賽事動態】Pinkbike Field Test 年度實測企劃 相關車隊、選手與備戰情報（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30520794/p2pb30520794.jpg",
       "brands": [],
@@ -4046,7 +4622,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_11",
+      "id": "pinkbike_16",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4056,8 +4632,8 @@
       "published_at": "2026-11-26T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "The stem can also be reversed ( Photos: 3, Comments: 143 )",
-      "summary_zh": "閥桿也可以反轉（照片：3，評測：143）",
+      "summary_raw": "The stem can also be reversed ( Photos: 3, Comments: 154 )",
+      "summary_zh": "閥桿也可以反轉（照片：3，評測：154）",
       "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30563460/p2pb30563460.jpg",
       "brands": [],
@@ -4071,7 +4647,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_12",
+      "id": "pinkbike_17",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4081,8 +4657,8 @@
       "published_at": "2026-11-26T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Incredible photos and poignant words from Dan Griffiths about adventures and misadventures in Bolivia. ( Photos: 136, Comments: 34 )",
-      "summary_zh": "丹·格里菲斯 (Dan Griffiths) 關於玻利維亞的冒險和不幸經歷的令人難以置信的照片和辛酸的話語。（圖：136，評測：34）",
+      "summary_raw": "Incredible photos and poignant words from Dan Griffiths about adventures and misadventures in Bolivia. ( Photos: 136, Comments: 36 )",
+      "summary_zh": "丹·格里菲斯 (Dan Griffiths) 關於玻利維亞的冒險和不幸經歷的令人難以置信的照片和辛酸的話語。（圖：136，評測：36）",
       "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30558720/p2pb30558720.jpg",
       "brands": [],
@@ -4096,7 +4672,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_13",
+      "id": "pinkbike_18",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4106,8 +4682,8 @@
       "published_at": "2026-11-26T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Vice World Champion in XCC and XCO, Charlie Aldridge, may be splitting his time between cycling disciplines in 2027. ( Photos: 1, Comments: 31 )",
-      "summary_zh": "XCC 和 XCO 世界副冠軍查理·奧爾德里奇 (Charlie Aldridge) 可能會在 2027 年將時間分配到自行車項目上。（圖：1，評測：31）",
+      "summary_raw": "Vice World Champion in XCC and XCO, Charlie Aldridge, may be splitting his time between cycling disciplines in 2027. ( Photos: 1, Comments: 33 )",
+      "summary_zh": "XCC 和 XCO 世界副冠軍 Charlie Aldridge 可能會在 2027 年將時間分配在自行車項目上。（圖：1，評測：33）",
       "takeaway_zh": "【產業情報】UAE Team Emirates 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30466425/p2pb30466425.jpg",
       "brands": [
@@ -4126,7 +4702,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_14",
+      "id": "pinkbike_19",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4151,7 +4727,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_16",
+      "id": "road_cc_18",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4274,7 +4850,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_17",
+      "id": "road_cc_19",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4328,56 +4904,6 @@
         "bucket": "gear_tech",
         "bucket_zh": "裝備與綜合",
         "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "road_cc_18",
-      "source_id": "road_cc",
-      "source_name": "road.cc",
-      "source_lang": "en",
-      "title": "Starling Cycles is offering a 10 frame, 50 year ‘lifetime’ subscription… for £12,000",
-      "title_zh": "Starling Cycles 提供 10 架、50 年「終身」訂閱…售價為 12,000 英鎊",
-      "url": "https://road.cc/offroad/news/starling-cycles-is-offering-a-10-frame-50-year-lifetime-subscription-for-12000",
-      "published_at": "2026-11-25T15:53:24+00:00",
-      "author": "Liam Mercer",
-      "categories": [],
-      "summary_raw": "Starling's Black Friday celebration is certainly a little different, but it could hook you up with fresh frames for life",
-      "summary_zh": "Starling 的黑色星期五慶祝活動肯定有點不同，但它可以讓您為生活增添新鮮感",
-      "takeaway_zh": "【產業情報】road.cc 相關最新報導（road.cc）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "road_cc_19",
-      "source_id": "road_cc",
-      "source_name": "road.cc",
-      "source_lang": "en",
-      "title": "Halfords data hacked by international extortion gang – but retailer insists no customer info stolen in third-party breach",
-      "title_zh": "Halfords 資料遭到國際勒索集團駭客攻擊，但零售商堅稱沒有因第三方違規行為而竊取客戶資訊",
-      "url": "https://road.cc/news/halfords-hacked-by-international-extortion-gang-but-retailer-insists-no-customer-data-was-stolen",
-      "published_at": "2026-11-25T14:59:49+00:00",
-      "author": "Ryan Mallon",
-      "categories": [],
-      "summary_raw": "The attack, carried out by the n0n group, was limited to product information and employee usernames, Halfords says",
-      "summary_zh": "Halfords 表示，n0n 組織實施的攻擊僅限於產品資訊和員工使用者名稱",
-      "takeaway_zh": "【產業情報】road.cc 相關最新報導（road.cc）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
       },
       "bike_slug": null,
       "is_new": false
@@ -4444,136 +4970,6 @@
         "bucket": "gear_tech",
         "bucket_zh": "裝備與綜合",
         "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_15",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "Pinkbike Editors' Top Suspension Forks for 2027",
-      "title_zh": "Pinkbike 編輯評選的 2027 年最佳避震前叉",
-      "url": "https://www.pinkbike.com/news/pinkbike-editors-favorite-suspension-forks-2027.html",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "Our favorite boingers of the year. ( Photos: 17, Comments: 210 )",
-      "summary_zh": "我們今年最喜歡的狂歡者。（圖：17，評測：210）",
-      "takeaway_zh": "【新品/品牌動態】Pinkbike 公布新產品線、技術合作或品牌回歸消息。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb30536188/p2pb30536188.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "component_edrive",
-        "bucket_zh": "零組件與電輔",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_16",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "Review: The Scott Spark DC is a Lot More Than a Downcountry Bike",
-      "title_zh": "評測：Scott Spark DC 不只是一輛鄉村自行車",
-      "url": "https://www.pinkbike.com/news/field-test-scott-spark-dc-is-a-lot-more-than-a-downcountry-bike.html",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "With one of the more unique feeling frames and suspension designs on test, the Spark surprised all of us. ( Photos: 12, Comments: 119 )",
-      "summary_zh": "在實測，Spark 擁有更獨特的感覺車架和懸吊設計，讓我們所有人感到驚訝。（圖：12，評測：119）",
-      "takeaway_zh": "【整車逆向建模】Scott — The Scott Spark DC is a Lot More Than a Downcountry Bike（全避震林道山地車 (Trail MTB)）。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb30560763/p2pb30560763.jpg",
-      "brands": [
-        {
-          "name": "Scott",
-          "type": "整車品牌"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "complete_bike",
-        "bucket_zh": "整車發布/評測",
-        "signal": "產品評測"
-      },
-      "bike_slug": "pinkbike-the-scott-spark-dc-is-a-lot-more-than-a",
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_17",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "For $14,000 You Can Get a Lifetime Supply of Frames From Starling Cycles",
-      "title_zh": "只需 14,000 美元，您就可以從 Starling Cycles 獲得終身供應的車架",
-      "url": "https://www.pinkbike.com/news/starling-cycles-lifetime-supply-of-frames-black-friday-sale-costs-less-than-some-e-bikes.html",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "There are five of these Black Friday 'deals' up for grabs. ( Photos: 3, Comments: 150 )",
-      "summary_zh": "其中有五項黑色星期五「優惠」可供搶購。（圖：3，評測：150）",
-      "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb30560770/p2pb30560770.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_18",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "Mountain Bikers Bring $73.4 Million to Vancouver's North Shore & Other Key Findings from A Recent Socioeconomic Analysis",
-      "title_zh": "登山車 (MTB)手為溫哥華北岸帶來了 7340 萬美元的收入以及其他近期社會經濟分析的主要發現",
-      "url": "https://www.pinkbike.com/news/what-the-north-shore-is-really-worth.html",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "How much do mountain bikers bring to Vancouver's North Shore? ( Photos: 8, Comments: 55 )",
-      "summary_zh": "登山車 (MTB)愛好者為溫哥華北岸帶來了多少？（圖：8，評測：55）",
-      "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb28168230/p2pb28168230.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_19",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "Video: Are We Overcomplicating Mountain Bike Drivetrains?",
-      "title_zh": "影片：我們的登山車傳動系統是否過於複雜？",
-      "url": "https://www.pinkbike.com/news/video-are-we-overcomplicating-mountain-bike-drivetrains.html",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "What goes into designing a mountain bike drivetrain that prioritizes simplicity, durability, and ease of maintenance? ( Photos: 1, Comments: 93 )",
-      "summary_zh": "設計優先考慮簡單性、耐用性和易於維護的登山車 (MTB)傳動系統需要考慮哪些因素？（圖：1，評測：93）",
-      "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb30560759/p2pb30560759.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "影音/社群"
       },
       "bike_slug": null,
       "is_new": false
