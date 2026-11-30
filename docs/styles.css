@@ -3870,6 +3870,311 @@ main {
   }
 }
 
+/* ============================================================================
+ * 4-QUADRANT SEO MATRIX & PLAYABLE 7+3 DAY MOTION TRAJECTORY ANIMATION
+ * ========================================================================== */
+.seo-quad-card {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.seo-quad-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.seo-quad-mode-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.seo-quad-counts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.seo-quad-count-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  font-size: 12px;
+}
+
+.seo-quad-count-pill .qc-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.seo-quad-count-pill .qc-num {
+  font-weight: 700;
+  margin-left: auto;
+  color: var(--ink-primary);
+}
+
+.seo-quad-count-pill small {
+  width: 100%;
+  font-size: 10.5px;
+  color: var(--ink-muted);
+}
+
+.seo-quad-player {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+}
+
+.seo-quad-player-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.seo-quad-timeline-wrap {
+  flex: 1 1 420px;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.seo-quad-phase-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.seo-quad-phase-bar .phase-hist {
+  color: var(--ink-secondary);
+}
+
+.seo-quad-phase-bar .phase-pred {
+  color: var(--accent);
+}
+
+.seo-quad-phase-bar .phase-curr {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--ink-primary);
+  color: #f4f2ec;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.seo-quad-phase-bar .phase-curr.is-forecast {
+  background: var(--accent);
+}
+
+.seo-quad-slider {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+  margin: 0;
+}
+
+.seo-quad-ticks {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 3px;
+}
+
+.quad-tick-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3px 2px;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  font-size: 10px;
+  color: var(--ink-muted);
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+
+.quad-tick-btn:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.quad-tick-btn.is-forecast {
+  color: var(--accent);
+  border-style: dashed;
+  border-color: rgba(200, 75, 40, 0.28);
+}
+
+.quad-tick-btn.passed {
+  color: var(--ink-primary);
+}
+
+.quad-tick-btn.active {
+  background: var(--ink-primary);
+  color: #ffffff;
+  border-color: var(--ink-primary);
+  font-weight: 700;
+}
+
+.quad-tick-btn.is-forecast.active {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.quad-tick-btn small {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  opacity: 0.85;
+}
+
+.seo-quad-stage {
+  position: relative;
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.seo-quad-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.seo-quad-tooltip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 20;
+  width: 248px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 8px 24px rgba(23, 23, 21, 0.14);
+  font-size: 11.5px;
+}
+
+.seo-quad-tooltip .qt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.seo-quad-tooltip .qt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px 8px;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.seo-quad-tooltip .qt-kw {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px solid var(--border-hairline);
+  font-size: 11px;
+  color: var(--ink-primary);
+}
+
+.seo-quad-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.seo-quad-legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+.quad-lg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.quad-lg-item i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+}
+
+.quad-lg-item i.lg-line-solid {
+  width: 16px;
+  height: 2px;
+  border-radius: 0;
+  background: var(--ink-secondary);
+}
+
+.quad-lg-item i.lg-line-dash {
+  width: 16px;
+  height: 0;
+  border-radius: 0;
+  border-top: 2px dashed var(--accent);
+}
+
+.seo-quad-inspector {
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.quad-insp-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.quad-insp-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .seo-quad-counts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .seo-quad-ticks {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
 
 
 

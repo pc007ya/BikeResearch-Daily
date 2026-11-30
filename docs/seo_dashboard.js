@@ -3,9 +3,12 @@
 // 7d vs 30d comparison bars, Country × Category heatmap matrix, sortable 7d/30d table
 // with 30-day inline SVG sparklines, live Google Suggest hot keywords, and CSV export.
 
+import { SeoQuadrantMotionChart } from "./seo_quadrant.js?v=2.6.2";
+
 let seoData = null;
 let initialized = false;
 let mountEl = null;
+let quadrantChart = null;
 
 const state = {
   region: "all",       // "all" | "europe" | "americas" | "apac"
@@ -300,6 +303,9 @@ function buildShellHtml() {
         <div class="sales-card seo-brief-card" id="seo-traffic-forecast-card"></div>
       </div>
 
+      <!-- 4-Quadrant Matrix & 7d Tracking + 3d Forecast Motion Trajectory Animation -->
+      <div class="sales-card seo-quad-card" id="seo-quadrant-anchor"></div>
+
       <!-- KPI Strip -->
       <div class="kpi-strip sales-kpi-strip" id="seo-kpi-strip"></div>
 
@@ -471,6 +477,7 @@ function renderSlicers() {
   searchInput?.addEventListener("input", (e) => {
     state.search = e.target.value;
     renderDailyBriefAndForecast();
+    renderQuadrantMotion();
     renderKpis();
     renderTable();
     renderKeywordGrid();
@@ -1216,9 +1223,27 @@ function bindStaticSeoControls() {
   document.getElementById("btn-export-seo-csv")?.addEventListener("click", exportSeoCsv);
 }
 
+function renderQuadrantMotion() {
+  const el = document.getElementById("seo-quadrant-anchor");
+  if (!el || !seoData) return;
+  if (!quadrantChart) {
+    quadrantChart = new SeoQuadrantMotionChart(el, {
+      onSelectFilter: (row) => {
+        state.region = row.region;
+        state.countryIso = row.country_iso2;
+        state.category = row.category_id;
+        renderAll();
+        document.getElementById("seo-table-anchor")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      },
+    });
+  }
+  quadrantChart.update(getFilteredRows(), getRowForecast, getCategoryMeta, seoData.date_keys_30d || []);
+}
+
 function renderAll() {
   renderSlicers();
   renderDailyBriefAndForecast();
+  renderQuadrantMotion();
   renderKpis();
   renderCategoryBars();
   renderMatrix();
