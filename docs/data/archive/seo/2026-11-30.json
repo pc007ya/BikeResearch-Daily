@@ -1,0 +1,7629 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-30",
+  "compared_with_date": "2026-11-29",
+  "generated_at_utc": "2026-11-30T02:33:25.687420+00:00",
+  "generated_at_cst": "2026-11-30 10:33 CST",
+  "window_7d": "2026-11-24 ～ 2026-11-30",
+  "window_30d": "2026-11-01 ～ 2026-11-30",
+  "date_keys_30d": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+  ],
+  "meta": {
+    "schedule_zh": "每日 07:00 CST 自動撈取更新",
+    "pairs_count": 90,
+    "gnews_ok_pairs": 90,
+    "total_hot_keywords": 526,
+    "methodology_zh": "結合三大每日即時公開搜尋訊號計算各國、各自行車類別 SEO 熱度：（1）Google Autocomplete 區域在地化即時熱搜長尾詞（按國家 gl 與語系 hl 即時擷取）；（2）Google News 區域在地化 7 日與 30 日新聞搜尋聲量與每日分布；（3）Wikimedia 官方各語系（英／德／法／荷／日／中）近 30 日每日真實用戶查詢量。「7日 vs 30日動能」為近 7 日熱度相對 30 日週平均之增減百分比，正值代表近期搜尋升溫。"
+  },
+  "regions": [
+    {
+      "id": "europe",
+      "name_zh": "歐洲",
+      "color": "#1d634f"
+    },
+    {
+      "id": "americas",
+      "name_zh": "美洲",
+      "color": "#2b5b84"
+    },
+    {
+      "id": "apac",
+      "name_zh": "亞太",
+      "color": "#c84b28"
+    }
+  ],
+  "countries": [
+    {
+      "iso2": "DE",
+      "name_zh": "德國",
+      "region": "europe",
+      "gl": "de",
+      "hl": "de",
+      "ceid": "DE:de",
+      "wiki_lang": "de",
+      "lang_label": "德語"
+    },
+    {
+      "iso2": "GB",
+      "name_zh": "英國",
+      "region": "europe",
+      "gl": "gb",
+      "hl": "en-GB",
+      "ceid": "GB:en",
+      "wiki_lang": "en",
+      "lang_label": "英語"
+    },
+    {
+      "iso2": "FR",
+      "name_zh": "法國",
+      "region": "europe",
+      "gl": "fr",
+      "hl": "fr",
+      "ceid": "FR:fr",
+      "wiki_lang": "fr",
+      "lang_label": "法語"
+    },
+    {
+      "iso2": "NL",
+      "name_zh": "荷蘭",
+      "region": "europe",
+      "gl": "nl",
+      "hl": "nl",
+      "ceid": "NL:nl",
+      "wiki_lang": "nl",
+      "lang_label": "荷語"
+    },
+    {
+      "iso2": "US",
+      "name_zh": "美國",
+      "region": "americas",
+      "gl": "us",
+      "hl": "en-US",
+      "ceid": "US:en",
+      "wiki_lang": "en",
+      "lang_label": "英語"
+    },
+    {
+      "iso2": "CA",
+      "name_zh": "加拿大",
+      "region": "americas",
+      "gl": "ca",
+      "hl": "en-CA",
+      "ceid": "CA:en",
+      "wiki_lang": "en",
+      "lang_label": "英語"
+    },
+    {
+      "iso2": "TW",
+      "name_zh": "台灣",
+      "region": "apac",
+      "gl": "tw",
+      "hl": "zh-TW",
+      "ceid": "TW:zh-Hant",
+      "wiki_lang": "zh",
+      "lang_label": "繁中"
+    },
+    {
+      "iso2": "JP",
+      "name_zh": "日本",
+      "region": "apac",
+      "gl": "jp",
+      "hl": "ja",
+      "ceid": "JP:ja",
+      "wiki_lang": "ja",
+      "lang_label": "日語"
+    },
+    {
+      "iso2": "AU",
+      "name_zh": "澳洲",
+      "region": "apac",
+      "gl": "au",
+      "hl": "en-AU",
+      "ceid": "AU:en",
+      "wiki_lang": "en",
+      "lang_label": "英語"
+    }
+  ],
+  "categories": [
+    {
+      "id": "bicycle",
+      "name_zh": "自行車（綜合）",
+      "short_zh": "自行車",
+      "icon": "🚲",
+      "color": "#171715"
+    },
+    {
+      "id": "race",
+      "name_zh": "自行車賽事",
+      "short_zh": "自行車賽事",
+      "icon": "🏆",
+      "color": "#b42318"
+    },
+    {
+      "id": "ebike",
+      "name_zh": "電動車 (e-Bike)",
+      "short_zh": "電動車",
+      "icon": "⚡",
+      "color": "#c84b28"
+    },
+    {
+      "id": "mtb",
+      "name_zh": "登山車 (MTB)",
+      "short_zh": "登山車",
+      "icon": "🏔️",
+      "color": "#1d634f"
+    },
+    {
+      "id": "road",
+      "name_zh": "公路車 (Road & Gravel)",
+      "short_zh": "公路車",
+      "icon": "🚴",
+      "color": "#2b5b84"
+    },
+    {
+      "id": "city",
+      "name_zh": "城市車 (City Bike)",
+      "short_zh": "城市車",
+      "icon": "🏙️",
+      "color": "#b87a1e"
+    },
+    {
+      "id": "commuter",
+      "name_zh": "通勤車 (Commuter)",
+      "short_zh": "通勤車",
+      "icon": "💼",
+      "color": "#6e4b8a"
+    },
+    {
+      "id": "cargo",
+      "name_zh": "貨物車 (Cargo Bike)",
+      "short_zh": "貨物車",
+      "icon": "📦",
+      "color": "#8c5a3c"
+    },
+    {
+      "id": "parts",
+      "name_zh": "零配件 (Parts & Gear)",
+      "short_zh": "零配件",
+      "icon": "⚙️",
+      "color": "#4c6a5a"
+    },
+    {
+      "id": "events",
+      "name_zh": "活動與展會 (Events & Expo)",
+      "short_zh": "活動／展會",
+      "icon": "🎪",
+      "color": "#0e7490"
+    }
+  ],
+  "rows": [
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "Fahrrad",
+      "wiki_7d": 500,
+      "wiki_30d": 3153,
+      "news_7d": 4,
+      "news_30d": 20,
+      "wow_pct": -29.0,
+      "momentum_7v30_pct": -27.3,
+      "daily_30d": [
+        12,
+        50,
+        36,
+        14,
+        34,
+        14,
+        82,
+        18,
+        51,
+        54,
+        12,
+        18,
+        33,
+        11,
+        16,
+        40,
+        21,
+        16,
+        13,
+        52,
+        12,
+        28,
+        48,
+        28,
+        14,
+        11,
+        29,
+        31,
+        18,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "fahrrad xxl",
+          "query_zh": "特大號自行車",
+          "is_new": false
+        },
+        {
+          "query": "fahrrad kaufen",
+          "query_zh": "買一輛自行車",
+          "is_new": false
+        },
+        {
+          "query": "fahrrad anhänger",
+          "query_zh": "自行車拖車",
+          "is_new": false
+        },
+        {
+          "query": "fahrrad helm",
+          "query_zh": "自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "fahrrad de",
+          "query_zh": "自行車德",
+          "is_new": true
+        },
+        {
+          "query": "fahrrad wandhalterung",
+          "query_zh": "自行車壁掛架",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 43.8,
+      "score_30d": 45.4
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "Radsport Rennen",
+      "wiki_7d": 96,
+      "wiki_30d": 551,
+      "news_7d": 26,
+      "news_30d": 37,
+      "wow_pct": 26.9,
+      "momentum_7v30_pct": 23.9,
+      "daily_30d": [
+        37,
+        37,
+        43,
+        65,
+        41,
+        32,
+        42,
+        57,
+        50,
+        38,
+        35,
+        43,
+        24,
+        50,
+        41,
+        56,
+        33,
+        55,
+        39,
+        24,
+        11,
+        27,
+        61,
+        19,
+        31,
+        25,
+        60,
+        56,
+        35,
+        18
+      ],
+      "top_keywords": [
+        {
+          "query": "radsport rennen heute",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "radsport rennen 2026",
+          "query_zh": "2026 年自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "radsport rennen 2027",
+          "query_zh": "2027 年自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "radsport rennen kalender",
+          "query_zh": "自行車比賽日曆",
+          "is_new": false
+        },
+        {
+          "query": "radsport rennen kategorien",
+          "query_zh": "自行車比賽類別",
+          "is_new": false
+        },
+        {
+          "query": "radsport rennen 2025",
+          "query_zh": "2025 年自行車比賽",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 54.3,
+      "score_30d": 43.0
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "E-Bike",
+      "wiki_7d": 250,
+      "wiki_30d": 1571,
+      "news_7d": 66,
+      "news_30d": 82,
+      "wow_pct": 15.6,
+      "momentum_7v30_pct": 19.9,
+      "daily_30d": [
+        45,
+        59,
+        65,
+        41,
+        46,
+        44,
+        62,
+        45,
+        59,
+        40,
+        46,
+        37,
+        26,
+        44,
+        56,
+        63,
+        44,
+        61,
+        43,
+        39,
+        44,
+        45,
+        29,
+        47,
+        48,
+        44,
+        44,
+        33,
+        35,
+        7
+      ],
+      "top_keywords": [
+        {
+          "query": "e-bike testsieger",
+          "query_zh": "電輔車 (e-Bike)測試冠軍",
+          "is_new": false
+        },
+        {
+          "query": "e-bike herren",
+          "query_zh": "電輔車 (e-Bike)人",
+          "is_new": false
+        },
+        {
+          "query": "e-bike damen",
+          "query_zh": "電輔車 (e-Bike)女性",
+          "is_new": false
+        },
+        {
+          "query": "e-bike gebraucht",
+          "query_zh": "使用電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "e-bike kaufen",
+          "query_zh": "買一輛電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "e-bike cube",
+          "query_zh": "電輔車 (e-Bike)立方體",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 85.2,
+      "score_30d": 53.4
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "Mountainbike",
+      "wiki_7d": 171,
+      "wiki_30d": 1025,
+      "news_7d": 25,
+      "news_30d": 58,
+      "wow_pct": 16.5,
+      "momentum_7v30_pct": 9.6,
+      "daily_30d": [
+        48,
+        46,
+        53,
+        53,
+        81,
+        39,
+        26,
+        40,
+        55,
+        39,
+        45,
+        54,
+        28,
+        26,
+        30,
+        46,
+        32,
+        40,
+        60,
+        42,
+        30,
+        42,
+        45,
+        38,
+        23,
+        48,
+        58,
+        38,
+        16,
+        12
+      ],
+      "top_keywords": [
+        {
+          "query": "mountainbike 26 zoll",
+          "query_zh": "登山車 (MTB) 26 英寸",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike helm",
+          "query_zh": "登山車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike kinder",
+          "query_zh": "登山車兒童",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike herren",
+          "query_zh": "登山車男子",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike fully",
+          "query_zh": "登山車完全",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike damen",
+          "query_zh": "登山車 女子",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 55.3,
+      "score_30d": 48.2
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "Rennrad",
+      "wiki_7d": 90,
+      "wiki_30d": 490,
+      "news_7d": 15,
+      "news_30d": 62,
+      "wow_pct": -15.4,
+      "momentum_7v30_pct": -14.2,
+      "daily_30d": [
+        61,
+        59,
+        47,
+        54,
+        31,
+        34,
+        65,
+        30,
+        27,
+        68,
+        21,
+        45,
+        29,
+        32,
+        81,
+        19,
+        28,
+        51,
+        42,
+        45,
+        37,
+        47,
+        57,
+        34,
+        42,
+        36,
+        27,
+        36,
+        8,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "rennrad helm",
+          "query_zh": "公路車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "rennrad news",
+          "query_zh": "賽車新聞",
+          "is_new": false
+        },
+        {
+          "query": "rennrad kaufen",
+          "query_zh": "買一輛賽車",
+          "is_new": false
+        },
+        {
+          "query": "rennrad schuhe",
+          "query_zh": "公路車鞋",
+          "is_new": false
+        },
+        {
+          "query": "rennrad gebraucht",
+          "query_zh": "二手賽車",
+          "is_new": false
+        },
+        {
+          "query": "rennrad damen",
+          "query_zh": "女子公路車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 46.4,
+      "score_30d": 46.7
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "Citybike",
+      "wiki_7d": 2,
+      "wiki_30d": 6,
+      "news_7d": 3,
+      "news_30d": 15,
+      "wow_pct": -62.5,
+      "momentum_7v30_pct": -14.3,
+      "daily_30d": [
+        0,
+        12,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        12,
+        44,
+        0,
+        65,
+        0,
+        0,
+        0,
+        12,
+        35,
+        0,
+        12,
+        0,
+        12,
+        12,
+        23,
+        0,
+        65,
+        0,
+        0,
+        0,
+        35,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "citybike damen",
+          "query_zh": "女士城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "citybike herren",
+          "query_zh": "城市自行車男子",
+          "is_new": false
+        },
+        {
+          "query": "citybike damen 28 zoll",
+          "query_zh": "女式城市自行車 28 英寸",
+          "is_new": false
+        },
+        {
+          "query": "citybike damen testsieger",
+          "query_zh": "城市自行車女子測試冠軍",
+          "is_new": false
+        },
+        {
+          "query": "citybike mit riemenantrieb",
+          "query_zh": "皮帶傳動城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "citybike damen 26 zoll",
+          "query_zh": "女式城市自行車 26 英寸",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 27.7,
+      "score_30d": 27.4
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "Pendlerfahrrad",
+      "wiki_7d": 1,
+      "wiki_30d": 5,
+      "news_7d": 6,
+      "news_30d": 19,
+      "wow_pct": 100.0,
+      "momentum_7v30_pct": 35.3,
+      "daily_30d": [
+        0,
+        35,
+        18,
+        35,
+        0,
+        18,
+        65,
+        0,
+        82,
+        0,
+        18,
+        18,
+        65,
+        18,
+        65,
+        0,
+        18,
+        0,
+        0,
+        0,
+        18,
+        0,
+        18,
+        65,
+        35,
+        18,
+        18,
+        18,
+        18,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "pendlerfahrrad mit riemenantrieb",
+          "query_zh": "皮帶傳動通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "pendler fahrrad test",
+          "query_zh": "通勤自行車測試",
+          "is_new": false
+        },
+        {
+          "query": "sportliches pendlerfahrrad",
+          "query_zh": "運動型通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "gutes pendlerfahrrad",
+          "query_zh": "好的通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "schnelles pendlerfahrrad",
+          "query_zh": "快速通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "leichtes pendlerfahrrad",
+          "query_zh": "輕型通勤自行車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 28.6,
+      "score_30d": 27.7
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "Lastenrad",
+      "wiki_7d": 53,
+      "wiki_30d": 294,
+      "news_7d": 5,
+      "news_30d": 32,
+      "wow_pct": -23.2,
+      "momentum_7v30_pct": -25.3,
+      "daily_30d": [
+        20,
+        23,
+        37,
+        43,
+        42,
+        51,
+        65,
+        31,
+        72,
+        31,
+        37,
+        57,
+        63,
+        40,
+        31,
+        66,
+        40,
+        68,
+        31,
+        11,
+        14,
+        17,
+        49,
+        11,
+        20,
+        60,
+        54,
+        25,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "lastenrad e bike",
+          "query_zh": "貨運自行車 電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "lastenrad kinder",
+          "query_zh": "兒童貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "lastenrad elektro",
+          "query_zh": "電動貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "lastenrad decathlon",
+          "query_zh": "貨運自行車十項全能",
+          "is_new": false
+        },
+        {
+          "query": "lastenrad hund",
+          "query_zh": "貨運自行車狗",
+          "is_new": false
+        },
+        {
+          "query": "lastenrad babboe",
+          "query_zh": "貨運自行車巴博",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 37.8,
+      "score_30d": 40.3
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "Fahrradteile",
+      "wiki_7d": 213,
+      "wiki_30d": 1150,
+      "news_7d": 13,
+      "news_30d": 48,
+      "wow_pct": 21.5,
+      "momentum_7v30_pct": -9.5,
+      "daily_30d": [
+        60,
+        65,
+        47,
+        51,
+        64,
+        68,
+        58,
+        63,
+        57,
+        70,
+        56,
+        42,
+        48,
+        41,
+        53,
+        48,
+        52,
+        46,
+        63,
+        47,
+        54,
+        47,
+        48,
+        49,
+        60,
+        46,
+        45,
+        51,
+        0,
+        5
+      ],
+      "top_keywords": [
+        {
+          "query": "fahrradteile shop",
+          "query_zh": "自行車零件店",
+          "is_new": false
+        },
+        {
+          "query": "fahrradteile 24",
+          "query_zh": "自行車零件 24",
+          "is_new": false
+        },
+        {
+          "query": "fahrradteile online shop",
+          "query_zh": "自行車零件網路商店",
+          "is_new": false
+        },
+        {
+          "query": "fahrradteile bezeichnung",
+          "query_zh": "自行車零件名稱",
+          "is_new": false
+        },
+        {
+          "query": "fahrradteile shop erfahrungen",
+          "query_zh": "自行車零件店體驗",
+          "is_new": false
+        },
+        {
+          "query": "fahrradteile kaufen",
+          "query_zh": "購買自行車零件",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 47.5,
+      "score_30d": 46.9
+    },
+    {
+      "country_iso2": "DE",
+      "country_zh": "德國",
+      "region": "europe",
+      "lang_label": "德語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "Fahrradmesse",
+      "wiki_7d": 12,
+      "wiki_30d": 73,
+      "news_7d": 6,
+      "news_30d": 24,
+      "wow_pct": 20.0,
+      "momentum_7v30_pct": 7.1,
+      "daily_30d": [
+        65,
+        12,
+        77,
+        60,
+        67,
+        42,
+        9,
+        19,
+        9,
+        19,
+        0,
+        28,
+        21,
+        30,
+        30,
+        100,
+        33,
+        19,
+        56,
+        21,
+        42,
+        19,
+        37,
+        42,
+        9,
+        21,
+        40,
+        9,
+        23,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "fahrradmesse 2026",
+          "query_zh": "2026年自行車展",
+          "is_new": false
+        },
+        {
+          "query": "fahrradmesse 2027",
+          "query_zh": "2027年自行車展",
+          "is_new": false
+        },
+        {
+          "query": "fahrradmesse köln 2027",
+          "query_zh": "2027年科隆自行車展",
+          "is_new": false
+        },
+        {
+          "query": "fahrradmesse kassel 2026",
+          "query_zh": "2026年卡塞尔自行车展",
+          "is_new": false
+        },
+        {
+          "query": "fahrradmesse düsseldorf 2027",
+          "query_zh": "2027 年杜塞爾多夫自行車展",
+          "is_new": false
+        },
+        {
+          "query": "fahrradmesse deutschland",
+          "query_zh": "德國自行車展",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 34.2,
+      "score_30d": 34.9
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "bicycle",
+      "wiki_7d": 3198,
+      "wiki_30d": 16857,
+      "news_7d": 21,
+      "news_30d": 97,
+      "wow_pct": -20.8,
+      "momentum_7v30_pct": -16.4,
+      "daily_30d": [
+        63,
+        62,
+        61,
+        63,
+        60,
+        70,
+        48,
+        55,
+        80,
+        68,
+        60,
+        56,
+        61,
+        43,
+        64,
+        50,
+        50,
+        84,
+        55,
+        74,
+        39,
+        41,
+        66,
+        38,
+        50,
+        68,
+        56,
+        57,
+        13,
+        4
+      ],
+      "top_keywords": [
+        {
+          "query": "bicycle shop near me",
+          "query_zh": "我附近的自行車店",
+          "is_new": false
+        },
+        {
+          "query": "bicycle crunches",
+          "query_zh": "自行車仰臥起坐",
+          "is_new": false
+        },
+        {
+          "query": "bicycle for kids",
+          "query_zh": "兒童自行車",
+          "is_new": false
+        },
+        {
+          "query": "bicycle cards",
+          "query_zh": "自行車卡",
+          "is_new": false
+        },
+        {
+          "query": "bicycle for men",
+          "query_zh": "男士自行車",
+          "is_new": false
+        },
+        {
+          "query": "bicycle thieves",
+          "query_zh": "自行車竊賊",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 61.2,
+      "score_30d": 63.0
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "cycling race",
+      "wiki_7d": 322,
+      "wiki_30d": 1641,
+      "news_7d": 60,
+      "news_30d": 100,
+      "wow_pct": 29.9,
+      "momentum_7v30_pct": 29.8,
+      "daily_30d": [
+        63,
+        60,
+        78,
+        70,
+        49,
+        65,
+        45,
+        47,
+        66,
+        42,
+        41,
+        64,
+        67,
+        32,
+        52,
+        67,
+        51,
+        47,
+        54,
+        37,
+        48,
+        45,
+        47,
+        58,
+        60,
+        58,
+        73,
+        83,
+        26,
+        9
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling race live today",
+          "query_zh": "自行車賽今日直播",
+          "is_new": false
+        },
+        {
+          "query": "cycling race today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race montreal 2026",
+          "query_zh": "2026 年蒙特婁自行車賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race montreal",
+          "query_zh": "蒙特婁自行車賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race near me",
+          "query_zh": "我附近的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race suit",
+          "query_zh": "自行車比賽服",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 81.7,
+      "score_30d": 56.5
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "e-bike",
+      "wiki_7d": 329,
+      "wiki_30d": 1561,
+      "news_7d": 71,
+      "news_30d": 100,
+      "wow_pct": 37.9,
+      "momentum_7v30_pct": 33.8,
+      "daily_30d": [
+        60,
+        66,
+        59,
+        38,
+        52,
+        34,
+        29,
+        61,
+        42,
+        44,
+        62,
+        46,
+        50,
+        48,
+        44,
+        36,
+        50,
+        66,
+        36,
+        38,
+        40,
+        33,
+        47,
+        52,
+        32,
+        82,
+        84,
+        55,
+        15,
+        1
+      ],
+      "top_keywords": [
+        {
+          "query": "e-bike scheme",
+          "query_zh": "電輔車 (e-Bike)計劃",
+          "is_new": false
+        },
+        {
+          "query": "e-bike scheme 2026",
+          "query_zh": "2026 年電輔車 (e-Bike)計劃",
+          "is_new": false
+        },
+        {
+          "query": "e-bike stores near me",
+          "query_zh": "我附近的電輔車 (e-Bike)商店",
+          "is_new": false
+        },
+        {
+          "query": "e-bike price",
+          "query_zh": "電輔車 (e-Bike)價格",
+          "is_new": false
+        },
+        {
+          "query": "e-bike batteries",
+          "query_zh": "電輔車 (e-Bike)電池",
+          "is_new": false
+        },
+        {
+          "query": "e-bike shops near me",
+          "query_zh": "我附近的電輔車 (e-Bike)商店",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 89.5,
+      "score_30d": 56.4
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "mountain bike",
+      "wiki_7d": 518,
+      "wiki_30d": 2340,
+      "news_7d": 44,
+      "news_30d": 100,
+      "wow_pct": 22.1,
+      "momentum_7v30_pct": 25.6,
+      "daily_30d": [
+        53,
+        52,
+        56,
+        58,
+        49,
+        65,
+        48,
+        48,
+        50,
+        45,
+        46,
+        73,
+        82,
+        62,
+        56,
+        48,
+        74,
+        52,
+        42,
+        64,
+        57,
+        48,
+        71,
+        77,
+        77,
+        52,
+        73,
+        82,
+        13,
+        3
+      ],
+      "top_keywords": [
+        {
+          "query": "mountain bike trails near me",
+          "query_zh": "我附近的登山車 (MTB)道",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike helmet",
+          "query_zh": "登山車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike shoes",
+          "query_zh": "登山車鞋",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike for sale",
+          "query_zh": "登山車出售",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike motorcycle",
+          "query_zh": "登山車 摩托車",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike shop near me",
+          "query_zh": "我附近的登山車 (MTB)店",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 71.9,
+      "score_30d": 57.6
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "road bike",
+      "wiki_7d": 111,
+      "wiki_30d": 621,
+      "news_7d": 22,
+      "news_30d": 66,
+      "wow_pct": 0.9,
+      "momentum_7v30_pct": -1.9,
+      "daily_30d": [
+        43,
+        46,
+        59,
+        64,
+        54,
+        55,
+        38,
+        25,
+        48,
+        66,
+        71,
+        48,
+        55,
+        32,
+        54,
+        43,
+        71,
+        48,
+        63,
+        34,
+        65,
+        38,
+        47,
+        64,
+        58,
+        45,
+        55,
+        47,
+        15,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "road bike helmet",
+          "query_zh": "公路車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "road bike sale",
+          "query_zh": "road bike sale",
+          "is_new": false
+        },
+        {
+          "query": "road bike cycle",
+          "query_zh": "road bike cycle",
+          "is_new": false
+        },
+        {
+          "query": "road bike shoes",
+          "query_zh": "road bike shoes",
+          "is_new": false
+        },
+        {
+          "query": "road bike size chart",
+          "query_zh": "公路車尺寸表",
+          "is_new": false
+        },
+        {
+          "query": "road bike price",
+          "query_zh": "公路車價格",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 51.9,
+      "score_30d": 48.1
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "city bike",
+      "wiki_7d": 144,
+      "wiki_30d": 711,
+      "news_7d": 8,
+      "news_30d": 38,
+      "wow_pct": -17.6,
+      "momentum_7v30_pct": -13.9,
+      "daily_30d": [
+        32,
+        57,
+        32,
+        63,
+        64,
+        79,
+        41,
+        36,
+        74,
+        41,
+        59,
+        74,
+        62,
+        39,
+        55,
+        58,
+        70,
+        74,
+        62,
+        40,
+        34,
+        38,
+        39,
+        60,
+        62,
+        39,
+        32,
+        72,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "city bike nyc",
+          "query_zh": "city bike nyc",
+          "is_new": false
+        },
+        {
+          "query": "city bike near me",
+          "query_zh": "city bike near me",
+          "is_new": false
+        },
+        {
+          "query": "city bike cycle",
+          "query_zh": "城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "city bike price",
+          "query_zh": "城市自行車價格",
+          "is_new": false
+        },
+        {
+          "query": "city bike rental",
+          "query_zh": "city bike rental",
+          "is_new": false
+        },
+        {
+          "query": "city bike centre",
+          "query_zh": "city bike centre",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 42.8,
+      "score_30d": 43.9
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "commuter bike",
+      "wiki_7d": 24,
+      "wiki_30d": 117,
+      "news_7d": 5,
+      "news_30d": 28,
+      "wow_pct": -54.5,
+      "momentum_7v30_pct": -23.5,
+      "daily_30d": [
+        46,
+        18,
+        26,
+        49,
+        46,
+        51,
+        0,
+        46,
+        31,
+        48,
+        38,
+        51,
+        32,
+        26,
+        25,
+        44,
+        20,
+        48,
+        80,
+        62,
+        49,
+        26,
+        38,
+        42,
+        20,
+        31,
+        77,
+        20,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "commuter bike helmet",
+          "query_zh": "通勤自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike meaning",
+          "query_zh": "commuter bike meaning",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike adalah",
+          "query_zh": "通勤自行車阿達拉",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike vs road bike",
+          "query_zh": "通勤自行車與公路車",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike for women",
+          "query_zh": "女士通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike build",
+          "query_zh": "通勤自行車建造",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 35.5,
+      "score_30d": 36.9
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "cargo bike",
+      "wiki_7d": 201,
+      "wiki_30d": 1046,
+      "news_7d": 13,
+      "news_30d": 40,
+      "wow_pct": 11.3,
+      "momentum_7v30_pct": 0.5,
+      "daily_30d": [
+        41,
+        58,
+        60,
+        61,
+        53,
+        51,
+        37,
+        28,
+        53,
+        50,
+        54,
+        77,
+        47,
+        38,
+        59,
+        64,
+        52,
+        70,
+        65,
+        49,
+        35,
+        45,
+        39,
+        43,
+        42,
+        76,
+        64,
+        47,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cargo bike electric",
+          "query_zh": "貨運自行車電動",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for kids",
+          "query_zh": "兒童貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike trailer",
+          "query_zh": "貨運自行車拖車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for dogs",
+          "query_zh": "狗用貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike uk",
+          "query_zh": "英國貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike decathlon",
+          "query_zh": "cargo bike decathlon",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 47.3,
+      "score_30d": 45.4
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "bike parts",
+      "wiki_7d": 623,
+      "wiki_30d": 2991,
+      "news_7d": 19,
+      "news_30d": 99,
+      "wow_pct": -8.5,
+      "momentum_7v30_pct": -15.1,
+      "daily_30d": [
+        56,
+        62,
+        56,
+        59,
+        63,
+        81,
+        43,
+        43,
+        62,
+        57,
+        48,
+        69,
+        58,
+        50,
+        61,
+        53,
+        47,
+        48,
+        40,
+        52,
+        43,
+        37,
+        56,
+        50,
+        51,
+        53,
+        48,
+        60,
+        2,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "bike parts shop near me",
+          "query_zh": "我附近的自行車零件店",
+          "is_new": false
+        },
+        {
+          "query": "bike parts name",
+          "query_zh": "自行車零件名稱",
+          "is_new": false
+        },
+        {
+          "query": "bike parts online",
+          "query_zh": "bike parts online",
+          "is_new": false
+        },
+        {
+          "query": "bike parts near me",
+          "query_zh": "我附近的自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts uk",
+          "query_zh": "英國自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts diagram",
+          "query_zh": "自行車零件圖",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 54.9,
+      "score_30d": 58.1
+    },
+    {
+      "country_iso2": "GB",
+      "country_zh": "英國",
+      "region": "europe",
+      "lang_label": "英語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "cycling event",
+      "wiki_7d": 9,
+      "wiki_30d": 74,
+      "news_7d": 9,
+      "news_30d": 56,
+      "wow_pct": -10.0,
+      "momentum_7v30_pct": -31.1,
+      "daily_30d": [
+        48,
+        35,
+        5,
+        53,
+        57,
+        38,
+        35,
+        57,
+        11,
+        38,
+        22,
+        53,
+        75,
+        22,
+        54,
+        54,
+        18,
+        11,
+        27,
+        40,
+        35,
+        32,
+        24,
+        22,
+        16,
+        27,
+        16,
+        16,
+        2,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling event montreal",
+          "query_zh": "蒙特婁自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "cycling event today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling event today near me",
+          "query_zh": "今天我附近的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event near me",
+          "query_zh": "我附近的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event this weekend",
+          "query_zh": "本週末的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event montreal 2026",
+          "query_zh": "2026 年蒙特婁自行車賽事",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 35.5,
+      "score_30d": 40.2
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "vélo",
+      "wiki_7d": 123,
+      "wiki_30d": 595,
+      "news_7d": 10,
+      "news_30d": 48,
+      "wow_pct": -6.7,
+      "momentum_7v30_pct": -13.1,
+      "daily_30d": [
+        36,
+        55,
+        61,
+        48,
+        100,
+        44,
+        36,
+        32,
+        52,
+        45,
+        23,
+        42,
+        59,
+        26,
+        54,
+        54,
+        61,
+        54,
+        39,
+        32,
+        23,
+        22,
+        49,
+        65,
+        35,
+        48,
+        36,
+        23,
+        26,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "vélo électrique",
+          "query_zh": "電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "vélo d'or",
+          "query_zh": "金色自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo d'or 2026",
+          "query_zh": "2026 年黃金自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo électrique decathlon",
+          "query_zh": "迪卡儂電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "vélo cargo",
+          "query_zh": "貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo decathlon",
+          "query_zh": "十項全能自行車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 43.8,
+      "score_30d": 45.0
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "course cycliste",
+      "wiki_7d": 160,
+      "wiki_30d": 917,
+      "news_7d": 61,
+      "news_30d": 100,
+      "wow_pct": 1.9,
+      "momentum_7v30_pct": 24.0,
+      "daily_30d": [
+        32,
+        31,
+        31,
+        34,
+        39,
+        33,
+        37,
+        22,
+        39,
+        41,
+        23,
+        35,
+        65,
+        28,
+        39,
+        34,
+        31,
+        56,
+        90,
+        64,
+        34,
+        32,
+        42,
+        51,
+        38,
+        59,
+        46,
+        50,
+        35,
+        5
+      ],
+      "top_keywords": [
+        {
+          "query": "course cycliste aujourd'hui",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "course cycliste aujourd'hui en direct",
+          "query_zh": "今天的自行車賽現場直播",
+          "is_new": false
+        },
+        {
+          "query": "course cycliste ce week-end",
+          "query_zh": "這個週末的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "course cycliste aujourd'hui autour de moi",
+          "query_zh": "今天我周圍的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "course cycliste espagne aujourd'hui",
+          "query_zh": "今天的西班牙自行车比赛",
+          "is_new": false
+        },
+        {
+          "query": "course cycliste aujourd'hui équipe 21",
+          "query_zh": "今天的自行車比賽第 21 隊",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 80.3,
+      "score_30d": 54.8
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "vélo électrique",
+      "wiki_7d": 54,
+      "wiki_30d": 261,
+      "news_7d": 23,
+      "news_30d": 97,
+      "wow_pct": -25.0,
+      "momentum_7v30_pct": -14.3,
+      "daily_30d": [
+        10,
+        32,
+        37,
+        39,
+        36,
+        87,
+        55,
+        39,
+        62,
+        41,
+        29,
+        39,
+        82,
+        41,
+        24,
+        78,
+        59,
+        47,
+        29,
+        25,
+        48,
+        36,
+        48,
+        63,
+        39,
+        50,
+        30,
+        54,
+        9,
+        4
+      ],
+      "top_keywords": [
+        {
+          "query": "vélo électrique decathlon",
+          "query_zh": "迪卡儂電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "vélo électrique intersport",
+          "query_zh": "跨運動電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "vélo électrique femme decathlon",
+          "query_zh": "迪卡儂 女子電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "vélo électrique femme",
+          "query_zh": "女子電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "vélo électrique pliable",
+          "query_zh": "可折叠电动自行车",
+          "is_new": false
+        },
+        {
+          "query": "vélo électrique enfant",
+          "query_zh": "兒童電輔車 (e-Bike)",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 50.5,
+      "score_30d": 50.6
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "VTT",
+      "wiki_7d": 103,
+      "wiki_30d": 577,
+      "news_7d": 40,
+      "news_30d": 82,
+      "wow_pct": 34.7,
+      "momentum_7v30_pct": 21.2,
+      "daily_30d": [
+        34,
+        44,
+        81,
+        69,
+        49,
+        55,
+        52,
+        43,
+        37,
+        57,
+        31,
+        37,
+        54,
+        28,
+        66,
+        25,
+        40,
+        45,
+        36,
+        23,
+        35,
+        23,
+        33,
+        53,
+        62,
+        34,
+        27,
+        58,
+        25,
+        19
+      ],
+      "top_keywords": [
+        {
+          "query": "vtt electrique",
+          "query_zh": "電輔越野車 (e-MTB)",
+          "is_new": false
+        },
+        {
+          "query": "vtt decathlon",
+          "query_zh": "迪卡儂登山車",
+          "is_new": false
+        },
+        {
+          "query": "vtt electrique decathlon",
+          "query_zh": "迪卡儂電輔越野車 (e-MTB)",
+          "is_new": false
+        },
+        {
+          "query": "vtt rockrider",
+          "query_zh": "搖滾騎士登山車",
+          "is_new": false
+        },
+        {
+          "query": "vtt scott",
+          "query_zh": "登山車斯科特",
+          "is_new": false
+        },
+        {
+          "query": "vtt nakamura",
+          "query_zh": "中村山地自行车",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 64.3,
+      "score_30d": 50.4
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "vélo de route",
+      "wiki_7d": 35,
+      "wiki_30d": 154,
+      "news_7d": 5,
+      "news_30d": 22,
+      "wow_pct": 0.0,
+      "momentum_7v30_pct": -2.6,
+      "daily_30d": [
+        18,
+        42,
+        32,
+        25,
+        36,
+        16,
+        48,
+        16,
+        41,
+        21,
+        10,
+        40,
+        20,
+        10,
+        28,
+        16,
+        25,
+        53,
+        29,
+        15,
+        28,
+        16,
+        65,
+        20,
+        15,
+        3,
+        25,
+        33,
+        12,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "vélo de route occasion",
+          "query_zh": "二手公路車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de route decathlon",
+          "query_zh": "迪卡儂公路車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de route pas cher",
+          "query_zh": "便宜的公路車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de route carbone",
+          "query_zh": "碳纖維公路車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de route intersport",
+          "query_zh": "公路車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de route électrique",
+          "query_zh": "電動公路車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 36.6,
+      "score_30d": 36.7
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "vélo de ville",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 2,
+      "news_30d": 8,
+      "wow_pct": -60.0,
+      "momentum_7v30_pct": 7.1,
+      "daily_30d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0,
+        100,
+        33,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        33,
+        0,
+        0,
+        33,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "vélo de ville femme",
+          "query_zh": "女子城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de ville électrique",
+          "query_zh": "電動城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de ville homme",
+          "query_zh": "男子城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de ville femme decathlon",
+          "query_zh": "迪卡儂女子城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de ville decathlon",
+          "query_zh": "迪卡儂城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo de ville occasion",
+          "query_zh": "二手城市自行車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 23.7,
+      "score_30d": 23.6
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "vélotaf",
+      "wiki_7d": 18,
+      "wiki_30d": 103,
+      "news_7d": 3,
+      "news_30d": 14,
+      "wow_pct": 180.0,
+      "momentum_7v30_pct": -8.2,
+      "daily_30d": [
+        73,
+        64,
+        46,
+        54,
+        81,
+        37,
+        46,
+        82,
+        65,
+        36,
+        9,
+        45,
+        19,
+        28,
+        19,
+        45,
+        56,
+        64,
+        28,
+        28,
+        19,
+        37,
+        19,
+        45,
+        81,
+        28,
+        28,
+        19,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "vélotaf decathlon",
+          "query_zh": "迪卡儂",
+          "is_new": false
+        },
+        {
+          "query": "vélotaf électrique",
+          "query_zh": "電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "vélotaf quel vélo",
+          "query_zh": "velotaf 什麼自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélotaf gravel",
+          "query_zh": "礫石越野車 (Gravel)",
+          "is_new": false
+        },
+        {
+          "query": "vélotaf forum",
+          "query_zh": "velotaf論壇",
+          "is_new": false
+        },
+        {
+          "query": "vélotaf 60 km par jour",
+          "query_zh": "每天騎60公里",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 33.2,
+      "score_30d": 34.3
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "vélo cargo",
+      "wiki_7d": 53,
+      "wiki_30d": 286,
+      "news_7d": 5,
+      "news_30d": 22,
+      "wow_pct": -8.6,
+      "momentum_7v30_pct": -23.2,
+      "daily_30d": [
+        10,
+        29,
+        17,
+        14,
+        17,
+        36,
+        22,
+        22,
+        44,
+        20,
+        49,
+        100,
+        46,
+        29,
+        48,
+        36,
+        12,
+        31,
+        14,
+        24,
+        19,
+        7,
+        36,
+        17,
+        31,
+        29,
+        14,
+        19,
+        5,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "vélo cargo decathlon",
+          "query_zh": "迪卡儂貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo cargo électrique",
+          "query_zh": "電動貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo cargo électrique decathlon",
+          "query_zh": "迪卡儂電動貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo cargo occasion",
+          "query_zh": "二手貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo cargo électrique occasion",
+          "query_zh": "二手電動貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "vélo cargo babboe",
+          "query_zh": "巴博貨運自行車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 37.8,
+      "score_30d": 38.6
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "pièces vélo",
+      "wiki_7d": 53,
+      "wiki_30d": 369,
+      "news_7d": 7,
+      "news_30d": 63,
+      "wow_pct": -32.9,
+      "momentum_7v30_pct": -40.5,
+      "daily_30d": [
+        37,
+        52,
+        46,
+        35,
+        49,
+        80,
+        63,
+        57,
+        40,
+        54,
+        55,
+        81,
+        35,
+        59,
+        51,
+        35,
+        35,
+        35,
+        35,
+        57,
+        31,
+        40,
+        32,
+        23,
+        29,
+        40,
+        29,
+        29,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "pièces vélo électrique chinois",
+          "query_zh": "中國電輔車 (e-Bike)零件",
+          "is_new": false
+        },
+        {
+          "query": "pièces vélo vintage occasion",
+          "query_zh": "二手老式自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "pièces vélo vintage",
+          "query_zh": "老式自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "pièces vélo occasion",
+          "query_zh": "二手自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "pièces vélo électrique",
+          "query_zh": "電輔車 (e-Bike)零件",
+          "is_new": false
+        },
+        {
+          "query": "pièces vélo détachées",
+          "query_zh": "自行車備用零件",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 39.2,
+      "score_30d": 46.0
+    },
+    {
+      "country_iso2": "FR",
+      "country_zh": "法國",
+      "region": "europe",
+      "lang_label": "法語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "salon du vélo",
+      "wiki_7d": 7,
+      "wiki_30d": 21,
+      "news_7d": 0,
+      "news_30d": 15,
+      "wow_pct": -75.0,
+      "momentum_7v30_pct": -75.0,
+      "daily_30d": [
+        0,
+        0,
+        22,
+        0,
+        22,
+        4,
+        26,
+        0,
+        22,
+        69,
+        4,
+        22,
+        0,
+        4,
+        0,
+        0,
+        4,
+        22,
+        22,
+        22,
+        22,
+        78,
+        22,
+        0,
+        43,
+        43,
+        43,
+        0,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "salon du vélo 2026",
+          "query_zh": "2026 年自行車展",
+          "is_new": false
+        },
+        {
+          "query": "salon du vélo électrique 2026",
+          "query_zh": "2026年電輔車 (e-Bike)展",
+          "is_new": false
+        },
+        {
+          "query": "salon du vélo paris 2026",
+          "query_zh": "2026 年巴黎自行車展",
+          "is_new": false
+        },
+        {
+          "query": "salon du vélo en france",
+          "query_zh": "法國自行車展",
+          "is_new": false
+        },
+        {
+          "query": "salon du vélo 2027",
+          "query_zh": "2027 年自行車展",
+          "is_new": false
+        },
+        {
+          "query": "salon du vélo paris 2027",
+          "query_zh": "2027 年巴黎自行車展",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 28.5,
+      "score_30d": 30.1
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "fiets",
+      "wiki_7d": 216,
+      "wiki_30d": 935,
+      "news_7d": 21,
+      "news_30d": 73,
+      "wow_pct": -0.7,
+      "momentum_7v30_pct": 5.4,
+      "daily_30d": [
+        19,
+        34,
+        20,
+        39,
+        30,
+        40,
+        37,
+        19,
+        42,
+        47,
+        58,
+        48,
+        77,
+        30,
+        39,
+        43,
+        45,
+        65,
+        60,
+        45,
+        50,
+        25,
+        46,
+        46,
+        36,
+        58,
+        55,
+        45,
+        12,
+        6
+      ],
+      "top_keywords": [
+        {
+          "query": "fiets kopen",
+          "query_zh": "買一輛自行車",
+          "is_new": false
+        },
+        {
+          "query": "fiets in de trein",
+          "query_zh": "火車上的自行車",
+          "is_new": false
+        },
+        {
+          "query": "fiets mee in de trein",
+          "query_zh": "把你的自行車帶上火車",
+          "is_new": false
+        },
+        {
+          "query": "fiets leasen",
+          "query_zh": "自行車租賃",
+          "is_new": false
+        },
+        {
+          "query": "fiets verzekeren",
+          "query_zh": "自行車保險",
+          "is_new": false
+        },
+        {
+          "query": "fiets standaard",
+          "query_zh": "自行車標準",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 53.2,
+      "score_30d": 50.4
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "wielrennen",
+      "wiki_7d": 79,
+      "wiki_30d": 299,
+      "news_7d": 78,
+      "news_30d": 100,
+      "wow_pct": 43.6,
+      "momentum_7v30_pct": 9.5,
+      "daily_30d": [
+        38,
+        32,
+        32,
+        19,
+        32,
+        32,
+        19,
+        32,
+        30,
+        38,
+        24,
+        24,
+        38,
+        22,
+        32,
+        22,
+        45,
+        32,
+        30,
+        14,
+        27,
+        7,
+        39,
+        36,
+        26,
+        53,
+        100,
+        50,
+        29,
+        6
+      ],
+      "top_keywords": [
+        {
+          "query": "wielrennen vandaag live op tv nos",
+          "query_zh": "今天騎自行車在電視上直播",
+          "is_new": false
+        },
+        {
+          "query": "wielrennen vandaag",
+          "query_zh": "今天騎自行車",
+          "is_new": false
+        },
+        {
+          "query": "wielrennen op tv",
+          "query_zh": "電視上騎自行車",
+          "is_new": false
+        },
+        {
+          "query": "wielrennen vandaag live op tv eurosport",
+          "query_zh": "歐洲體育電視台今天直播自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "wielrennen vandaag live op tv sporza",
+          "query_zh": "今天騎自行車在電視 sporza 上直播",
+          "is_new": false
+        },
+        {
+          "query": "wielrennen op tv vandaag",
+          "query_zh": "今天電視上騎自行車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 90.1,
+      "score_30d": 51.4
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "elektrische fiets",
+      "wiki_7d": 50,
+      "wiki_30d": 235,
+      "news_7d": 54,
+      "news_30d": 87,
+      "wow_pct": -24.2,
+      "momentum_7v30_pct": -11.9,
+      "daily_30d": [
+        32,
+        30,
+        44,
+        55,
+        30,
+        22,
+        27,
+        46,
+        62,
+        34,
+        45,
+        19,
+        33,
+        60,
+        48,
+        65,
+        47,
+        51,
+        69,
+        25,
+        44,
+        27,
+        34,
+        64,
+        86,
+        30,
+        26,
+        63,
+        16,
+        9
+      ],
+      "top_keywords": [
+        {
+          "query": "elektrische fiets dames",
+          "query_zh": "電輔車 (e-Bike)女士",
+          "is_new": false
+        },
+        {
+          "query": "elektrische fiets heren",
+          "query_zh": "電輔車 (e-Bike)男",
+          "is_new": false
+        },
+        {
+          "query": "elektrische fiets aanbieding",
+          "query_zh": "電輔車 (e-Bike)優惠",
+          "is_new": false
+        },
+        {
+          "query": "elektrische fiets gazelle",
+          "query_zh": "電輔車 (e-Bike)瞪羚",
+          "is_new": false
+        },
+        {
+          "query": "elektrische fiets tweedehands",
+          "query_zh": "二手電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "elektrische fiets kopen",
+          "query_zh": "買一輛電輔車 (e-Bike)",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 72.0,
+      "score_30d": 48.6
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "mountainbike",
+      "wiki_7d": 31,
+      "wiki_30d": 140,
+      "news_7d": 15,
+      "news_30d": 100,
+      "wow_pct": -38.0,
+      "momentum_7v30_pct": -35.7,
+      "daily_30d": [
+        35,
+        45,
+        40,
+        11,
+        43,
+        34,
+        34,
+        31,
+        34,
+        26,
+        26,
+        42,
+        16,
+        31,
+        37,
+        43,
+        100,
+        37,
+        34,
+        34,
+        11,
+        28,
+        26,
+        17,
+        36,
+        40,
+        31,
+        27,
+        12,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "mountainbike kind",
+          "query_zh": "登山車兒童",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike 24 inch",
+          "query_zh": "登山車 (MTB) 24 英寸",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike routes",
+          "query_zh": "登山車道",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike 26 inch",
+          "query_zh": "登山車26英寸",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike heren",
+          "query_zh": "登山車男子",
+          "is_new": false
+        },
+        {
+          "query": "mountainbike elektrisch",
+          "query_zh": "登山車電動",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 43.2,
+      "score_30d": 49.2
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "racefiets",
+      "wiki_7d": 11,
+      "wiki_30d": 66,
+      "news_7d": 9,
+      "news_30d": 36,
+      "wow_pct": 12.5,
+      "momentum_7v30_pct": 7.1,
+      "daily_30d": [
+        45,
+        0,
+        88,
+        45,
+        78,
+        32,
+        54,
+        66,
+        43,
+        45,
+        22,
+        11,
+        22,
+        22,
+        57,
+        44,
+        78,
+        22,
+        34,
+        11,
+        22,
+        44,
+        45,
+        11,
+        46,
+        22,
+        78,
+        34,
+        12,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "racefiets kopen",
+          "query_zh": "買一輛賽車",
+          "is_new": false
+        },
+        {
+          "query": "racefiets 013",
+          "query_zh": "賽車自行車013",
+          "is_new": false
+        },
+        {
+          "query": "racefiets dames",
+          "query_zh": "賽車自行車女士",
+          "is_new": false
+        },
+        {
+          "query": "racefiets helm",
+          "query_zh": "賽車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "racefiets standaard",
+          "query_zh": "賽車標準",
+          "is_new": false
+        },
+        {
+          "query": "racefiets lego",
+          "query_zh": "賽車自行車樂高",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 36.1,
+      "score_30d": 36.6
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "stadsfiets",
+      "wiki_7d": 1,
+      "wiki_30d": 32,
+      "news_7d": 2,
+      "news_30d": 14,
+      "wow_pct": -66.7,
+      "momentum_7v30_pct": -38.8,
+      "daily_30d": [
+        16,
+        16,
+        65,
+        0,
+        16,
+        16,
+        32,
+        16,
+        16,
+        7,
+        32,
+        32,
+        65,
+        0,
+        35,
+        49,
+        16,
+        0,
+        54,
+        32,
+        32,
+        23,
+        14,
+        0,
+        16,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "stadsfiets dames",
+          "query_zh": "城市自行車女士",
+          "is_new": false
+        },
+        {
+          "query": "stadsfiets heren",
+          "query_zh": "城市自行車男子",
+          "is_new": false
+        },
+        {
+          "query": "stadsfiets met riemaandrijving",
+          "query_zh": "皮帶傳動城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "stadsfiets elektrisch",
+          "query_zh": "電動城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "stadsfiets kopen",
+          "query_zh": "買一輛城市自行車",
+          "is_new": false
+        },
+        {
+          "query": "stadsfiets elektrisch dames",
+          "query_zh": "電動城市自行車女士",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 25.8,
+      "score_30d": 31.0
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "woon-werk fiets",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 0,
+      "news_30d": 2,
+      "wow_pct": 0.0,
+      "momentum_7v30_pct": 0.0,
+      "daily_30d": [
+        0,
+        100,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "woon-werk fiets niet elektrisch",
+          "query_zh": "通勤自行車非電動",
+          "is_new": false
+        },
+        {
+          "query": "woon-werk fiets 20 km",
+          "query_zh": "通勤自行車20公里",
+          "is_new": false
+        },
+        {
+          "query": "woon-werk fiets 30 km",
+          "query_zh": "通勤自行車30公里",
+          "is_new": false
+        },
+        {
+          "query": "woon werk fiets",
+          "query_zh": "通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "woon werk fiets vergoeding",
+          "query_zh": "通勤自行車津貼",
+          "is_new": false
+        },
+        {
+          "query": "woon werk fiets 15 km",
+          "query_zh": "通勤自行車15公里",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 22.3,
+      "score_30d": 22.6
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "bakfiets",
+      "wiki_7d": 27,
+      "wiki_30d": 116,
+      "news_7d": 50,
+      "news_30d": 79,
+      "wow_pct": 108.3,
+      "momentum_7v30_pct": 171.2,
+      "daily_30d": [
+        13,
+        26,
+        47,
+        46,
+        26,
+        26,
+        39,
+        0,
+        20,
+        39,
+        17,
+        20,
+        30,
+        6,
+        20,
+        32,
+        43,
+        63,
+        42,
+        34,
+        34,
+        8,
+        23,
+        13,
+        68,
+        36,
+        68,
+        65,
+        2,
+        2
+      ],
+      "top_keywords": [
+        {
+          "query": "bakfiets elektrisch",
+          "query_zh": "電動貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "bakfiets huren",
+          "query_zh": "租一輛貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "bakfiets leasen",
+          "query_zh": "租賃一輛貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "bakfiets urban arrow",
+          "query_zh": "貨運自行車城市箭頭",
+          "is_new": false
+        },
+        {
+          "query": "bakfiets hond",
+          "query_zh": "貨運自行車狗",
+          "is_new": false
+        },
+        {
+          "query": "bakfiets 3 wielen",
+          "query_zh": "貨運自行車 3 輪",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 67.4,
+      "score_30d": 45.2
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "fietsonderdelen",
+      "wiki_7d": 22,
+      "wiki_30d": 165,
+      "news_7d": 5,
+      "news_30d": 29,
+      "wow_pct": -56.9,
+      "momentum_7v30_pct": -26.1,
+      "daily_30d": [
+        65,
+        38,
+        26,
+        49,
+        30,
+        54,
+        54,
+        48,
+        45,
+        17,
+        22,
+        61,
+        26,
+        51,
+        0,
+        38,
+        13,
+        33,
+        71,
+        35,
+        62,
+        62,
+        26,
+        29,
+        20,
+        17,
+        41,
+        20,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "fietsonderdelen outlet",
+          "query_zh": "自行車零件出口",
+          "is_new": false
+        },
+        {
+          "query": "fietsonderdelen bestellen",
+          "query_zh": "訂購自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "fietsonderdelen outlet review",
+          "query_zh": "自行車零件出口評論",
+          "is_new": false
+        },
+        {
+          "query": "fietsonderdelen winkel",
+          "query_zh": "自行車零件店",
+          "is_new": false
+        },
+        {
+          "query": "fietsonderdelen outlet kortingscode",
+          "query_zh": "自行車零件店折扣代碼",
+          "is_new": false
+        },
+        {
+          "query": "fietsonderdelen online groothandel",
+          "query_zh": "自行車零件網路批發",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 35.2,
+      "score_30d": 38.1
+    },
+    {
+      "country_iso2": "NL",
+      "country_zh": "荷蘭",
+      "region": "europe",
+      "lang_label": "荷語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "fietsevenement",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 2,
+      "news_30d": 8,
+      "wow_pct": 100.0,
+      "momentum_7v30_pct": 7.1,
+      "daily_30d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0,
+        0,
+        100,
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        67,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "fietsevenement limburg",
+          "query_zh": "林堡省自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "fietsevenement zuid limburg",
+          "query_zh": "南林堡自行車賽",
+          "is_new": false
+        },
+        {
+          "query": "fietsevenement vandaag",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "fietsevenement ede",
+          "query_zh": "艾德自行車賽",
+          "is_new": false
+        },
+        {
+          "query": "fietsevenement valkenburg",
+          "query_zh": "法爾肯堡自行車賽",
+          "is_new": false
+        },
+        {
+          "query": "fietsevenement de schakel",
+          "query_zh": "自行車賽事連結",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 23.7,
+      "score_30d": 23.6
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "bicycle",
+      "wiki_7d": 3198,
+      "wiki_30d": 16857,
+      "news_7d": 19,
+      "news_30d": 94,
+      "wow_pct": -23.6,
+      "momentum_7v30_pct": -18.6,
+      "daily_30d": [
+        67,
+        65,
+        64,
+        70,
+        60,
+        71,
+        54,
+        57,
+        84,
+        56,
+        61,
+        57,
+        64,
+        45,
+        66,
+        51,
+        51,
+        84,
+        57,
+        80,
+        41,
+        41,
+        70,
+        38,
+        51,
+        61,
+        59,
+        60,
+        15,
+        5
+      ],
+      "top_keywords": [
+        {
+          "query": "bicycle barn",
+          "query_zh": "自行車棚",
+          "is_new": true
+        },
+        {
+          "query": "bicycle shop near me",
+          "query_zh": "我附近的自行車店",
+          "is_new": false
+        },
+        {
+          "query": "bicycle barn walla walla",
+          "query_zh": "自行车谷仓沃拉沃拉",
+          "is_new": true
+        },
+        {
+          "query": "bicycle apartments",
+          "query_zh": "自行車公寓",
+          "is_new": true
+        },
+        {
+          "query": "bicycle crunches",
+          "query_zh": "自行車仰臥起坐",
+          "is_new": false
+        },
+        {
+          "query": "bicycle apartments yakima",
+          "query_zh": "亞基馬自行車公寓",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 4,
+      "score_7d": 59.8,
+      "score_30d": 62.5
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "cycling race",
+      "wiki_7d": 322,
+      "wiki_30d": 1641,
+      "news_7d": 42,
+      "news_30d": 100,
+      "wow_pct": -14.5,
+      "momentum_7v30_pct": 15.8,
+      "daily_30d": [
+        58,
+        56,
+        58,
+        63,
+        45,
+        63,
+        43,
+        47,
+        59,
+        42,
+        41,
+        66,
+        62,
+        34,
+        63,
+        72,
+        84,
+        56,
+        65,
+        48,
+        63,
+        45,
+        43,
+        54,
+        53,
+        58,
+        71,
+        72,
+        13,
+        7
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling race today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race live today",
+          "query_zh": "自行車賽今日直播",
+          "is_new": false
+        },
+        {
+          "query": "cycling race near me",
+          "query_zh": "我附近的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race in montreal",
+          "query_zh": "cycling race in montreal",
+          "is_new": false
+        },
+        {
+          "query": "cycling race suit",
+          "query_zh": "自行車比賽服",
+          "is_new": false
+        },
+        {
+          "query": "cycling race montreal 2026",
+          "query_zh": "2026 年蒙特婁自行車賽",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 69.1,
+      "score_30d": 56.5
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "e-bike",
+      "wiki_7d": 329,
+      "wiki_30d": 1561,
+      "news_7d": 86,
+      "news_30d": 99,
+      "wow_pct": 37.9,
+      "momentum_7v30_pct": 33.8,
+      "daily_30d": [
+        59,
+        67,
+        51,
+        35,
+        49,
+        32,
+        30,
+        61,
+        43,
+        44,
+        63,
+        46,
+        48,
+        50,
+        43,
+        35,
+        46,
+        63,
+        34,
+        39,
+        39,
+        33,
+        47,
+        66,
+        38,
+        63,
+        73,
+        74,
+        32,
+        10
+      ],
+      "top_keywords": [
+        {
+          "query": "e-bike classes",
+          "query_zh": "電輔車 (e-Bike)課程",
+          "is_new": true
+        },
+        {
+          "query": "e-bike stores near me",
+          "query_zh": "我附近的電輔車 (e-Bike)商店",
+          "is_new": false
+        },
+        {
+          "query": "e-bike batteries",
+          "query_zh": "電輔車 (e-Bike)電池",
+          "is_new": false
+        },
+        {
+          "query": "e-bike shops near me",
+          "query_zh": "我附近的電輔車 (e-Bike)商店",
+          "is_new": false
+        },
+        {
+          "query": "e-bike conversion kit",
+          "query_zh": "電輔車 (e-Bike)轉換套件",
+          "is_new": false
+        },
+        {
+          "query": "e-bike helmets",
+          "query_zh": "e-bike helmets",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 100.0,
+      "score_30d": 56.2
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "mountain bike",
+      "wiki_7d": 518,
+      "wiki_30d": 2340,
+      "news_7d": 51,
+      "news_30d": 88,
+      "wow_pct": 46.0,
+      "momentum_7v30_pct": 36.6,
+      "daily_30d": [
+        56,
+        62,
+        56,
+        68,
+        52,
+        78,
+        55,
+        48,
+        50,
+        48,
+        62,
+        57,
+        66,
+        56,
+        47,
+        32,
+        55,
+        43,
+        48,
+        45,
+        44,
+        42,
+        71,
+        73,
+        70,
+        52,
+        73,
+        82,
+        32,
+        16
+      ],
+      "top_keywords": [
+        {
+          "query": "mountain bike trails near me",
+          "query_zh": "我附近的登山車 (MTB)道",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike helmet",
+          "query_zh": "登山車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike racer",
+          "query_zh": "登山車 (MTB)賽車手",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike shoes",
+          "query_zh": "登山車鞋",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike sale",
+          "query_zh": "登山車銷售",
+          "is_new": true
+        },
+        {
+          "query": "mountain bike shop near me",
+          "query_zh": "我附近的登山車 (MTB)店",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 2,
+      "score_7d": 76.8,
+      "score_30d": 55.6
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "road bike",
+      "wiki_7d": 111,
+      "wiki_30d": 621,
+      "news_7d": 19,
+      "news_30d": 100,
+      "wow_pct": -34.5,
+      "momentum_7v30_pct": -23.4,
+      "daily_30d": [
+        48,
+        48,
+        84,
+        66,
+        61,
+        70,
+        37,
+        25,
+        52,
+        75,
+        58,
+        47,
+        63,
+        36,
+        54,
+        55,
+        78,
+        60,
+        78,
+        56,
+        65,
+        38,
+        49,
+        62,
+        54,
+        34,
+        57,
+        45,
+        4,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "road bike helmet",
+          "query_zh": "公路車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "road bike size chart",
+          "query_zh": "公路車尺寸表",
+          "is_new": false
+        },
+        {
+          "query": "road bike tires",
+          "query_zh": "road bike tires",
+          "is_new": false
+        },
+        {
+          "query": "road bike shoes",
+          "query_zh": "road bike shoes",
+          "is_new": false
+        },
+        {
+          "query": "road bike for sale",
+          "query_zh": "公路車出售",
+          "is_new": false
+        },
+        {
+          "query": "road bike lego",
+          "query_zh": "公路車樂高",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 49.8,
+      "score_30d": 53.6
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "city bike",
+      "wiki_7d": 144,
+      "wiki_30d": 711,
+      "news_7d": 9,
+      "news_30d": 39,
+      "wow_pct": -14.1,
+      "momentum_7v30_pct": -10.8,
+      "daily_30d": [
+        32,
+        57,
+        32,
+        63,
+        64,
+        79,
+        41,
+        36,
+        74,
+        41,
+        59,
+        74,
+        62,
+        39,
+        55,
+        58,
+        70,
+        74,
+        62,
+        40,
+        34,
+        38,
+        39,
+        60,
+        62,
+        39,
+        32,
+        80,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "city bike nyc",
+          "query_zh": "city bike nyc",
+          "is_new": false
+        },
+        {
+          "query": "city bike rentals",
+          "query_zh": "城市自行車租賃",
+          "is_new": false
+        },
+        {
+          "query": "city bike vs road bike",
+          "query_zh": "都市自行車與公路車",
+          "is_new": false
+        },
+        {
+          "query": "city bike near me",
+          "query_zh": "city bike near me",
+          "is_new": true
+        },
+        {
+          "query": "city bike south park",
+          "query_zh": "城市自行車南方公園",
+          "is_new": true
+        },
+        {
+          "query": "city bike brand",
+          "query_zh": "城市自行車品牌",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 3,
+      "score_7d": 43.5,
+      "score_30d": 44.0
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "commuter bike",
+      "wiki_7d": 24,
+      "wiki_30d": 117,
+      "news_7d": 5,
+      "news_30d": 28,
+      "wow_pct": -54.5,
+      "momentum_7v30_pct": -23.5,
+      "daily_30d": [
+        46,
+        18,
+        26,
+        49,
+        46,
+        51,
+        0,
+        46,
+        31,
+        48,
+        38,
+        51,
+        32,
+        26,
+        25,
+        44,
+        20,
+        48,
+        80,
+        62,
+        49,
+        26,
+        38,
+        42,
+        20,
+        31,
+        77,
+        20,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "commuter bike helmet",
+          "query_zh": "通勤自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike for women",
+          "query_zh": "女士通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike vs road bike",
+          "query_zh": "通勤自行車與公路車",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike electric",
+          "query_zh": "通勤自行車 電動",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike tires",
+          "query_zh": "通勤自行車輪胎",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike bags",
+          "query_zh": "通勤自行車包",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 35.5,
+      "score_30d": 36.9
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "cargo bike",
+      "wiki_7d": 201,
+      "wiki_30d": 1046,
+      "news_7d": 11,
+      "news_30d": 39,
+      "wow_pct": 1.3,
+      "momentum_7v30_pct": -5.9,
+      "daily_30d": [
+        41,
+        58,
+        60,
+        61,
+        53,
+        51,
+        37,
+        28,
+        58,
+        50,
+        54,
+        77,
+        47,
+        38,
+        59,
+        64,
+        52,
+        70,
+        65,
+        49,
+        35,
+        45,
+        39,
+        43,
+        42,
+        76,
+        54,
+        47,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cargo bike electric",
+          "query_zh": "貨運自行車電動",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for kids",
+          "query_zh": "兒童貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for dogs",
+          "query_zh": "狗用貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike trailer",
+          "query_zh": "貨運自行車拖車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike uk",
+          "query_zh": "英國貨運自行車",
+          "is_new": true
+        },
+        {
+          "query": "cargo bike non electric",
+          "query_zh": "貨運自行車非電動",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 2,
+      "score_7d": 45.9,
+      "score_30d": 45.2
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "bike parts",
+      "wiki_7d": 623,
+      "wiki_30d": 2991,
+      "news_7d": 17,
+      "news_30d": 99,
+      "wow_pct": -10.4,
+      "momentum_7v30_pct": -18.2,
+      "daily_30d": [
+        56,
+        66,
+        57,
+        62,
+        73,
+        81,
+        44,
+        43,
+        64,
+        60,
+        46,
+        69,
+        59,
+        50,
+        63,
+        51,
+        52,
+        51,
+        41,
+        51,
+        41,
+        39,
+        53,
+        51,
+        50,
+        54,
+        49,
+        60,
+        2,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "bike parts diagram",
+          "query_zh": "自行車零件圖",
+          "is_new": false
+        },
+        {
+          "query": "bike parts near me",
+          "query_zh": "我附近的自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts online",
+          "query_zh": "bike parts online",
+          "is_new": false
+        },
+        {
+          "query": "bike parts names",
+          "query_zh": "bike parts names",
+          "is_new": false
+        },
+        {
+          "query": "bike parts store near me",
+          "query_zh": "我附近的自行車零件店",
+          "is_new": false
+        },
+        {
+          "query": "bike parts store",
+          "query_zh": "自行車零件店",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 53.5,
+      "score_30d": 58.1
+    },
+    {
+      "country_iso2": "US",
+      "country_zh": "美國",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "cycling event",
+      "wiki_7d": 9,
+      "wiki_30d": 74,
+      "news_7d": 10,
+      "news_30d": 54,
+      "wow_pct": -9.1,
+      "momentum_7v30_pct": -20.6,
+      "daily_30d": [
+        49,
+        35,
+        6,
+        52,
+        57,
+        41,
+        35,
+        57,
+        11,
+        38,
+        22,
+        52,
+        74,
+        22,
+        54,
+        54,
+        20,
+        11,
+        30,
+        41,
+        35,
+        32,
+        25,
+        22,
+        17,
+        27,
+        17,
+        17,
+        6,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling event today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling event near me",
+          "query_zh": "我附近的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event today near me",
+          "query_zh": "今天我附近的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event in montreal",
+          "query_zh": "蒙特婁自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "cycling event montreal 2026",
+          "query_zh": "2026 年蒙特婁自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "cycling event this weekend",
+          "query_zh": "本週末的自行車活動",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 36.2,
+      "score_30d": 39.9
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "bicycle",
+      "wiki_7d": 3198,
+      "wiki_30d": 16857,
+      "news_7d": 22,
+      "news_30d": 97,
+      "wow_pct": -19.4,
+      "momentum_7v30_pct": -14.9,
+      "daily_30d": [
+        67,
+        65,
+        64,
+        70,
+        60,
+        71,
+        54,
+        57,
+        84,
+        61,
+        61,
+        57,
+        64,
+        45,
+        66,
+        46,
+        51,
+        84,
+        57,
+        80,
+        41,
+        41,
+        70,
+        38,
+        51,
+        71,
+        64,
+        60,
+        15,
+        5
+      ],
+      "top_keywords": [
+        {
+          "query": "bicycle crunches",
+          "query_zh": "自行車仰臥起坐",
+          "is_new": false
+        },
+        {
+          "query": "bicycle thief",
+          "query_zh": "自行車竊賊",
+          "is_new": false
+        },
+        {
+          "query": "bicycle thieves",
+          "query_zh": "自行車竊賊",
+          "is_new": false
+        },
+        {
+          "query": "bicycle shop near me",
+          "query_zh": "我附近的自行車店",
+          "is_new": false
+        },
+        {
+          "query": "bicycle cards",
+          "query_zh": "自行車卡",
+          "is_new": true
+        },
+        {
+          "query": "bicycle thief halifax",
+          "query_zh": "哈利法克斯自行車竊賊",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 61.9,
+      "score_30d": 63.0
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "cycling race",
+      "wiki_7d": 322,
+      "wiki_30d": 1641,
+      "news_7d": 71,
+      "news_30d": 99,
+      "wow_pct": 29.9,
+      "momentum_7v30_pct": 29.8,
+      "daily_30d": [
+        62,
+        56,
+        70,
+        67,
+        46,
+        69,
+        43,
+        49,
+        63,
+        40,
+        42,
+        64,
+        64,
+        32,
+        52,
+        68,
+        49,
+        45,
+        52,
+        39,
+        47,
+        43,
+        38,
+        55,
+        53,
+        54,
+        72,
+        83,
+        32,
+        10
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling race in montreal",
+          "query_zh": "cycling race in montreal",
+          "is_new": false
+        },
+        {
+          "query": "cycling race montreal 2026",
+          "query_zh": "2026 年蒙特婁自行車賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race live today",
+          "query_zh": "自行車賽今日直播",
+          "is_new": false
+        },
+        {
+          "query": "cycling race today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race suit",
+          "query_zh": "自行車比賽服",
+          "is_new": false
+        },
+        {
+          "query": "cycling race in montreal this weekend",
+          "query_zh": "本週末在蒙特婁舉行自行車比賽",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 89.4,
+      "score_30d": 56.3
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "e-bike",
+      "wiki_7d": 329,
+      "wiki_30d": 1561,
+      "news_7d": 80,
+      "news_30d": 100,
+      "wow_pct": 37.9,
+      "momentum_7v30_pct": 33.8,
+      "daily_30d": [
+        59,
+        66,
+        51,
+        38,
+        50,
+        32,
+        29,
+        61,
+        42,
+        45,
+        62,
+        46,
+        48,
+        49,
+        43,
+        35,
+        44,
+        63,
+        34,
+        39,
+        39,
+        33,
+        47,
+        52,
+        32,
+        60,
+        84,
+        49,
+        9,
+        2
+      ],
+      "top_keywords": [
+        {
+          "query": "e-bike conversion kit",
+          "query_zh": "電輔車 (e-Bike)轉換套件",
+          "is_new": false
+        },
+        {
+          "query": "e-bike canada",
+          "query_zh": "加拿大電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "e-bike batteries",
+          "query_zh": "電輔車 (e-Bike)電池",
+          "is_new": false
+        },
+        {
+          "query": "e-bike stores near me",
+          "query_zh": "我附近的電輔車 (e-Bike)商店",
+          "is_new": false
+        },
+        {
+          "query": "e-bike for kids",
+          "query_zh": "兒童電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "e-bike for sale",
+          "query_zh": "出售電輔車 (e-Bike)",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 95.8,
+      "score_30d": 56.4
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "mountain bike",
+      "wiki_7d": 518,
+      "wiki_30d": 2340,
+      "news_7d": 47,
+      "news_30d": 86,
+      "wow_pct": 46.0,
+      "momentum_7v30_pct": 36.6,
+      "daily_30d": [
+        56,
+        62,
+        56,
+        68,
+        55,
+        81,
+        58,
+        48,
+        50,
+        48,
+        62,
+        57,
+        66,
+        56,
+        47,
+        32,
+        52,
+        43,
+        45,
+        48,
+        44,
+        42,
+        71,
+        67,
+        67,
+        52,
+        70,
+        82,
+        32,
+        16
+      ],
+      "top_keywords": [
+        {
+          "query": "mountain bike helmet",
+          "query_zh": "登山車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike sale",
+          "query_zh": "登山車銷售",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike trails near me",
+          "query_zh": "我附近的登山車 (MTB)道",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike shoes",
+          "query_zh": "登山車鞋",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike tire pressure",
+          "query_zh": "山地自行车轮胎气压",
+          "is_new": true
+        },
+        {
+          "query": "mountain bike brands",
+          "query_zh": "登山車品牌",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 2,
+      "score_7d": 74.0,
+      "score_30d": 55.3
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "road bike",
+      "wiki_7d": 111,
+      "wiki_30d": 621,
+      "news_7d": 19,
+      "news_30d": 100,
+      "wow_pct": -34.5,
+      "momentum_7v30_pct": -23.4,
+      "daily_30d": [
+        43,
+        53,
+        84,
+        66,
+        56,
+        70,
+        37,
+        25,
+        56,
+        75,
+        62,
+        47,
+        58,
+        36,
+        54,
+        55,
+        87,
+        55,
+        78,
+        56,
+        65,
+        38,
+        45,
+        66,
+        50,
+        34,
+        53,
+        45,
+        9,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "road bike sale",
+          "query_zh": "road bike sale",
+          "is_new": false
+        },
+        {
+          "query": "road bike helmet",
+          "query_zh": "公路車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "road bike tires",
+          "query_zh": "road bike tires",
+          "is_new": false
+        },
+        {
+          "query": "road bike size chart",
+          "query_zh": "公路車尺寸表",
+          "is_new": false
+        },
+        {
+          "query": "road bike tire pressure",
+          "query_zh": "公路車輪胎氣壓",
+          "is_new": false
+        },
+        {
+          "query": "road bike shoes",
+          "query_zh": "road bike shoes",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 49.8,
+      "score_30d": 53.6
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "city bike",
+      "wiki_7d": 144,
+      "wiki_30d": 711,
+      "news_7d": 8,
+      "news_30d": 38,
+      "wow_pct": -17.6,
+      "momentum_7v30_pct": -13.9,
+      "daily_30d": [
+        32,
+        57,
+        32,
+        63,
+        64,
+        79,
+        41,
+        36,
+        74,
+        41,
+        59,
+        74,
+        62,
+        39,
+        55,
+        58,
+        70,
+        74,
+        62,
+        40,
+        34,
+        38,
+        39,
+        60,
+        62,
+        39,
+        32,
+        72,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "city bike rental",
+          "query_zh": "city bike rental",
+          "is_new": false
+        },
+        {
+          "query": "city bike helmet",
+          "query_zh": "城市自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "city bike vs road bike",
+          "query_zh": "都市自行車與公路車",
+          "is_new": false
+        },
+        {
+          "query": "city bike nyc",
+          "query_zh": "city bike nyc",
+          "is_new": false
+        },
+        {
+          "query": "city bike new york",
+          "query_zh": "城市自行車 紐約",
+          "is_new": false
+        },
+        {
+          "query": "city bike rack",
+          "query_zh": "城市自行車架",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 42.8,
+      "score_30d": 43.9
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "commuter bike",
+      "wiki_7d": 24,
+      "wiki_30d": 117,
+      "news_7d": 3,
+      "news_30d": 9,
+      "wow_pct": 0.0,
+      "momentum_7v30_pct": 42.9,
+      "daily_30d": [
+        46,
+        6,
+        26,
+        44,
+        46,
+        39,
+        0,
+        46,
+        20,
+        30,
+        44,
+        39,
+        32,
+        26,
+        13,
+        32,
+        20,
+        48,
+        46,
+        39,
+        44,
+        26,
+        26,
+        42,
+        20,
+        20,
+        82,
+        20,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "commuter bike helmet",
+          "query_zh": "通勤自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike canada",
+          "query_zh": "加拿大通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike vs road bike",
+          "query_zh": "通勤自行車與公路車",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike pedals",
+          "query_zh": "通勤自行車踏板",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike accessories",
+          "query_zh": "通勤自行車配件",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike tires",
+          "query_zh": "通勤自行車輪胎",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 34.1,
+      "score_30d": 33.8
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "cargo bike",
+      "wiki_7d": 201,
+      "wiki_30d": 1046,
+      "news_7d": 4,
+      "news_30d": 11,
+      "wow_pct": -18.7,
+      "momentum_7v30_pct": -20.4,
+      "daily_30d": [
+        41,
+        43,
+        55,
+        61,
+        53,
+        54,
+        37,
+        28,
+        48,
+        45,
+        49,
+        64,
+        47,
+        32,
+        72,
+        54,
+        52,
+        82,
+        80,
+        49,
+        48,
+        45,
+        34,
+        43,
+        50,
+        76,
+        49,
+        60,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cargo bike canada",
+          "query_zh": "加拿大貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike trailer",
+          "query_zh": "貨運自行車拖車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for kids",
+          "query_zh": "兒童貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike electric",
+          "query_zh": "貨運自行車電動",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for sale",
+          "query_zh": "貨運自行車出售",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for dogs",
+          "query_zh": "狗用貨運自行車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 41.0,
+      "score_30d": 40.6
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "bike parts",
+      "wiki_7d": 623,
+      "wiki_30d": 2991,
+      "news_7d": 16,
+      "news_30d": 58,
+      "wow_pct": 14.7,
+      "momentum_7v30_pct": -2.5,
+      "daily_30d": [
+        56,
+        56,
+        54,
+        57,
+        67,
+        81,
+        42,
+        43,
+        61,
+        55,
+        50,
+        71,
+        56,
+        48,
+        61,
+        49,
+        42,
+        50,
+        37,
+        45,
+        37,
+        37,
+        61,
+        56,
+        56,
+        59,
+        44,
+        58,
+        3,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "bike parts canada",
+          "query_zh": "加拿大自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts diagram",
+          "query_zh": "自行車零件圖",
+          "is_new": false
+        },
+        {
+          "query": "bike parts near me",
+          "query_zh": "我附近的自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts online canada",
+          "query_zh": "加拿大線上自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts names",
+          "query_zh": "bike parts names",
+          "is_new": false
+        },
+        {
+          "query": "bike parts online",
+          "query_zh": "bike parts online",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 52.8,
+      "score_30d": 51.4
+    },
+    {
+      "country_iso2": "CA",
+      "country_zh": "加拿大",
+      "region": "americas",
+      "lang_label": "英語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "cycling event",
+      "wiki_7d": 9,
+      "wiki_30d": 74,
+      "news_7d": 16,
+      "news_30d": 98,
+      "wow_pct": -27.3,
+      "momentum_7v30_pct": -30.0,
+      "daily_30d": [
+        52,
+        41,
+        10,
+        58,
+        57,
+        41,
+        35,
+        58,
+        13,
+        39,
+        24,
+        52,
+        75,
+        22,
+        54,
+        58,
+        25,
+        13,
+        34,
+        41,
+        37,
+        35,
+        24,
+        22,
+        19,
+        28,
+        15,
+        21,
+        4,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling event montreal",
+          "query_zh": "蒙特婁自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "cycling event montreal 2026",
+          "query_zh": "2026 年蒙特婁自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "cycling event today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling event montreal september 2026",
+          "query_zh": "2026 年 9 月蒙特婁自行車賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling event today near me",
+          "query_zh": "今天我附近的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event near me",
+          "query_zh": "我附近的自行車活動",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 40.4,
+      "score_30d": 47.1
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "自行車",
+      "wiki_7d": 26,
+      "wiki_30d": 127,
+      "news_7d": 9,
+      "news_30d": 22,
+      "wow_pct": 80.0,
+      "momentum_7v30_pct": 75.3,
+      "daily_30d": [
+        13,
+        31,
+        6,
+        32,
+        56,
+        25,
+        51,
+        46,
+        32,
+        64,
+        77,
+        51,
+        39,
+        6,
+        39,
+        26,
+        36,
+        13,
+        20,
+        57,
+        26,
+        62,
+        26,
+        32,
+        18,
+        87,
+        44,
+        31,
+        35,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "自行車 日文",
+          "query_zh": "自行車 日文",
+          "is_new": false
+        },
+        {
+          "query": "自行車 安全帽",
+          "query_zh": "自行車 安全帽",
+          "is_new": false
+        },
+        {
+          "query": "自行車 英文",
+          "query_zh": "自行車 英文",
+          "is_new": false
+        },
+        {
+          "query": "自行車 手機架",
+          "query_zh": "自行車 手機架",
+          "is_new": false
+        },
+        {
+          "query": "自行車 人行道",
+          "query_zh": "自行車 人行道",
+          "is_new": false
+        },
+        {
+          "query": "自行車 胎壓",
+          "query_zh": "自行車 胎壓",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 38.5,
+      "score_30d": 36.2
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "自行車賽事",
+      "wiki_7d": 0,
+      "wiki_30d": 1,
+      "news_7d": 4,
+      "news_30d": 16,
+      "wow_pct": 33.3,
+      "momentum_7v30_pct": 7.1,
+      "daily_30d": [
+        18,
+        0,
+        35,
+        82,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        35,
+        18,
+        0,
+        18,
+        0,
+        0,
+        18,
+        0,
+        18,
+        0,
+        0,
+        18,
+        0,
+        18,
+        18,
+        18
+      ],
+      "top_keywords": [
+        {
+          "query": "自行車賽事 2026",
+          "query_zh": "自行車賽事 2026",
+          "is_new": false
+        },
+        {
+          "query": "自行車賽事 2025",
+          "query_zh": "自行車賽事 2025",
+          "is_new": false
+        },
+        {
+          "query": "自行車賽事 英文",
+          "query_zh": "自行車賽事 英文",
+          "is_new": false
+        },
+        {
+          "query": "台灣 自行車賽事",
+          "query_zh": "台灣 自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "台南 自行車賽事",
+          "query_zh": "台南 自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "自行車賽事2027",
+          "query_zh": "自行車賽事2027",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 25.1,
+      "score_30d": 25.6
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "電動自行車",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 31,
+      "news_30d": 85,
+      "wow_pct": 180.0,
+      "momentum_7v30_pct": 56.3,
+      "daily_30d": [
+        22,
+        11,
+        89,
+        11,
+        11,
+        0,
+        11,
+        0,
+        11,
+        11,
+        100,
+        100,
+        11,
+        33,
+        11,
+        44,
+        22,
+        11,
+        33,
+        11,
+        33,
+        11,
+        0,
+        22,
+        56,
+        67,
+        89,
+        67,
+        22,
+        22
+      ],
+      "top_keywords": [
+        {
+          "query": "電動自行車 推薦",
+          "query_zh": "電動自行車 推薦",
+          "is_new": false
+        },
+        {
+          "query": "電動自行車 掛牌",
+          "query_zh": "電動自行車 掛牌",
+          "is_new": false
+        },
+        {
+          "query": "電動自行車 駕照",
+          "query_zh": "電動自行車 駕照",
+          "is_new": false
+        },
+        {
+          "query": "電動自行車 價格",
+          "query_zh": "電動自行車 價格",
+          "is_new": false
+        },
+        {
+          "query": "電動自行車 車牌",
+          "query_zh": "電動自行車 車牌",
+          "is_new": false
+        },
+        {
+          "query": "電動自行車 安全帽",
+          "query_zh": "電動自行車 安全帽",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 44.1,
+      "score_30d": 36.2
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "登山車",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 7,
+      "news_30d": 16,
+      "wow_pct": 133.3,
+      "momentum_7v30_pct": 87.5,
+      "daily_30d": [
+        33,
+        0,
+        33,
+        0,
+        0,
+        0,
+        33,
+        0,
+        33,
+        0,
+        33,
+        0,
+        33,
+        0,
+        0,
+        0,
+        67,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0,
+        0,
+        67,
+        33,
+        0,
+        100,
+        33
+      ],
+      "top_keywords": [
+        {
+          "query": "登山車 公路車",
+          "query_zh": "登山車 公路車",
+          "is_new": false
+        },
+        {
+          "query": "登山車 公路車 差別",
+          "query_zh": "登山車 公路車 差別",
+          "is_new": false
+        },
+        {
+          "query": "登山車 胎壓",
+          "query_zh": "登山車 胎壓",
+          "is_new": false
+        },
+        {
+          "query": "登山車 卡鞋",
+          "query_zh": "登山車 卡鞋",
+          "is_new": false
+        },
+        {
+          "query": "登山車 二手",
+          "query_zh": "登山車 二手",
+          "is_new": false
+        },
+        {
+          "query": "登山車 推薦",
+          "query_zh": "登山車 推薦",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 27.2,
+      "score_30d": 24.9
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "公路車",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 10,
+      "news_30d": 27,
+      "wow_pct": 180.0,
+      "momentum_7v30_pct": 58.7,
+      "daily_30d": [
+        25,
+        100,
+        25,
+        0,
+        25,
+        25,
+        0,
+        25,
+        25,
+        0,
+        50,
+        25,
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        25,
+        0,
+        0,
+        25,
+        25,
+        0,
+        50,
+        50,
+        50,
+        0,
+        100,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "公路車 入門",
+          "query_zh": "公路車 入門",
+          "is_new": false
+        },
+        {
+          "query": "公路車 胎壓",
+          "query_zh": "公路車 胎壓",
+          "is_new": false
+        },
+        {
+          "query": "公路車 英文",
+          "query_zh": "公路車 英文",
+          "is_new": false
+        },
+        {
+          "query": "公路車 安全帽",
+          "query_zh": "公路車 安全帽",
+          "is_new": false
+        },
+        {
+          "query": "公路車 價格",
+          "query_zh": "公路車 價格",
+          "is_new": false
+        },
+        {
+          "query": "公路車 品牌",
+          "query_zh": "公路車 品牌",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 29.3,
+      "score_30d": 26.7
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "城市單車",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 28,
+      "news_30d": 100,
+      "wow_pct": 154.5,
+      "momentum_7v30_pct": 20.0,
+      "daily_30d": [
+        0,
+        20,
+        100,
+        60,
+        30,
+        90,
+        20,
+        10,
+        10,
+        40,
+        20,
+        50,
+        40,
+        50,
+        30,
+        40,
+        30,
+        10,
+        10,
+        0,
+        10,
+        30,
+        20,
+        70,
+        20,
+        60,
+        90,
+        0,
+        30,
+        10
+      ],
+      "top_keywords": [
+        {
+          "query": "城市單車 推薦",
+          "query_zh": "城市單車 推薦",
+          "is_new": false
+        },
+        {
+          "query": "城市單車 香港",
+          "query_zh": "城市單車 香港",
+          "is_new": false
+        },
+        {
+          "query": "迪卡儂城市單車",
+          "query_zh": "迪卡儂城市單車",
+          "is_new": false
+        },
+        {
+          "query": "readygo 城市單車包",
+          "query_zh": "readygo 城市單車包",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 39.6,
+      "score_30d": 36.4
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "通勤腳踏車",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 0,
+      "news_30d": 1,
+      "wow_pct": -75.0,
+      "momentum_7v30_pct": 0.0,
+      "daily_30d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "通勤腳踏車 推薦",
+          "query_zh": "通勤腳踏車 推薦",
+          "is_new": false
+        },
+        {
+          "query": "通勤腳踏車 ptt",
+          "query_zh": "通勤腳踏車 ptt",
+          "is_new": false
+        },
+        {
+          "query": "通勤腳踏車 價格",
+          "query_zh": "通勤腳踏車 價格",
+          "is_new": false
+        },
+        {
+          "query": "捷安特 通勤腳踏車",
+          "query_zh": "捷安特 通勤腳踏車",
+          "is_new": false
+        },
+        {
+          "query": "美利達 通勤腳踏車",
+          "query_zh": "美利達 通勤腳踏車",
+          "is_new": false
+        },
+        {
+          "query": "通勤腳踏車推薦",
+          "query_zh": "通勤腳踏車推薦",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 22.3,
+      "score_30d": 22.5
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "貨運自行車",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 2,
+      "news_30d": 2,
+      "wow_pct": 0.0,
+      "momentum_7v30_pct": 0.0,
+      "daily_30d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top_keywords": [],
+      "new_keywords_count": 0,
+      "score_7d": 19.1,
+      "score_30d": 18.0
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "自行車 零配件",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 5,
+      "news_30d": 19,
+      "wow_pct": -28.6,
+      "momentum_7v30_pct": 12.8,
+      "daily_30d": [
+        0,
+        33,
+        33,
+        0,
+        0,
+        67,
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        33,
+        67,
+        67,
+        33,
+        0,
+        0,
+        0,
+        67,
+        0,
+        33,
+        0,
+        100,
+        0,
+        33,
+        0
+      ],
+      "top_keywords": [],
+      "new_keywords_count": 0,
+      "score_7d": 21.2,
+      "score_30d": 20.8
+    },
+    {
+      "country_iso2": "TW",
+      "country_zh": "台灣",
+      "region": "apac",
+      "lang_label": "繁中",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "自行車 活動",
+      "wiki_7d": 1,
+      "wiki_30d": 1,
+      "news_7d": 10,
+      "news_30d": 14,
+      "wow_pct": 0.0,
+      "momentum_7v30_pct": 180.0,
+      "daily_30d": [
+        0,
+        0,
+        0,
+        9,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        18,
+        65,
+        26,
+        9
+      ],
+      "top_keywords": [
+        {
+          "query": "自行車 活動 2026",
+          "query_zh": "自行車 活動 2026",
+          "is_new": false
+        },
+        {
+          "query": "自行車 活動 2025",
+          "query_zh": "自行車 活動 2025",
+          "is_new": false
+        },
+        {
+          "query": "自行車 活動 台中",
+          "query_zh": "自行車 活動 台中",
+          "is_new": false
+        },
+        {
+          "query": "自行車 活動 報名",
+          "query_zh": "自行車 活動 報名",
+          "is_new": false
+        },
+        {
+          "query": "自行車 活動 2026 台南",
+          "query_zh": "自行車 活動 2026 台南",
+          "is_new": false
+        },
+        {
+          "query": "自行車 活動 照片",
+          "query_zh": "自行車 活動 照片",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 31.4,
+      "score_30d": 25.2
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "自転車",
+      "wiki_7d": 507,
+      "wiki_30d": 2344,
+      "news_7d": 4,
+      "news_30d": 36,
+      "wow_pct": -27.9,
+      "momentum_7v30_pct": -25.1,
+      "daily_30d": [
+        44,
+        55,
+        40,
+        34,
+        43,
+        46,
+        41,
+        48,
+        94,
+        57,
+        54,
+        39,
+        81,
+        55,
+        50,
+        65,
+        69,
+        54,
+        56,
+        37,
+        52,
+        69,
+        65,
+        58,
+        61,
+        35,
+        41,
+        38,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "自転車 ヘルメット",
+          "query_zh": "自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "自転車 あさひ",
+          "query_zh": "朝日自行車",
+          "is_new": false
+        },
+        {
+          "query": "自転車 ライト",
+          "query_zh": "自行車燈",
+          "is_new": false
+        },
+        {
+          "query": "自転車 空気入れ",
+          "query_zh": "自転車 空気入れ",
+          "is_new": false
+        },
+        {
+          "query": "自転車 パンク修理",
+          "query_zh": "自転車 パンク修理",
+          "is_new": false
+        },
+        {
+          "query": "自転車 防犯登録",
+          "query_zh": "自転車 防犯登録",
+          "is_new": true
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 43.8,
+      "score_30d": 47.1
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "自転車レース",
+      "wiki_7d": 176,
+      "wiki_30d": 563,
+      "news_7d": 0,
+      "news_30d": 65,
+      "wow_pct": -14.5,
+      "momentum_7v30_pct": -1.8,
+      "daily_30d": [
+        18,
+        23,
+        11,
+        11,
+        27,
+        27,
+        32,
+        24,
+        34,
+        18,
+        16,
+        25,
+        32,
+        25,
+        55,
+        30,
+        21,
+        22,
+        23,
+        22,
+        26,
+        68,
+        70,
+        36,
+        22,
+        21,
+        13,
+        12,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "自転車レース 日本",
+          "query_zh": "自転車レース 日本",
+          "is_new": false
+        },
+        {
+          "query": "自転車レース フランス",
+          "query_zh": "法國自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "自転車レース 事故",
+          "query_zh": "自転車レース 事故",
+          "is_new": false
+        },
+        {
+          "query": "自転車レース 世界",
+          "query_zh": "自転車レース 世界",
+          "is_new": false
+        },
+        {
+          "query": "自転車レース 妖怪ウォッチ2",
+          "query_zh": "自転車レース 妖怪ウォッチ2",
+          "is_new": false
+        },
+        {
+          "query": "自転車レース ルール",
+          "query_zh": "自行車比賽規則",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 37.8,
+      "score_30d": 47.6
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "電動アシスト自転車",
+      "wiki_7d": 104,
+      "wiki_30d": 518,
+      "news_7d": 18,
+      "news_30d": 49,
+      "wow_pct": 43.3,
+      "momentum_7v30_pct": 9.2,
+      "daily_30d": [
+        40,
+        52,
+        59,
+        43,
+        63,
+        54,
+        38,
+        63,
+        38,
+        75,
+        59,
+        73,
+        57,
+        43,
+        65,
+        34,
+        42,
+        31,
+        38,
+        49,
+        22,
+        64,
+        44,
+        68,
+        45,
+        72,
+        59,
+        32,
+        12,
+        12
+      ],
+      "top_keywords": [
+        {
+          "query": "電動アシスト自転車 おすすめ",
+          "query_zh": "電動アシスト自転車 おすすめ",
+          "is_new": false
+        },
+        {
+          "query": "電動アシスト自転車 パナソニック",
+          "query_zh": "松下電動輔助自行車",
+          "is_new": false
+        },
+        {
+          "query": "電動アシスト自転車 補助金",
+          "query_zh": "電動アシスト自転車 補助金",
+          "is_new": false
+        },
+        {
+          "query": "電動アシスト自転車 中古",
+          "query_zh": "電動アシスト自転車 中古",
+          "is_new": false
+        },
+        {
+          "query": "電動アシスト自転車 折りたたみ",
+          "query_zh": "電動アシスト自転車 折りたたみ",
+          "is_new": false
+        },
+        {
+          "query": "電動アシスト自転車 ヤマハ",
+          "query_zh": "電動アシスト自転車 ヤマハ",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 48.9,
+      "score_30d": 44.7
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "マウンテンバイク",
+      "wiki_7d": 113,
+      "wiki_30d": 610,
+      "news_7d": 8,
+      "news_30d": 41,
+      "wow_pct": -21.3,
+      "momentum_7v30_pct": -20.8,
+      "daily_30d": [
+        54,
+        64,
+        77,
+        48,
+        54,
+        64,
+        45,
+        60,
+        72,
+        43,
+        40,
+        54,
+        40,
+        39,
+        49,
+        31,
+        53,
+        41,
+        38,
+        48,
+        57,
+        58,
+        52,
+        54,
+        56,
+        32,
+        38,
+        21,
+        0,
+        7
+      ],
+      "top_keywords": [
+        {
+          "query": "マウンテンバイク おすすめ",
+          "query_zh": "登山車推薦",
+          "is_new": false
+        },
+        {
+          "query": "マウンテンバイク 安い",
+          "query_zh": "登山車便宜",
+          "is_new": false
+        },
+        {
+          "query": "マウンテンバイク 子供",
+          "query_zh": "登山車兒童",
+          "is_new": false
+        },
+        {
+          "query": "マウンテンバイク 街乗り",
+          "query_zh": "登山車城市騎行",
+          "is_new": false
+        },
+        {
+          "query": "マウンテンバイク ジャイアント",
+          "query_zh": "登山車巨人",
+          "is_new": false
+        },
+        {
+          "query": "マウンテンバイク 中古",
+          "query_zh": "使用登山車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 42.1,
+      "score_30d": 43.9
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "ロードバイク",
+      "wiki_7d": 184,
+      "wiki_30d": 819,
+      "news_7d": 26,
+      "news_30d": 99,
+      "wow_pct": -6.9,
+      "momentum_7v30_pct": -0.1,
+      "daily_30d": [
+        35,
+        69,
+        48,
+        38,
+        39,
+        26,
+        54,
+        43,
+        59,
+        61,
+        65,
+        43,
+        69,
+        42,
+        55,
+        38,
+        34,
+        47,
+        53,
+        76,
+        66,
+        81,
+        66,
+        62,
+        51,
+        42,
+        49,
+        52,
+        4,
+        27
+      ],
+      "top_keywords": [
+        {
+          "query": "ロードバイク 中古",
+          "query_zh": "使用公路車",
+          "is_new": false
+        },
+        {
+          "query": "ロードバイク 安い",
+          "query_zh": "公路車便宜",
+          "is_new": false
+        },
+        {
+          "query": "ロードバイク 初心者",
+          "query_zh": "公路車初學者",
+          "is_new": false
+        },
+        {
+          "query": "ロードバイク スタンド",
+          "query_zh": "公路車架",
+          "is_new": false
+        },
+        {
+          "query": "ロードバイク 空気圧",
+          "query_zh": "公路車氣動",
+          "is_new": false
+        },
+        {
+          "query": "ロードバイク メーカー",
+          "query_zh": "公路車製造商",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 56.2,
+      "score_30d": 54.3
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "シティサイクル",
+      "wiki_7d": 56,
+      "wiki_30d": 247,
+      "news_7d": 12,
+      "news_30d": 32,
+      "wow_pct": -22.2,
+      "momentum_7v30_pct": -6.1,
+      "daily_30d": [
+        34,
+        62,
+        19,
+        43,
+        32,
+        19,
+        20,
+        11,
+        52,
+        69,
+        41,
+        27,
+        47,
+        27,
+        27,
+        31,
+        47,
+        23,
+        43,
+        56,
+        70,
+        31,
+        31,
+        66,
+        52,
+        37,
+        47,
+        42,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "シティサイクル おすすめ",
+          "query_zh": "城市騎乘推薦",
+          "is_new": false
+        },
+        {
+          "query": "シティサイクル 安い",
+          "query_zh": "城市自行車便宜",
+          "is_new": false
+        },
+        {
+          "query": "シティサイクル おしゃれ",
+          "query_zh": "城市自行車時尚",
+          "is_new": false
+        },
+        {
+          "query": "シティサイクル クロスバイク 違い",
+          "query_zh": "城市自行車和越野車的區別",
+          "is_new": false
+        },
+        {
+          "query": "シティサイクル クロスバイク",
+          "query_zh": "城市自行車越野車",
+          "is_new": false
+        },
+        {
+          "query": "シティサイクル ママチャリ 違い",
+          "query_zh": "城市週期 Mamacari 差異",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 42.8,
+      "score_30d": 39.8
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "通勤 自転車",
+      "wiki_7d": 6,
+      "wiki_30d": 33,
+      "news_7d": 6,
+      "news_30d": 20,
+      "wow_pct": 50.0,
+      "momentum_7v30_pct": 28.6,
+      "daily_30d": [
+        0,
+        13,
+        0,
+        0,
+        26,
+        39,
+        26,
+        13,
+        22,
+        9,
+        9,
+        48,
+        30,
+        0,
+        9,
+        65,
+        30,
+        13,
+        18,
+        39,
+        13,
+        52,
+        26,
+        13,
+        0,
+        22,
+        22,
+        13,
+        35,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "通勤 自転車 おすすめ",
+          "query_zh": "通勤 自転車 おすすめ",
+          "is_new": false
+        },
+        {
+          "query": "通勤 自転車 おすすめ クロスバイク",
+          "query_zh": "通勤自行車 推薦越野車",
+          "is_new": false
+        },
+        {
+          "query": "通勤 自転車 30分",
+          "query_zh": "通勤 自転車 30分",
+          "is_new": false
+        },
+        {
+          "query": "通勤 自転車 クロスバイク",
+          "query_zh": "通勤 自転車 クロスバイク",
+          "is_new": false
+        },
+        {
+          "query": "通勤 自転車 30分 おすすめ",
+          "query_zh": "通勤 自転車 30分 おすすめ",
+          "is_new": false
+        },
+        {
+          "query": "通勤 自転車 ヘルメット",
+          "query_zh": "通勤 自転車 ヘルメット",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 32.4,
+      "score_30d": 32.1
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "カーゴバイク",
+      "wiki_7d": 19,
+      "wiki_30d": 75,
+      "news_7d": 2,
+      "news_30d": 4,
+      "wow_pct": 0.0,
+      "momentum_7v30_pct": 114.3,
+      "daily_30d": [
+        9,
+        9,
+        28,
+        19,
+        37,
+        0,
+        46,
+        0,
+        37,
+        56,
+        0,
+        46,
+        19,
+        19,
+        37,
+        19,
+        28,
+        19,
+        63,
+        72,
+        9,
+        19,
+        65,
+        46,
+        19,
+        28,
+        35,
+        19,
+        0,
+        35
+      ],
+      "top_keywords": [
+        {
+          "query": "カーゴバイク 自転車",
+          "query_zh": "貨運自行車 自行車",
+          "is_new": false
+        },
+        {
+          "query": "カーゴバイク 電動",
+          "query_zh": "貨運自行車電動",
+          "is_new": false
+        },
+        {
+          "query": "カーゴバイク あさひ",
+          "query_zh": "朝日貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "カーゴバイク あさひ 電動",
+          "query_zh": "朝日電動貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "カーゴバイク 犬",
+          "query_zh": "貨運自行車狗",
+          "is_new": false
+        },
+        {
+          "query": "カーゴバイク 子供乗せ",
+          "query_zh": "兒童貨運自行車",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 32.7,
+      "score_30d": 31.7
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "自転車 パーツ",
+      "wiki_7d": 561,
+      "wiki_30d": 2603,
+      "news_7d": 10,
+      "news_30d": 42,
+      "wow_pct": -13.8,
+      "momentum_7v30_pct": -6.2,
+      "daily_30d": [
+        31,
+        82,
+        38,
+        62,
+        58,
+        54,
+        57,
+        50,
+        54,
+        65,
+        73,
+        39,
+        96,
+        58,
+        40,
+        48,
+        59,
+        79,
+        69,
+        56,
+        44,
+        61,
+        43,
+        64,
+        58,
+        73,
+        57,
+        64,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "自転車 パーツ 名称",
+          "query_zh": "自転車 パーツ 名称",
+          "is_new": false
+        },
+        {
+          "query": "自転車 パーツ 専門店",
+          "query_zh": "自転車 パーツ 専門店",
+          "is_new": false
+        },
+        {
+          "query": "自転車 パーツ 名称 ママチャリ",
+          "query_zh": "自行車零件名稱 Mamacari",
+          "is_new": false
+        },
+        {
+          "query": "自転車 パーツ 名称 一覧",
+          "query_zh": "自転車 パーツ 名称 一覧",
+          "is_new": false
+        },
+        {
+          "query": "自転車 パーツ 中古 店",
+          "query_zh": "自転車 パーツ 中古 店",
+          "is_new": false
+        },
+        {
+          "query": "自転車 パーツ 安い 店",
+          "query_zh": "自転車 パーツ 安い 店",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 48.3,
+      "score_30d": 48.4
+    },
+    {
+      "country_iso2": "JP",
+      "country_zh": "日本",
+      "region": "apac",
+      "lang_label": "日語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "自転車 イベント",
+      "wiki_7d": 0,
+      "wiki_30d": 0,
+      "news_7d": 7,
+      "news_30d": 25,
+      "wow_pct": 180.0,
+      "momentum_7v30_pct": 20.0,
+      "daily_30d": [
+        0,
+        0,
+        33,
+        100,
+        67,
+        0,
+        0,
+        67,
+        33,
+        0,
+        67,
+        33,
+        0,
+        0,
+        67,
+        67,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0,
+        33,
+        33,
+        0,
+        33,
+        33,
+        33,
+        67,
+        33
+      ],
+      "top_keywords": [
+        {
+          "query": "自転車 イベント 2026",
+          "query_zh": "2026 年自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "自転車 イベント 東京 2026",
+          "query_zh": "2026 年東京自行車賽事",
+          "is_new": false
+        },
+        {
+          "query": "自転車 イベント 今日",
+          "query_zh": "自転車 イベント 今日",
+          "is_new": false
+        },
+        {
+          "query": "自転車 イベント 関東",
+          "query_zh": "自転車 イベント 関東",
+          "is_new": false
+        },
+        {
+          "query": "自転車 イベント 子供",
+          "query_zh": "自転車 イベント 子供",
+          "is_new": false
+        },
+        {
+          "query": "自転車 イベント 11月",
+          "query_zh": "十一月自行車賽事",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 27.2,
+      "score_30d": 26.4
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "bicycle",
+      "category_zh": "自行車（綜合）",
+      "category_short": "自行車",
+      "seed_query": "bicycle",
+      "wiki_7d": 3198,
+      "wiki_30d": 16857,
+      "news_7d": 21,
+      "news_30d": 97,
+      "wow_pct": -20.8,
+      "momentum_7v30_pct": -16.4,
+      "daily_30d": [
+        67,
+        65,
+        64,
+        70,
+        60,
+        71,
+        54,
+        57,
+        84,
+        61,
+        61,
+        57,
+        64,
+        45,
+        66,
+        51,
+        51,
+        84,
+        57,
+        80,
+        41,
+        41,
+        70,
+        38,
+        51,
+        71,
+        59,
+        60,
+        15,
+        5
+      ],
+      "top_keywords": [
+        {
+          "query": "bicycle shop near me",
+          "query_zh": "我附近的自行車店",
+          "is_new": false
+        },
+        {
+          "query": "bicycle crunches",
+          "query_zh": "自行車仰臥起坐",
+          "is_new": false
+        },
+        {
+          "query": "bicycle playing cards",
+          "query_zh": "自行車撲克牌",
+          "is_new": true
+        },
+        {
+          "query": "bicycle helmet",
+          "query_zh": "自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "bicycle cards",
+          "query_zh": "自行車卡",
+          "is_new": false
+        },
+        {
+          "query": "bicycle thieves",
+          "query_zh": "自行車竊賊",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 1,
+      "score_7d": 61.2,
+      "score_30d": 63.0
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "race",
+      "category_zh": "自行車賽事",
+      "category_short": "自行車賽事",
+      "seed_query": "cycling race",
+      "wiki_7d": 322,
+      "wiki_30d": 1641,
+      "news_7d": 39,
+      "news_30d": 100,
+      "wow_pct": -19.8,
+      "momentum_7v30_pct": 11.3,
+      "daily_30d": [
+        58,
+        56,
+        58,
+        63,
+        45,
+        63,
+        43,
+        47,
+        59,
+        40,
+        41,
+        64,
+        62,
+        34,
+        62,
+        71,
+        61,
+        59,
+        85,
+        56,
+        58,
+        45,
+        45,
+        54,
+        61,
+        53,
+        76,
+        60,
+        10,
+        2
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling race live today",
+          "query_zh": "自行車賽今日直播",
+          "is_new": false
+        },
+        {
+          "query": "cycling race suit",
+          "query_zh": "自行車比賽服",
+          "is_new": false
+        },
+        {
+          "query": "cycling race today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race results",
+          "query_zh": "自行車比賽成績",
+          "is_new": false
+        },
+        {
+          "query": "cycling race spain",
+          "query_zh": "西班牙自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling race japan",
+          "query_zh": "日本自行車賽",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 67.0,
+      "score_30d": 56.5
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "ebike",
+      "category_zh": "電動車 (e-Bike)",
+      "category_short": "電動車",
+      "seed_query": "e-bike",
+      "wiki_7d": 329,
+      "wiki_30d": 1561,
+      "news_7d": 59,
+      "news_30d": 100,
+      "wow_pct": 34.7,
+      "momentum_7v30_pct": 33.8,
+      "daily_30d": [
+        59,
+        67,
+        52,
+        37,
+        52,
+        32,
+        29,
+        63,
+        44,
+        46,
+        62,
+        48,
+        48,
+        50,
+        43,
+        36,
+        44,
+        70,
+        41,
+        55,
+        48,
+        39,
+        50,
+        59,
+        63,
+        78,
+        63,
+        56,
+        8,
+        6
+      ],
+      "top_keywords": [
+        {
+          "query": "e-bike conversion kit",
+          "query_zh": "電輔車 (e-Bike)轉換套件",
+          "is_new": false
+        },
+        {
+          "query": "e-bike australia",
+          "query_zh": "澳洲電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "e-bike for sale",
+          "query_zh": "出售電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "e-bike for kids",
+          "query_zh": "兒童電輔車 (e-Bike)",
+          "is_new": false
+        },
+        {
+          "query": "e-bike shops near me",
+          "query_zh": "我附近的電輔車 (e-Bike)商店",
+          "is_new": false
+        },
+        {
+          "query": "e-bike batteries",
+          "query_zh": "電輔車 (e-Bike)電池",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 81.1,
+      "score_30d": 56.4
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "mtb",
+      "category_zh": "登山車 (MTB)",
+      "category_short": "登山車",
+      "seed_query": "mountain bike",
+      "wiki_7d": 518,
+      "wiki_30d": 2340,
+      "news_7d": 40,
+      "news_30d": 100,
+      "wow_pct": 15.7,
+      "momentum_7v30_pct": 19.6,
+      "daily_30d": [
+        53,
+        52,
+        56,
+        58,
+        49,
+        65,
+        48,
+        48,
+        50,
+        45,
+        46,
+        73,
+        82,
+        65,
+        56,
+        54,
+        65,
+        59,
+        45,
+        70,
+        54,
+        45,
+        74,
+        73,
+        73,
+        55,
+        67,
+        82,
+        6,
+        6
+      ],
+      "top_keywords": [
+        {
+          "query": "mountain bike helmet",
+          "query_zh": "登山車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike gloves",
+          "query_zh": "登山車手套",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike sale",
+          "query_zh": "登山車銷售",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike accessories",
+          "query_zh": "登山車 (MTB)配件",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike shoes",
+          "query_zh": "登山車鞋",
+          "is_new": false
+        },
+        {
+          "query": "mountain bike trails near me",
+          "query_zh": "我附近的登山車 (MTB)道",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 69.1,
+      "score_30d": 57.6
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "road",
+      "category_zh": "公路車 (Road & Gravel)",
+      "category_short": "公路車",
+      "seed_query": "road bike",
+      "wiki_7d": 111,
+      "wiki_30d": 621,
+      "news_7d": 23,
+      "news_30d": 100,
+      "wow_pct": -27.3,
+      "momentum_7v30_pct": -17.4,
+      "daily_30d": [
+        43,
+        56,
+        69,
+        64,
+        69,
+        75,
+        38,
+        25,
+        58,
+        76,
+        66,
+        53,
+        60,
+        37,
+        54,
+        58,
+        91,
+        58,
+        78,
+        54,
+        65,
+        38,
+        47,
+        69,
+        58,
+        40,
+        60,
+        47,
+        15,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "road bike helmet",
+          "query_zh": "公路車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "road bike sale",
+          "query_zh": "road bike sale",
+          "is_new": false
+        },
+        {
+          "query": "road bike shoes",
+          "query_zh": "road bike shoes",
+          "is_new": false
+        },
+        {
+          "query": "road bike motorcycle",
+          "query_zh": "公路車 摩托車",
+          "is_new": false
+        },
+        {
+          "query": "road bike tyres",
+          "query_zh": "公路車輪胎",
+          "is_new": false
+        },
+        {
+          "query": "road bike tyre pressure",
+          "query_zh": "公路車輪胎氣壓",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 52.6,
+      "score_30d": 53.6
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "city",
+      "category_zh": "城市車 (City Bike)",
+      "category_short": "城市車",
+      "seed_query": "city bike",
+      "wiki_7d": 144,
+      "wiki_30d": 711,
+      "news_7d": 14,
+      "news_30d": 56,
+      "wow_pct": -12.9,
+      "momentum_7v30_pct": -8.0,
+      "daily_30d": [
+        32,
+        48,
+        38,
+        69,
+        67,
+        73,
+        41,
+        42,
+        62,
+        44,
+        50,
+        71,
+        62,
+        39,
+        55,
+        55,
+        79,
+        62,
+        59,
+        37,
+        34,
+        35,
+        51,
+        77,
+        53,
+        45,
+        32,
+        69,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "city bike centre devonport",
+          "query_zh": "德文波特城市自行車中心",
+          "is_new": false
+        },
+        {
+          "query": "city bike centre",
+          "query_zh": "city bike centre",
+          "is_new": false
+        },
+        {
+          "query": "city bike south park",
+          "query_zh": "城市自行車南方公園",
+          "is_new": false
+        },
+        {
+          "query": "city bike shop",
+          "query_zh": "城市自行車店",
+          "is_new": false
+        },
+        {
+          "query": "city bike helmet",
+          "query_zh": "城市自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "city bike centre pty ltd",
+          "query_zh": "城市自行車中心有限公司",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 47.1,
+      "score_30d": 46.8
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "commuter",
+      "category_zh": "通勤車 (Commuter)",
+      "category_short": "通勤車",
+      "seed_query": "commuter bike",
+      "wiki_7d": 24,
+      "wiki_30d": 117,
+      "news_7d": 3,
+      "news_30d": 9,
+      "wow_pct": 0.0,
+      "momentum_7v30_pct": 42.9,
+      "daily_30d": [
+        46,
+        6,
+        26,
+        44,
+        46,
+        39,
+        0,
+        46,
+        20,
+        30,
+        44,
+        39,
+        32,
+        26,
+        13,
+        32,
+        20,
+        48,
+        46,
+        39,
+        44,
+        26,
+        26,
+        42,
+        20,
+        20,
+        82,
+        20,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "commuter bike helmet",
+          "query_zh": "通勤自行車頭盔",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike australia",
+          "query_zh": "澳洲通勤自行車",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike sale",
+          "query_zh": "通勤自行車銷售",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike shorts",
+          "query_zh": "通勤自行車短褲",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike women",
+          "query_zh": "commuter bike women",
+          "is_new": false
+        },
+        {
+          "query": "commuter bike bag",
+          "query_zh": "commuter bike bag",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 34.1,
+      "score_30d": 33.8
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "cargo",
+      "category_zh": "貨物車 (Cargo Bike)",
+      "category_short": "貨物車",
+      "seed_query": "cargo bike",
+      "wiki_7d": 201,
+      "wiki_30d": 1046,
+      "news_7d": 13,
+      "news_30d": 40,
+      "wow_pct": 11.3,
+      "momentum_7v30_pct": 0.5,
+      "daily_30d": [
+        41,
+        58,
+        60,
+        61,
+        53,
+        51,
+        37,
+        28,
+        53,
+        50,
+        54,
+        77,
+        47,
+        38,
+        59,
+        64,
+        52,
+        70,
+        65,
+        49,
+        35,
+        45,
+        39,
+        43,
+        42,
+        76,
+        64,
+        47,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cargo bike australia",
+          "query_zh": "澳洲貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike trailer",
+          "query_zh": "貨運自行車拖車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike electric",
+          "query_zh": "貨運自行車電動",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for kids",
+          "query_zh": "兒童貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for dogs",
+          "query_zh": "狗用貨運自行車",
+          "is_new": false
+        },
+        {
+          "query": "cargo bike for sale",
+          "query_zh": "貨運自行車出售",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 47.3,
+      "score_30d": 45.4
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "parts",
+      "category_zh": "零配件 (Parts & Gear)",
+      "category_short": "零配件",
+      "seed_query": "bike parts",
+      "wiki_7d": 623,
+      "wiki_30d": 2991,
+      "news_7d": 18,
+      "news_30d": 99,
+      "wow_pct": -8.8,
+      "momentum_7v30_pct": -16.6,
+      "daily_30d": [
+        56,
+        65,
+        54,
+        62,
+        70,
+        81,
+        42,
+        43,
+        63,
+        60,
+        50,
+        69,
+        59,
+        50,
+        61,
+        51,
+        54,
+        51,
+        40,
+        47,
+        40,
+        37,
+        57,
+        52,
+        49,
+        53,
+        51,
+        59,
+        0,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "bike parts australia",
+          "query_zh": "澳洲自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts near me",
+          "query_zh": "我附近的自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts online",
+          "query_zh": "bike parts online",
+          "is_new": false
+        },
+        {
+          "query": "bike parts wholesale",
+          "query_zh": "自行車零件批發",
+          "is_new": false
+        },
+        {
+          "query": "bike parts online australia",
+          "query_zh": "澳洲線上自行車零件",
+          "is_new": false
+        },
+        {
+          "query": "bike parts diagram",
+          "query_zh": "自行車零件圖",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 54.2,
+      "score_30d": 58.1
+    },
+    {
+      "country_iso2": "AU",
+      "country_zh": "澳洲",
+      "region": "apac",
+      "lang_label": "英語",
+      "category_id": "events",
+      "category_zh": "活動與展會 (Events & Expo)",
+      "category_short": "活動／展會",
+      "seed_query": "cycling event",
+      "wiki_7d": 9,
+      "wiki_30d": 74,
+      "news_7d": 9,
+      "news_30d": 56,
+      "wow_pct": -10.0,
+      "momentum_7v30_pct": -31.1,
+      "daily_30d": [
+        48,
+        35,
+        8,
+        51,
+        57,
+        38,
+        35,
+        57,
+        11,
+        38,
+        22,
+        53,
+        75,
+        22,
+        54,
+        54,
+        18,
+        11,
+        27,
+        40,
+        35,
+        32,
+        24,
+        22,
+        16,
+        27,
+        16,
+        16,
+        2,
+        0
+      ],
+      "top_keywords": [
+        {
+          "query": "cycling event today",
+          "query_zh": "今天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling event this weekend",
+          "query_zh": "本週末的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event sunday",
+          "query_zh": "週日自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling event today near me",
+          "query_zh": "今天我附近的自行車活動",
+          "is_new": false
+        },
+        {
+          "query": "cycling event tomorrow",
+          "query_zh": "明天的自行車比賽",
+          "is_new": false
+        },
+        {
+          "query": "cycling event near me",
+          "query_zh": "我附近的自行車活動",
+          "is_new": false
+        }
+      ],
+      "new_keywords_count": 0,
+      "score_7d": 35.5,
+      "score_30d": 40.2
+    }
+  ]
+}
