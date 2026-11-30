@@ -1,48 +1,68 @@
 {
   "schema": "BIKE-PARAMETRIC-RE-v2.3",
-  "generated_at": "2026-11-30T02:32:30.905450+00:00",
-  "bike_slug": "bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr",
-  "brand": "Santa Cruz",
-  "model_name": "The Gen 6 Santa Cruz Tallboy is VPP-Free and Thriving",
+  "generated_at": "2026-11-30T03:54:39.230129+00:00",
+  "bike_slug": "ebike-mtb-specialized-turbo-vado-3-x-6-0",
+  "brand": "Specialized",
+  "model_name": "Specialized Turbo Vado 3 X 6.0",
   "frame_arch": "low_slung_emtb",
   "frame_arch_zh": "低重心斜上管越野／SUV 車架",
-  "suspension_type": "horst_vertical_front",
-  "suspension_type_zh": "前立管直立避震四連桿 (Horst / Beamer 4-Bar)",
+  "suspension_type": "horst_horizontal_toptube",
+  "suspension_type_zh": "上管水平連桿＋直推 Yoke 四連桿",
   "modeled_size": "L",
-  "source_url": "https://bikerumor.com/santa-cruz-tallboy-6-review/",
-  "glb_file": "models/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr.glb",
-  "preview_image": "models/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_preview.png",
-  "photo_calibration": null,
-  "glb_sha256": "0ee83efaf16491fbad866d8a385a0437cdf66f5e58610b150f4a8b4e8761cdff",
-  "glb_bytes": 333848,
-  "blender_script": "models/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_blender_rebuild.py",
-  "object_count": 40,
-  "total_vertices": 10542,
-  "total_faces": 20228,
+  "source_url": "https://ebike-mtb.com/en/the-best-suv-trekking-e-bike-review/specialized-vado-3-x/",
+  "glb_file": "models/ebike-mtb-specialized-turbo-vado-3-x-6-0.glb",
+  "preview_image": "models/ebike-mtb-specialized-turbo-vado-3-x-6-0_preview.png",
+  "photo_calibration": {
+    "calibrated_photo": "models/ebike-mtb-specialized-turbo-vado-3-x-6-0_ref_calibrated.jpg",
+    "overlay_qa_image": "models/ebike-mtb-specialized-turbo-vado-3-x-6-0_overlay_qa.png",
+    "source_photo_url": "https://ebike-mtb.com/wp-content/uploads/sites/2/2026/08/SUV_E_Bike_Vergleichstest_Specialized-Turbo-Vado-3-X-6.0-WEB-8878-1-1140x760.jpg",
+    "wheel_score": 714.5,
+    "edge_support": 0.98,
+    "radial_align": 0.9,
+    "frame_edge_overlap": 0.536,
+    "flipped_horizontal": false,
+    "plane_world_bounds": {
+      "width_m": 2.5,
+      "height_m": 1.55,
+      "center_x": 0.0,
+      "center_y": 0.655
+    },
+    "detected_wb_ratio": 3.59,
+    "target_wb_ratio": 3.52
+  },
+  "glb_sha256": "5d595cd976af139e448309035bfd37dbd2a5da85c5db08d86e12b1437df6a97e",
+  "glb_bytes": 383836,
+  "blender_script": "models/ebike-mtb-specialized-turbo-vado-3-x-6-0_blender_rebuild.py",
+  "object_count": 45,
+  "total_vertices": 11880,
+  "total_faces": 22760,
   "geometry_resolved": {
-    "head_angle_deg": 65.1,
-    "seat_angle_deg": 76.5,
-    "reach_mm": 470.0,
-    "stack_mm": 620.0,
-    "wheelbase_mm": 1219.9,
-    "chainstay_mm": 435.0,
+    "head_angle_deg": 67.5,
+    "seat_angle_deg": 75.5,
+    "reach_mm": 450.0,
+    "stack_mm": 645.0,
+    "wheelbase_mm": 1203.9,
+    "chainstay_mm": 455.0,
     "bb_drop_mm": 35.0,
-    "head_tube_mm": 115.0,
-    "seat_tube_mm": 430.0,
+    "head_tube_mm": 135.0,
+    "seat_tube_mm": 450.0,
     "fork_offset_mm": 44.0,
-    "travel_front_mm": 140.0,
+    "travel_front_mm": 130.0,
     "travel_rear_mm": 130.0,
-    "wheel_front_in": 29.0,
+    "wheel_front_in": 27.5,
     "wheel_rear_in": 27.5,
-    "tire_width_mm": 60.0,
-    "rotor_front_mm": 180.0,
+    "tire_width_mm": 57.0,
+    "rotor_front_mm": 200.0,
     "rotor_rear_mm": 180.0
   },
   "measured_fields": [
-    "head_angle_deg",
-    "wheel_size"
+    "travel_front_mm",
+    "travel_rear_mm",
+    "wheel_size",
+    "rotors_mm"
   ],
   "inferred_fields": [
+    "head_angle_deg",
     "seat_angle_deg",
     "reach_mm",
     "stack_mm",
@@ -52,50 +72,47 @@
     "head_tube_mm",
     "seat_tube_mm",
     "fork_offset_mm",
-    "travel_front_mm",
-    "travel_rear_mm",
-    "tire_width_mm",
-    "rotors_mm"
+    "tire_width_mm"
   ],
   "anchors_3d_gltf": {
     "rear_axle": [
-      -0.6099,
-      0.3445,
+      -0.602,
+      0.3419,
       0.0
     ],
     "front_axle": [
-      0.6099,
-      0.3635,
+      0.602,
+      0.3419,
       0.0
     ],
     "bb": [
-      -0.1757,
-      0.319,
+      -0.1483,
+      0.3069,
       0.0
     ],
     "headtube_top": [
-      0.2943,
-      0.939,
+      0.3017,
+      0.9519,
       0.0
     ],
     "headtube_bottom": [
-      0.3427,
-      0.8347,
+      0.3534,
+      0.8272,
       0.0
     ],
     "seattube_top": [
-      -0.2761,
-      0.7371,
+      -0.261,
+      0.7425,
       0.0
     ],
     "saddle_center": [
-      -0.3131,
-      0.9773,
+      -0.3015,
+      0.9819,
       0.0
     ],
     "bar_center": [
-      0.3263,
-      0.9835,
+      0.3352,
+      0.997,
       0.0
     ]
   },
@@ -109,58 +126,58 @@
     },
     {
       "check": "前後軸距公差 (Wheelbase)",
-      "target": "1219.9 mm",
-      "measured": "1219.9 mm",
+      "target": "1203.9 mm",
+      "measured": "1203.9 mm",
       "delta": "0.00 mm",
       "status": "通過"
     },
     {
       "check": "車架前伸量座標 (Reach)",
-      "target": "470.0 mm",
-      "measured": "470.0 mm",
+      "target": "450.0 mm",
+      "measured": "450.0 mm",
       "delta": "0.00 mm",
       "status": "通過"
     },
     {
       "check": "車架堆疊高度座標 (Stack)",
-      "target": "620.0 mm",
-      "measured": "620.0 mm",
+      "target": "645.0 mm",
+      "measured": "645.0 mm",
       "delta": "0.00 mm",
       "status": "通過"
     },
     {
       "check": "頭管角度與前叉同軸 (HTA)",
-      "target": "65.10°",
-      "measured": "65.10°",
+      "target": "67.50°",
+      "measured": "67.50°",
       "delta": "0.00°",
       "status": "通過"
     },
     {
       "check": "立管角度 (STA)",
-      "target": "76.50°",
-      "measured": "76.50°",
+      "target": "75.50°",
+      "measured": "75.50°",
       "delta": "0.00°",
       "status": "通過"
     },
     {
       "check": "後下叉有效長度 (Chainstay)",
-      "target": "435.0 mm",
-      "measured": "435.0 mm",
+      "target": "455.0 mm",
+      "measured": "455.0 mm",
       "delta": "0.00 mm",
       "status": "通過"
     },
     {
       "check": "五通／曲柄離地淨高 (170mm)",
       "target": "> 95.0 mm",
-      "measured": "149.0 mm",
+      "measured": "136.9 mm",
       "delta": "正常",
       "status": "通過"
     }
   ],
   "scope_qualifications": [
-    "車架拓撲辨識為「低重心斜上管越野／SUV 車架」，後避震機構採用「前立管直立避震四連桿 (Horst / Beamer 4-Bar)」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
-    "標記為「實測／官方數據」(2 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(13 項) 依車型級距推估。",
-    "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
+    "車架拓撲辨識為「低重心斜上管越野／SUV 車架」，後避震機構採用「上管水平連桿＋直推 Yoke 四連桿」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
+    "標記為「實測／官方數據」(4 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(11 項) 依車型級距推估。",
+    "已產生實車照片與 3D 模型之雙輪軸心疊圖，僅供輪廓檢視。",
     "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
   ],
   "object_inventory": [
@@ -169,14 +186,14 @@
       "vertices": 1008,
       "faces": 2016,
       "bounds_min_m": [
-        0.2464,
+        0.2601,
         0.0,
-        -0.0284
+        -0.0269
       ],
       "bounds_max_m": [
-        0.9735,
-        0.727,
-        0.0284
+        0.9438,
+        0.6837,
+        0.0269
       ]
     },
     {
@@ -184,14 +201,14 @@
       "vertices": 624,
       "faces": 1248,
       "bounds_min_m": [
-        0.2956,
-        0.0492,
-        -0.0186
+        0.3067,
+        0.0466,
+        -0.0177
       ],
       "bounds_max_m": [
-        0.9243,
-        0.6778,
-        0.0186
+        0.8972,
+        0.6372,
+        0.0177
       ]
     },
     {
@@ -199,13 +216,13 @@
       "vertices": 180,
       "faces": 344,
       "bounds_min_m": [
-        0.583,
-        0.3365,
+        0.575,
+        0.3149,
         -0.0583
       ],
       "bounds_max_m": [
-        0.6369,
-        0.3905,
+        0.629,
+        0.3689,
         0.0583
       ]
     },
@@ -214,13 +231,13 @@
       "vertices": 240,
       "faces": 240,
       "bounds_min_m": [
-        0.312,
-        0.0656,
+        0.323,
+        0.063,
         -0.0329
       ],
       "bounds_max_m": [
-        0.9079,
-        0.6614,
+        0.8809,
+        0.6208,
         0.0329
       ]
     },
@@ -229,13 +246,13 @@
       "vertices": 372,
       "faces": 720,
       "bounds_min_m": [
-        0.5199,
-        0.2735,
+        0.502,
+        0.2419,
         -0.048
       ],
       "bounds_max_m": [
-        0.7,
-        0.4535,
+        0.702,
+        0.4419,
         -0.0444
       ]
     },
@@ -244,14 +261,14 @@
       "vertices": 1008,
       "faces": 2016,
       "bounds_min_m": [
-        -0.9545,
+        -0.9438,
         0.0,
-        -0.0284
+        -0.0269
       ],
       "bounds_max_m": [
-        -0.2654,
-        0.689,
-        0.0284
+        -0.2601,
+        0.6837,
+        0.0269
       ]
     },
     {
@@ -259,14 +276,14 @@
       "vertices": 624,
       "faces": 1248,
       "bounds_min_m": [
-        -0.9052,
-        0.0492,
-        -0.0186
+        -0.8973,
+        0.0466,
+        -0.0177
       ],
       "bounds_max_m": [
-        -0.3146,
-        0.6398,
-        0.0186
+        -0.3067,
+        0.6372,
+        0.0177
       ]
     },
     {
@@ -274,13 +291,13 @@
       "vertices": 180,
       "faces": 344,
       "bounds_min_m": [
-        -0.637,
-        0.3175,
+        -0.629,
+        0.3149,
         -0.0784
       ],
       "bounds_max_m": [
-        -0.5829,
-        0.3715,
+        -0.575,
+        0.3689,
         0.0784
       ]
     },
@@ -289,13 +306,13 @@
       "vertices": 240,
       "faces": 240,
       "bounds_min_m": [
-        -0.8889,
-        0.0655,
+        -0.8809,
+        0.0629,
         -0.044
       ],
       "bounds_max_m": [
-        -0.331,
-        0.6235,
+        -0.323,
+        0.6208,
         0.044
       ]
     },
@@ -304,13 +321,13 @@
       "vertices": 372,
       "faces": 720,
       "bounds_min_m": [
-        -0.6999,
-        0.2545,
+        -0.692,
+        0.2519,
         -0.064
       ],
       "bounds_max_m": [
-        -0.52,
-        0.4345,
+        -0.512,
+        0.4319,
         -0.0604
       ]
     },
@@ -319,14 +336,14 @@
       "vertices": 170,
       "faces": 336,
       "bounds_min_m": [
-        0.2719,
-        0.8229,
-        -0.0281
+        0.2745,
+        0.8143,
+        -0.0335
       ],
       "bounds_max_m": [
-        0.3682,
-        0.9494,
-        0.0281
+        0.3843,
+        0.9631,
+        0.0335
       ]
     },
     {
@@ -334,29 +351,29 @@
       "vertices": 136,
       "faces": 264,
       "bounds_min_m": [
-        0.267,
-        0.8122,
-        -0.0288
+        0.2698,
+        0.8035,
+        -0.0344
       ],
       "bounds_max_m": [
-        0.3728,
-        0.9588,
-        0.0288
+        0.3883,
+        0.9727,
+        0.0344
       ]
     },
     {
       "name": "frame_downtube",
-      "vertices": 354,
-      "faces": 704,
+      "vertices": 386,
+      "faces": 768,
       "bounds_min_m": [
-        -0.1728,
-        0.32,
-        -0.0268
+        -0.1584,
+        0.2955,
+        -0.038
       ],
       "bounds_max_m": [
-        0.3581,
-        0.8703,
-        0.0268
+        0.3807,
+        0.8714,
+        0.038
       ]
     },
     {
@@ -364,13 +381,13 @@
       "vertices": 322,
       "faces": 640,
       "bounds_min_m": [
-        -0.2572,
-        0.6046,
+        -0.239,
+        0.6053,
         -0.023
       ],
       "bounds_max_m": [
-        0.3152,
-        0.9423,
+        0.3224,
+        0.9545,
         0.023
       ]
     },
@@ -379,13 +396,13 @@
       "vertices": 156,
       "faces": 308,
       "bounds_min_m": [
-        -0.2945,
-        0.3292,
+        -0.2793,
+        0.3167,
         -0.0238
       ],
       "bounds_max_m": [
-        -0.1524,
-        0.7417,
+        -0.1251,
+        0.7475,
         0.0238
       ]
     },
@@ -394,14 +411,14 @@
       "vertices": 232,
       "faces": 448,
       "bounds_min_m": [
-        -0.5754,
-        0.3115,
-        -0.0828
+        -0.5708,
+        0.3104,
+        -0.0818
       ],
       "bounds_max_m": [
-        -0.1827,
-        0.3799,
-        0.0828
+        -0.1421,
+        0.3658,
+        0.0818
       ]
     },
     {
@@ -409,14 +426,14 @@
       "vertices": 220,
       "faces": 424,
       "bounds_min_m": [
-        -0.6163,
-        0.3131,
-        -0.0859
+        -0.6078,
+        0.3134,
+        -0.0849
       ],
       "bounds_max_m": [
-        -0.2756,
-        0.5455,
-        0.0859
+        -0.2227,
+        0.5706,
+        0.0849
       ]
     },
     {
@@ -424,29 +441,29 @@
       "vertices": 64,
       "faces": 120,
       "bounds_min_m": [
-        -0.1088,
-        0.41,
-        -0.0248
+        0.0407,
+        0.7647,
+        -0.0228
       ],
       "bounds_max_m": [
-        -0.051,
-        0.4682,
-        0.0248
+        0.0763,
+        0.794,
+        0.0228
       ]
     },
     {
-      "name": "suspension_rocker_link",
-      "vertices": 404,
-      "faces": 760,
+      "name": "suspension_rocker_yoke",
+      "vertices": 450,
+      "faces": 848,
       "bounds_min_m": [
-        -0.5849,
-        0.3138,
-        -0.082
+        -0.58,
+        0.3141,
+        -0.0815
       ],
       "bounds_max_m": [
-        -0.088,
-        0.5665,
-        0.082
+        0.0635,
+        0.7758,
+        0.0815
       ]
     },
     {
@@ -454,14 +471,14 @@
       "vertices": 112,
       "faces": 220,
       "bounds_min_m": [
-        -0.1646,
-        0.5041,
-        -0.0247
+        -0.0318,
+        0.6951,
+        -0.0238
       ],
       "bounds_max_m": [
-        -0.1025,
-        0.5644,
-        0.0247
+        0.0687,
+        0.7863,
+        0.0238
       ]
     },
     {
@@ -469,13 +486,13 @@
       "vertices": 56,
       "faces": 108,
       "bounds_min_m": [
-        -0.137,
-        0.452,
+        -0.119,
+        0.6343,
         -0.0138
       ],
       "bounds_max_m": [
-        -0.0852,
-        0.5214,
+        -0.0066,
+        0.7273,
         0.0138
       ]
     },
@@ -484,29 +501,29 @@
       "vertices": 62,
       "faces": 120,
       "bounds_min_m": [
-        -0.3003,
-        0.7242,
+        -0.2853,
+        0.7293,
         -0.022
       ],
       "bounds_max_m": [
-        -0.2528,
-        0.7539,
+        -0.2377,
+        0.7597,
         0.022
       ]
     },
     {
-      "name": "frame_bb_shell",
-      "vertices": 50,
-      "faces": 96,
+      "name": "ebike_motor_housing",
+      "vertices": 162,
+      "faces": 312,
       "bounds_min_m": [
-        -0.2017,
-        0.293,
-        -0.039
+        -0.1963,
+        0.2443,
+        -0.057
       ],
       "bounds_max_m": [
-        -0.1497,
-        0.345,
-        0.039
+        -0.0383,
+        0.3849,
+        0.057
       ]
     },
     {
@@ -514,13 +531,13 @@
       "vertices": 312,
       "faces": 604,
       "bounds_min_m": [
-        0.32,
-        0.7926,
+        0.3255,
+        0.7847,
         -0.0844
       ],
       "bounds_max_m": [
-        0.3863,
-        0.8442,
+        0.396,
+        0.8372,
         0.0844
       ]
     },
@@ -529,13 +546,13 @@
       "vertices": 148,
       "faces": 288,
       "bounds_min_m": [
-        0.3478,
-        0.6524,
+        0.3574,
+        0.651,
         -0.0807
       ],
       "bounds_max_m": [
-        0.4511,
-        0.8227,
+        0.4508,
+        0.8137,
         0.0807
       ]
     },
@@ -544,13 +561,13 @@
       "vertices": 490,
       "faces": 944,
       "bounds_min_m": [
-        0.4126,
-        0.3418,
+        0.4119,
+        0.3222,
         -0.0854
       ],
       "bounds_max_m": [
-        0.6249,
-        0.7093,
+        0.6169,
+        0.7062,
         0.0854
       ]
     },
@@ -559,13 +576,13 @@
       "vertices": 16,
       "faces": 24,
       "bounds_min_m": [
-        -0.558,
-        0.3644,
+        -0.55,
+        0.3618,
         -0.0801
       ],
       "bounds_max_m": [
-        0.589,
-        0.4462,
+        0.5763,
+        0.4322,
         -0.0334
       ]
     },
@@ -574,13 +591,13 @@
       "vertices": 150,
       "faces": 280,
       "bounds_min_m": [
-        -0.3844,
-        0.2477,
+        -0.357,
+        0.2356,
         -0.184
       ],
       "bounds_max_m": [
-        0.033,
-        0.3903,
+        0.0604,
+        0.3782,
         0.184
       ]
     },
@@ -589,13 +606,13 @@
       "vertices": 170,
       "faces": 336,
       "bounds_min_m": [
-        -0.2477,
-        0.247,
+        -0.2203,
+        0.2349,
         0.0515
       ],
       "bounds_max_m": [
-        -0.1037,
-        0.391,
+        -0.0763,
+        0.3789,
         0.0565
       ]
     },
@@ -604,13 +621,13 @@
       "vertices": 1200,
       "faces": 2400,
       "bounds_min_m": [
-        -0.7139,
-        0.2411,
+        -0.706,
+        0.2384,
         0.0359
       ],
       "bounds_max_m": [
-        -0.506,
-        0.4479,
+        -0.498,
+        0.4453,
         0.0741
       ]
     },
@@ -619,13 +636,13 @@
       "vertices": 100,
       "faces": 188,
       "bounds_min_m": [
-        -0.648,
-        0.2065,
+        -0.64,
+        0.2039,
         0.0762
       ],
       "bounds_max_m": [
-        -0.5799,
-        0.3064,
+        -0.572,
+        0.3038,
         0.0895
       ]
     },
@@ -634,13 +651,13 @@
       "vertices": 52,
       "faces": 96,
       "bounds_min_m": [
-        -0.6283,
-        0.207,
+        -0.6202,
+        0.2044,
         0.0501
       ],
       "bounds_max_m": [
-        -0.1753,
-        0.4135,
+        -0.148,
+        0.4108,
         0.0761
       ]
     },
@@ -649,13 +666,13 @@
       "vertices": 140,
       "faces": 272,
       "bounds_min_m": [
-        0.2566,
-        0.9355,
+        0.2657,
+        0.9492,
         -0.018
       ],
       "bounds_max_m": [
-        0.33,
-        1.0011,
+        0.3388,
+        1.0146,
         0.018
       ]
     },
@@ -664,13 +681,13 @@
       "vertices": 100,
       "faces": 196,
       "bounds_min_m": [
-        0.2699,
-        0.9693,
+        0.2788,
+        0.9828,
         -0.3916
       ],
       "bounds_max_m": [
-        0.3408,
-        1.0216,
+        0.3497,
+        1.0352,
         0.3916
       ]
     },
@@ -679,13 +696,13 @@
       "vertices": 88,
       "faces": 168,
       "bounds_min_m": [
-        0.2674,
-        0.989,
+        0.2762,
+        1.0025,
         -0.3915
       ],
       "bounds_max_m": [
-        0.313,
-        1.024,
+        0.3219,
+        1.0376,
         0.3915
       ]
     },
@@ -694,14 +711,29 @@
       "vertices": 52,
       "faces": 96,
       "bounds_min_m": [
-        0.3103,
-        0.9856,
+        0.3192,
+        0.9991,
         -0.292
       ],
       "bounds_max_m": [
-        0.3643,
-        1.0074,
+        0.3731,
+        1.0209,
         0.292
+      ]
+    },
+    {
+      "name": "cockpit_ebike_hmi",
+      "vertices": 8,
+      "faces": 12,
+      "bounds_min_m": [
+        0.2912,
+        1.014,
+        -0.018
+      ],
+      "bounds_max_m": [
+        0.3472,
+        1.028,
+        0.018
       ]
     },
     {
@@ -709,13 +741,13 @@
       "vertices": 56,
       "faces": 108,
       "bounds_min_m": [
-        -0.3043,
-        0.7188,
+        -0.29,
+        0.7241,
         -0.0156
       ],
       "bounds_max_m": [
-        -0.2572,
-        0.7943,
+        -0.2419,
+        0.7997,
         0.0156
       ]
     },
@@ -724,13 +756,13 @@
       "vertices": 56,
       "faces": 108,
       "bounds_min_m": [
-        -0.3377,
-        0.7876,
+        -0.3261,
+        0.7925,
         -0.0128
       ],
       "bounds_max_m": [
-        -0.2763,
-        0.9444,
+        -0.2622,
+        0.9491,
         0.0128
       ]
     },
@@ -739,13 +771,13 @@
       "vertices": 52,
       "faces": 96,
       "bounds_min_m": [
-        -0.4088,
-        0.9498,
+        -0.3972,
+        0.9544,
         -0.0255
       ],
       "bounds_max_m": [
-        -0.2245,
-        0.9748,
+        -0.2129,
+        0.9793,
         0.0255
       ]
     },
@@ -754,14 +786,74 @@
       "vertices": 174,
       "faces": 340,
       "bounds_min_m": [
-        -0.4393,
-        0.9613,
+        -0.4278,
+        0.9659,
         -0.0673
       ],
       "bounds_max_m": [
-        -0.1777,
-        0.9973,
+        -0.1662,
+        1.0018,
         0.0673
+      ]
+    },
+    {
+      "name": "accessories_fenders",
+      "vertices": 812,
+      "faces": 1552,
+      "bounds_min_m": [
+        -0.957,
+        0.148,
+        -0.0855
+      ],
+      "bounds_max_m": [
+        0.6905,
+        0.7075,
+        0.0855
+      ]
+    },
+    {
+      "name": "accessories_rear_rack",
+      "vertices": 244,
+      "faces": 440,
+      "bounds_min_m": [
+        -0.8541,
+        0.3492,
+        -0.0889
+      ],
+      "bounds_max_m": [
+        -0.278,
+        0.7367,
+        0.0889
+      ]
+    },
+    {
+      "name": "accessories_headlight",
+      "vertices": 50,
+      "faces": 96,
+      "bounds_min_m": [
+        0.3467,
+        0.9169,
+        -0.02
+      ],
+      "bounds_max_m": [
+        0.3967,
+        0.9569,
+        0.02
+      ]
+    },
+    {
+      "name": "accessories_headlight_lens",
+      "vertices": 34,
+      "faces": 64,
+      "bounds_min_m": [
+        0.3957,
+        0.9189,
+        -0.018
+      ],
+      "bounds_max_m": [
+        0.4007,
+        0.9549,
+        0.018
       ]
     }
   ]

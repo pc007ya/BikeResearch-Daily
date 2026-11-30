@@ -10,8 +10,8 @@
   "compared_with_date": "2026-11-29",
   "new_articles_count": 50,
   "new_bikes_count": 7,
-  "generated_at_utc": "2026-11-30T02:31:32.362105+00:00",
-  "generated_at_cst": "2026-11-30 10:31 CST",
+  "generated_at_utc": "2026-11-30T03:53:29.204147+00:00",
+  "generated_at_cst": "2026-11-30 11:53 CST",
   "pptx_file": "data/archive/2026-11-30_briefing.pptx",
   "sources": [
     {
@@ -24,7 +24,7 @@
       "error": null,
       "item_count": 10,
       "raw_item_count": 10,
-      "elapsed_sec": 0.19
+      "elapsed_sec": 0.12
     },
     {
       "id": "pinkbike",
@@ -36,7 +36,7 @@
       "error": null,
       "item_count": 19,
       "raw_item_count": 20,
-      "elapsed_sec": 0.08
+      "elapsed_sec": 0.27
     },
     {
       "id": "cyclingnews",
@@ -48,7 +48,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 0.23
+      "elapsed_sec": 0.44
     },
     {
       "id": "emtb_news",
@@ -56,11 +56,11 @@
       "url": "https://www.emtb-news.de/news/",
       "focus": "德語區 e-MTB・電輔系統・展會",
       "lang": "de",
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.emtb-news.de/news/feed/",
-      "item_count": 0,
-      "raw_item_count": 0,
-      "elapsed_sec": 0.07
+      "status": "ok",
+      "error": null,
+      "item_count": 6,
+      "raw_item_count": 20,
+      "elapsed_sec": 1.03
     },
     {
       "id": "ebike_mtb",
@@ -72,7 +72,7 @@
       "error": null,
       "item_count": 6,
       "raw_item_count": 15,
-      "elapsed_sec": 1.78
+      "elapsed_sec": 1.08
     },
     {
       "id": "road_cc",
@@ -84,7 +84,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 1.14
+      "elapsed_sec": 0.89
     },
     {
       "id": "biketo",
@@ -96,7 +96,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 1.73
+      "elapsed_sec": 1.69
     },
     {
       "id": "tour_magazin",
@@ -108,7 +108,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 0.36
+      "elapsed_sec": 0.38
     },
     {
       "id": "flow_mtb",
@@ -116,11 +116,11 @@
       "url": "https://flowmountainbike.com/",
       "focus": "澳洲權威 MTB・e-MTB 深度實測與越野評鑑",
       "lang": "en",
-      "status": "ok",
-      "error": null,
-      "item_count": 6,
-      "raw_item_count": 20,
-      "elapsed_sec": 13.94
+      "status": "error",
+      "error": "mismatched tag: line 93, column 2",
+      "item_count": 0,
+      "raw_item_count": 0,
+      "elapsed_sec": 1.62
     }
   ],
   "summary": {
@@ -137,12 +137,12 @@
       },
       {
         "tag": "賽事與產業活動",
-        "title": "共收錄 12 項賽事與展會動態",
-        "detail": "焦點活動：NICA 青少年山地車聯盟賽事、UCI 公路越野世界盃 (Cyclo-cross World Cup)、五大古典賽 (Monuments)、環法自由車賽 (Tour de France)。包含職業公路賽陣容公布、CX 公路越野世界盃戰報以及歐洲自行車展會進度。"
+        "title": "共收錄 13 項賽事與展會動態",
+        "detail": "焦點活動：UCI 公路越野世界盃 (Cyclo-cross World Cup)、NICA 青少年山地車聯盟賽事、五大古典賽 (Monuments)、環法自由車賽 (Tour de France)。包含職業公路賽陣容公布、CX 公路越野世界盃戰報以及歐洲自行車展會進度。"
       },
       {
         "tag": "評測與新品總覽",
-        "title": "今日共彙整 121 則情報（評測 19 則、新品動態 21 則）",
+        "title": "今日共彙整 121 則情報（評測 16 則、新品動態 22 則）",
         "detail": "各站抓取健康度：8/9 站成功連線並完成結構化索引。"
       }
     ],
@@ -150,7 +150,7 @@
       {
         "name": "Shimano",
         "type": "傳動/電輔系統",
-        "mentions": 11,
+        "mentions": 9,
         "signals": [
           "新品/動態",
           "產品評測",
@@ -191,7 +191,7 @@
       {
         "name": "Specialized",
         "type": "整車品牌",
-        "mentions": 9,
+        "mentions": 8,
         "signals": [
           "新品/動態",
           "產品評測",
@@ -232,10 +232,9 @@
       {
         "name": "Trek",
         "type": "整車品牌",
-        "mentions": 8,
+        "mentions": 7,
         "signals": [
           "新品/動態",
-          "產品評測",
           "賽事/車隊"
         ],
         "articles": [
@@ -272,7 +271,7 @@
       {
         "name": "Wahoo",
         "type": "車錶/訓練台",
-        "mentions": 7,
+        "mentions": 6,
         "signals": [
           "新品/動態",
           "產業資訊",
@@ -312,7 +311,7 @@
       {
         "name": "Canyon",
         "type": "整車品牌",
-        "mentions": 6,
+        "mentions": 5,
         "signals": [
           "新品/動態",
           "產業資訊",
@@ -428,82 +427,41 @@
         ]
       },
       {
-        "name": "Giant",
-        "type": "整車品牌",
+        "name": "Avinox / DJI",
+        "type": "電輔系統",
         "mentions": 4,
         "signals": [
           "新品/動態",
-          "產品評測",
-          "賽事/車隊"
+          "產品評測"
         ],
         "articles": [
           {
-            "title": "A carbon road bike for 2,000 euros: the Giant Defy Advanced 4 put to the test",
-            "title_zh": "2,000 歐元的碳纖維公路車：接受測試的 Giant Defy Advanced 4",
-            "url": "https://www.tour-magazin.de/en/road-bikes/marathon-bike-endurance-road-bike/a-carbon-road-bike-for-2-000-euros-the-giant-defy-advanced-4-put-to-the-test/",
-            "source": "TOUR Magazin",
-            "signal": "產品評測"
-          },
-          {
-            "title": "The best MTB and gravel bike Black Friday deals: half price wheels at Hunt starting from £299, 50% off everything at Fox Racing, plus huge deals on Trek, YT, Giant, Deviate Cycles + more",
-            "title_zh": "黑色星期五最好的登山車和礫石越野車 (Gravel)優惠：Hunt 半價輪組 299 英鎊起，Fox Racing 所有商品 50% 折扣，以及 Trek、YT、Giant、Deviate Cycles 等的巨額優惠",
-            "url": "https://road.cc/offroad/feature/the-best-mtb-and-gravel-bike-black-friday-deals-half-price-wheels-at-hunt-starting-from-299-50-off-everything-at-fox-racing-plus-huge-deals-on-trek-yt-giant-deviate-cycles-more",
-            "source": "road.cc",
-            "signal": "賽事/車隊"
-          },
-          {
-            "title": "2026 Trek Marlin 6 Review | A whole lotta bike for not a lotta money",
-            "title_zh": "2026 Trek Marlin 6 回顧 |一輛整輛自行車不用花很多錢",
-            "url": "https://flowmountainbike.com/tests/2026-trek-marlin-6-review/",
-            "source": "Flow Mountain Bike",
-            "signal": "產品評測"
-          },
-          {
-            "title": "First Look | Shimano releases the updated EP810 e-MTB motor",
-            "title_zh": "第一眼 | Shimano 发布更新版 EP810 e-MTB 电机",
-            "url": "https://flowmountainbike.com/post-all/shimano-ep810-emtb-motor/",
-            "source": "Flow Mountain Bike",
+            "title": "TRP E.A.S.I.: AutoShift mit Avinox-Motor",
+            "title_zh": "TRP E.A.S.I.：採用 Avinox 引擎的 AutoShift",
+            "url": "https://www.emtb-news.de/news/trp-e-a-s-i-autoshift-mit-avinox-motor/",
+            "source": "eMTB-News.de",
             "signal": "新品/動態"
-          }
-        ]
-      },
-      {
-        "name": "Focus",
-        "type": "整車品牌",
-        "mentions": 4,
-        "signals": [
-          "新品/動態",
-          "產品評測",
-          "賽事/車隊"
-        ],
-        "articles": [
-          {
-            "title": "Toon Aerts ruled out for entire cyclo-cross season after fourth knee surgery",
-            "title_zh": "托恩艾茨在第四次膝蓋手術後缺席整個越野賽季",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/toon-aerts-ruled-out-for-entire-cyclo-cross-season-after-fourth-knee-surgery/",
-            "source": "Cyclingnews",
-            "signal": "賽事/車隊"
           },
           {
-            "title": "FOCUS AVENTURA² FS 6.9 Review: The Best SUV eBike Of 2026 And The Best Of Both Worlds?",
-            "title_zh": "FOCUS AVENTURA² FS 6.9 評測：2026 年最佳 SUV 電輔車 (e-Bike)，兩全其美？",
-            "url": "https://ebike-mtb.com/en/the-best-suv-trekking-e-bike-review/focus-aventura-2-fs/",
+            "title": "European Bike Show 2027: Drei Hallen nahezu ausgebucht",
+            "title_zh": "2027 年歐洲自行車展：三個展廳幾乎全部訂滿",
+            "url": "https://www.emtb-news.de/news/european-bike-show-2027-hallen-aussteller/",
+            "source": "eMTB-News.de",
+            "signal": "新品/動態"
+          },
+          {
+            "title": "Avinox Herbst-Update 2026: Was bekommt euer E-Bike?",
+            "title_zh": "Avinox 2026 年秋季更新：您的電輔車 (e-Bike)會得到什麼？",
+            "url": "https://www.emtb-news.de/news/avinox-herbst-update-2026/",
+            "source": "eMTB-News.de",
+            "signal": "新品/動態"
+          },
+          {
+            "title": "AMFLOW UE Carbon Pro on Test – Avinox Power for the City?",
+            "title_zh": "AMFLOW UE Carbon Pro 正在測試 – Avinox 為城市提供電力？",
+            "url": "https://ebike-mtb.com/en/amflow-ue-carbon-pro-test/",
             "source": "E-MOUNTAINBIKE",
             "signal": "產品評測"
-          },
-          {
-            "title": "Shimano NEXTgen | Meet the four riders selected for its new youth program",
-            "title_zh": "禧瑪諾 NEXTgen |認識為其新青年計劃選定的四名車手",
-            "url": "https://flowmountainbike.com/post-all/shimano-nextgen-ambassadors-annouced/",
-            "source": "Flow Mountain Bike",
-            "signal": "新品/動態"
-          },
-          {
-            "title": "2027 Orbea Rise LT: Still Here, Now With New Shimano’s EP810",
-            "title_zh": "2027 Orbea Rise LT：仍然在這裡，現在有了新的 Shimano EP810",
-            "url": "https://ebike-mtb.com/en/orbea-rise-lt-2027/",
-            "source": "E-MOUNTAINBIKE",
-            "signal": "新品/動態"
           }
         ]
       },
@@ -603,34 +561,35 @@
         ]
       },
       {
-        "name": "Continental",
-        "type": "輪胎",
+        "name": "Focus",
+        "type": "整車品牌",
         "mentions": 3,
         "signals": [
+          "新品/動態",
           "產品評測",
-          "產業資訊"
+          "賽事/車隊"
         ],
         "articles": [
           {
-            "title": "Wallet-friendly and wind-tunnel approved: Black Friday deals on go-faster bike tech",
-            "title_zh": "錢包友善且風洞獲批：黑色星期五提供更快的自行車技術",
-            "url": "https://www.cyclingnews.com/cycling-kit-accessories/wallet-friendly-and-wind-tunnel-approved-black-friday-deals-on-go-faster-bike-tech/",
+            "title": "Toon Aerts ruled out for entire cyclo-cross season after fourth knee surgery",
+            "title_zh": "托恩艾茨在第四次膝蓋手術後缺席整個越野賽季",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/toon-aerts-ruled-out-for-entire-cyclo-cross-season-after-fourth-knee-surgery/",
             "source": "Cyclingnews",
-            "signal": "產業資訊"
+            "signal": "賽事/車隊"
           },
           {
-            "title": "Continental Grand Prix 5000S TR review – performance race tyres offering speed, grip and durability",
-            "title_zh": "Continental Grand Prix 5000S TR 評測 – 高性能賽車輪胎提供速度、抓地力和耐用性",
-            "url": "https://road.cc/review_v2/continental-grand-prix-5000s-tr-review-performance-race-tyres-offering-speed-grip-and-durability",
-            "source": "road.cc",
+            "title": "FOCUS AVENTURA² FS 6.9 Review: The Best SUV eBike Of 2026 And The Best Of Both Worlds?",
+            "title_zh": "FOCUS AVENTURA² FS 6.9 評測：2026 年最佳 SUV 電輔車 (e-Bike)，兩全其美？",
+            "url": "https://ebike-mtb.com/en/the-best-suv-trekking-e-bike-review/focus-aventura-2-fs/",
+            "source": "E-MOUNTAINBIKE",
             "signal": "產品評測"
           },
           {
-            "title": "Continental Tyre Review | Argotal, Kryptotal & Xynotal Tyres",
-            "title_zh": "马牌轮胎评论| Argotal、Kryptotal 和 Xynotal 轮胎",
-            "url": "https://flowmountainbike.com/tests/continental-tyre-review-argotal-kryptotal-xynotal-tyres/",
-            "source": "Flow Mountain Bike",
-            "signal": "產品評測"
+            "title": "2027 Orbea Rise LT: Still Here, Now With New Shimano’s EP810",
+            "title_zh": "2027 Orbea Rise LT：仍然在這裡，現在有了新的 Shimano EP810",
+            "url": "https://ebike-mtb.com/en/orbea-rise-lt-2027/",
+            "source": "E-MOUNTAINBIKE",
+            "signal": "新品/動態"
           }
         ]
       },
@@ -652,18 +611,50 @@
             "signal": "產業資訊"
           },
           {
+            "title": "European Bike Show 2027: Drei Hallen nahezu ausgebucht",
+            "title_zh": "2027 年歐洲自行車展：三個展廳幾乎全部訂滿",
+            "url": "https://www.emtb-news.de/news/european-bike-show-2027-hallen-aussteller/",
+            "source": "eMTB-News.de",
+            "signal": "新品/動態"
+          },
+          {
             "title": "FOCUS AVENTURA² FS 6.9 Review: The Best SUV eBike Of 2026 And The Best Of Both Worlds?",
             "title_zh": "FOCUS AVENTURA² FS 6.9 評測：2026 年最佳 SUV 電輔車 (e-Bike)，兩全其美？",
             "url": "https://ebike-mtb.com/en/the-best-suv-trekking-e-bike-review/focus-aventura-2-fs/",
             "source": "E-MOUNTAINBIKE",
             "signal": "產品評測"
+          }
+        ]
+      },
+      {
+        "name": "Amflow",
+        "type": "整車品牌",
+        "mentions": 3,
+        "signals": [
+          "新品/動態",
+          "產品評測"
+        ],
+        "articles": [
+          {
+            "title": "TRP E.A.S.I.: AutoShift mit Avinox-Motor",
+            "title_zh": "TRP E.A.S.I.：採用 Avinox 引擎的 AutoShift",
+            "url": "https://www.emtb-news.de/news/trp-e-a-s-i-autoshift-mit-avinox-motor/",
+            "source": "eMTB-News.de",
+            "signal": "新品/動態"
           },
           {
-            "title": "First Look | Shimano releases the updated EP810 e-MTB motor",
-            "title_zh": "第一眼 | Shimano 发布更新版 EP810 e-MTB 电机",
-            "url": "https://flowmountainbike.com/post-all/shimano-ep810-emtb-motor/",
-            "source": "Flow Mountain Bike",
-            "signal": "新品/動態"
+            "title": "AMFLOW UE Carbon Pro on Test – Avinox Power for the City?",
+            "title_zh": "AMFLOW UE Carbon Pro 正在測試 – Avinox 為城市提供電力？",
+            "url": "https://ebike-mtb.com/en/amflow-ue-carbon-pro-test/",
+            "source": "E-MOUNTAINBIKE",
+            "signal": "產品評測"
+          },
+          {
+            "title": "FOCUS AVENTURA² FS 6.9 Review: The Best SUV eBike Of 2026 And The Best Of Both Worlds?",
+            "title_zh": "FOCUS AVENTURA² FS 6.9 評測：2026 年最佳 SUV 電輔車 (e-Bike)，兩全其美？",
+            "url": "https://ebike-mtb.com/en/the-best-suv-trekking-e-bike-review/focus-aventura-2-fs/",
+            "source": "E-MOUNTAINBIKE",
+            "signal": "產品評測"
           }
         ]
       },
@@ -677,10 +668,10 @@
         ],
         "articles": [
           {
-            "title": "First Look | Shimano releases the updated EP810 e-MTB motor",
-            "title_zh": "第一眼 | Shimano 发布更新版 EP810 e-MTB 电机",
-            "url": "https://flowmountainbike.com/post-all/shimano-ep810-emtb-motor/",
-            "source": "Flow Mountain Bike",
+            "title": "Orbea Fast Forward Team: Bewerbt euch als Duo für 2027!",
+            "title_zh": "Orbea Fast Forward 團隊：以二人組身份申請 2027 年！",
+            "url": "https://www.emtb-news.de/news/orbea-fast-forward-team-bewerbung-2027/",
+            "source": "eMTB-News.de",
             "signal": "新品/動態"
           },
           {
@@ -725,6 +716,31 @@
         ]
       },
       {
+        "name": "Giant",
+        "type": "整車品牌",
+        "mentions": 2,
+        "signals": [
+          "產品評測",
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "A carbon road bike for 2,000 euros: the Giant Defy Advanced 4 put to the test",
+            "title_zh": "2,000 歐元的碳纖維公路車：接受測試的 Giant Defy Advanced 4",
+            "url": "https://www.tour-magazin.de/en/road-bikes/marathon-bike-endurance-road-bike/a-carbon-road-bike-for-2-000-euros-the-giant-defy-advanced-4-put-to-the-test/",
+            "source": "TOUR Magazin",
+            "signal": "產品評測"
+          },
+          {
+            "title": "The best MTB and gravel bike Black Friday deals: half price wheels at Hunt starting from £299, 50% off everything at Fox Racing, plus huge deals on Trek, YT, Giant, Deviate Cycles + more",
+            "title_zh": "黑色星期五最好的登山車和礫石越野車 (Gravel)優惠：Hunt 半價輪組 299 英鎊起，Fox Racing 所有商品 50% 折扣，以及 Trek、YT、Giant、Deviate Cycles 等的巨額優惠",
+            "url": "https://road.cc/offroad/feature/the-best-mtb-and-gravel-bike-black-friday-deals-half-price-wheels-at-hunt-starting-from-299-50-off-everything-at-fox-racing-plus-huge-deals-on-trek-yt-giant-deviate-cycles-more",
+            "source": "road.cc",
+            "signal": "賽事/車隊"
+          }
+        ]
+      },
+      {
         "name": "Pinarello",
         "type": "整車品牌",
         "mentions": 2,
@@ -749,8 +765,8 @@
         ]
       },
       {
-        "name": "Cervelo",
-        "type": "整車品牌",
+        "name": "Continental",
+        "type": "輪胎",
         "mentions": 2,
         "signals": [
           "產品評測",
@@ -765,10 +781,10 @@
             "signal": "產業資訊"
           },
           {
-            "title": "Santa Cruz Blur Review | A Luxurious XC Bike That Waves Goodbye To The Old School",
-            "title_zh": "聖克魯斯模糊評論|告別舊派的豪華 XC 自行車",
-            "url": "https://flowmountainbike.com/tests/santa-cruz-blur-5-cc-xtr-rsv-review-2027/",
-            "source": "Flow Mountain Bike",
+            "title": "Continental Grand Prix 5000S TR review – performance race tyres offering speed, grip and durability",
+            "title_zh": "Continental Grand Prix 5000S TR 評測 – 高性能賽車輪胎提供速度、抓地力和耐用性",
+            "url": "https://road.cc/review_v2/continental-grand-prix-5000s-tr-review-performance-race-tyres-offering-speed-grip-and-durability",
+            "source": "road.cc",
             "signal": "產品評測"
           }
         ]
@@ -822,35 +838,11 @@
         ]
       },
       {
-        "name": "Santa Cruz",
-        "type": "整車品牌",
-        "mentions": 2,
-        "signals": [
-          "產品評測"
-        ],
-        "articles": [
-          {
-            "title": "Review: The Gen 6 Santa Cruz Tallboy is VPP-Free and Thriving",
-            "title_zh": "評測：第 6 代 Santa Cruz Tallboy 不含 VPP，並且正在蓬勃發展",
-            "url": "https://bikerumor.com/santa-cruz-tallboy-6-review/",
-            "source": "Bikerumor",
-            "signal": "產品評測"
-          },
-          {
-            "title": "Santa Cruz Blur Review | A Luxurious XC Bike That Waves Goodbye To The Old School",
-            "title_zh": "聖克魯斯模糊評論|告別舊派的豪華 XC 自行車",
-            "url": "https://flowmountainbike.com/tests/santa-cruz-blur-5-cc-xtr-rsv-review-2027/",
-            "source": "Flow Mountain Bike",
-            "signal": "產品評測"
-          }
-        ]
-      },
-      {
         "name": "FOX",
         "type": "避震系統",
         "mentions": 2,
         "signals": [
-          "新品/動態",
+          "產業資訊",
           "賽事/車隊"
         ],
         "articles": [
@@ -862,11 +854,11 @@
             "signal": "賽事/車隊"
           },
           {
-            "title": "Shimano NEXTgen | Meet the four riders selected for its new youth program",
-            "title_zh": "禧瑪諾 NEXTgen |認識為其新青年計劃選定的四名車手",
-            "url": "https://flowmountainbike.com/post-all/shimano-nextgen-ambassadors-annouced/",
-            "source": "Flow Mountain Bike",
-            "signal": "新品/動態"
+            "title": "Geile Teile #18 – Herbst-Edition: Fünf Lieblingsprodukte der Redaktion",
+            "title_zh": "Horny Parts #18 – 秋季版：編輯最喜歡的五款產品",
+            "url": "https://www.emtb-news.de/news/geile-teile-18-herbst-edition/",
+            "source": "eMTB-News.de",
+            "signal": "產業資訊"
           }
         ]
       },
@@ -912,74 +904,41 @@
             "signal": "產業資訊"
           },
           {
-            "title": "Shimano NEXTgen | Meet the four riders selected for its new youth program",
-            "title_zh": "禧瑪諾 NEXTgen |認識為其新青年計劃選定的四名車手",
-            "url": "https://flowmountainbike.com/post-all/shimano-nextgen-ambassadors-annouced/",
-            "source": "Flow Mountain Bike",
+            "title": "European Bike Show 2027: Drei Hallen nahezu ausgebucht",
+            "title_zh": "2027 年歐洲自行車展：三個展廳幾乎全部訂滿",
+            "url": "https://www.emtb-news.de/news/european-bike-show-2027-hallen-aussteller/",
+            "source": "eMTB-News.de",
             "signal": "新品/動態"
           }
         ]
       },
       {
-        "name": "RockShox",
-        "type": "避震系統",
+        "name": "Schwalbe",
+        "type": "輪胎",
         "mentions": 2,
         "signals": [
-          "產品評測",
-          "賽事/車隊"
+          "新品/動態",
+          "產業資訊"
         ],
         "articles": [
           {
-            "title": "Mazda Teams Up with NICA as the Youth Cycling Organization’s First Non-Endemic Partner",
-            "title_zh": "馬自達與 NICA 合作，成為青年自行車組織的首個非地方合作夥伴",
-            "url": "https://bikerumor.com/mazda-teams-up-with-nica-as-the-youth-cycling-organizations-first-non-endemic-partner/",
+            "title": "eBike Popemobile for Leo XIV, from Scott",
+            "title_zh": "史考特為利奧十四世設計的電輔車 (e-Bike)教宗專車",
+            "url": "https://bikerumor.com/ebike-popemobile-for-leo-xiv-from-scott/",
             "source": "Bikerumor",
-            "signal": "賽事/車隊"
+            "signal": "產業資訊"
           },
           {
-            "title": "2026 Trek Marlin 6 Review | A whole lotta bike for not a lotta money",
-            "title_zh": "2026 Trek Marlin 6 回顧 |一輛整輛自行車不用花很多錢",
-            "url": "https://flowmountainbike.com/tests/2026-trek-marlin-6-review/",
-            "source": "Flow Mountain Bike",
-            "signal": "產品評測"
+            "title": "European Bike Show 2027: Drei Hallen nahezu ausgebucht",
+            "title_zh": "2027 年歐洲自行車展：三個展廳幾乎全部訂滿",
+            "url": "https://www.emtb-news.de/news/european-bike-show-2027-hallen-aussteller/",
+            "source": "eMTB-News.de",
+            "signal": "新品/動態"
           }
         ]
       }
     ],
     "events": [
-      {
-        "name": "NICA 青少年山地車聯盟賽事",
-        "kind": "青少年賽事",
-        "mentions": 8,
-        "sources": [
-          "Bikerumor",
-          "Cyclingnews",
-          "E-MOUNTAINBIKE",
-          "Flow Mountain Bike",
-          "Pinkbike",
-          "TOUR Magazin"
-        ],
-        "headlines": [
-          {
-            "title": "Wahoo Black Friday 2026: Kickr Core 2 with Zwift Cog & Click hits lowest price we've ever seen",
-            "title_zh": "Wahoo 黑色星期五 2026：帶有 Zwift Cog & Click 的 Kickr Core 2 創下了我們見過的最低價格",
-            "url": "https://www.cyclingnews.com/cycling-tech-components/wahoo-black-friday-2026-kickr-core-2-with-zwift-cog-and-click-hits-lowest-price-weve-ever-seen/",
-            "source": "Cyclingnews"
-          },
-          {
-            "title": "Stainless steel sculpture: Cicli Barco Piovan XCr custom gravel bike",
-            "title_zh": "不鏽鋼雕塑：Cicli Barco Piovan XCr 訂製礫石越野車 (Gravel)",
-            "url": "https://www.tour-magazin.de/en/road-bikes/gravel-bike/stainless-steel-sculpture-cicli-barco-piovan-xcr-custom-gravel-bike/",
-            "source": "TOUR Magazin"
-          },
-          {
-            "title": "Pinkbike Poll: Carbon vs Aluminum, Electric vs Mechanical - All the Debates in One Place",
-            "title_zh": "Pinkbike 民意調查：碳纖維 vs 鋁製、電動 vs 機械 - 所有爭論都集中在一處",
-            "url": "https://www.pinkbike.com/news/pinkbike-poll-would-you-rather-debates.html",
-            "source": "Pinkbike"
-          }
-        ]
-      },
       {
         "name": "UCI 公路越野世界盃 (Cyclo-cross World Cup)",
         "kind": "CX 世界盃",
@@ -1007,6 +966,38 @@
             "title_zh": "「我只是憑感覺騎行」—— Zoe Bäckstedt 在白雪皚皚的捷克共和國首輪比賽中表現強勁，成為格拉斯哥世界盃的熱門人選",
             "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-just-rode-on-feeling-zoe-backstedt-a-favourite-for-glasgow-world-cup-after-strong-opening-rounds-in-snowy-czech-republic/",
             "source": "Cyclingnews"
+          }
+        ]
+      },
+      {
+        "name": "NICA 青少年山地車聯盟賽事",
+        "kind": "青少年賽事",
+        "mentions": 7,
+        "sources": [
+          "Bikerumor",
+          "Cyclingnews",
+          "E-MOUNTAINBIKE",
+          "Pinkbike",
+          "TOUR Magazin"
+        ],
+        "headlines": [
+          {
+            "title": "Wahoo Black Friday 2026: Kickr Core 2 with Zwift Cog & Click hits lowest price we've ever seen",
+            "title_zh": "Wahoo 黑色星期五 2026：帶有 Zwift Cog & Click 的 Kickr Core 2 創下了我們見過的最低價格",
+            "url": "https://www.cyclingnews.com/cycling-tech-components/wahoo-black-friday-2026-kickr-core-2-with-zwift-cog-and-click-hits-lowest-price-weve-ever-seen/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "Stainless steel sculpture: Cicli Barco Piovan XCr custom gravel bike",
+            "title_zh": "不鏽鋼雕塑：Cicli Barco Piovan XCr 訂製礫石越野車 (Gravel)",
+            "url": "https://www.tour-magazin.de/en/road-bikes/gravel-bike/stainless-steel-sculpture-cicli-barco-piovan-xcr-custom-gravel-bike/",
+            "source": "TOUR Magazin"
+          },
+          {
+            "title": "Pinkbike Poll: Carbon vs Aluminum, Electric vs Mechanical - All the Debates in One Place",
+            "title_zh": "Pinkbike 民意調查：碳纖維 vs 鋁製、電動 vs 機械 - 所有爭論都集中在一處",
+            "url": "https://www.pinkbike.com/news/pinkbike-poll-would-you-rather-debates.html",
+            "source": "Pinkbike"
           }
         ]
       },
@@ -1192,6 +1183,28 @@
         ]
       },
       {
+        "name": "歐洲自行車展 (European Bike Show / Eurobike)",
+        "kind": "產業展會",
+        "mentions": 2,
+        "sources": [
+          "eMTB-News.de"
+        ],
+        "headlines": [
+          {
+            "title": "TRP E.A.S.I.: AutoShift mit Avinox-Motor",
+            "title_zh": "TRP E.A.S.I.：採用 Avinox 引擎的 AutoShift",
+            "url": "https://www.emtb-news.de/news/trp-e-a-s-i-autoshift-mit-avinox-motor/",
+            "source": "eMTB-News.de"
+          },
+          {
+            "title": "European Bike Show 2027: Drei Hallen nahezu ausgebucht",
+            "title_zh": "2027 年歐洲自行車展：三個展廳幾乎全部訂滿",
+            "url": "https://www.emtb-news.de/news/european-bike-show-2027-hallen-aussteller/",
+            "source": "eMTB-News.de"
+          }
+        ]
+      },
+      {
         "name": "比利時 CX 巡迴賽",
         "kind": "公路越野賽",
         "mentions": 2,
@@ -1214,18 +1227,18 @@
         ]
       },
       {
-        "name": "Sea Otter Classic 自行車嘉年華",
-        "kind": "展會/賽事",
+        "name": "Orbea Fast Forward / E-Racing 電輔越野賽事",
+        "kind": "電輔車賽事",
         "mentions": 1,
         "sources": [
-          "Flow Mountain Bike"
+          "eMTB-News.de"
         ],
         "headlines": [
           {
-            "title": "Shimano NEXTgen | Meet the four riders selected for its new youth program",
-            "title_zh": "禧瑪諾 NEXTgen |認識為其新青年計劃選定的四名車手",
-            "url": "https://flowmountainbike.com/post-all/shimano-nextgen-ambassadors-annouced/",
-            "source": "Flow Mountain Bike"
+            "title": "Orbea Fast Forward Team: Bewerbt euch als Duo für 2027!",
+            "title_zh": "Orbea Fast Forward 團隊：以二人組身份申請 2027 年！",
+            "url": "https://www.emtb-news.de/news/orbea-fast-forward-team-bewerbung-2027/",
+            "source": "eMTB-News.de"
           }
         ]
       },
@@ -1585,15 +1598,15 @@
       "total_articles": 121,
       "complete_bikes": 12,
       "brands_tracked": 25,
-      "events_tracked": 12,
-      "reviews": 19,
-      "launches": 21,
+      "events_tracked": 13,
+      "reviews": 16,
+      "launches": 22,
       "recalls": 0,
       "by_bucket": {
         "race_event": 34,
-        "gear_tech": 62,
+        "gear_tech": 61,
         "complete_bike": 12,
-        "component_edrive": 13
+        "component_edrive": 14
       },
       "new_articles": 50,
       "new_bikes": 7
@@ -1715,13 +1728,13 @@
       "default_size": "L",
       "title_zh": "「我知道我獲勝的機會很小」- 塔德吉·波加查 (Tadej Pogačar) 確認他將參加 2027 年巴黎-魯貝的比賽",
       "model_3d": {
-        "glb_file": "models/archive/52ac69db07b4e5c2824ae28998ef3f1c5173533adb57dd9cc05ab7aad7679a6b/cyclingnews-i-know-my-chances-of-winning-are-sli.glb",
-        "preview_image": "models/archive/52ac69db07b4e5c2824ae28998ef3f1c5173533adb57dd9cc05ab7aad7679a6b/cyclingnews-i-know-my-chances-of-winning-are-sli_preview.png",
+        "glb_file": "models/archive/2e9ccdabf6ca5bfdbc2f11eecbb4fcfffa31c0b8eb6078550e80b161d4b89044/cyclingnews-i-know-my-chances-of-winning-are-sli.glb",
+        "preview_image": "models/archive/2e9ccdabf6ca5bfdbc2f11eecbb4fcfffa31c0b8eb6078550e80b161d4b89044/cyclingnews-i-know-my-chances-of-winning-are-sli_preview.png",
         "photo_calibration": null,
         "glb_sha256": "f7bdd2bb4ffb9a3431e1fc4306a49f6bcedbbe7628b207848f4d87960d20044e",
         "glb_bytes": 282684,
-        "manifest_file": "models/archive/52ac69db07b4e5c2824ae28998ef3f1c5173533adb57dd9cc05ab7aad7679a6b/cyclingnews-i-know-my-chances-of-winning-are-sli_qa_manifest.json",
-        "blender_script": "models/archive/52ac69db07b4e5c2824ae28998ef3f1c5173533adb57dd9cc05ab7aad7679a6b/cyclingnews-i-know-my-chances-of-winning-are-sli_blender_rebuild.py",
+        "manifest_file": "models/archive/2e9ccdabf6ca5bfdbc2f11eecbb4fcfffa31c0b8eb6078550e80b161d4b89044/cyclingnews-i-know-my-chances-of-winning-are-sli_qa_manifest.json",
+        "blender_script": "models/archive/2e9ccdabf6ca5bfdbc2f11eecbb4fcfffa31c0b8eb6078550e80b161d4b89044/cyclingnews-i-know-my-chances-of-winning-are-sli_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -1961,13 +1974,13 @@
       "default_size": "L",
       "title_zh": "此次黑色星期五 Specialized 優惠讓「最舒適」的 Roubaix SL8 降價超過 700 英鎊",
       "model_3d": {
-        "glb_file": "models/archive/af2457ae2686cd0042a5771d94b76044eead52cb0fb5c80abf8195e58d199192/cyclingnews-this-black-friday-specialized-deal-b.glb",
-        "preview_image": "models/archive/af2457ae2686cd0042a5771d94b76044eead52cb0fb5c80abf8195e58d199192/cyclingnews-this-black-friday-specialized-deal-b_preview.png",
+        "glb_file": "models/archive/ea24f2367a9e9ee64a5c5ab970ec7f7edee49266b50eb540922e6a137b4e2d68/cyclingnews-this-black-friday-specialized-deal-b.glb",
+        "preview_image": "models/archive/ea24f2367a9e9ee64a5c5ab970ec7f7edee49266b50eb540922e6a137b4e2d68/cyclingnews-this-black-friday-specialized-deal-b_preview.png",
         "photo_calibration": null,
         "glb_sha256": "e398fdc866f242d3cd678adf8b099f54a7ef2b8cc18ac52f4aaf4e825da2f072",
         "glb_bytes": 364384,
-        "manifest_file": "models/archive/af2457ae2686cd0042a5771d94b76044eead52cb0fb5c80abf8195e58d199192/cyclingnews-this-black-friday-specialized-deal-b_qa_manifest.json",
-        "blender_script": "models/archive/af2457ae2686cd0042a5771d94b76044eead52cb0fb5c80abf8195e58d199192/cyclingnews-this-black-friday-specialized-deal-b_blender_rebuild.py",
+        "manifest_file": "models/archive/ea24f2367a9e9ee64a5c5ab970ec7f7edee49266b50eb540922e6a137b4e2d68/cyclingnews-this-black-friday-specialized-deal-b_qa_manifest.json",
+        "blender_script": "models/archive/ea24f2367a9e9ee64a5c5ab970ec7f7edee49266b50eb540922e6a137b4e2d68/cyclingnews-this-black-friday-specialized-deal-b_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_horizontal_toptube",
@@ -2199,13 +2212,13 @@
       "default_size": "L",
       "title_zh": "黑色星期五 Rapha 2026：多種冬季套裝 50% 折扣",
       "model_3d": {
-        "glb_file": "models/archive/7b9fefc9aec1608d314dcd446eaf1c748729fccc49ab02a49902d28b88f9b6d1/cyclingnews-black-friday-rapha-2026.glb",
-        "preview_image": "models/archive/7b9fefc9aec1608d314dcd446eaf1c748729fccc49ab02a49902d28b88f9b6d1/cyclingnews-black-friday-rapha-2026_preview.png",
+        "glb_file": "models/archive/f3cdb001fc2b585bf77b1f29181e5eb5b01c3ddb9994cb07f886065045b65ca9/cyclingnews-black-friday-rapha-2026.glb",
+        "preview_image": "models/archive/f3cdb001fc2b585bf77b1f29181e5eb5b01c3ddb9994cb07f886065045b65ca9/cyclingnews-black-friday-rapha-2026_preview.png",
         "photo_calibration": null,
         "glb_sha256": "3b4648935d5050d4759d1d8a2325b5abb7c6a029b212a71dcfbfeb192c58bd11",
         "glb_bytes": 333832,
-        "manifest_file": "models/archive/7b9fefc9aec1608d314dcd446eaf1c748729fccc49ab02a49902d28b88f9b6d1/cyclingnews-black-friday-rapha-2026_qa_manifest.json",
-        "blender_script": "models/archive/7b9fefc9aec1608d314dcd446eaf1c748729fccc49ab02a49902d28b88f9b6d1/cyclingnews-black-friday-rapha-2026_blender_rebuild.py",
+        "manifest_file": "models/archive/f3cdb001fc2b585bf77b1f29181e5eb5b01c3ddb9994cb07f886065045b65ca9/cyclingnews-black-friday-rapha-2026_qa_manifest.json",
+        "blender_script": "models/archive/f3cdb001fc2b585bf77b1f29181e5eb5b01c3ddb9994cb07f886065045b65ca9/cyclingnews-black-friday-rapha-2026_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_vertical_front",
@@ -2455,13 +2468,13 @@
       "default_size": "L",
       "title_zh": "2,000 歐元的碳纖維公路車：接受測試的 Giant Defy Advanced 4",
       "model_3d": {
-        "glb_file": "models/archive/ee2ab4d472a0aa9511fe5bc59b845b8ff3f2afc08e71243e34b11ebbebd13d81/tour-magazin-a-carbon-road-bike-for-2-000-euros.glb",
-        "preview_image": "models/archive/ee2ab4d472a0aa9511fe5bc59b845b8ff3f2afc08e71243e34b11ebbebd13d81/tour-magazin-a-carbon-road-bike-for-2-000-euros_preview.png",
+        "glb_file": "models/archive/44906d686b092b9a3f79dc6180405b214c2a7de6dc1c0550ed552ea80f32c95f/tour-magazin-a-carbon-road-bike-for-2-000-euros.glb",
+        "preview_image": "models/archive/44906d686b092b9a3f79dc6180405b214c2a7de6dc1c0550ed552ea80f32c95f/tour-magazin-a-carbon-road-bike-for-2-000-euros_preview.png",
         "photo_calibration": null,
         "glb_sha256": "a7c0c2363ebc11167b9ade1d0ec15648cc5943d7b88d87086ba00f99c45af15d",
         "glb_bytes": 282684,
-        "manifest_file": "models/archive/ee2ab4d472a0aa9511fe5bc59b845b8ff3f2afc08e71243e34b11ebbebd13d81/tour-magazin-a-carbon-road-bike-for-2-000-euros_qa_manifest.json",
-        "blender_script": "models/archive/ee2ab4d472a0aa9511fe5bc59b845b8ff3f2afc08e71243e34b11ebbebd13d81/tour-magazin-a-carbon-road-bike-for-2-000-euros_blender_rebuild.py",
+        "manifest_file": "models/archive/44906d686b092b9a3f79dc6180405b214c2a7de6dc1c0550ed552ea80f32c95f/tour-magazin-a-carbon-road-bike-for-2-000-euros_qa_manifest.json",
+        "blender_script": "models/archive/44906d686b092b9a3f79dc6180405b214c2a7de6dc1c0550ed552ea80f32c95f/tour-magazin-a-carbon-road-bike-for-2-000-euros_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -2693,13 +2706,13 @@
       "default_size": "L",
       "title_zh": "Oakley Meta Vanguard AI 眼鏡可能是未來，但標誌性的 Jawbreaker 是我們最喜歡的黑色星期五週末太陽眼鏡優惠",
       "model_3d": {
-        "glb_file": "models/archive/b9b554c62933fed7adb5698b0c909f88475ef33923fa9eee41ea99da3464a9c4/cyclingnews-oakley-meta-vanguard-ai-glasses-may-.glb",
-        "preview_image": "models/archive/b9b554c62933fed7adb5698b0c909f88475ef33923fa9eee41ea99da3464a9c4/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_preview.png",
+        "glb_file": "models/archive/2be6a69cf377767094434e50363946d4bf5bbf38a2849589474cff4ba7c37531/cyclingnews-oakley-meta-vanguard-ai-glasses-may-.glb",
+        "preview_image": "models/archive/2be6a69cf377767094434e50363946d4bf5bbf38a2849589474cff4ba7c37531/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_preview.png",
         "photo_calibration": null,
         "glb_sha256": "b9f12042b1e6dc475f2eb6f9982298888860f151eafd0d291105ca1f86fa93e3",
         "glb_bytes": 335440,
-        "manifest_file": "models/archive/b9b554c62933fed7adb5698b0c909f88475ef33923fa9eee41ea99da3464a9c4/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_qa_manifest.json",
-        "blender_script": "models/archive/b9b554c62933fed7adb5698b0c909f88475ef33923fa9eee41ea99da3464a9c4/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_blender_rebuild.py",
+        "manifest_file": "models/archive/2be6a69cf377767094434e50363946d4bf5bbf38a2849589474cff4ba7c37531/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_qa_manifest.json",
+        "blender_script": "models/archive/2be6a69cf377767094434e50363946d4bf5bbf38a2849589474cff4ba7c37531/cyclingnews-oakley-meta-vanguard-ai-glasses-may-_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_horizontal_toptube",
@@ -2939,11 +2952,11 @@
       "default_size": "L",
       "title_zh": "不鏽鋼雕塑：Cicli Barco Piovan XCr 訂製礫石越野車 (Gravel)",
       "model_3d": {
-        "glb_file": "models/archive/5347a13e69b5dd0c1d4198631451895379022764a227cce11d34c7e4176085c6/tour-magazin-stainless-steel-sculpture.glb",
-        "preview_image": "models/archive/5347a13e69b5dd0c1d4198631451895379022764a227cce11d34c7e4176085c6/tour-magazin-stainless-steel-sculpture_preview.png",
+        "glb_file": "models/archive/acefbdfba40520daa4ac57a5c7dc79f1823eb25b4972ad52b621549f582a6c82/tour-magazin-stainless-steel-sculpture.glb",
+        "preview_image": "models/archive/acefbdfba40520daa4ac57a5c7dc79f1823eb25b4972ad52b621549f582a6c82/tour-magazin-stainless-steel-sculpture_preview.png",
         "photo_calibration": {
-          "calibrated_photo": "models/archive/5347a13e69b5dd0c1d4198631451895379022764a227cce11d34c7e4176085c6/tour-magazin-stainless-steel-sculpture_ref_calibrated.jpg",
-          "overlay_qa_image": "models/archive/5347a13e69b5dd0c1d4198631451895379022764a227cce11d34c7e4176085c6/tour-magazin-stainless-steel-sculpture_overlay_qa.png",
+          "calibrated_photo": "models/archive/acefbdfba40520daa4ac57a5c7dc79f1823eb25b4972ad52b621549f582a6c82/tour-magazin-stainless-steel-sculpture_ref_calibrated.jpg",
+          "overlay_qa_image": "models/archive/acefbdfba40520daa4ac57a5c7dc79f1823eb25b4972ad52b621549f582a6c82/tour-magazin-stainless-steel-sculpture_overlay_qa.png",
           "source_photo_url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_712,w_1068/q_auto:eco/tour/barco-03-002-copia-2_c5543abe7c9348d2bf5fc388990e46b2/the-customer-specifies-the-frame-details-and-specifications-of-the-cicli-barco-piovan-",
           "wheel_score": 656.9,
           "edge_support": 0.92,
@@ -2961,8 +2974,8 @@
         },
         "glb_sha256": "f5d58d66ec037403ae5894bf50d4fc4485d320a909bd112b90c4124e26ede6d6",
         "glb_bytes": 282684,
-        "manifest_file": "models/archive/5347a13e69b5dd0c1d4198631451895379022764a227cce11d34c7e4176085c6/tour-magazin-stainless-steel-sculpture_qa_manifest.json",
-        "blender_script": "models/archive/5347a13e69b5dd0c1d4198631451895379022764a227cce11d34c7e4176085c6/tour-magazin-stainless-steel-sculpture_blender_rebuild.py",
+        "manifest_file": "models/archive/acefbdfba40520daa4ac57a5c7dc79f1823eb25b4972ad52b621549f582a6c82/tour-magazin-stainless-steel-sculpture_qa_manifest.json",
+        "blender_script": "models/archive/acefbdfba40520daa4ac57a5c7dc79f1823eb25b4972ad52b621549f582a6c82/tour-magazin-stainless-steel-sculpture_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -3208,13 +3221,13 @@
       "default_size": "L",
       "title_zh": "評測：第 6 代 Santa Cruz Tallboy 不含 VPP，並且正在蓬勃發展",
       "model_3d": {
-        "glb_file": "models/archive/5fe3a96fb5ab5cd909a289ccf18b4fb373eb6e69ce35a07aab2938dcec3cd380/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr.glb",
-        "preview_image": "models/archive/5fe3a96fb5ab5cd909a289ccf18b4fb373eb6e69ce35a07aab2938dcec3cd380/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_preview.png",
+        "glb_file": "models/archive/7fd88413e08966edc31cba40fb66038267147da489458211967417909c9ef1f6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr.glb",
+        "preview_image": "models/archive/7fd88413e08966edc31cba40fb66038267147da489458211967417909c9ef1f6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_preview.png",
         "photo_calibration": null,
         "glb_sha256": "0ee83efaf16491fbad866d8a385a0437cdf66f5e58610b150f4a8b4e8761cdff",
         "glb_bytes": 333848,
-        "manifest_file": "models/archive/5fe3a96fb5ab5cd909a289ccf18b4fb373eb6e69ce35a07aab2938dcec3cd380/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_qa_manifest.json",
-        "blender_script": "models/archive/5fe3a96fb5ab5cd909a289ccf18b4fb373eb6e69ce35a07aab2938dcec3cd380/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_blender_rebuild.py",
+        "manifest_file": "models/archive/7fd88413e08966edc31cba40fb66038267147da489458211967417909c9ef1f6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_qa_manifest.json",
+        "blender_script": "models/archive/7fd88413e08966edc31cba40fb66038267147da489458211967417909c9ef1f6/bikerumor-the-gen-6-santa-cruz-tallboy-is-vpp-fr_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_vertical_front",
@@ -3448,13 +3461,13 @@
       "default_size": "L",
       "title_zh": "Favero 在黑色星期五對整個 Assioma PRO 系列領先的功率計踏板提供大幅折扣：踏板起價為 299 英鎊，最高可節省 150 英鎊！",
       "model_3d": {
-        "glb_file": "models/archive/5fa79c67acd735234510380ef3cd25c12d7693c2bcfb4c177d5771be1a7dd07f/road-cc-favero-has-huge-discounts-across-the-ent.glb",
-        "preview_image": "models/archive/5fa79c67acd735234510380ef3cd25c12d7693c2bcfb4c177d5771be1a7dd07f/road-cc-favero-has-huge-discounts-across-the-ent_preview.png",
+        "glb_file": "models/archive/d9282399262445bc67295596791309eba4547a3bb39557137b37c1b74763975b/road-cc-favero-has-huge-discounts-across-the-ent.glb",
+        "preview_image": "models/archive/d9282399262445bc67295596791309eba4547a3bb39557137b37c1b74763975b/road-cc-favero-has-huge-discounts-across-the-ent_preview.png",
         "photo_calibration": null,
         "glb_sha256": "76bcf59944f47d0a2300fd8f9f490c1c676a5958cc6e2b4810f4fc7696d5371e",
         "glb_bytes": 282684,
-        "manifest_file": "models/archive/5fa79c67acd735234510380ef3cd25c12d7693c2bcfb4c177d5771be1a7dd07f/road-cc-favero-has-huge-discounts-across-the-ent_qa_manifest.json",
-        "blender_script": "models/archive/5fa79c67acd735234510380ef3cd25c12d7693c2bcfb4c177d5771be1a7dd07f/road-cc-favero-has-huge-discounts-across-the-ent_blender_rebuild.py",
+        "manifest_file": "models/archive/d9282399262445bc67295596791309eba4547a3bb39557137b37c1b74763975b/road-cc-favero-has-huge-discounts-across-the-ent_qa_manifest.json",
+        "blender_script": "models/archive/d9282399262445bc67295596791309eba4547a3bb39557137b37c1b74763975b/road-cc-favero-has-huge-discounts-across-the-ent_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -3707,13 +3720,13 @@
       "default_size": "L",
       "title_zh": "ENVO 宣布首款全避震 eMTB – 經濟實惠的 M50",
       "model_3d": {
-        "glb_file": "models/archive/eba25cb03a4e667d8855279f06d52a6115ec46f5115e1c91d48cfe58e6b317d8/bikerumor-envo-announces-their-first-full-suspen.glb",
-        "preview_image": "models/archive/eba25cb03a4e667d8855279f06d52a6115ec46f5115e1c91d48cfe58e6b317d8/bikerumor-envo-announces-their-first-full-suspen_preview.png",
+        "glb_file": "models/archive/8588cf53f2ef669ce83e9cedc876e0b32cdea1b50d18595b808241e1cda05140/bikerumor-envo-announces-their-first-full-suspen.glb",
+        "preview_image": "models/archive/8588cf53f2ef669ce83e9cedc876e0b32cdea1b50d18595b808241e1cda05140/bikerumor-envo-announces-their-first-full-suspen_preview.png",
         "photo_calibration": null,
         "glb_sha256": "32517a1bb828a256392212de59c3d2c13ed94a408a62e48c94347e886682319b",
         "glb_bytes": 342512,
-        "manifest_file": "models/archive/eba25cb03a4e667d8855279f06d52a6115ec46f5115e1c91d48cfe58e6b317d8/bikerumor-envo-announces-their-first-full-suspen_qa_manifest.json",
-        "blender_script": "models/archive/eba25cb03a4e667d8855279f06d52a6115ec46f5115e1c91d48cfe58e6b317d8/bikerumor-envo-announces-their-first-full-suspen_blender_rebuild.py",
+        "manifest_file": "models/archive/8588cf53f2ef669ce83e9cedc876e0b32cdea1b50d18595b808241e1cda05140/bikerumor-envo-announces-their-first-full-suspen_qa_manifest.json",
+        "blender_script": "models/archive/8588cf53f2ef669ce83e9cedc876e0b32cdea1b50d18595b808241e1cda05140/bikerumor-envo-announces-their-first-full-suspen_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_vertical_front",
@@ -3934,13 +3947,13 @@
       "default_size": "L",
       "title_zh": "AMFLOW UE Carbon Pro 正在測試 – Avinox 為城市提供電力？",
       "model_3d": {
-        "glb_file": "models/archive/0615460b59ad84181a3243249aa0d6b1032afaff6affe72a7fe609e2ffb37c95/ebike-mtb-amflow-ue-carbon-pro.glb",
-        "preview_image": "models/archive/0615460b59ad84181a3243249aa0d6b1032afaff6affe72a7fe609e2ffb37c95/ebike-mtb-amflow-ue-carbon-pro_preview.png",
+        "glb_file": "models/archive/6ad9dff3c8c83c8505defe9b1df244a193d28415ce183355dba352e40425b570/ebike-mtb-amflow-ue-carbon-pro.glb",
+        "preview_image": "models/archive/6ad9dff3c8c83c8505defe9b1df244a193d28415ce183355dba352e40425b570/ebike-mtb-amflow-ue-carbon-pro_preview.png",
         "photo_calibration": null,
         "glb_sha256": "4d9f8f439e3895763f28ea4aabd48d7ba139d44f3e5f9d7546b5463e14b41bca",
         "glb_bytes": 289352,
-        "manifest_file": "models/archive/0615460b59ad84181a3243249aa0d6b1032afaff6affe72a7fe609e2ffb37c95/ebike-mtb-amflow-ue-carbon-pro_qa_manifest.json",
-        "blender_script": "models/archive/0615460b59ad84181a3243249aa0d6b1032afaff6affe72a7fe609e2ffb37c95/ebike-mtb-amflow-ue-carbon-pro_blender_rebuild.py",
+        "manifest_file": "models/archive/6ad9dff3c8c83c8505defe9b1df244a193d28415ce183355dba352e40425b570/ebike-mtb-amflow-ue-carbon-pro_qa_manifest.json",
+        "blender_script": "models/archive/6ad9dff3c8c83c8505defe9b1df244a193d28415ce183355dba352e40425b570/ebike-mtb-amflow-ue-carbon-pro_blender_rebuild.py",
         "frame_arch": "lowstep_monotube",
         "frame_arch_zh": "低跨點單下管車架 (Low-Step Monotube)",
         "suspension_type": "hardtail_rigid",
@@ -4219,11 +4232,11 @@
       "default_size": "L",
       "title_zh": "FOCUS AVENTURA² FS 6.9 評測：2026 年最佳 SUV 電輔車 (e-Bike)，兩全其美？",
       "model_3d": {
-        "glb_file": "models/archive/0f9aca9261937ef156b7f0b4a22847e9391db46dce23818fcb1cd0623c696dc3/ebike-mtb-focus-aventura-fs-6-9.glb",
-        "preview_image": "models/archive/0f9aca9261937ef156b7f0b4a22847e9391db46dce23818fcb1cd0623c696dc3/ebike-mtb-focus-aventura-fs-6-9_preview.png",
+        "glb_file": "models/archive/19bf19feea25484aee18b9629a12960d85a1a394c18f2139dd2edae4643bcb43/ebike-mtb-focus-aventura-fs-6-9.glb",
+        "preview_image": "models/archive/19bf19feea25484aee18b9629a12960d85a1a394c18f2139dd2edae4643bcb43/ebike-mtb-focus-aventura-fs-6-9_preview.png",
         "photo_calibration": {
-          "calibrated_photo": "models/archive/0f9aca9261937ef156b7f0b4a22847e9391db46dce23818fcb1cd0623c696dc3/ebike-mtb-focus-aventura-fs-6-9_ref_calibrated.jpg",
-          "overlay_qa_image": "models/archive/0f9aca9261937ef156b7f0b4a22847e9391db46dce23818fcb1cd0623c696dc3/ebike-mtb-focus-aventura-fs-6-9_overlay_qa.png",
+          "calibrated_photo": "models/archive/19bf19feea25484aee18b9629a12960d85a1a394c18f2139dd2edae4643bcb43/ebike-mtb-focus-aventura-fs-6-9_ref_calibrated.jpg",
+          "overlay_qa_image": "models/archive/19bf19feea25484aee18b9629a12960d85a1a394c18f2139dd2edae4643bcb43/ebike-mtb-focus-aventura-fs-6-9_overlay_qa.png",
           "source_photo_url": "https://ebike-mtb.com/wp-content/uploads/sites/2/2026/08/SUV_E_Bike_Vergleichstest_FOCUS-AVENTURA%C2%B2-FS-6.9-WEB-9250-3-1140x760.jpg",
           "wheel_score": 694.6,
           "edge_support": 0.97,
@@ -4241,8 +4254,8 @@
         },
         "glb_sha256": "84665627b81dba4ae2e175ba512b883a7a0a21db20ac2e91ec4498d6aaab8465",
         "glb_bytes": 358036,
-        "manifest_file": "models/archive/0f9aca9261937ef156b7f0b4a22847e9391db46dce23818fcb1cd0623c696dc3/ebike-mtb-focus-aventura-fs-6-9_qa_manifest.json",
-        "blender_script": "models/archive/0f9aca9261937ef156b7f0b4a22847e9391db46dce23818fcb1cd0623c696dc3/ebike-mtb-focus-aventura-fs-6-9_blender_rebuild.py",
+        "manifest_file": "models/archive/19bf19feea25484aee18b9629a12960d85a1a394c18f2139dd2edae4643bcb43/ebike-mtb-focus-aventura-fs-6-9_qa_manifest.json",
+        "blender_script": "models/archive/19bf19feea25484aee18b9629a12960d85a1a394c18f2139dd2edae4643bcb43/ebike-mtb-focus-aventura-fs-6-9_blender_rebuild.py",
         "frame_arch": "lowstep_monotube",
         "frame_arch_zh": "低跨點單下管車架 (Low-Step Monotube)",
         "suspension_type": "vertical_behind_st",
@@ -4521,11 +4534,11 @@
       "default_size": "L",
       "title_zh": "Specialized Turbo Vado 3 X 6.0 回顧 – 來一趟狂野的騎行？",
       "model_3d": {
-        "glb_file": "models/archive/be2dccd066e166e153089757f5c1f8b3f7a3deded6384fa6c1041509906bab19/ebike-mtb-specialized-turbo-vado-3-x-6-0.glb",
-        "preview_image": "models/archive/be2dccd066e166e153089757f5c1f8b3f7a3deded6384fa6c1041509906bab19/ebike-mtb-specialized-turbo-vado-3-x-6-0_preview.png",
+        "glb_file": "models/archive/84b660f7f43e6e62485390ae0dea21a82836e490515b0ac54b50895455e5e789/ebike-mtb-specialized-turbo-vado-3-x-6-0.glb",
+        "preview_image": "models/archive/84b660f7f43e6e62485390ae0dea21a82836e490515b0ac54b50895455e5e789/ebike-mtb-specialized-turbo-vado-3-x-6-0_preview.png",
         "photo_calibration": {
-          "calibrated_photo": "models/archive/be2dccd066e166e153089757f5c1f8b3f7a3deded6384fa6c1041509906bab19/ebike-mtb-specialized-turbo-vado-3-x-6-0_ref_calibrated.jpg",
-          "overlay_qa_image": "models/archive/be2dccd066e166e153089757f5c1f8b3f7a3deded6384fa6c1041509906bab19/ebike-mtb-specialized-turbo-vado-3-x-6-0_overlay_qa.png",
+          "calibrated_photo": "models/archive/84b660f7f43e6e62485390ae0dea21a82836e490515b0ac54b50895455e5e789/ebike-mtb-specialized-turbo-vado-3-x-6-0_ref_calibrated.jpg",
+          "overlay_qa_image": "models/archive/84b660f7f43e6e62485390ae0dea21a82836e490515b0ac54b50895455e5e789/ebike-mtb-specialized-turbo-vado-3-x-6-0_overlay_qa.png",
           "source_photo_url": "https://ebike-mtb.com/wp-content/uploads/sites/2/2026/08/SUV_E_Bike_Vergleichstest_Specialized-Turbo-Vado-3-X-6.0-WEB-8878-1-1140x760.jpg",
           "wheel_score": 714.5,
           "edge_support": 0.98,
@@ -4543,8 +4556,8 @@
         },
         "glb_sha256": "5d595cd976af139e448309035bfd37dbd2a5da85c5db08d86e12b1437df6a97e",
         "glb_bytes": 383836,
-        "manifest_file": "models/archive/be2dccd066e166e153089757f5c1f8b3f7a3deded6384fa6c1041509906bab19/ebike-mtb-specialized-turbo-vado-3-x-6-0_qa_manifest.json",
-        "blender_script": "models/archive/be2dccd066e166e153089757f5c1f8b3f7a3deded6384fa6c1041509906bab19/ebike-mtb-specialized-turbo-vado-3-x-6-0_blender_rebuild.py",
+        "manifest_file": "models/archive/84b660f7f43e6e62485390ae0dea21a82836e490515b0ac54b50895455e5e789/ebike-mtb-specialized-turbo-vado-3-x-6-0_qa_manifest.json",
+        "blender_script": "models/archive/84b660f7f43e6e62485390ae0dea21a82836e490515b0ac54b50895455e5e789/ebike-mtb-specialized-turbo-vado-3-x-6-0_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_horizontal_toptube",
@@ -4673,7 +4686,7 @@
       "title": "轮峰ROTOR成都洲际队加冕中国公路自行车职业联赛年度总冠军！",
       "title_zh": "輪峰ROTOR成都洲際隊加冕中國公路車職業聯賽年度總冠軍！",
       "url": "https://www.biketo.com/racing/57206.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -4700,7 +4713,7 @@
       "title": "波加查、沃勒林获2026金自行车奖 波加查确认将重返巴黎-鲁贝",
       "title_zh": "波加查、沃勒林獲2026年金自行車獎 波加查確認將重返巴黎-魯貝",
       "url": "https://www.biketo.com/news/57204.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -4727,7 +4740,7 @@
       "title": "拉博银行取代Visma冠名，但仅限沃斯与宝琳所在女子车队",
       "title_zh": "拉博銀行取代Visma冠名，但僅限沃斯與寶琳所在女子車隊",
       "url": "https://www.biketo.com/news/57202.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -4754,7 +4767,7 @@
       "title": "Garmin推出“带狗骑行”功能",
       "title_zh": "Garmin推出「帶狗騎車」功能",
       "url": "https://www.biketo.com/news/57201.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -4781,7 +4794,7 @@
       "title": "DARIMO发布SIGMA碳纤维曲柄以及原型盘片",
       "title_zh": "DARIMO發表SIGMA碳纖維曲柄以及原型盤片",
       "url": "https://www.biketo.com/product/57200.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產品"
@@ -4808,7 +4821,7 @@
       "title": "32英寸期货？Bike Ahead联合Stoll打造32寸瓜车项目！Polygon全能瓜改款成竞技瓜！XDS继续赞助阿斯塔纳车队？",
       "title_zh": "32吋期貨？Bike Ahead聯合Stoll打造32吋瓜車專案！Polygon全能瓜改款成競技瓜！XDS繼續贊助阿斯塔納車隊？",
       "url": "https://www.biketo.com/news/57199.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -4835,7 +4848,7 @@
       "title": "Visma退居二线：车队冠名权虚位以待",
       "title_zh": "Visma退居二線：車隊冠名權虛位以待",
       "url": "https://www.biketo.com/racing/57198.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -4862,7 +4875,7 @@
       "title": "自行车行业资讯周报 |Campagnolo在亏损2400万欧元后将目标瞄准OEM市场增长",
       "title_zh": "自行車產業資訊週報 |Campagnolo在虧損2400萬歐元後將目標瞄準OEM市場成長",
       "url": "https://www.biketo.com/industry/57196.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -4889,7 +4902,7 @@
       "title": "自行车行业可能面临新的关税， 引发本土自行车行业担忧",
       "title_zh": "自行車產業可能面臨新的關稅，引發本土自行車產業擔憂",
       "url": "https://www.biketo.com/news/57195.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -4916,7 +4929,7 @@
       "title": "业界拟终结三大环赛最后时刻中立化争议",
       "title_zh": "業界擬終結三大環賽最後時刻中立化爭議",
       "url": "https://www.biketo.com/news/57194.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -4948,7 +4961,7 @@
       "title": "新款Canyon Inflite公路越野车曝光：或引入UDH后尾钩，前叉间隙加大",
       "title_zh": "全新Canyon Inflite公路越野車曝光：或引進UDH後尾鉤，前叉間隙加大",
       "url": "https://www.biketo.com/news/57191.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -4975,7 +4988,7 @@
       "title": "罗格里奇：直视过退役，最后两周闪电签约",
       "title_zh": "羅格里奇：直視退役，最後兩週閃電簽約",
       "url": "https://www.biketo.com/racing/57190.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -5002,7 +5015,7 @@
       "title": "携手Visma车队与Nimbl 耐克重返职业自行车赛场",
       "title_zh": "攜手Visma車隊與Nimbl 耐吉重返職業自行車賽場",
       "url": "https://www.biketo.com/racing/57189.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -5029,7 +5042,7 @@
       "title": "波加查：在绝大多数车手群体中，兴奋剂问题已经不复存在",
       "title_zh": "波加查：在絕大多數車手群中，興奮劑問題已經不存在",
       "url": "https://www.biketo.com/racing/57188.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -5056,7 +5069,7 @@
       "title": "欧盟2027年起将强制要求电助力自行车电池配备数字护照",
       "title_zh": "歐盟2027年起將強制要求電力輔助自行車電池配備數位護照",
       "url": "https://www.biketo.com/industry/57187.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -5083,7 +5096,7 @@
       "title": "Storck再称“全球最快自行车”：Aerfast.5风阻降至191.5瓦",
       "title_zh": "Storck再稱「全球最快自行車」：Aerfast.5風阻降至191.5瓦",
       "url": "https://www.biketo.com/product/57186.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產品"
@@ -5110,7 +5123,7 @@
       "title": "教皇的\"座驾\"：Scott为良十四世定制的电助力车揭晓",
       "title_zh": "教宗的《座駕》：Scott為良十四世訂製的電助力車揭曉",
       "url": "https://www.biketo.com/product/57185.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產品"
@@ -5137,7 +5150,7 @@
       "title": "老牌BMX品牌Haro申请破产保护 被代工厂追讨286万美元",
       "title_zh": "老牌BMX品牌Haro申請破產保護 被代工廠追討286萬美元",
       "url": "https://www.biketo.com/industry/57184.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -5164,7 +5177,7 @@
       "title": "福特设计可充电车顶行李架：运输途中为电助力自行车充电",
       "title_zh": "福特設計可充電車頂行李架：運送途中為電助力自行車充電",
       "url": "https://www.biketo.com/news/57183.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -5191,7 +5204,7 @@
       "title": "把「请让一让」说成自己喜欢的样子｜明升铂METIS 智能铃声车灯，来了",
       "title_zh": "把「請讓一讓」說成自己喜歡的樣子｜明昇鉑METIS 智慧鈴聲車燈，來了",
       "url": "https://www.biketo.com/product/57182.html",
-      "published_at": "2026-11-30T02:31:37.588716+00:00",
+      "published_at": "2026-11-30T03:53:34.729574+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產品"
@@ -6038,8 +6051,8 @@
       "published_at": "2026-11-29T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Myles Rockwell's family has launched a community fundraiser to help cover medical expenses and his road to recovery. ( Photos: 1, Comments: 97 )",
-      "summary_zh": "邁爾斯·羅克韋爾的家人發起了一項社區籌款活動，以幫助支付醫療費用和他的康復之路。（圖：1，評測：97）",
+      "summary_raw": "Myles Rockwell's family has launched a community fundraiser to help cover medical expenses and his road to recovery. ( Photos: 1, Comments: 103 )",
+      "summary_zh": "邁爾斯·羅克韋爾的家人發起了一項社區籌款活動，以幫助支付醫療費用和他的康復之路。（圖：1，評測：103）",
       "takeaway_zh": "【新品/品牌動態】Pinkbike 公布新產品線、技術合作或品牌回歸消息。",
       "hero_image": "https://ep1.pinkbike.org/p2pb8288441/p2pb8288441.jpg",
       "brands": [],
@@ -6063,8 +6076,8 @@
       "published_at": "2026-11-29T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "DJ Brandt hits features across Oregon, Utah and Montana for his latest project. ( Comments: 16 )",
-      "summary_zh": "DJ Brandt 的最新項目遍布俄勒岡州、猶他州和蒙大拿州。（評論數：16）",
+      "summary_raw": "DJ Brandt hits features across Oregon, Utah and Montana for his latest project. ( Comments: 17 )",
+      "summary_zh": "DJ Brandt 的最新項目遍布俄勒岡州、猶他州和蒙大拿州。（評論數：17）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30572803/p2pb30572803.jpg",
       "brands": [],
@@ -7162,8 +7175,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Gift ideas for every mountain biker on your list. Bonus, lots of these things are on sale right now for Black Friday. ( Photos: 47, Comments: 76 )",
-      "summary_zh": "為您清單上的每位登山車 (MTB)手提供禮物創意。獎金，很多這樣的東西現在都在黑色星期五打折。（圖：47，評測：76）",
+      "summary_raw": "Gift ideas for every mountain biker on your list. Bonus, lots of these things are on sale right now for Black Friday. ( Photos: 47, Comments: 77 )",
+      "summary_zh": "為您清單上的每位登山車 (MTB)手提供禮物創意。獎金，很多這樣的東西現在都在黑色星期五打折。（圖：47，評測：77）",
       "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb27431030/p2pb27431030.jpg",
       "brands": [],
@@ -7187,8 +7200,8 @@
       "published_at": "2026-11-27T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Time to settle the age-old questions. ( Photos: 10, Comments: 225 )",
-      "summary_zh": "是時候解決這些古老的問題了。（圖：10，評測：225）",
+      "summary_raw": "Time to settle the age-old questions. ( Photos: 10, Comments: 228 )",
+      "summary_zh": "是時候解決這些古老的問題了。（圖：10，評測：228）",
       "takeaway_zh": "【賽事動態】NICA 青少年山地車聯盟賽事 相關車隊、選手與備戰情報（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30462266/p2pb30462266.jpg",
       "brands": [],
@@ -8147,41 +8160,246 @@
       "is_new": false
     },
     {
-      "id": "flow_mtb_00",
-      "source_id": "flow_mtb",
-      "source_name": "Flow Mountain Bike",
-      "source_lang": "en",
-      "title": "Gravel ‘n Granite returns to Tenterfield, NSW, in March 2027",
-      "title_zh": "Gravel ‘n Granite 將於 2027 年 3 月重返新南威爾斯州坦特菲爾德",
-      "url": "https://flowmountainbike.com/features-all/gravel-n-granite-tenterfield-2027/",
-      "published_at": "2026-11-20T02:01:43+00:00",
-      "author": "Colin Levitch",
+      "id": "emtb_news_00",
+      "source_id": "emtb_news",
+      "source_name": "eMTB-News.de",
+      "source_lang": "de",
+      "title": "TRP E.A.S.I.: AutoShift mit Avinox-Motor",
+      "title_zh": "TRP E.A.S.I.：採用 Avinox 引擎的 AutoShift",
+      "url": "https://www.emtb-news.de/news/trp-e-a-s-i-autoshift-mit-avinox-motor/",
+      "published_at": "2026-11-20T15:05:50+00:00",
+      "author": "Redaktion",
       "categories": [
-        "Features",
-        "Racing",
-        "gravel",
-        "gravel n granite",
-        "Tenterfield"
+        "E Bike Schaltung"
       ],
-      "summary_raw": "Gravel ‘n Granite is returning to Tenterfield, NSW, from March 5-7, 2027. Touring the granite-strewn hills around town, the courses are built on adventure. While there are some open, champagne gravel roads, you should also expect rugged climbs, technical descents, and most of all",
-      "summary_zh": "Gravel ‘n Granite 將於 2027 年 3 月 5 日至 7 日返回新南威爾斯州坦特菲爾德。遊覽城鎮周圍遍布花崗岩的山丘，這些球場以冒險為主題。雖然有一些開放的香檳碎石路，但您應該",
-      "takeaway_zh": "【賽事動態】NICA 青少年山地車聯盟賽事 相關車隊、選手與備戰情報（Wahoo）。",
-      "hero_image": "https://d36myxw5t262l6.cloudfront.net/wp-content/uploads/2026/11/19161341/20250301-GnG-Tenterfield_001_12P_8931_4K.jpg",
+      "summary_raw": "TRP und Avinox bringen AutoShift und SmoothShift in Serie. Das 10-fach-Schaltwerk steckt im neuen Amflow UE Carbon.",
+      "summary_zh": "TRP 和 Avinox 將 AutoShift 和 SmoothShift 投入大量生產。10 速後變速器位於新款 Amflow UE Carbon 中。",
+      "takeaway_zh": "【賽事動態】歐洲自行車展 (European Bike Show / Eurobike) 相關車隊、選手與備戰情報（Avinox / DJI、TRP、Amflow）。",
+      "hero_image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/trp-easi-rd-t7010e-s-10s-derailleur-1200x800.jpeg",
       "brands": [
         {
-          "name": "Wahoo",
-          "type": "車錶/訓練台"
+          "name": "Avinox / DJI",
+          "type": "電輔系統"
+        },
+        {
+          "name": "TRP",
+          "type": "煞車/傳動"
+        },
+        {
+          "name": "Amflow",
+          "type": "整車品牌"
         }
       ],
       "events": [
         {
-          "name": "NICA 青少年山地車聯盟賽事",
-          "kind": "青少年賽事"
+          "name": "歐洲自行車展 (European Bike Show / Eurobike)",
+          "kind": "產業展會"
+        }
+      ],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
+        "signal": "新品/動態"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "emtb_news_01",
+      "source_id": "emtb_news",
+      "source_name": "eMTB-News.de",
+      "source_lang": "de",
+      "title": "Dynamic AirForce Max Pro: 280 km/h zum Trockenblasen",
+      "title_zh": "Dynamic AirForce Max Pro：乾吹時速 280 公里/小時",
+      "url": "https://www.emtb-news.de/news/dynamic-airforce-max-pro/",
+      "published_at": "2026-11-20T11:04:23+00:00",
+      "author": "Redaktion",
+      "categories": [
+        "E-MTB-Ausrüstung"
+      ],
+      "summary_raw": "Dynamic legt beim Fahrradgebläse nach: Der AirForce Max Pro bietet mehr Schub und einen größeren Akku.",
+      "summary_zh": "Dynamic 正在提高自行車鼓風機的賭注：AirForce Max Pro 提供更大的推力和更大的電池。",
+      "takeaway_zh": "【產業情報】Dynamic 相關最新報導（eMTB-News.de）。",
+      "hero_image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/dynamic-airfore-pro-titel-1200x800.jpg",
+      "brands": [
+        {
+          "name": "Dynamic",
+          "type": "保養清潔"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "emtb_news_02",
+      "source_id": "emtb_news",
+      "source_name": "eMTB-News.de",
+      "source_lang": "de",
+      "title": "Orbea Fast Forward Team: Bewerbt euch als Duo für 2027!",
+      "title_zh": "Orbea Fast Forward 團隊：以二人組身份申請 2027 年！",
+      "url": "https://www.emtb-news.de/news/orbea-fast-forward-team-bewerbung-2027/",
+      "published_at": "2026-11-20T06:30:37+00:00",
+      "author": "Gastautor",
+      "categories": [
+        "E-Racing",
+        "magazin_feature",
+        "Orbea Fast Forward"
+      ],
+      "summary_raw": "Orbea Fast Forward sucht zwei neue Crewmitglieder: Gesucht wird ein Duo aus Freiburg und Umgebung für Camps, Events und Community Ride Outs.",
+      "summary_zh": "Orbea Fast Forward 正在尋找兩名新船員：我們正在尋找來自弗萊堡及週邊地區的兩人參加營地、活動和社區騎行活動。",
+      "takeaway_zh": "【賽事動態】Orbea Fast Forward / E-Racing 電輔越野賽事 相關車隊、選手與備戰情報（Orbea）。",
+      "hero_image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/fast-forward-titelbild-1200x800.jpg",
+      "brands": [
+        {
+          "name": "Orbea",
+          "type": "整車品牌"
+        }
+      ],
+      "events": [
+        {
+          "name": "Orbea Fast Forward / E-Racing 電輔越野賽事",
+          "kind": "電輔車賽事"
         }
       ],
       "classification": {
         "bucket": "gear_tech",
         "bucket_zh": "裝備與綜合",
+        "signal": "新品/動態"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "emtb_news_03",
+      "source_id": "emtb_news",
+      "source_name": "eMTB-News.de",
+      "source_lang": "de",
+      "title": "Geile Teile #18 – Herbst-Edition: Fünf Lieblingsprodukte der Redaktion",
+      "title_zh": "Horny Parts #18 – 秋季版：編輯最喜歡的五款產品",
+      "url": "https://www.emtb-news.de/news/geile-teile-18-herbst-edition/",
+      "published_at": "2026-11-19T11:00:00+00:00",
+      "author": "Hannes",
+      "categories": [
+        "E-Bike Kleidung",
+        "E-Bike Reifen: das ultimative Tuning",
+        "E-Bike-Reinigung / Pflegemittel",
+        "magazin_feature",
+        "popular"
+      ],
+      "summary_raw": "Fünf geile Teile im Herbst-Special: Wir zeigen euch wasserdichte Socken, mobile Bike-Reiniger, grobe Reifen, Latzhosen gegen Regen und mehr.",
+      "summary_zh": "秋季特輯中的五件很酷的單品：我們將向您展示防水襪、移動自行車清潔劑、粗輪胎、防雨工裝褲等。",
+      "takeaway_zh": "【產業情報】FOX 相關最新報導（eMTB-News.de）。",
+      "hero_image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/titel-gt-1200x800.jpg",
+      "brands": [
+        {
+          "name": "FOX",
+          "type": "避震系統"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "emtb_news_04",
+      "source_id": "emtb_news",
+      "source_name": "eMTB-News.de",
+      "source_lang": "de",
+      "title": "European Bike Show 2027: Drei Hallen nahezu ausgebucht",
+      "title_zh": "2027 年歐洲自行車展：三個展廳幾乎全部訂滿",
+      "url": "https://www.emtb-news.de/news/european-bike-show-2027-hallen-aussteller/",
+      "published_at": "2026-11-19T08:45:30+00:00",
+      "author": "Redaktion",
+      "categories": [
+        "Events & Messen"
+      ],
+      "summary_raw": "Drei Hallen fast belegt: Die European Bike Show 2027 stellt mehr Fläche in Aussicht. Scott und Stevens sind dabei.",
+      "summary_zh": "三個展廳幾乎已滿：2027 年歐洲自行車展預計提供更多空間。斯科特和史蒂文斯在那裡。",
+      "takeaway_zh": "【展會/陣容】歐洲自行車展 (European Bike Show / Eurobike) 最新參展規模、陣容或區域擴張消息。",
+      "hero_image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/towards-tomorrow-2027-1200x800.jpg",
+      "brands": [
+        {
+          "name": "Scott",
+          "type": "整車品牌"
+        },
+        {
+          "name": "Bulls",
+          "type": "整車品牌"
+        },
+        {
+          "name": "Shimano",
+          "type": "傳動/電輔系統"
+        },
+        {
+          "name": "Avinox / DJI",
+          "type": "電輔系統"
+        },
+        {
+          "name": "Bosch",
+          "type": "電輔系統"
+        },
+        {
+          "name": "Schwalbe",
+          "type": "輪胎"
+        }
+      ],
+      "events": [
+        {
+          "name": "歐洲自行車展 (European Bike Show / Eurobike)",
+          "kind": "產業展會"
+        }
+      ],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "新品/動態"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "emtb_news_05",
+      "source_id": "emtb_news",
+      "source_name": "eMTB-News.de",
+      "source_lang": "de",
+      "title": "Avinox Herbst-Update 2026: Was bekommt euer E-Bike?",
+      "title_zh": "Avinox 2026 年秋季更新：您的電輔車 (e-Bike)會得到什麼？",
+      "url": "https://www.emtb-news.de/news/avinox-herbst-update-2026/",
+      "published_at": "2026-11-19T07:32:49+00:00",
+      "author": "Redaktion",
+      "categories": [
+        "Software",
+        "popular"
+      ],
+      "summary_raw": "Avinox erweitert App und Antrieb. Wir zeigen die Funktionen und die Voraussetzungen für bestehende Bikes.",
+      "summary_zh": "Avinox 擴展了應用程式和驅動器。我們展示現有自行車的功能和要求。",
+      "takeaway_zh": "【電輔/軟體升級】Avinox / DJI、TRP 推出最新電輔整合或韌體更新，強化自動變速與系統連通性。",
+      "hero_image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/avinox-herbst-update-1200x800.jpg",
+      "brands": [
+        {
+          "name": "Avinox / DJI",
+          "type": "電輔系統"
+        },
+        {
+          "name": "TRP",
+          "type": "煞車/傳動"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
         "signal": "新品/動態"
       },
       "bike_slug": null,
@@ -8222,54 +8440,6 @@
         "signal": "產品評測"
       },
       "bike_slug": "ebike-mtb-amflow-ue-carbon-pro",
-      "is_new": true
-    },
-    {
-      "id": "flow_mtb_01",
-      "source_id": "flow_mtb",
-      "source_name": "Flow Mountain Bike",
-      "source_lang": "en",
-      "title": "2026 Trek Marlin 6 Review | A whole lotta bike for not a lotta money",
-      "title_zh": "2026 Trek Marlin 6 回顧 |一輛整輛自行車不用花很多錢",
-      "url": "https://flowmountainbike.com/tests/2026-trek-marlin-6-review/",
-      "published_at": "2026-11-16T03:10:53+00:00",
-      "author": "Michael Cooper",
-      "categories": [
-        "Bikes",
-        "Reviews",
-        "CUES",
-        "Marlin",
-        "Marlin 6"
-      ],
-      "summary_raw": "Michael reviews the Trek Marlin 6 The Trek Marlin is a wildly popular entry point into mountain biking. This budget-friendly hardtail is a mainstay of youth events like the Rocky Trail Academy series and NSW Schools Championships because it is a well-priced, fairly capable platfo",
-      "summary_zh": "Michael 評論 Trek Marlin 6 Trek Marlin 是廣受歡迎的登山車入門產品。這款經濟實惠的硬尾車是 Rocky Trail Academy 系列和 NSW Schools Cham 等青少年活動的中流砥柱",
-      "takeaway_zh": "【實測評鑑】Flow Mountain Bike 對 Trek、Giant、Shimano 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://d36myxw5t262l6.cloudfront.net/wp-content/uploads/2026/11/07141214/FlowMTB-5839-TrekMarlin6.jpg",
-      "brands": [
-        {
-          "name": "Trek",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Giant",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Shimano",
-          "type": "傳動/電輔系統"
-        },
-        {
-          "name": "RockShox",
-          "type": "避震系統"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產品評測"
-      },
-      "bike_slug": null,
       "is_new": true
     },
     {
@@ -8315,107 +8485,6 @@
         "signal": "產品評測"
       },
       "bike_slug": "ebike-mtb-focus-aventura-fs-6-9",
-      "is_new": true
-    },
-    {
-      "id": "flow_mtb_02",
-      "source_id": "flow_mtb",
-      "source_name": "Flow Mountain Bike",
-      "source_lang": "en",
-      "title": "Santa Cruz Blur Review | A Luxurious XC Bike That Waves Goodbye To The Old School",
-      "title_zh": "聖克魯斯模糊評論|告別舊派的豪華 XC 自行車",
-      "url": "https://flowmountainbike.com/tests/santa-cruz-blur-5-cc-xtr-rsv-review-2027/",
-      "published_at": "2026-11-12T06:00:38+00:00",
-      "author": "Wil Barrett",
-      "categories": [
-        "Bikes",
-        "Reviews",
-        "Santa Cruz",
-        "santa cruz blur",
-        "xc bike"
-      ],
-      "summary_raw": "Wil reviews the 2027 Santa Cruz Blur 5 Coming off the back of testing the latest Tallboy, I was eager to see what the new 5th generation Blur had to offer. I owned a VPP-equipped Blur 3 some years ago, and while I never rode the Blur 4, I spent plenty of time on its […] The post ",
-      "summary_zh": "Wil 評測 2027 Santa Cruz Blur 5 在測試了最新的 Tallboy 後，我很想看看新的第 5 代 Blur 能提供什麼。幾年前我擁有一台配備 VPP 的 Blur 3，雖然我從來沒有",
-      "takeaway_zh": "【實測評鑑】Flow Mountain Bike 對 Santa Cruz、Cervelo 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://d36myxw5t262l6.cloudfront.net/wp-content/uploads/2026/11/08125629/2027-Santa-Cruz-Blur-CC-XTR-RSV-02711.jpg",
-      "brands": [
-        {
-          "name": "Santa Cruz",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Cervelo",
-          "type": "整車品牌"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "flow_mtb_03",
-      "source_id": "flow_mtb",
-      "source_name": "Flow Mountain Bike",
-      "source_lang": "en",
-      "title": "Shimano NEXTgen | Meet the four riders selected for its new youth program",
-      "title_zh": "禧瑪諾 NEXTgen |認識為其新青年計劃選定的四名車手",
-      "url": "https://flowmountainbike.com/post-all/shimano-nextgen-ambassadors-annouced/",
-      "published_at": "2026-11-10T22:52:00+00:00",
-      "author": "Colin Levitch",
-      "categories": [
-        "Industry",
-        "News",
-        "nextgen",
-        "Sea Otter",
-        "Shimano"
-      ],
-      "summary_raw": "Shimano Australia has announced the first four young mountain bikers selected for its new youth development program, NEXTgen. The program was initially set to take on two riders. But after receiving 62 applications, Shimano expanded the intake to four: Jessica Ryles, Indiana Brad",
-      "summary_zh": "禧玛诺澳大利亚公司宣布首批四名年轻山地自行车运动员被选入其新的青少年发展计划 NEXTgen。该计划最初计划容纳两名骑手。但在收到 62 份申请后，Shim",
-      "takeaway_zh": "【賽事動態】Sea Otter Classic 自行車嘉年華 相關車隊、選手與備戰情報（Shimano、Specialized、Canyon）。",
-      "hero_image": "https://d36myxw5t262l6.cloudfront.net/wp-content/uploads/2026/11/11082842/CMP-SeaOtter26_Shimano-HighRes-8833.jpg",
-      "brands": [
-        {
-          "name": "Shimano",
-          "type": "傳動/電輔系統"
-        },
-        {
-          "name": "Specialized",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Canyon",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Focus",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Scott",
-          "type": "整車品牌"
-        },
-        {
-          "name": "FOX",
-          "type": "避震系統"
-        }
-      ],
-      "events": [
-        {
-          "name": "Sea Otter Classic 自行車嘉年華",
-          "kind": "展會/賽事"
-        }
-      ],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
       "is_new": true
     },
     {
@@ -8486,98 +8555,6 @@
         "signal": "產品評測"
       },
       "bike_slug": "ebike-mtb-specialized-turbo-vado-3-x-6-0",
-      "is_new": true
-    },
-    {
-      "id": "flow_mtb_04",
-      "source_id": "flow_mtb",
-      "source_name": "Flow Mountain Bike",
-      "source_lang": "en",
-      "title": "Continental Tyre Review | Argotal, Kryptotal & Xynotal Tyres",
-      "title_zh": "马牌轮胎评论| Argotal、Kryptotal 和 Xynotal 轮胎",
-      "url": "https://flowmountainbike.com/tests/continental-tyre-review-argotal-kryptotal-xynotal-tyres/",
-      "published_at": "2026-11-08T23:04:41+00:00",
-      "author": "Wil Barrett",
-      "categories": [
-        "Parts",
-        "Reviews",
-        "Continental",
-        "continental argotal",
-        "continental kryptotal"
-      ],
-      "summary_raw": "Flow reviews the Continental gravity tyre range A few years back, Continental pulled the wrappers off a completely new range of mountain bike tyres, featuring five new tread patterns. The lineup is designed to cover everything from trail riding on dry and rocky singletrack, throu",
-      "summary_zh": "Flow 回顧 Continental 重力輪胎系列 幾年前，Continental 推出了全新的登山車輪胎系列，具有五種新的胎面花紋。該陣容旨在涵蓋",
-      "takeaway_zh": "【實測評鑑】Flow Mountain Bike 對 Continental、Maxxis 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://flowmountainbike.com/wp-content/uploads/2022/12/Continental-Argotal-Super-Soft-Tyre-06717.jpg",
-      "brands": [
-        {
-          "name": "Continental",
-          "type": "輪胎"
-        },
-        {
-          "name": "Maxxis",
-          "type": "輪胎"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "component_edrive",
-        "bucket_zh": "零組件與電輔",
-        "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "flow_mtb_05",
-      "source_id": "flow_mtb",
-      "source_name": "Flow Mountain Bike",
-      "source_lang": "en",
-      "title": "First Look | Shimano releases the updated EP810 e-MTB motor",
-      "title_zh": "第一眼 | Shimano 发布更新版 EP810 e-MTB 电机",
-      "url": "https://flowmountainbike.com/post-all/shimano-ep810-emtb-motor/",
-      "published_at": "2026-11-06T08:00:07+00:00",
-      "author": "Nick Martin",
-      "categories": [
-        "New Gear and Bikes",
-        "News",
-        "avinox",
-        "Bosch CX",
-        "e-MTB"
-      ],
-      "summary_raw": "Almost six years after launching the original EP800 e-MTB motor and four years after the updated EP801, Shimano has unveiled its latest drive unit, the EP810. Shimano’s drive units have been widely adopted for years and were fitted to some of the earliest e-MTBs we had through Fl",
-      "summary_zh": "在推出原版 EP800 e-MTB 电机近六年以及更新版 EP801 四年后，Shimano 推出了最新的驱动装置 EP810。Shimano 的驱动装置已被广泛采用多年",
-      "takeaway_zh": "【電輔/軟體升級】Shimano、Giant、Orbea 推出最新電輔整合或韌體更新，強化自動變速與系統連通性。",
-      "hero_image": "https://d36myxw5t262l6.cloudfront.net/wp-content/uploads/2026/11/03143143/SHIMANO-DU-EP810-Lifestyle-Images-11-2bcfdb.jpg",
-      "brands": [
-        {
-          "name": "Shimano",
-          "type": "傳動/電輔系統"
-        },
-        {
-          "name": "Giant",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Orbea",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Avinox / DJI",
-          "type": "電輔系統"
-        },
-        {
-          "name": "Bosch",
-          "type": "電輔系統"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "component_edrive",
-        "bucket_zh": "零組件與電輔",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
       "is_new": true
     },
     {
