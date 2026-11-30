@@ -238,7 +238,7 @@ async function switchTopPage(page, { updateHash = true } = {}) {
     const mod = await import("./sales_dashboard.js?v=2.4.1");
     await mod.mountSalesDashboard(salesMain);
   } else if (next === "seo" && seoMain) {
-    const mod = await import("./seo_dashboard.js?v=2.5.0");
+    const mod = await import("./seo_dashboard.js?v=2.6.1");
     await mod.mountSeoDashboard(seoMain);
   } else if (next === "history" && historyMain) {
     const mod = await import("./history_dashboard.js?v=2.6.0");

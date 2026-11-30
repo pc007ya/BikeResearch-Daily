@@ -127,20 +127,178 @@ function getCategoryMeta(catId) {
   };
 }
 
+function olsSlope(series) {
+  const n = series.length;
+  if (n < 2) return 0;
+  const xMean = (n - 1) / 2;
+  const yMean = series.reduce((s, v) => s + v, 0) / n;
+  let num = 0;
+  let den = 0;
+  for (let i = 0; i < n; i++) {
+    num += (i - xMean) * (series[i] - yMean);
+    den += (i - xMean) * (i - xMean);
+  }
+  return den > 0 ? num / den : 0;
+}
+
+function getRowForecast(r) {
+  if (r.forecast && typeof r.forecast.forecast_7d_pct === "number") return r.forecast;
+  const raw = (r.daily_30d || []).map((v) => Number(v) || 0);
+  let eff = raw.length >= 14 ? raw.slice(0, -1) : [...raw];
+  if (eff.length >= 14) {
+    const prev6 = eff.slice(-7, -1).reduce((s, v) => s + v, 0) / 6;
+    if (prev6 >= 15 && eff[eff.length - 1] < prev6 * 0.35) eff = eff.slice(0, -1);
+  }
+  if (!eff.length) eff = Array(14).fill(Number(r.score_30d) || 20);
+  const r7 = eff.slice(-7);
+  const r14 = eff.slice(-14);
+  const base7 = r7.reduce((s, v) => s + v, 0) / r7.length;
+  const baseAll = eff.reduce((s, v) => s + v, 0) / eff.length;
+  let stepSlope = 0.65 * olsSlope(r14) + 0.35 * olsSlope(eff);
+  let cur = base7;
+  const dailyPred = [];
+  for (let i = 0; i < 7; i++) {
+    stepSlope *= 0.85;
+    cur = Math.max(0, Math.min(100, cur + stepSlope + (baseAll - cur) * 0.03));
+    dailyPred.push(Math.round(cur));
+  }
+  const predAvg = dailyPred.reduce((s, v) => s + v, 0) / 7;
+  const seriesPct = ((predAvg - base7) / Math.max(base7, 8)) * 100;
+  const wow = Number(r.wow_pct || 0);
+  const mom = Number(r.momentum_7v30_pct || 0);
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  const f7 = Number(
+    clamp(
+      0.4 * clamp(seriesPct, -40, 60) + 0.35 * clamp(wow * 0.55, -35, 60) + 0.25 * clamp(mom * 0.45, -30, 55),
+      -40,
+      75
+    ).toFixed(1)
+  );
+  const f30 = Number(clamp(f7 * 0.65 + clamp(mom * 0.25, -25, 35), -35, 55).toFixed(1));
+  const s7 = Number(r.score_7d || 20);
+  const s30 = Number(r.score_30d || s7);
+  const fScore = Number(clamp(s7 * (1 + f7 / 160) + (s30 - s7) * 0.08, 12, 100).toFixed(1));
+  const mean14 = r14.reduce((s, v) => s + v, 0) / r14.length;
+  const var14 = r14.reduce((s, v) => s + (v - mean14) ** 2, 0) / r14.length;
+  const band = Number(clamp(5.5 + (Math.sqrt(var14) / Math.max(mean14, 10)) * 14, 4.5, 24).toFixed(1));
+  const signalMass = Number(r.wiki_30d || 0) + Number(r.news_30d || 0) * 8;
+  const conf =
+    signalMass >= 500 && ((r.wiki_7d || 0) >= 40 || (r.news_7d || 0) >= 20)
+      ? "高"
+      : signalMass >= 120 && ((r.wiki_7d || 0) >= 10 || (r.news_7d || 0) >= 6)
+        ? "中"
+        : "觀察";
+  const signal =
+    f7 >= 12 ? "強勢看漲" : f7 >= 3 ? "溫和上升" : f7 <= -8 ? "明顯回落" : f7 <= -3 ? "小幅降溫" : s7 >= 60 ? "高檔盤整" : "平穩持平";
+  return {
+    forecast_score_7d: fScore,
+    forecast_7d_pct: f7,
+    forecast_30d_pct: f30,
+    band_pct: band,
+    trend_signal: signal,
+    confidence_zh: conf,
+    daily_forecast_7d: dailyPred,
+  };
+}
+
+function forecastSignalClass(signal) {
+  if (signal === "強勢看漲") return "hot";
+  if (signal === "溫和上升") return "pos";
+  if (signal === "明顯回落") return "neg";
+  if (signal === "小幅降溫") return "cool";
+  return "neutral";
+}
+
+function buildForecastTrajectorySvg(actualSeries, forecastSeries, bandPct, isPositive) {
+  const hist = actualSeries.length ? actualSeries : Array(29).fill(30);
+  const pred = forecastSeries.length ? forecastSeries : Array(7).fill(hist[hist.length - 1] || 30);
+  const upper = pred.map((v, i) => Math.min(100, v * (1 + ((bandPct / 100) * (i + 1)) / 7)));
+  const lower = pred.map((v, i) => Math.max(0, v * (1 - ((bandPct / 100) * (i + 1)) / 7)));
+
+  const allVals = [...hist, ...upper, ...lower];
+  const maxV = Math.max(...allVals, 20);
+  const minV = Math.max(0, Math.min(...allVals, 0) - 4);
+  const span = Math.max(maxV - minV, 12);
+
+  const W = 520;
+  const H = 136;
+  const padL = 28;
+  const padR = 20;
+  const padT = 16;
+  const padB = 22;
+  const totalPts = hist.length + pred.length;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+
+  const px = (idx) => padL + (idx / Math.max(totalPts - 1, 1)) * plotW;
+  const py = (val) => padT + plotH - ((val - minV) / span) * plotH;
+
+  const histPts = hist.map((v, i) => `${px(i).toFixed(1)},${py(v).toFixed(1)}`).join(" ");
+  const splitIdx = hist.length - 1;
+  const splitX = px(splitIdx);
+  const lastHistVal = hist[splitIdx];
+
+  const predChain = [lastHistVal, ...pred];
+  const predPts = predChain
+    .map((v, i) => `${px(splitIdx + i).toFixed(1)},${py(v).toFixed(1)}`)
+    .join(" ");
+
+  const upperPoly = [
+    `${splitX.toFixed(1)},${py(lastHistVal).toFixed(1)}`,
+    ...upper.map((v, i) => `${px(splitIdx + 1 + i).toFixed(1)},${py(v).toFixed(1)}`),
+  ];
+  const lowerPoly = [
+    ...lower
+      .map((v, i) => `${px(splitIdx + 1 + i).toFixed(1)},${py(v).toFixed(1)}`)
+      .reverse(),
+    `${splitX.toFixed(1)},${py(lastHistVal).toFixed(1)}`,
+  ];
+  const bandPolygon = [...upperPoly, ...lowerPoly].join(" ");
+
+  const fcColor = isPositive ? "#1d634f" : "#c84b28";
+  const bandFill = isPositive ? "rgba(29,99,79,0.14)" : "rgba(200,75,40,0.14)";
+  const endX = px(totalPts - 1);
+  const endY = py(pred[pred.length - 1]);
+
+  return `
+    <svg viewBox="0 0 ${W} ${H}" class="seo-fc-svg" role="img" aria-label="近30日實測與未來7日搜尋流量預測曲線">
+      <line x1="${padL}" y1="${py(minV + span * 0.5).toFixed(1)}" x2="${W - padR}" y2="${py(minV + span * 0.5).toFixed(1)}" stroke="rgba(23,23,21,0.08)" stroke-dasharray="3,3" />
+      <rect x="${splitX.toFixed(1)}" y="${padT}" width="${(W - padR - splitX).toFixed(1)}" height="${plotH}" fill="rgba(200,75,40,0.045)" rx="3" />
+      <polygon points="${bandPolygon}" fill="${bandFill}" />
+      <polyline points="${histPts}" fill="none" stroke="#171715" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="${splitX.toFixed(1)}" y1="${padT}" x2="${splitX.toFixed(1)}" y2="${padT + plotH}" stroke="rgba(23,23,21,0.28)" stroke-dasharray="3,3" />
+      <polyline points="${predPts}" fill="none" stroke="${fcColor}" stroke-width="2.4" stroke-dasharray="5,3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="${splitX.toFixed(1)}" cy="${py(lastHistVal).toFixed(1)}" r="3.2" fill="#171715" />
+      <circle cx="${endX.toFixed(1)}" cy="${endY.toFixed(1)}" r="3.6" fill="${fcColor}" />
+      <text x="${padL}" y="${H - 5}" font-size="9.5" fill="#7c7970">30 天前</text>
+      <text x="${(splitX - 10).toFixed(1)}" y="${H - 5}" font-size="9.5" font-weight="600" fill="#171715">今日</text>
+      <text x="${(W - padR - 40).toFixed(1)}" y="${H - 5}" font-size="9.5" font-weight="600" fill="${fcColor}">未來 +7 日</text>
+      <text x="4" y="${(padT + 6).toFixed(1)}" font-size="9" fill="#7c7970">${Math.round(maxV)}</text>
+      <text x="4" y="${(padT + plotH).toFixed(1)}" font-size="9" fill="#7c7970">${Math.round(minV)}</text>
+    </svg>
+  `;
+}
+
 function buildShellHtml() {
   return `
     <section class="section sales-section seo-section">
       <div class="section-header sales-header-row">
         <div>
-          <div class="section-kicker">DAILY CYCLING SEO &amp; SEARCH TRENDS · 7日 / 30日跨區關鍵字趨勢</div>
-          <h2 class="section-title">全球不同地區自行車 SEO 關鍵字熱搜與 7 日／30 日趨勢分析</h2>
-          <p class="section-desc">每日自動撈取歐洲（德・英・法・荷）、美洲（美・加）與亞太（台・日・澳）共 9 大市場、10 大自行車類別之即時 Google 熱搜關鍵字與 7 日／30 日搜尋聲量動能。</p>
+          <div class="section-kicker">DAILY CYCLING SEO &amp; SEARCH TRENDS · 當日關鍵字分析 × 流量預測 × 7日／30日趨勢</div>
+          <h2 class="section-title">全球不同地區自行車 SEO 關鍵字熱搜與流量預測</h2>
+          <p class="section-desc">每日自動撈取歐洲（德・英・法・荷）、美洲（美・加）與亞太（台・日・澳）共 9 大市場、10 大自行車類別之即時 Google 熱搜關鍵字，於頁首提供當日關鍵字分析與未來 7 日／30 日搜尋流量預測。</p>
         </div>
         <div class="sales-meta-pill" id="seo-meta-pill">每日 07:00 CST 自動更新</div>
       </div>
 
       <!-- Hierarchical Region + Category + Search Slicers -->
       <div class="sales-slicer-card" id="seo-slicers"></div>
+
+      <!-- TOP HERO: Daily Keyword Analysis + 7d/30d Traffic Forecast -->
+      <div class="seo-brief-grid" id="seo-brief-anchor">
+        <div class="sales-card seo-brief-card" id="seo-daily-analysis-card"></div>
+        <div class="sales-card seo-brief-card" id="seo-traffic-forecast-card"></div>
+      </div>
 
       <!-- KPI Strip -->
       <div class="kpi-strip sales-kpi-strip" id="seo-kpi-strip"></div>
@@ -172,7 +330,7 @@ function buildShellHtml() {
       <div class="sales-card sales-pivot-card" id="seo-table-anchor">
         <div class="sales-pivot-head">
           <div>
-            <div class="sub-heading">7 日・30 日自行車 SEO 關鍵字趨勢總表</div>
+            <div class="sub-heading">7 日・30 日自行車 SEO 關鍵字趨勢與流量預測總表</div>
             <div class="sales-card-sub" id="seo-table-subtitle">點選欄位標題可自由排序；折線右側橘色區間為近 7 日走勢</div>
           </div>
           <div class="pivot-controls">
@@ -182,6 +340,7 @@ function buildShellHtml() {
             </div>
             <select id="seo-sort-select" class="filter-select" aria-label="排序方式">
               <option value="score_7d">排序：7 日熱度（高→低）</option>
+              <option value="forecast_7d_pct">排序：未來 7 日流量預測（高→低）</option>
               <option value="momentum_7v30_pct">排序：7日 vs 30日 飆升動能</option>
               <option value="wow_pct">排序：7日 vs 前7日 週變動</option>
               <option value="score_30d">排序：30 日基準熱度</option>
@@ -206,7 +365,7 @@ function buildShellHtml() {
 
       <!-- Methodology Card -->
       <div class="sales-card sales-sources-card" id="seo-method-anchor">
-        <div class="sub-heading">SEO 關鍵字趨勢資料來源與 7 日／30 日計算方法論</div>
+        <div class="sub-heading">SEO 關鍵字趨勢資料來源與流量預測計算方法論</div>
         <p class="sales-method-text" id="seo-method-text"></p>
       </div>
     </section>
@@ -311,9 +470,277 @@ function renderSlicers() {
   const searchInput = document.getElementById("seo-search-input");
   searchInput?.addEventListener("input", (e) => {
     state.search = e.target.value;
+    renderDailyBriefAndForecast();
     renderKpis();
     renderTable();
     renderKeywordGrid();
+  });
+}
+
+function renderDailyBriefAndForecast() {
+  const analysisEl = document.getElementById("seo-daily-analysis-card");
+  const forecastEl = document.getElementById("seo-traffic-forecast-card");
+  if (!analysisEl || !forecastEl || !seoData) return;
+
+  const rows = getFilteredRows();
+  const scopeLabel = state.countryIso
+    ? seoData.countries.find((c) => c.iso2 === state.countryIso)?.name_zh || state.countryIso
+    : REGION_META[state.region]?.name_zh || "全球";
+  const catLabel = state.category === "all" ? "全部 10 大類別" : getCategoryMeta(state.category).short_zh;
+
+  if (!rows.length) {
+    analysisEl.innerHTML = `<div class="sub-heading">當日關鍵字分析（${esc(seoData.date)}）</div><p class="sales-card-sub">目前篩選範圍無資料，請調整地區、車種或搜尋條件。</p>`;
+    forecastEl.innerHTML = `<div class="sub-heading">未來 7 日／30 日搜尋流量預測</div><p class="sales-card-sub">無可供預測的樣本資料。</p>`;
+    return;
+  }
+
+  const enriched = rows.map((r) => ({ r, fc: getRowForecast(r) }));
+  const topHot = [...enriched].sort((a, b) => b.r.score_7d - a.r.score_7d)[0];
+  const solid = enriched.filter((x) => x.fc.confidence_zh === "高" || x.fc.confidence_zh === "中");
+  const topRisePool = solid.length ? solid : enriched;
+  const topRise = [...topRisePool].sort(
+    (a, b) => b.fc.forecast_7d_pct - a.fc.forecast_7d_pct || b.r.momentum_7v30_pct - a.r.momentum_7v30_pct
+  )[0];
+
+  const topHotKw = (topHot.r.top_keywords || [])[0] || { query: topHot.r.seed_query, query_zh: topHot.r.category_short };
+  const topRiseKw = (topRise.r.top_keywords || [])[0] || { query: topRise.r.seed_query, query_zh: topRise.r.category_short };
+
+  // Collect NEW keywords in current filtered scope
+  const newKws = [];
+  for (const { r } of [...enriched].sort((a, b) => b.r.score_7d - a.r.score_7d)) {
+    for (const k of r.top_keywords || []) {
+      if (k.is_new) {
+        newKws.push({ ...k, country_zh: r.country_zh, region: r.region, category_short: r.category_short });
+        if (newKws.length >= 8) break;
+      }
+    }
+    if (newKws.length >= 8) break;
+  }
+
+  // Regional leaders (from current category filter across all regions so cross-region context is always clear)
+  const regSource = getFilteredRows({ ignoreCountry: true });
+  const regLeaders = seoData.regions
+    .map((reg) => {
+      const sub = regSource.filter((r) => r.region === reg.id);
+      if (!sub.length) return null;
+      const subEnr = sub.map((r) => ({ r, fc: getRowForecast(r) }));
+      const hot = [...subEnr].sort((a, b) => b.r.score_7d - a.r.score_7d)[0];
+      const grow = [...subEnr].sort((a, b) => b.fc.forecast_7d_pct - a.fc.forecast_7d_pct)[0];
+      const avgFc = subEnr.reduce((s, x) => s + x.fc.forecast_7d_pct, 0) / subEnr.length;
+      const kw = (hot.r.top_keywords || [])[0] || { query: hot.r.seed_query, query_zh: "" };
+      return { reg, hot, grow, avgFc, kw };
+    })
+    .filter(Boolean);
+
+  const avgFc7 = enriched.reduce((s, x) => s + x.fc.forecast_7d_pct, 0) / enriched.length;
+  const avgFc30 = enriched.reduce((s, x) => s + x.fc.forecast_30d_pct, 0) / enriched.length;
+  const avgBand = enriched.reduce((s, x) => s + x.fc.band_pct, 0) / enriched.length;
+  const risingCnt = enriched.filter((x) => x.fc.forecast_7d_pct >= 3).length;
+  const coolingCnt = enriched.filter((x) => x.fc.forecast_7d_pct <= -3).length;
+  const flatCnt = enriched.length - risingCnt - coolingCnt;
+
+  const overallSignal =
+    avgFc7 >= 8 ? "強勢看漲" : avgFc7 >= 2.5 ? "溫和上升" : avgFc7 <= -6 ? "明顯回落" : avgFc7 <= -2.5 ? "小幅降溫" : "平穩分化";
+
+  // Build aggregate 29-day complete actual series + 7-day forecast series for the chart
+  const actualLen = 29;
+  const aggActual = Array.from({ length: actualLen }, (_, i) => {
+    const vals = enriched.map(({ r }) => {
+      const arr = r.daily_30d || [];
+      return Number(arr[i] ?? 0);
+    });
+    return vals.reduce((s, v) => s + v, 0) / Math.max(vals.length, 1);
+  });
+  const aggPred = Array.from({ length: 7 }, (_, i) => {
+    const vals = enriched.map(({ fc }) => Number(fc.daily_forecast_7d?.[i] ?? 0));
+    return vals.reduce((s, v) => s + v, 0) / Math.max(vals.length, 1);
+  });
+
+  // Top 5 forecast growth opportunities (favor high/medium confidence + strong projected growth)
+  const confScore = { 高: 2, 中: 1, 觀察: 0 };
+  const topForecasts = [...enriched]
+    .sort((a, b) => {
+      const sa = (confScore[a.fc.confidence_zh] || 0) * 6 + a.fc.forecast_7d_pct * 0.7 + a.r.score_7d * 0.25;
+      const sb = (confScore[b.fc.confidence_zh] || 0) * 6 + b.fc.forecast_7d_pct * 0.7 + b.r.score_7d * 0.25;
+      return sb - sa;
+    })
+    .slice(0, 5);
+
+  const kwLinkHtml = (kwObj) => {
+    const q = kwObj?.query || "";
+    const zh = kwObj?.query_zh && kwObj.query_zh.toLowerCase() !== q.toLowerCase() ? `（${esc(kwObj.query_zh)}）` : "";
+    return `<a class="seo-inline-kw" href="https://www.google.com/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">「${esc(q)}」${zh} ↗</a>`;
+  };
+
+  analysisEl.innerHTML = `
+    <div class="seo-brief-head">
+      <div>
+        <div class="section-kicker" style="margin-bottom:2px;">TODAY'S KEYWORD INTELLIGENCE · ${esc(seoData.date)}</div>
+        <h3 class="seo-brief-title">當日 SEO 關鍵字深度分析</h3>
+      </div>
+      <span class="badge badge-neutral">${esc(scopeLabel)} · ${esc(catLabel)}</span>
+    </div>
+
+    <div class="seo-brief-bullets">
+      <div class="seo-brief-bullet">
+        <span class="seo-bullet-tag hot">流量主力</span>
+        <div>
+          <strong>${esc(topHot.r.country_zh)}「${esc(topHot.r.category_short)}」</strong>今日 7 日熱度 <strong>${topHot.r.score_7d.toFixed(1)}</strong> 居冠，主打長尾詞為 ${kwLinkHtml(topHotKw)}，近 7 日新聞 ${topHot.r.news_7d} 則、真實查詢 ${fmtCompactNum(topHot.r.wiki_7d)} 次。
+        </div>
+      </div>
+      <div class="seo-brief-bullet">
+        <span class="seo-bullet-tag rise">飆升焦點</span>
+        <div>
+          <strong>${esc(topRise.r.country_zh)}「${esc(topRise.r.category_short)}」</strong>預估未來 7 日流量變動 <strong>${fmtSignedPct(topRise.fc.forecast_7d_pct)}</strong>（信心度：${esc(topRise.fc.confidence_zh)}），建議優先搶攻 ${kwLinkHtml(topRiseKw)}。
+        </div>
+      </div>
+      <div class="seo-brief-bullet">
+        <span class="seo-bullet-tag action">格局判讀</span>
+        <div>
+          目前範圍共 <strong>${enriched.length}</strong> 組市場×車種，其中 <strong style="color:var(--verified);">${risingCnt} 組看漲</strong>、${flatCnt} 組持平、<strong style="color:var(--danger);">${coolingCnt} 組降溫</strong>；整體呈「<strong>${esc(overallSignal)}</strong>」格局。
+        </div>
+      </div>
+    </div>
+
+    ${
+      regLeaders.length
+        ? `<div class="seo-reg-mini-grid">
+            ${regLeaders
+              .map(
+                ({ reg, hot, grow, avgFc, kw }) => `
+              <button type="button" class="seo-reg-mini-card ${state.region === reg.id ? "active" : ""}" data-brief-region="${esc(reg.id)}">
+                <div class="seo-reg-mini-top">
+                  <strong>${esc(reg.name_zh)}</strong>
+                  ${deltaBadgeHtml(avgFc)}
+                </div>
+                <div class="seo-reg-mini-row">最熱：<strong>${esc(hot.r.country_zh)}·${esc(hot.r.category_short)}</strong>（${hot.r.score_7d.toFixed(0)}）</div>
+                <div class="seo-reg-mini-kw" title="${esc(kw.query)}">${esc(kw.query)}</div>
+                <div class="seo-reg-mini-row">成長王：${esc(grow.r.country_zh)}·${esc(grow.r.category_short)} ${fmtSignedPct(grow.fc.forecast_7d_pct)}</div>
+              </button>`
+              )
+              .join("")}
+          </div>`
+        : ""
+    }
+
+    <div class="seo-new-strip">
+      <div class="seo-new-strip-title">
+        <span class="badge badge-new">NEW</span> 今日新進榜長尾熱搜詞（較前一日新出現 ${newKws.length} 筆）
+      </div>
+      <div class="seo-kw-pills-wrap">
+        ${
+          newKws.length
+            ? newKws
+                .map((k) => {
+                  const showZh = k.query_zh && k.query_zh.toLowerCase() !== k.query.toLowerCase();
+                  return `<a class="seo-kw-pill" href="https://www.google.com/search?q=${encodeURIComponent(k.query)}" target="_blank" rel="noopener">
+                    <span class="bul-tag ${esc(k.region)}">${esc(k.country_zh)}</span>
+                    <strong>${esc(k.query)}</strong>
+                    ${showZh ? `<small>${esc(k.query_zh)}</small>` : ""}
+                  </a>`;
+                })
+                .join("")
+            : `<span style="font-size:12px;color:var(--ink-muted);">今日篩選範圍內熱搜結構穩定，尚無新進榜長尾詞。</span>`
+        }
+      </div>
+    </div>
+  `;
+
+  forecastEl.innerHTML = `
+    <div class="seo-brief-head">
+      <div>
+        <div class="section-kicker" style="margin-bottom:2px;">7-DAY &amp; 30-DAY TRAFFIC FORECAST · 阻尼趨勢預測模型</div>
+        <h3 class="seo-brief-title">未來 7 日／30 日搜尋流量預測</h3>
+      </div>
+      <span class="seo-delta ${forecastSignalClass(overallSignal)}">${esc(overallSignal)}</span>
+    </div>
+
+    <div class="seo-fc-metrics">
+      <div class="seo-fc-metric">
+        <div class="seo-fc-metric-lbl">未來 7 日流量預估</div>
+        <div class="seo-fc-metric-val">${deltaBadgeHtml(avgFc7, true)}</div>
+        <div class="seo-fc-metric-sub">信賴區間 ±${avgBand.toFixed(1)}%</div>
+      </div>
+      <div class="seo-fc-metric">
+        <div class="seo-fc-metric-lbl">未來 30 日趨勢預估</div>
+        <div class="seo-fc-metric-val">${deltaBadgeHtml(avgFc30)}</div>
+        <div class="seo-fc-metric-sub">含均值回歸修正</div>
+      </div>
+      <div class="seo-fc-metric">
+        <div class="seo-fc-metric-lbl">看漲／降溫市場比</div>
+        <div class="seo-fc-metric-val mono"><strong>${risingCnt}</strong> / ${coolingCnt}</div>
+        <div class="seo-fc-metric-sub">平穩 ${flatCnt} 組</div>
+      </div>
+    </div>
+
+    <div class="seo-fc-chart-box">
+      <div class="seo-fc-chart-legend">
+        <span><i class="lg-solid"></i> 近 30 日實測日均熱度</span>
+        <span><i class="lg-dash ${avgFc7 >= 0 ? "pos" : "neg"}"></i> 未來 7 日預測路徑與信賴區間</span>
+      </div>
+      ${buildForecastTrajectorySvg(aggActual, aggPred, avgBand, avgFc7 >= 0)}
+    </div>
+
+    <div class="seo-fc-top-title">未來 7 日流量潛力 Top 5 預測（點擊可聚焦該市場與車種）</div>
+    <div class="table-wrap">
+      <table class="data-table seo-fc-mini-table">
+        <thead>
+          <tr>
+            <th>市場 × 車種</th>
+            <th class="num-col">熱度預測</th>
+            <th class="num-col">7日預估</th>
+            <th class="num-col">訊號／信心</th>
+            <th>建議搶攻關鍵字</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${topForecasts
+            .map(({ r, fc }) => {
+              const kw = (r.top_keywords || [])[0] || { query: r.seed_query, query_zh: "" };
+              return `
+                <tr class="seo-fc-pick-row" data-fc-iso="${esc(r.country_iso2)}" data-fc-cat="${esc(r.category_id)}">
+                  <td><span class="bul-tag ${esc(r.region)}">${esc(r.country_zh)}</span> <strong>${esc(r.category_short)}</strong></td>
+                  <td class="num-col mono">${r.score_7d.toFixed(0)} → <strong>${fc.forecast_score_7d.toFixed(0)}</strong></td>
+                  <td class="num-col">${deltaBadgeHtml(fc.forecast_7d_pct)}</td>
+                  <td class="num-col">
+                    <span class="seo-delta ${forecastSignalClass(fc.trend_signal)}">${esc(fc.trend_signal)}</span>
+                    <span class="seo-conf-pill">${esc(fc.confidence_zh)}</span>
+                  </td>
+                  <td>
+                    <a class="seo-inline-kw" href="https://www.google.com/search?q=${encodeURIComponent(kw.query)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(kw.query)} ↗</a>
+                  </td>
+                </tr>`;
+            })
+            .join("")}
+        </tbody>
+      </table>
+    </div>
+  `;
+
+  analysisEl.querySelectorAll("[data-brief-region]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const reg = btn.dataset.briefRegion;
+      state.region = state.region === reg ? "all" : reg;
+      state.countryIso = null;
+      renderAll();
+    });
+  });
+
+  forecastEl.querySelectorAll(".seo-fc-pick-row").forEach((tr) => {
+    tr.addEventListener("click", () => {
+      const iso = tr.dataset.fcIso;
+      const cid = tr.dataset.fcCat;
+      const cObj = seoData.countries.find((c) => c.iso2 === iso);
+      if (state.countryIso === iso && state.category === cid) {
+        state.countryIso = null;
+        state.category = "all";
+      } else {
+        if (cObj) state.region = cObj.region;
+        state.countryIso = iso;
+        state.category = cid;
+      }
+      renderAll();
+    });
   });
 }
 
@@ -481,7 +908,18 @@ function renderMatrix() {
 }
 
 function getSortedTableData() {
-  const rows = getFilteredRows();
+  const rows = getFilteredRows().map((r) => {
+    const fc = getRowForecast(r);
+    return {
+      ...r,
+      forecast_7d_pct: fc.forecast_7d_pct,
+      forecast_30d_pct: fc.forecast_30d_pct,
+      forecast_score_7d: fc.forecast_score_7d,
+      forecast_band_pct: fc.band_pct,
+      forecast_signal: fc.trend_signal,
+      forecast_conf: fc.confidence_zh,
+    };
+  });
   const dir = state.sortDir === "asc" ? 1 : -1;
 
   if (state.tableMode === "summary") {
@@ -506,6 +944,12 @@ function getSortedTableData() {
           }
         });
       });
+      const avgFc7 = Number((group.reduce((s, r) => s + r.forecast_7d_pct, 0) / n).toFixed(1));
+      const avgFc30 = Number((group.reduce((s, r) => s + r.forecast_30d_pct, 0) / n).toFixed(1));
+      const avgFcScore = Number((group.reduce((s, r) => s + r.forecast_score_7d, 0) / n).toFixed(1));
+      const avgBand = Number((group.reduce((s, r) => s + r.forecast_band_pct, 0) / n).toFixed(1));
+      const sig =
+        avgFc7 >= 12 ? "強勢看漲" : avgFc7 >= 3 ? "溫和上升" : avgFc7 <= -8 ? "明顯回落" : avgFc7 <= -3 ? "小幅降溫" : "平穩持平";
       return {
         isSummary: true,
         category_id: catId,
@@ -516,6 +960,12 @@ function getSortedTableData() {
         score_30d: Number((group.reduce((s, r) => s + r.score_30d, 0) / n).toFixed(1)),
         wow_pct: Number((group.reduce((s, r) => s + r.wow_pct, 0) / n).toFixed(1)),
         momentum_7v30_pct: Number((group.reduce((s, r) => s + r.momentum_7v30_pct, 0) / n).toFixed(1)),
+        forecast_7d_pct: avgFc7,
+        forecast_30d_pct: avgFc30,
+        forecast_score_7d: avgFcScore,
+        forecast_band_pct: avgBand,
+        forecast_signal: sig,
+        forecast_conf: "跨國均值",
         wiki_7d: group.reduce((s, r) => s + r.wiki_7d, 0),
         wiki_30d: group.reduce((s, r) => s + r.wiki_30d, 0),
         news_7d: group.reduce((s, r) => s + r.news_7d, 0),
@@ -556,13 +1006,14 @@ function renderTable() {
       <thead>
         <tr>
           ${state.tableMode === "detail" ? `<th style="width:94px;">地區／國家</th>` : ""}
-          <th style="width:148px;">自行車 SEO 類別</th>
-          <th class="num-col sortable" data-sort="score_7d" style="width:94px;">7日熱度${sortArrow("score_7d")}</th>
-          <th class="num-col sortable" data-sort="score_30d" style="width:94px;">30日基準${sortArrow("score_30d")}</th>
-          <th class="num-col sortable" data-sort="wow_pct" style="width:98px;">7日週變動${sortArrow("wow_pct")}</th>
-          <th class="num-col sortable" data-sort="momentum_7v30_pct" style="width:108px;">7日 vs 30日${sortArrow("momentum_7v30_pct")}</th>
-          <th class="num-col sortable" data-sort="wiki_7d" style="width:116px;">7日 / 30日聲量${sortArrow("wiki_7d")}</th>
-          <th style="width:124px;">30日每日走勢</th>
+          <th style="width:142px;">自行車 SEO 類別</th>
+          <th class="num-col sortable" data-sort="score_7d" style="width:88px;">7日熱度${sortArrow("score_7d")}</th>
+          <th class="num-col sortable" data-sort="score_30d" style="width:84px;">30日基準${sortArrow("score_30d")}</th>
+          <th class="num-col sortable" data-sort="wow_pct" style="width:90px;">7日週變動${sortArrow("wow_pct")}</th>
+          <th class="num-col sortable" data-sort="momentum_7v30_pct" style="width:98px;">7日 vs 30日${sortArrow("momentum_7v30_pct")}</th>
+          <th class="num-col sortable" data-sort="forecast_7d_pct" style="width:112px;">未來7日預測${sortArrow("forecast_7d_pct")}</th>
+          <th class="num-col sortable" data-sort="wiki_7d" style="width:110px;">7日 / 30日聲量${sortArrow("wiki_7d")}</th>
+          <th style="width:120px;">30日每日走勢</th>
           <th>即時 Google 熱搜關鍵字（在地詞 → 中文）</th>
         </tr>
       </thead>
@@ -607,6 +1058,10 @@ function renderTable() {
                 <td class="num-col mono">${r.score_30d.toFixed(1)}</td>
                 <td class="num-col">${deltaBadgeHtml(r.wow_pct)}</td>
                 <td class="num-col">${deltaBadgeHtml(r.momentum_7v30_pct, true)}</td>
+                <td class="num-col" title="預測 7 日熱度 ${r.forecast_score_7d}（信賴區間 ±${r.forecast_band_pct}%，信心度：${r.forecast_conf}）">
+                  ${deltaBadgeHtml(r.forecast_7d_pct)}
+                  <div class="seo-tbl-sub">${esc(r.forecast_signal)} · ${esc(r.forecast_conf)}</div>
+                </td>
                 <td class="num-col">
                   <div class="mono" style="font-size:12px;">${fmtCompactNum(r.wiki_7d)} / ${fmtCompactNum(r.wiki_30d)}</div>
                   <div class="seo-tbl-sub">新聞 ${r.news_7d} / ${r.news_30d} 則</div>
@@ -695,6 +1150,11 @@ function exportSeoCsv() {
     "30日基準指數",
     "7日週變動(%)",
     "7日vs30日動能(%)",
+    "未來7日預測熱度",
+    "未來7日流量預測(%)",
+    "未來30日趨勢預測(%)",
+    "預測訊號",
+    "預測信心度",
     "7日真實查詢量",
     "30日真實查詢量",
     "7日新聞提及",
@@ -713,6 +1173,11 @@ function exportSeoCsv() {
       r.score_30d,
       r.wow_pct,
       r.momentum_7v30_pct,
+      r.forecast_score_7d,
+      r.forecast_7d_pct,
+      r.forecast_30d_pct,
+      r.forecast_signal,
+      r.forecast_conf,
       r.wiki_7d,
       r.wiki_30d,
       r.news_7d,
@@ -726,7 +1191,7 @@ function exportSeoCsv() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `cycling_seo_trends_7d_30d_${seoData?.date || "latest"}.csv`;
+  a.download = `cycling_seo_trends_forecast_${seoData?.date || "latest"}.csv`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
@@ -753,6 +1218,7 @@ function bindStaticSeoControls() {
 
 function renderAll() {
   renderSlicers();
+  renderDailyBriefAndForecast();
   renderKpis();
   renderCategoryBars();
   renderMatrix();

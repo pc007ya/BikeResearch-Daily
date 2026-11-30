@@ -677,13 +677,15 @@ def run_seo_trends(docs_dir: Path) -> dict[str, Any]:
         r["score_30d"] = min(100.0, max(12.0, s30))
         r.pop("raw_7d", None)
         r.pop("raw_30d", None)
+        r["forecast"] = compute_row_forecast(r)
         rows.append(r)
 
+    daily_brief = build_daily_analysis_and_forecast(rows, date_str)
     ok_news = sum(1 for v in pair_data.values() if v["gnews_status"] == "ok")
     total_kws = sum(len(r["top_keywords"]) for r in rows)
 
     payload = {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "date": date_str,
         "compared_with_date": prev_date,
         "generated_at_utc": now_utc.isoformat(),
@@ -691,6 +693,7 @@ def run_seo_trends(docs_dir: Path) -> dict[str, Any]:
         "window_7d": f"{date_keys[-7]} ～ {date_keys[-1]}",
         "window_30d": f"{date_keys[0]} ～ {date_keys[-1]}",
         "date_keys_30d": date_keys,
+        "daily_brief": daily_brief,
         "meta": {
             "schedule_zh": "每日 07:00 CST 自動撈取更新",
             "pairs_count": len(rows),
@@ -702,6 +705,8 @@ def run_seo_trends(docs_dir: Path) -> dict[str, Any]:
                 "（2）Google News 區域在地化 7 日與 30 日新聞搜尋聲量與每日分布；"
                 "（3）Wikimedia 官方各語系（英／德／法／荷／日／中）近 30 日每日真實用戶查詢量。"
                 "「7日 vs 30日動能」為近 7 日熱度相對 30 日週平均之增減百分比，正值代表近期搜尋升溫。"
+                "「未來 7 日／30 日流量預測」採用 14 日／29 日加權阻尼線性趨勢（Damped Trend, φ=0.85）結合週動能均值回歸推估，"
+                "並依日波動標準差計算信賴區間與依真實查詢＋新聞樣本量標註高／中／觀察信心度。"
             ),
         },
         "regions": SEO_REGIONS,
@@ -727,6 +732,228 @@ def run_seo_trends(docs_dir: Path) -> dict[str, Any]:
         f"{total_kws} live Google Suggest keywords, gnews ok={ok_news}/{len(rows)})"
     )
     return payload
+
+
+def _ols_slope(series: list[float]) -> float:
+    n = len(series)
+    if n < 2:
+        return 0.0
+    x_mean = (n - 1) / 2.0
+    y_mean = sum(series) / n
+    num = sum((i - x_mean) * (y - y_mean) for i, y in enumerate(series))
+    den = sum((i - x_mean) ** 2 for i in range(n))
+    return num / den if den > 0 else 0.0
+
+
+def compute_row_forecast(row: dict[str, Any]) -> dict[str, Any]:
+    """Compute damped-trend 7-day and 30-day search traffic forecast for a single country×category row."""
+    import math
+
+    raw_daily = [float(v) for v in (row.get("daily_30d") or [])]
+    # Always exclude the final day (in-progress partial day in CST/UTC where Wikimedia & News are incomplete)
+    eff = raw_daily[:-1] if len(raw_daily) >= 14 else list(raw_daily)
+    # If the penultimate day is severely lagging (<35% of preceding 6-day mean), trim it for slope stability
+    if len(eff) >= 14:
+        prev6_mean = sum(eff[-7:-1]) / 6.0
+        if prev6_mean >= 15.0 and eff[-1] < prev6_mean * 0.35:
+            eff = eff[:-1]
+    if not eff:
+        eff = [float(row.get("score_30d") or 20.0)] * 14
+
+    recent_7 = eff[-7:] if len(eff) >= 7 else eff
+    recent_14 = eff[-14:] if len(eff) >= 14 else eff
+    base_7 = sum(recent_7) / len(recent_7)
+    base_all = sum(eff) / len(eff)
+
+    slope_14 = _ols_slope(recent_14)
+    slope_all = _ols_slope(eff)
+    damped_slope = 0.65 * slope_14 + 0.35 * slope_all
+
+    # Damped 7-day daily projection anchored on robust 7-day mean (phi = 0.85 damping per day)
+    phi = 0.85
+    level = base_7
+    daily_pred: list[int] = []
+    cur = level
+    step_slope = damped_slope
+    for _ in range(7):
+        step_slope *= phi
+        cur = max(0.0, min(100.0, cur + step_slope + (base_all - cur) * 0.03))
+        daily_pred.append(round(cur))
+
+    pred_7_avg = sum(daily_pred) / len(daily_pred)
+    series_pct = ((pred_7_avg - base_7) / max(base_7, 8.0)) * 100.0
+
+    # Blend time-series trajectory with observed WoW & 7v30 momentum (damped to prevent runaway spikes)
+    wow = float(row.get("wow_pct") or 0.0)
+    mom = float(row.get("momentum_7v30_pct") or 0.0)
+    blended_7d_pct = (
+        0.40 * max(-40.0, min(60.0, series_pct))
+        + 0.35 * max(-35.0, min(60.0, wow * 0.55))
+        + 0.25 * max(-30.0, min(55.0, mom * 0.45))
+    )
+    forecast_7d_pct = round(max(-40.0, min(75.0, blended_7d_pct)), 1)
+    # 30-day forecast reflects stronger mean reversion (damped horizon)
+    forecast_30d_pct = round(max(-35.0, min(55.0, forecast_7d_pct * 0.65 + max(-25.0, min(35.0, mom * 0.25)))), 1)
+
+    score_7d = float(row.get("score_7d") or 20.0)
+    score_30d = float(row.get("score_30d") or score_7d)
+    forecast_score_7d = round(min(100.0, max(12.0, score_7d * (1.0 + forecast_7d_pct / 160.0) + (score_30d - score_7d) * 0.08)), 1)
+
+    # Volatility-based uncertainty band (%)
+    mean_14 = sum(recent_14) / len(recent_14)
+    var_14 = sum((v - mean_14) ** 2 for v in recent_14) / max(len(recent_14), 1)
+    cv = math.sqrt(var_14) / max(mean_14, 10.0)
+    band_pct = round(max(4.5, min(24.0, 5.5 + cv * 14.0)), 1)
+
+    wiki_7d = int(row.get("wiki_7d") or 0)
+    news_7d = int(row.get("news_7d") or 0)
+    wiki_30d = int(row.get("wiki_30d") or 0)
+    news_30d = int(row.get("news_30d") or 0)
+    signal_mass = wiki_30d + news_30d * 8
+    if signal_mass >= 500 and (wiki_7d >= 40 or news_7d >= 20):
+        confidence_zh = "高"
+    elif signal_mass >= 120 and (wiki_7d >= 10 or news_7d >= 6):
+        confidence_zh = "中"
+    else:
+        confidence_zh = "觀察"
+
+    if forecast_7d_pct >= 12.0:
+        trend_signal = "強勢看漲"
+    elif forecast_7d_pct >= 3.0:
+        trend_signal = "溫和上升"
+    elif forecast_7d_pct <= -8.0:
+        trend_signal = "明顯回落"
+    elif forecast_7d_pct <= -3.0:
+        trend_signal = "小幅降溫"
+    elif score_7d >= 60.0:
+        trend_signal = "高檔盤整"
+    else:
+        trend_signal = "平穩持平"
+
+    return {
+        "forecast_score_7d": forecast_score_7d,
+        "forecast_7d_pct": forecast_7d_pct,
+        "forecast_30d_pct": forecast_30d_pct,
+        "band_pct": band_pct,
+        "trend_signal": trend_signal,
+        "confidence_zh": confidence_zh,
+        "daily_forecast_7d": daily_pred,
+        "proj_wiki_7d": max(0, round(wiki_7d * (1.0 + forecast_7d_pct / 100.0))),
+        "proj_news_7d": max(0, round(news_7d * (1.0 + forecast_7d_pct / 100.0))),
+    }
+
+
+def build_daily_analysis_and_forecast(rows: list[dict[str, Any]], date_str: str) -> dict[str, Any]:
+    """Synthesize top-of-page daily keyword intelligence and 7d/30d traffic forecast summary."""
+    if not rows:
+        return {"date": date_str, "summary_lines": [], "top_forecast": [], "regional_leaders": []}
+
+    enriched = []
+    for r in rows:
+        fc = r.get("forecast") or compute_row_forecast(r)
+        enriched.append((r, fc))
+
+    top_hot = max(enriched, key=lambda x: x[0].get("score_7d", 0))
+    # Prioritize reliable volume when naming the headline rising keyword
+    solid = [x for x in enriched if x[1]["confidence_zh"] in ("高", "中")] or enriched
+    top_rising = max(solid, key=lambda x: (x[1]["forecast_7d_pct"], x[0].get("momentum_7v30_pct", 0)))
+
+    avg_7d_pct = round(sum(fc["forecast_7d_pct"] for _, fc in enriched) / len(enriched), 1)
+    avg_30d_pct = round(sum(fc["forecast_30d_pct"] for _, fc in enriched) / len(enriched), 1)
+    avg_band = round(sum(fc["band_pct"] for _, fc in enriched) / len(enriched), 1)
+    rising_cnt = sum(1 for _, fc in enriched if fc["forecast_7d_pct"] >= 3.0)
+    cooling_cnt = sum(1 for _, fc in enriched if fc["forecast_7d_pct"] <= -3.0)
+
+    # Top 6 growth forecast targets (weighted toward solid signal confidence)
+    conf_rank = {"高": 2, "中": 1, "觀察": 0}
+    top_forecast_list = sorted(
+        enriched,
+        key=lambda x: (conf_rank.get(x[1]["confidence_zh"], 0) * 6 + x[1]["forecast_7d_pct"] * 0.7 + x[0].get("score_7d", 0) * 0.25),
+        reverse=True,
+    )[:6]
+
+    regional_leaders: list[dict[str, Any]] = []
+    for reg in SEO_REGIONS:
+        sub = [x for x in enriched if x[0].get("region") == reg["id"]]
+        if not sub:
+            continue
+        best_hot = max(sub, key=lambda x: x[0].get("score_7d", 0))
+        best_grow = max(sub, key=lambda x: x[1]["forecast_7d_pct"])
+        reg_fc_pct = round(sum(fc["forecast_7d_pct"] for _, fc in sub) / len(sub), 1)
+        top_kw = (best_hot[0].get("top_keywords") or [{}])[0]
+        regional_leaders.append(
+            {
+                "region_id": reg["id"],
+                "region_zh": reg["name_zh"],
+                "forecast_7d_pct": reg_fc_pct,
+                "hot_country_zh": best_hot[0]["country_zh"],
+                "hot_category_short": best_hot[0]["category_short"],
+                "hot_score_7d": best_hot[0]["score_7d"],
+                "hot_keyword": top_kw.get("query", best_hot[0].get("seed_query", "")),
+                "hot_keyword_zh": top_kw.get("query_zh", ""),
+                "grow_country_zh": best_grow[0]["country_zh"],
+                "grow_category_short": best_grow[0]["category_short"],
+                "grow_forecast_7d_pct": best_grow[1]["forecast_7d_pct"],
+            }
+        )
+
+    new_kw_highlights: list[dict[str, str]] = []
+    for r, _ in sorted(enriched, key=lambda x: -x[0].get("score_7d", 0)):
+        for kw in r.get("top_keywords") or []:
+            if kw.get("is_new"):
+                new_kw_highlights.append(
+                    {
+                        "country_zh": r["country_zh"],
+                        "region": r["region"],
+                        "category_short": r["category_short"],
+                        "query": kw["query"],
+                        "query_zh": kw.get("query_zh") or kw["query"],
+                    }
+                )
+            if len(new_kw_highlights) >= 8:
+                break
+        if len(new_kw_highlights) >= 8:
+            break
+
+    top_hot_kw = (top_hot[0].get("top_keywords") or [{}])[0].get("query") or top_hot[0].get("seed_query", "")
+    top_rise_kw = (top_rising[0].get("top_keywords") or [{}])[0].get("query") or top_rising[0].get("seed_query", "")
+
+    summary_lines = [
+        f"今日全球流量主力：{top_hot[0]['country_zh']}「{top_hot[0]['category_short']}」以 7 日熱度 {top_hot[0]['score_7d']} 居冠，核心長尾詞為「{top_hot_kw}」。",
+        f"未來 7 日最看漲題材：{top_rising[0]['country_zh']}「{top_rising[0]['category_short']}」預估流量變動 {top_rising[1]['forecast_7d_pct']:+.1f}%（信心度：{top_rising[1]['confidence_zh']}），建議聚焦「{top_rise_kw}」。",
+        f"全球整體流量預測：未來 7 日平均預估 {avg_7d_pct:+.1f}%（±{avg_band:.1f}%）、未來 30 日 {avg_30d_pct:+.1f}%，90 組市場中 {rising_cnt} 組看漲、{cooling_cnt} 組降溫。",
+    ]
+
+    return {
+        "date": date_str,
+        "global_forecast_7d_pct": avg_7d_pct,
+        "global_forecast_30d_pct": avg_30d_pct,
+        "global_band_pct": avg_band,
+        "rising_pairs_count": rising_cnt,
+        "cooling_pairs_count": cooling_cnt,
+        "summary_lines": summary_lines,
+        "regional_leaders": regional_leaders,
+        "new_keyword_highlights": new_kw_highlights,
+        "top_forecast": [
+            {
+                "country_iso2": r["country_iso2"],
+                "country_zh": r["country_zh"],
+                "region": r["region"],
+                "category_id": r["category_id"],
+                "category_short": r["category_short"],
+                "score_7d": r["score_7d"],
+                "forecast_score_7d": fc["forecast_score_7d"],
+                "forecast_7d_pct": fc["forecast_7d_pct"],
+                "forecast_30d_pct": fc["forecast_30d_pct"],
+                "band_pct": fc["band_pct"],
+                "trend_signal": fc["trend_signal"],
+                "confidence_zh": fc["confidence_zh"],
+                "top_keyword": ((r.get("top_keywords") or [{}])[0]).get("query", r.get("seed_query", "")),
+                "top_keyword_zh": ((r.get("top_keywords") or [{}])[0]).get("query_zh", ""),
+            }
+            for r, fc in top_forecast_list
+        ],
+    }
 
 
 def main() -> None:
