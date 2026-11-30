@@ -1,9 +1,10 @@
-"""RSS + polite HTML crawler for the 5 target cycling intelligence sources."""
+"""RSS + polite HTML crawler for the 9 target cycling intelligence sources."""
 
 from __future__ import annotations
 
 import email.utils
 import html
+import json
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -70,6 +71,22 @@ SOURCES: list[dict[str, str]] = [
         "feed_url": "https://www.biketo.com/",
         "lang": "zh-CN",
         "focus": "華語自行車產業・品牌・賽事與新品",
+    },
+    {
+        "id": "tour_magazin",
+        "name": "TOUR Magazin",
+        "url": "https://www.tour-magazin.de/en/",
+        "feed_url": "https://www.tour-magazin.de/en/",
+        "lang": "en",
+        "focus": "德國權威公路車・風洞空力實測・器材評鑑",
+    },
+    {
+        "id": "flow_mtb",
+        "name": "Flow Mountain Bike",
+        "url": "https://flowmountainbike.com/",
+        "feed_url": "https://flowmountainbike.com/feed/",
+        "lang": "en",
+        "focus": "澳洲權威 MTB・e-MTB 深度實測與越野評鑑",
     },
 ]
 
@@ -257,8 +274,217 @@ def _fetch_biketo_html(source: dict[str, str], max_items: int = 20) -> list[dict
     return items
 
 
+def _parse_rss_xml(xml_bytes: bytes, source: dict[str, str], max_items: int = 25) -> list[dict[str, Any]]:
+    root = ET.fromstring(xml_bytes)
+    raw_items = root.findall(".//item")[:max_items]
+    parsed: list[dict[str, Any]] = []
+    for idx, it in enumerate(raw_items):
+        title = html.unescape((it.findtext("title") or "").strip())
+        link = (it.findtext("link") or "").strip()
+        if not title or not link:
+            continue
+        pub_iso = parse_pubdate(it.findtext("pubDate"))
+        author = (
+            it.findtext("dc:creator", namespaces=NS)
+            or it.findtext("author")
+            or source["name"]
+        ).strip()
+        categories = [
+            html.unescape(c.text.strip())
+            for c in it.findall("category")
+            if c.text and c.text.strip()
+        ]
+        desc_html = it.findtext("description") or ""
+        content_html = it.findtext("content:encoded", namespaces=NS) or ""
+        combined_html = content_html if len(content_html) > len(desc_html) else desc_html
+
+        images = extract_images_from_html(combined_html, base_url=source["url"])
+        for media in it.findall("media:content", namespaces=NS):
+            m_url = (media.get("url") or "").strip()
+            if m_url and m_url.startswith("http") and not any(b in m_url.lower() for b in BAD_IMG_PATTERNS):
+                if not any(i["url"] == m_url for i in images):
+                    images.insert(0, {"url": m_url, "alt": title})
+        encl = it.find("enclosure")
+        if encl is not None:
+            e_url = (encl.get("url") or "").strip()
+            if e_url and e_url.startswith("http") and not any(b in e_url.lower() for b in BAD_IMG_PATTERNS):
+                if not any(i["url"] == e_url for i in images):
+                    images.insert(0, {"url": e_url, "alt": title})
+
+        desc_text = clean_text(desc_html)
+        full_text = clean_text(combined_html)
+
+        parsed.append(
+            {
+                "id": f"{source['id']}_{idx:02d}",
+                "source_id": source["id"],
+                "source_name": source["name"],
+                "source_lang": source["lang"],
+                "title": title,
+                "url": link.split("?trk=rss")[0],
+                "published_at": pub_iso,
+                "author": html.unescape(author),
+                "categories": categories,
+                "summary_raw": desc_text[:500],
+                "full_text": full_text[:18000],
+                "content_html": combined_html,
+                "images": images[:20],
+                "hero_image": images[0]["url"] if images else "",
+            }
+        )
+    return parsed
+
+
+def _fetch_tour_magazin(source: dict[str, str], max_items: int = 20) -> list[dict[str, Any]]:
+    """Parse latest English road/aero/pro-cycling articles from TOUR Magazin (__NEXT_DATA__ with Atom fallback)."""
+    resp = requests.get(source["feed_url"], headers=HEADERS, timeout=18)
+    resp.raise_for_status()
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', resp.text, re.S)
+
+    candidates: dict[str, dict[str, Any]] = {}
+    if m:
+        try:
+            payload = json.loads(m.group(1))
+            content = payload.get("props", {}).get("pageProps", {}).get("content")
+            stack: list[Any] = [content]
+            while stack:
+                node = stack.pop()
+                if isinstance(node, dict):
+                    title = str(node.get("title") or "").strip()
+                    slug = str(node.get("slug") or "").strip().strip("/")
+                    raw_date = str(node.get("date") or node.get("teaserDate") or "").strip()
+                    if title and slug and raw_date and not node.get("hidden") and not node.get("redirectUrl"):
+                        # Skip non-article portal/landing slugs
+                        if "/" in slug and not slug.startswith(("http://", "https://")):
+                            full_url = f"https://www.tour-magazin.de/en/{slug}/"
+                            if full_url not in candidates:
+                                imgs: list[dict[str, str]] = []
+                                raw_img = node.get("image")
+                                img_list = raw_img if isinstance(raw_img, list) else ([raw_img] if isinstance(raw_img, dict) else [])
+                                for im in img_list:
+                                    if not isinstance(im, dict):
+                                        continue
+                                    u = str(im.get("secure_url") or im.get("url") or "").strip()
+                                    if u.startswith("http") and not any(b in u.lower() for b in BAD_IMG_PATTERNS):
+                                        imgs.append({"url": u, "alt": title})
+                                cats: list[str] = []
+                                for tg in node.get("tags") or []:
+                                    if isinstance(tg, dict):
+                                        fields = tg.get("fields") or {}
+                                        t_title = str(fields.get("title") or "").strip()
+                                        if not t_title:
+                                            continue
+                                        if t_title.lower() in ("home_flag", "affiliate", "apotheken-umschau", "anzeige"):
+                                            continue
+                                        if fields.get("isCategory") or not fields.get("hidden"):
+                                            cats.append(t_title.split(":")[-1].strip())
+                                excerpt = clean_text(str(node.get("excerpt") or ""))
+                                candidates[full_url] = {
+                                    "title": html.unescape(title),
+                                    "url": full_url,
+                                    "published_at": parse_pubdate(raw_date),
+                                    "categories": list(dict.fromkeys(cats))[:5],
+                                    "summary_raw": excerpt[:500],
+                                    "images": imgs[:10],
+                                    "hero_image": imgs[0]["url"] if imgs else "",
+                                }
+                    for v in node.values():
+                        if isinstance(v, (dict, list)):
+                            stack.append(v)
+                elif isinstance(node, list):
+                    stack.extend(node)
+        except Exception:
+            candidates = {}
+
+    if candidates:
+        ordered = sorted(candidates.values(), key=lambda x: x["published_at"], reverse=True)[:max_items]
+        items: list[dict[str, Any]] = []
+        for idx, row in enumerate(ordered):
+            items.append(
+                {
+                    "id": f"{source['id']}_{idx:02d}",
+                    "source_id": source["id"],
+                    "source_name": source["name"],
+                    "source_lang": source["lang"],
+                    "title": row["title"],
+                    "url": row["url"],
+                    "published_at": row["published_at"],
+                    "author": source["name"],
+                    "categories": row["categories"],
+                    "summary_raw": row["summary_raw"],
+                    "full_text": f"{row['title']} {row['summary_raw']}".strip(),
+                    "content_html": "",
+                    "images": row["images"],
+                    "hero_image": row["hero_image"],
+                }
+            )
+        return items
+
+    # Fallback: official Atom feed (German edition)
+    atom_resp = requests.get("https://www.tour-magazin.de/api/rss/", headers=HEADERS, timeout=18)
+    atom_resp.raise_for_status()
+    root = ET.fromstring(atom_resp.content)
+    atom_ns = "{http://www.w3.org/2005/Atom}"
+    fallback_items: list[dict[str, Any]] = []
+    for idx, entry in enumerate(root.findall(f"{atom_ns}entry")[:max_items]):
+        title = html.unescape((entry.findtext(f"{atom_ns}title") or "").strip())
+        link_el = entry.find(f"{atom_ns}link")
+        link = (link_el.get("href") or "").strip() if link_el is not None else ""
+        if not title or not link:
+            continue
+        pub_iso = parse_pubdate(entry.findtext(f"{atom_ns}updated") or entry.findtext(f"{atom_ns}published"))
+        summary = clean_text(entry.findtext(f"{atom_ns}summary") or "")
+        author_el = entry.find(f"{atom_ns}author")
+        author = (author_el.findtext(f"{atom_ns}name") or source["name"]).strip() if author_el is not None else source["name"]
+        fallback_items.append(
+            {
+                "id": f"{source['id']}_{idx:02d}",
+                "source_id": source["id"],
+                "source_name": source["name"],
+                "source_lang": "de",
+                "title": title,
+                "url": link,
+                "published_at": pub_iso,
+                "author": html.unescape(author),
+                "categories": ["Road Bikes"],
+                "summary_raw": summary[:500],
+                "full_text": f"{title} {summary}".strip(),
+                "content_html": "",
+                "images": [],
+                "hero_image": "",
+            }
+        )
+    return fallback_items
+
+
+def _fetch_flow_mtb(source: dict[str, str], max_items: int = 20) -> list[dict[str, Any]]:
+    """Merge Flow Mountain Bike main feed and dedicated bike/e-MTB tests feed."""
+    feed_urls = [
+        source["feed_url"],
+        "https://flowmountainbike.com/tests/feed/",
+    ]
+    merged: dict[str, dict[str, Any]] = {}
+    last_error: Exception | None = None
+    for f_url in feed_urls:
+        try:
+            resp = requests.get(f_url, headers=HEADERS, timeout=18)
+            resp.raise_for_status()
+            for it in _parse_rss_xml(resp.content, source, max_items=max_items):
+                u = it["url"].rstrip("/")
+                if u not in merged:
+                    merged[u] = it
+        except Exception as exc:
+            last_error = exc
+    if not merged and last_error is not None:
+        raise last_error
+    ordered = sorted(merged.values(), key=lambda x: x["published_at"], reverse=True)[:max_items]
+    for idx, it in enumerate(ordered):
+        it["id"] = f"{source['id']}_{idx:02d}"
+    return ordered
+
+
 def fetch_source_feed(source: dict[str, str], max_items: int = 25) -> dict[str, Any]:
-    """Fetch and normalize items from a single RSS feed (or HTML index for Biketo)."""
+    """Fetch and normalize items from a single RSS feed (or custom HTML/JSON parser)."""
     started = time.time()
     result: dict[str, Any] = {
         "source": source,
@@ -270,66 +496,14 @@ def fetch_source_feed(source: dict[str, str], max_items: int = 25) -> dict[str, 
     try:
         if source["id"] == "biketo":
             result["items"] = _fetch_biketo_html(source, max_items=max_items)
-            result["elapsed_sec"] = round(time.time() - started, 2)
-            return result
-        resp = requests.get(source["feed_url"], headers=HEADERS, timeout=18)
-        resp.raise_for_status()
-        root = ET.fromstring(resp.content)
-        raw_items = root.findall(".//item")[:max_items]
-        for idx, it in enumerate(raw_items):
-            title = html.unescape((it.findtext("title") or "").strip())
-            link = (it.findtext("link") or "").strip()
-            if not title or not link:
-                continue
-            pub_iso = parse_pubdate(it.findtext("pubDate"))
-            author = (
-                it.findtext("dc:creator", namespaces=NS)
-                or it.findtext("author")
-                or source["name"]
-            ).strip()
-            categories = [
-                html.unescape(c.text.strip())
-                for c in it.findall("category")
-                if c.text and c.text.strip()
-            ]
-            desc_html = it.findtext("description") or ""
-            content_html = it.findtext("content:encoded", namespaces=NS) or ""
-            combined_html = content_html if len(content_html) > len(desc_html) else desc_html
-
-            images = extract_images_from_html(combined_html, base_url=source["url"])
-            for media in it.findall("media:content", namespaces=NS):
-                m_url = (media.get("url") or "").strip()
-                if m_url and m_url.startswith("http") and not any(b in m_url.lower() for b in BAD_IMG_PATTERNS):
-                    if not any(i["url"] == m_url for i in images):
-                        images.insert(0, {"url": m_url, "alt": title})
-            encl = it.find("enclosure")
-            if encl is not None:
-                e_url = (encl.get("url") or "").strip()
-                if e_url and e_url.startswith("http") and not any(b in e_url.lower() for b in BAD_IMG_PATTERNS):
-                    if not any(i["url"] == e_url for i in images):
-                        images.insert(0, {"url": e_url, "alt": title})
-
-            desc_text = clean_text(desc_html)
-            full_text = clean_text(combined_html)
-
-            result["items"].append(
-                {
-                    "id": f"{source['id']}_{idx:02d}",
-                    "source_id": source["id"],
-                    "source_name": source["name"],
-                    "source_lang": source["lang"],
-                    "title": title,
-                    "url": link.split("?trk=rss")[0],
-                    "published_at": pub_iso,
-                    "author": html.unescape(author),
-                    "categories": categories,
-                    "summary_raw": desc_text[:500],
-                    "full_text": full_text[:18000],
-                    "content_html": combined_html,
-                    "images": images[:20],
-                    "hero_image": images[0]["url"] if images else "",
-                }
-            )
+        elif source["id"] == "tour_magazin":
+            result["items"] = _fetch_tour_magazin(source, max_items=max_items)
+        elif source["id"] == "flow_mtb":
+            result["items"] = _fetch_flow_mtb(source, max_items=max_items)
+        else:
+            resp = requests.get(source["feed_url"], headers=HEADERS, timeout=18)
+            resp.raise_for_status()
+            result["items"] = _parse_rss_xml(resp.content, source, max_items=max_items)
     except Exception as exc:
         result["status"] = "error"
         result["error"] = str(exc)

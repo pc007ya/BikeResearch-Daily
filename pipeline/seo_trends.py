@@ -715,8 +715,15 @@ def run_seo_trends(docs_dir: Path) -> dict[str, Any]:
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # Permanently archive dated daily SEO snapshot and refresh history index
+    from pipeline.history_index import rebuild_history_index, save_seo_snapshot
+
+    snap_path = save_seo_snapshot(docs_dir, payload, date_str=date_str)
+    rebuild_history_index(docs_dir)
+
     print(
-        f"[seo-trends] Wrote {out_path} ({len(rows)} country×category rows, "
+        f"[seo-trends] Wrote {out_path} & archived {snap_path} ({len(rows)} country×category rows, "
         f"{total_kws} live Google Suggest keywords, gnews ok={ok_news}/{len(rows)})"
     )
     return payload

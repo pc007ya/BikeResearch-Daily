@@ -50,13 +50,13 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Run daily 7-site crawl, zh-TW translation, 3D reconstruction & PPTX build
+      - name: Run daily 9-site crawl, zh-TW translation, 3D reconstruction & PPTX build
         run: |
           python3 -m pipeline.run_daily \
             --docs-dir docs \
             --max-per-source "${{ github.event.inputs.max_per_source || '20' }}" \
             --max-bikes "${{ github.event.inputs.max_bikes || '12' }}" \
-            --retention-days 7
+            --article-window-days 7
 
       - name: Commit updated daily intelligence & 3D models
         id: commit

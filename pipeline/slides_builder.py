@@ -27,7 +27,7 @@ C_BORDER = RGBColor(0xD5, 0xD0, 0xC5)
 
 FONT_ZH = "Microsoft JhengHei"
 ALL_SOURCES_SHORT = (
-    "Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo"
+    "Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike"
 )
 
 
@@ -106,7 +106,7 @@ def _add_source_footer(
         footer_msg = f"資料來源：{source_text}（點開原文）｜ 擷取日期：{date_str}"
     else:
         footer_msg = f"資料來源：{source_text} ｜ 擷取日期：{date_str}"
-    footer = _add_textbox(slide, 0.50, 7.09, 11.1, 0.34, footer_msg[:155], font_size=8.5, bold=False, color=C_SEC)
+    footer = _add_textbox(slide, 0.50, 7.09, 11.15, 0.34, footer_msg[:185], font_size=8, bold=False, color=C_SEC)
     if source_url.startswith(("https://", "http://")):
         footer.text_frame.paragraphs[0].runs[0].hyperlink.address = source_url
     _add_textbox(
@@ -202,7 +202,7 @@ def build_daily_pptx(
     )
 
     kpis = [
-        ("七站抓取總篇數", str(counts.get("total_articles", 0))),
+        ("九站抓取總篇數", str(counts.get("total_articles", 0))),
         ("確認車款／新收錄", f"{len(bikes)} / {counts.get('new_bikes', 0)}"),
         ("活躍追蹤品牌", str(counts.get("brands_tracked", 0))),
         ("賽事與展會動態", str(counts.get("events_tracked", 0))),
@@ -214,15 +214,15 @@ def build_daily_pptx(
         _add_textbox(s1, x + 0.16, 3.72, 1.92, 0.35, lbl, font_size=11, color=C_SEC)
         _add_textbox(s1, x + 0.16, 4.12, 1.92, 0.65, val, font_size=30, bold=True, color=C_ACCENT if i == 1 else C_INK)
 
-    _add_card(s1, 0.75, 5.28, 11.83, 1.35, C_WHITE)
-    _add_textbox(s1, 0.95, 5.40, 11.4, 0.30, "本日七大監測媒體（英文／德文／簡中 → 統一繁體中文）", font_size=11, bold=True, color=C_INK)
+    _add_card(s1, 0.75, 5.22, 11.83, 1.52, C_WHITE)
+    _add_textbox(s1, 0.95, 5.34, 11.4, 0.28, "本日九大監測媒體（英文／德文／簡中 → 統一繁體中文）", font_size=11, bold=True, color=C_INK)
     def _lang_lbl(l: str) -> str:
         return "德文轉繁中" if l == "de" else ("簡中轉繁中" if l.lower() == "zh-cn" else "英文轉繁中")
     src_line = "  ｜  ".join(
         f"{s['name']}（{s['item_count']} 篇 · {_lang_lbl(s['lang'])}）"
         for s in report.get("sources", [])
     )
-    _add_textbox(s1, 0.95, 5.76, 11.4, 0.72, src_line, font_size=9.5, color=C_SEC)
+    _add_textbox(s1, 0.95, 5.68, 11.4, 0.96, src_line, font_size=8.8, color=C_SEC)
     _add_source_footer(s1, ALL_SOURCES_SHORT, page, total_pages, date_str)
 
     # --- SLIDE 2: EXECUTIVE CONCLUSIONS ---

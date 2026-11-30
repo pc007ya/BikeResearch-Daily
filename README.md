@@ -2,9 +2,9 @@
 
 > 追蹤品牌、焦點、趨勢及熱門話題
 
-基於 **GitHub Pages + GitHub Actions** 的全自動每日自行車產業情報系統，固定每天台灣時間 `07:00 CST` 自動抓取全球 **7 大權威自行車媒體**，將英文、德文與簡體中文統一翻譯為繁體中文，整理**品牌動態、賽事活動、新品發布與評測結論**；針對**整車（Complete Bike）**自動擷取實車圖片、多尺碼幾何與產品規格表，並完成參數化 3D 逆向工程（`.glb` + QA Manifest + Blender 4.x 攝影棚腳本）與每日中文簡報 `.pptx`（每頁頁尾標註來源）。
+基於 **GitHub Pages + GitHub Actions** 的全自動每日自行車產業情報系統，固定每天台灣時間 `07:00 CST` 自動抓取全球 **9 大權威自行車媒體**，將英文、德文與簡體中文統一翻譯為繁體中文，整理**品牌動態、賽事活動、新品發布與評測結論**；針對**整車（Complete Bike）**自動擷取實車圖片、多尺碼幾何與產品規格表，並完成參數化 3D 逆向工程（`.glb` + QA Manifest + Blender 4.x 攝影棚腳本）與每日中文簡報 `.pptx`（每頁頁尾標註來源）。全站所有歷史日報 JSON、PPTX 簡報、每週銷售與每日 SEO 快照皆永久保留不刪除，超過 2 個月（60 天以上）的舊資料自動歸檔於第 4 個頂層分頁「歷史資料庫」。
 
-## 每日固定監測 7 大媒體
+## 每日固定監測 9 大媒體
 
 | 媒體 | 網址 | 語系處理 | 報導重點 |
 | --- | --- | --- | --- |
@@ -15,12 +15,17 @@
 | **E-MOUNTAINBIKE** | https://ebike-mtb.com/en/ | 英文 → 繁體中文 | 深度 e-MTB / SUV 電輔整車實測、完整多尺碼幾何表 |
 | **road.cc** | https://road.cc/ | 英文 → 繁體中文 | 英國公路車、Gravel、通勤器材評測與科技新聞 |
 | **美騎網 Biketo** | https://www.biketo.com/ | 簡中 → 繁體中文 | 華語自行車產業動態、品牌贊助、賽事與新品 |
+| **TOUR Magazin** | https://www.tour-magazin.de/en/ | 英文 → 繁體中文 | 德國權威公路車與風洞空力實測、器材評鑑 |
+| **Flow Mountain Bike** | https://flowmountainbike.com/ | 英文 → 繁體中文 | 澳洲權威 MTB 與 e-MTB 深度實測媒體 |
 
 ## 核心功能與架構
 
-1. **英、德文統一翻譯為繁體中文（`pipeline/translator.py`）**
-   - 所有來自英文（Bikerumor、Pinkbike、Cyclingnews、E-MOUNTAINBIKE）與德文（eMTB-News.de）的標題、摘要、幾何欄位名稱與 QA 檢核項目，皆自動翻譯並套用自行車專業術語詞庫統一為繁體中文。
-2. **每日中文投影片簡報模式與 `.pptx` 匯出（`pipeline/slides_builder.py`）**
+1. **英、德、簡中統一翻譯為繁體中文（`pipeline/translator.py`）**
+   - 所有來自英文（Bikerumor、Pinkbike、Cyclingnews、E-MOUNTAINBIKE、road.cc、TOUR Magazin、Flow Mountain Bike）、德文（eMTB-News.de）與簡體中文（美騎網 Biketo）的標題、摘要、幾何欄位名稱與 QA 檢核項目，皆自動翻譯並套用自行車專業術語詞庫統一為繁體中文。
+2. **永久保存與「歷史資料庫」獨立分頁（`pipeline/history_index.py` + `docs/history_dashboard.js`）**
+   - 全面移除過期刪除邏輯，永久保留所有歷史日報 JSON、PPTX 簡報、每週銷售快照與每日 SEO 快照。
+   - 超過 2 個月（60 天以上）的歷史資料自動歸檔至第 4 個頂層分頁「歷史資料庫」，支援年月篩選、全文搜尋與即時載入檢視，主頁維持呈現近 60 天內近期資料。
+3. **每日中文投影片簡報模式與 `.pptx` 匯出（`pipeline/slides_builder.py`）**
    - 網頁內建 16:9「投影片簡報模式」（支援鍵盤 `←`/`→` 切頁），並每日自動產生可下載的 `docs/data/daily_briefing.pptx`（含封面、核心結論、品牌排行、賽事追蹤、每台整車實車照＋3D 側視渲染圖＋規格幾何表）。
    - **每一張投影片頁尾皆固定標註原始資料來源與網址**（`資料來源：<媒體名稱>｜<完整網址>｜擷取日期｜頁次`）。
 3. **每日產業結論（Executive Briefing）**

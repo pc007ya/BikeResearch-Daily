@@ -560,13 +560,17 @@ def extract_complete_bike(item: dict[str, Any], brands: list[dict[str, str]]) ->
     full_text = item.get("full_text") or ""
     images = list(item.get("images") or [])
 
-    # Politely enrich with full page HTML (especially unlocks E-MOUNTAINBIKE geometry tables & spec cards!)
-    if item["source_id"] in ("ebike_mtb", "emtb_news", "cyclingnews") or len(raw_html) < 2000:
+    # Politely enrich with full page HTML (unlocks E-MOUNTAINBIKE & TOUR Magazin geometry/spec tables!)
+    if item["source_id"] in ("ebike_mtb", "emtb_news", "cyclingnews", "tour_magazin") or len(raw_html) < 2000:
         page_html = fetch_article_html(item["url"])
         if page_html:
             raw_html = page_html
             soup = BeautifulSoup(page_html, "lxml")
-            main_node = soup.find("article") or soup.find("main") or soup
+            candidate_node = soup.find("article") or soup.find("main")
+            if candidate_node is not None and len(candidate_node.get_text(" ", strip=True)) >= 400:
+                main_node = candidate_node
+            else:
+                main_node = soup.body or soup
             page_imgs = extract_images_from_html(str(main_node), base_url=item["url"])
             existing = {i["url"] for i in images}
             for pi in page_imgs:

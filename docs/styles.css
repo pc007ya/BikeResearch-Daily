@@ -66,10 +66,16 @@ input {
 
 body[data-page="daily"] .sales-only,
 body[data-page="daily"] .seo-only,
+body[data-page="daily"] .history-only,
 body[data-page="sales"] .daily-only,
 body[data-page="sales"] .seo-only,
+body[data-page="sales"] .history-only,
 body[data-page="seo"] .daily-only,
-body[data-page="seo"] .sales-only {
+body[data-page="seo"] .sales-only,
+body[data-page="seo"] .history-only,
+body[data-page="history"] .daily-only,
+body[data-page="history"] .sales-only,
+body[data-page="history"] .seo-only {
   display: none !important;
 }
 
@@ -3364,6 +3370,225 @@ main {
   }
   .seo-cbar-row {
     grid-template-columns: 92px 1fr 104px;
+  }
+}
+
+/* ============================================================================
+ * PERMANENT HISTORICAL ARCHIVE DATABASE (4th Top-Level Tab)
+ * ========================================================================== */
+.top-page-tab .tab-dot.history {
+  background: #8c5a3c;
+}
+
+.history-kpi-sub {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+}
+
+.history-card {
+  padding: 18px 20px;
+}
+
+.history-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.history-scope-group,
+.history-type-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.history-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.history-ym-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+.history-search-input {
+  flex: 1 1 280px;
+  min-width: 220px;
+}
+
+.history-result-count {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-left: auto;
+}
+
+.history-empty-state {
+  padding: 36px 24px;
+  text-align: center;
+  background: var(--bg-canvas);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.history-empty-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--verified-soft);
+  color: var(--verified);
+  font-size: 11.5px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  margin-bottom: 10px;
+}
+
+.history-empty-state h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.history-empty-state p {
+  margin: 0 auto 16px;
+  max-width: 640px;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+.history-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.btn-sm {
+  padding: 4px 9px;
+  font-size: 11.5px;
+}
+
+.history-row-active {
+  background: var(--accent-soft) !important;
+}
+
+.history-match-snippet {
+  margin-top: 5px;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  background: var(--bg-canvas);
+  padding: 4px 8px;
+  border-radius: 5px;
+  border-left: 2px solid var(--accent);
+}
+
+.history-match-snippet mark {
+  background: rgba(200, 75, 40, 0.22);
+  color: var(--ink-primary);
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.history-viewer-card {
+  padding: 20px 22px;
+}
+
+.history-viewer-empty {
+  padding: 26px 16px;
+  text-align: center;
+  color: var(--ink-secondary);
+  font-size: 13.5px;
+}
+
+.history-viewer-empty strong {
+  display: block;
+  font-size: 15px;
+  color: var(--ink-primary);
+  margin-bottom: 6px;
+}
+
+.history-viewer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.history-viewer-subbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 18px 0 10px;
+}
+
+.history-bikes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.history-bike-card {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.history-bike-imgs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  background: var(--bg-subtle);
+  height: 126px;
+}
+
+.history-bike-imgs img {
+  width: 100%;
+  height: 126px;
+  object-fit: cover;
+  display: block;
+}
+
+.history-bike-imgs img.contain {
+  object-fit: contain;
+  background: var(--bg-studio);
+}
+
+.history-bike-info {
+  padding: 10px 12px;
+  font-size: 12.5px;
+}
+
+@media (max-width: 720px) {
+  .history-card,
+  .history-viewer-card {
+    padding: 14px;
+  }
+  .history-result-count {
+    margin-left: 0;
   }
 }
 

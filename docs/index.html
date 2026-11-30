@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>全球自行車每日中文情報站 — 追蹤品牌、焦點、趨勢及熱門話題</title>
-  <meta name="description" content="全球自行車每日中文情報站：追蹤品牌、焦點、趨勢及熱門話題。每日自動爬取 Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo 七大媒體，統一翻譯為繁體中文並建構整車 3D 逆向模型。" />
+  <meta name="description" content="全球自行車每日中文情報站：追蹤品牌、焦點、趨勢及熱門話題。每日自動爬取 Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike 九大媒體，統一翻譯為繁體中文並建構整車 3D 逆向模型，所有歷史資料永久保留。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2.5.0" />
+  <link rel="stylesheet" href="styles.css?v=2.6.0" />
   <script type="importmap">
     {
       "imports": {
@@ -22,6 +22,7 @@
   <script>
     if (window.location.hash.startsWith("#sales")) document.body.dataset.page = "sales";
     else if (window.location.hash.startsWith("#seo")) document.body.dataset.page = "seo";
+    else if (window.location.hash.startsWith("#history")) document.body.dataset.page = "history";
   </script>
   <header class="masthead">
     <div class="top-page-bar">
@@ -29,7 +30,7 @@
         <nav class="top-page-tabs" id="top-page-tabs" aria-label="頂層分頁切換">
           <button class="top-page-tab active" data-page="daily">
             <span class="tab-dot"></span>每日情報與 3D 實驗室
-            <span class="tab-sub">七大媒體・配件佔比・3D 逆向</span>
+            <span class="tab-sub">九大媒體・配件佔比・3D 逆向</span>
           </button>
           <button class="top-page-tab" data-page="sales">
             <span class="tab-dot sales"></span>全球銷售樞紐與地圖分析
@@ -38,6 +39,10 @@
           <button class="top-page-tab" data-page="seo">
             <span class="tab-dot seo"></span>全球 SEO 關鍵字趨勢
             <span class="tab-sub">各地區熱搜・7日／30日分析</span>
+          </button>
+          <button class="top-page-tab" data-page="history">
+            <span class="tab-dot history"></span>歷史資料庫
+            <span class="tab-sub">永久封存・60天以上歸檔・全文檢索</span>
           </button>
         </nav>
         <div class="top-page-status" id="top-page-status">模式：每日產業情報</div>
@@ -61,8 +66,8 @@
         <button class="btn btn-accent" id="btn-open-slides">投影片簡報模式</button>
         <a class="btn btn-primary" id="btn-download-pptx" aria-disabled="true" download>下載中文簡報 (.pptx)</a>
         <div class="archive-picker">
-          <span>日報期別</span>
-          <select id="archive-select" aria-label="選擇歷史日報日期"></select>
+          <span>近期日報</span>
+          <select id="archive-select" aria-label="選擇近期歷史日報日期"></select>
         </div>
       </div>
       <div class="masthead-controls sales-only hidden" id="sales-masthead-controls">
@@ -81,6 +86,13 @@
           <a href="#seo-method-anchor">資料方法論</a>
         </nav>
       </div>
+      <div class="masthead-controls history-only hidden" id="history-masthead-controls">
+        <nav class="nav-links" aria-label="歷史資料庫導覽">
+          <a href="#history-overview-anchor">永久封存總覽</a>
+          <a href="#history-daily-anchor">歷史歸檔檢索</a>
+          <a href="#history-viewer-anchor">快照載入檢視器</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -96,9 +108,9 @@
     <section class="section" id="conclusions">
       <div class="section-header">
         <div>
-          <div class="section-kicker">01 / 每日產業情報結論（七站統一繁體中文）</div>
+          <div class="section-kicker">01 / 每日產業情報結論（九站統一繁體中文）</div>
           <h2 class="section-title">今日產業情報結論</h2>
-          <p class="section-desc">自動爬取全球七大自行車媒體並統一翻譯為繁體中文，追蹤品牌、焦點、趨勢及熱門話題。</p>
+          <p class="section-desc">自動爬取全球九大自行車媒體並統一翻譯為繁體中文，追蹤品牌、焦點、趨勢及熱門話題。</p>
         </div>
       </div>
       <div class="kpi-strip" id="kpi-strip"></div>
@@ -232,7 +244,7 @@
           <div class="filter-bar" id="article-filters">
             <input type="search" id="filter-search" class="filter-input" placeholder="搜尋中文標題、品牌、車款或賽事..." />
             <select id="filter-source" class="filter-select">
-              <option value="all">全部 7 大媒體</option>
+              <option value="all">全部 9 大媒體</option>
               <option value="bikerumor">Bikerumor（英文轉繁中）</option>
               <option value="pinkbike">Pinkbike（英文轉繁中）</option>
               <option value="cyclingnews">Cyclingnews（英文轉繁中）</option>
@@ -240,6 +252,8 @@
               <option value="ebike_mtb">E-MOUNTAINBIKE（英文轉繁中）</option>
               <option value="road_cc">road.cc（英文轉繁中）</option>
               <option value="biketo">美騎網 Biketo（簡中轉繁中）</option>
+              <option value="tour_magazin">TOUR Magazin（英文轉繁中）</option>
+              <option value="flow_mtb">Flow Mountain Bike（英文轉繁中）</option>
             </select>
             <select id="filter-bucket" class="filter-select">
               <option value="all">全部類別</option>
@@ -267,6 +281,8 @@
 
   <main class="container seo-only hidden" id="page-seo" aria-label="全球 SEO 關鍵字趨勢分析"></main>
 
+  <main class="container history-only hidden" id="page-history" aria-label="歷史資料庫"></main>
+
   <!-- Interactive 16:9 Slide Deck Overlay (with explicit source footer on EVERY slide) -->
   <div class="slide-deck-overlay hidden" id="slide-deck-overlay" role="dialog" aria-label="每日中文投影片簡報模式">
     <div class="slide-deck-topbar">
@@ -290,7 +306,7 @@
   <footer class="site-footer">
     <div class="container site-footer-inner daily-only" id="footer-daily">
       <div class="footer-sources-row">
-        <strong>每日情報資料來源標註：</strong>
+        <strong>每日情報九大資料來源標註：</strong>
         <a href="https://bikerumor.com/" target="_blank" rel="noopener">Bikerumor (bikerumor.com)</a>
         <a href="https://www.pinkbike.com/" target="_blank" rel="noopener">Pinkbike (pinkbike.com)</a>
         <a href="https://www.cyclingnews.com/" target="_blank" rel="noopener">Cyclingnews (cyclingnews.com)</a>
@@ -298,9 +314,11 @@
         <a href="https://ebike-mtb.com/en/" target="_blank" rel="noopener">E-MOUNTAINBIKE (ebike-mtb.com)</a>
         <a href="https://road.cc/" target="_blank" rel="noopener">road.cc (road.cc)</a>
         <a href="https://www.biketo.com/" target="_blank" rel="noopener">美騎網 Biketo (biketo.com)</a>
+        <a href="https://www.tour-magazin.de/en/" target="_blank" rel="noopener">TOUR Magazin (tour-magazin.de/en)</a>
+        <a href="https://flowmountainbike.com/" target="_blank" rel="noopener">Flow Mountain Bike (flowmountainbike.com)</a>
       </div>
       <div>
-        全球自行車每日中文情報站 · 追蹤品牌、焦點、趨勢及熱門話題 · 每日 07:00 CST 自動更新並統一翻譯為繁體中文 ·
+        全球自行車每日中文情報站 · 追蹤品牌、焦點、趨勢及熱門話題 · 每日 07:00 CST 自動更新並統一翻譯為繁體中文 · 歷史存檔永久保留 ·
         <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
     </div>
@@ -337,8 +355,21 @@
         <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
     </div>
+    <div class="container site-footer-inner history-only hidden" id="footer-history">
+      <div class="footer-sources-row">
+        <strong>永久歷史資料庫收錄範圍：</strong>
+        <span>每日情報 JSON（九大媒體全中文）</span>
+        <span>每日簡報 PPTX</span>
+        <span>每週銷售市場快照</span>
+        <span>每日 SEO 關鍵字快照</span>
+      </div>
+      <div>
+        全球自行車每日中文情報站 · 全站歷史資料全面不刪除 · 超過 60 天舊資料自動歸檔於歷史資料庫 ·
+        <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
   </footer>
 
-  <script type="module" src="app.js?v=2.5.0"></script>
+  <script type="module" src="app.js?v=2.6.0"></script>
 </body>
 </html>

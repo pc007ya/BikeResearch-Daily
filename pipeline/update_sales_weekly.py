@@ -343,9 +343,15 @@ def run_weekly_sales_update(docs_dir: Path, max_bulletins: int = 15) -> dict[str
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(dataset, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    # Permanently archive dated weekly sales snapshot and refresh history index
+    from pipeline.history_index import rebuild_history_index, save_sales_snapshot
+
+    snap_path = save_sales_snapshot(docs_dir, dataset, date_str=now_cst.strftime("%Y-%m-%d"))
+    rebuild_history_index(docs_dir)
+
     ok_feeds = sum(1 for s in sources_status if s["status"] == "ok")
     print(
-        f"[weekly-sales] Updated {out_path} at {dataset['meta']['weekly_sync']['last_synced_at_cst']} "
+        f"[weekly-sales] Updated {out_path} & archived {snap_path} at {dataset['meta']['weekly_sync']['last_synced_at_cst']} "
         f"(feeds ok: {ok_feeds}/{len(sources_status)}, bulletins: {len(final_bulletins)})"
     )
     return dataset

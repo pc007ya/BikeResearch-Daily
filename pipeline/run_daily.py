@@ -1,4 +1,4 @@
-"""Daily orchestrator: crawl 5 cycling media -> translate EN/DE to zh-TW -> extract complete bikes -> 3D reverse-engineer -> export PPTX slides."""
+"""Daily orchestrator: crawl 9 cycling media -> translate EN/DE/zh-CN to zh-TW -> extract complete bikes -> 3D reverse-engineer -> export PPTX slides & permanent history archives."""
 
 from __future__ import annotations
 
@@ -12,9 +12,10 @@ from typing import Any
 
 from pipeline.archive_assets import build_published_model, dated_deck, prune_models, referenced_packages
 from pipeline.bike_extractor import extract_complete_bike, is_complete_bike_article
+from pipeline.history_index import ARCHIVE_THRESHOLD_DAYS, rebuild_history_index
 from pipeline.reconstruct_3d import build_bike_3d_model
 from pipeline.slides_builder import build_daily_pptx
-from pipeline.sources import crawl_all_sources
+from pipeline.sources import SOURCES, crawl_all_sources
 from pipeline.taxonomy import (
     build_executive_summary,
     classify_article,
@@ -48,7 +49,9 @@ def run_pipeline(
     now_utc = datetime.now(timezone.utc)
     now_cst = now_utc.astimezone(CST)
     date_str = now_cst.strftime("%Y-%m-%d")
-    cutoff_date_cst = now_cst.date() - timedelta(days=max(1, retention_days) - 1)
+    article_window_days = max(1, retention_days)
+    cutoff_date_cst = now_cst.date() - timedelta(days=article_window_days - 1)
+    fallback_cutoff_cst = now_cst.date() - timedelta(days=29)
     window_start_str = cutoff_date_cst.isoformat()
 
     data_dir = docs_dir / "data"
@@ -58,7 +61,8 @@ def run_pipeline(
     models_dir.mkdir(parents=True, exist_ok=True)
 
     print(
-        f"[1/5] Crawling 7 cycling sources (date={date_str}, window={window_start_str}..{date_str}, {retention_days}d)..."
+        f"[1/5] Crawling {len(SOURCES)} cycling sources "
+        f"(date={date_str}, news window={window_start_str}..{date_str}, permanent archive enabled)..."
     )
     raw_feeds = crawl_all_sources(max_per_source=max_per_source)
 
@@ -68,12 +72,19 @@ def run_pipeline(
     for feed in raw_feeds:
         src = feed["source"]
         kept_items: list[dict[str, Any]] = []
+        fallback_items: list[dict[str, Any]] = []
         for it in feed["items"]:
             pub_dt = _parse_iso_dt(it.get("published_at"))
             if pub_dt is not None and pub_dt.astimezone(CST).date() < cutoff_date_cst:
+                if pub_dt.astimezone(CST).date() >= fallback_cutoff_cst:
+                    fallback_items.append(it)
                 dropped_old += 1
                 continue
             kept_items.append(it)
+        # For lower-frequency magazine/test sources (e.g., e-MTB / Flow MTB), fall back to recent 30d issues
+        if not kept_items and fallback_items:
+            kept_items = fallback_items[:6]
+            dropped_old = max(0, dropped_old - len(kept_items))
         source_stats.append(
             {
                 "id": src["id"],
@@ -89,12 +100,12 @@ def run_pipeline(
             }
         )
         print(
-            f"   - {src['name']:15s}: status={feed['status']} "
+            f"   - {src['name']:18s}: status={feed['status']} "
             f"kept={len(kept_items)}/{len(feed['items'])} ({feed['elapsed_sec']}s)"
         )
         all_raw_items.extend(kept_items)
 
-    print(f"   * Filtered out {dropped_old} articles older than {window_start_str} ({retention_days}-day retention)")
+    print(f"   * Filtered out {dropped_old} stale feed items outside active news window (all historical archives retained permanently)")
 
     # Deduplicate by URL and sort newest first
     seen_urls: set[str] = set()
@@ -280,9 +291,12 @@ def run_pipeline(
     pptx_rel = dated_deck(date_str)
 
     report = {
-        "schema_version": "1.2",
+        "schema_version": "1.3",
         "date": date_str,
-        "retention_days": retention_days,
+        "permanent_archive": True,
+        "archive_threshold_days": ARCHIVE_THRESHOLD_DAYS,
+        "retention_days": article_window_days,
+        "article_window_days": article_window_days,
         "window_start_cst": window_start_str,
         "window_end_cst": date_str,
         "compared_with_date": prev_archive_date,
@@ -302,76 +316,47 @@ def run_pipeline(
     build_daily_pptx(report, docs_dir=docs_dir, out_path=pptx_path)
     shutil.copy2(pptx_path, data_dir / "daily_briefing.pptx")
 
-    # Stop a run before changing archive links if a retained edition is broken.
+    # Permanently retain ALL archived editions (never delete expired JSON, PPTX, or referenced 3D models).
+    # Validate all retained editions before updating archive links.
     retained_reports = [report]
     for af in sorted(archive_dir.glob("20*.json")):
-        if af.stem >= window_start_str and af.stem != date_str:
+        if af.stem != date_str:
             previous = json.loads(af.read_text(encoding="utf-8"))
             if previous["date"] != af.stem:
                 raise ValueError(f"archive edition/date mismatch: {af.name}")
             retained_reports.append(previous)
     referenced_packages(docs_dir, retained_reports)
 
-    # Write daily archive JSON and latest.json
+    # Write daily archive JSON and latest.json (older archive JSON & PPTX files are NEVER deleted)
     archive_path = archive_dir / f"{date_str}.json"
     latest_path = data_dir / "latest.json"
     serialized = json.dumps(report, ensure_ascii=False, indent=2)
     archive_path.write_text(serialized, encoding="utf-8")
     latest_path.write_text(serialized, encoding="utf-8")
 
-    # Prune archive JSON & PPTX files older than retention_days (keep strictly within 7 days from today)
-    for old_archive in list(archive_dir.glob("20*.json")):
-        if old_archive.stem < window_start_str:
-            old_archive.unlink(missing_ok=True)
-            (archive_dir / f"{old_archive.stem}_briefing.pptx").unlink(missing_ok=True)
-            print(f"   - Pruned expired archive older than {window_start_str}: {old_archive.name}")
-
-    # Reachability, not a flat folder wipe: an older issue can retain a model.
+    # Prune only unreferenced/orphaned 3D packages; all packages referenced by any historical edition stay forever.
     prune_models(docs_dir, retained_reports)
 
-    # Update archive index (only last 7 days)
-    archive_files = sorted(
-        (af for af in archive_dir.glob("20*.json") if af.stem >= window_start_str),
-        reverse=True,
-    )[:retention_days]
-    index_entries = []
-    for af in archive_files:
-        try:
-            d = json.loads(af.read_text(encoding="utf-8"))
-            index_entries.append(
-                {
-                    "date": d.get("date", af.stem),
-                    "generated_at_cst": d.get("generated_at_cst", ""),
-                    "total_articles": d.get("summary", {}).get("counts", {}).get("total_articles", 0),
-                    "complete_bikes": d.get("summary", {}).get("counts", {}).get("complete_bikes", 0),
-                    "new_articles": d.get("new_articles_count", 0),
-                    "file": f"data/archive/{af.name}",
-                }
-            )
-        except Exception:
-            continue
-    (data_dir / "index.json").write_text(
-        json.dumps(
-            {
-                "latest_date": date_str,
-                "retention_days": retention_days,
-                "window_start_cst": window_start_str,
-                "archives": index_entries,
-            },
-            ensure_ascii=False,
-            indent=2,
-        ),
-        encoding="utf-8",
-    )
-
-    # Refresh daily multi-region cycling SEO keyword trends (7d & 30d analysis)
+    # Refresh daily multi-region cycling SEO keyword trends (also saves permanent dated SEO snapshot)
     try:
         from pipeline.seo_trends import run_seo_trends
         run_seo_trends(docs_dir)
     except Exception as exc:
         print(f"   ! Warning: daily SEO trends refresh failed (non-fatal): {exc}", file=sys.stderr)
 
-    print(f"[5/5] Done! Wrote {latest_path}, {pptx_path}, and {len(bikes)} 3D packages into {models_dir}")
+    # Rebuild permanent index.json & unified history_index.json (Daily JSON, PPTX, Weekly Sales & Daily SEO)
+    history_meta = rebuild_history_index(
+        docs_dir,
+        reference_date=date_str,
+        article_window_days=article_window_days,
+        window_start_cst=window_start_str,
+    )
+    h_counts = history_meta["counts"]
+    print(
+        f"[5/5] Done! Wrote {latest_path}, {pptx_path}, {len(bikes)} 3D packages; "
+        f"permanent archives: {h_counts['daily_total']} daily ({h_counts['daily_over_60d']} >=60d), "
+        f"{h_counts['pptx_total']} pptx, {h_counts['sales_total']} sales, {h_counts['seo_total']} seo."
+    )
     return report
 
 
@@ -380,7 +365,14 @@ def main() -> None:
     parser.add_argument("--docs-dir", default="docs", help="Output directory for GitHub Pages site")
     parser.add_argument("--max-per-source", type=int, default=18)
     parser.add_argument("--max-bikes", type=int, default=12)
-    parser.add_argument("--retention-days", type=int, default=7, help="Keep only news & archives within N days from today")
+    parser.add_argument(
+        "--retention-days",
+        "--article-window-days",
+        dest="retention_days",
+        type=int,
+        default=7,
+        help="Active daily news freshness window in days (historical archives are retained permanently and never deleted)",
+    )
     args = parser.parse_args()
     run_pipeline(
         Path(args.docs_dir),

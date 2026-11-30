@@ -61,6 +61,8 @@ const ALL_SOURCES_LINKS = [
   ["E-MOUNTAINBIKE", "https://ebike-mtb.com/en/"],
   ["road.cc", "https://road.cc/"],
   ["美騎網 Biketo", "https://www.biketo.com/"],
+  ["TOUR Magazin", "https://www.tour-magazin.de/en/"],
+  ["Flow Mountain Bike", "https://flowmountainbike.com/"],
 ];
 
 let currentReport = null;
@@ -141,13 +143,32 @@ function bikeCompChipsHtml(bike) {
 
 let activeTopPage = "daily";
 
+async function openHistoricalDailyReport(file, dateStr) {
+  await switchTopPage("daily");
+  const sel = document.getElementById("archive-select");
+  if (sel && file) {
+    let opt = [...sel.options].find((o) => o.value === file);
+    if (!opt) {
+      opt = document.createElement("option");
+      opt.value = file;
+      opt.textContent = `${dateStr}（歷史資料庫載入）`;
+      sel.appendChild(opt);
+    }
+    sel.value = file;
+  }
+  await loadReport(file);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
 async function switchTopPage(page, { updateHash = true } = {}) {
-  const next = page === "sales" ? "sales" : page === "seo" ? "seo" : "daily";
+  const next =
+    page === "sales" ? "sales" : page === "seo" ? "seo" : page === "history" ? "history" : "daily";
   activeTopPage = next;
   document.body.dataset.page = next;
 
   const salesMain = document.getElementById("page-sales");
   const seoMain = document.getElementById("page-seo");
+  const historyMain = document.getElementById("page-history");
   const statusEl = document.getElementById("top-page-status");
   const titleEl = document.getElementById("brand-title");
   const subEl = document.getElementById("brand-sub");
@@ -166,6 +187,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   document.querySelectorAll(".seo-only").forEach((el) => {
     el.classList.toggle("hidden", next !== "seo");
   });
+  document.querySelectorAll(".history-only").forEach((el) => {
+    el.classList.toggle("hidden", next !== "history");
+  });
 
   if (next !== "daily" && slideOverlay) {
     slideOverlay.classList.add("hidden");
@@ -177,7 +201,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "全球自行車銷售樞紐與地圖分析"
         : next === "seo"
           ? "全球自行車 SEO 關鍵字趨勢分析"
-          : "全球自行車每日中文情報站";
+          : next === "history"
+            ? "全球自行車永久歷史資料庫"
+            : "全球自行車每日中文情報站";
   }
   if (subEl) {
     subEl.textContent =
@@ -185,7 +211,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "歐洲各國・美洲（美加）・亞太區域｜電動車／登山車／公路車／城市車樞紐視覺化"
         : next === "seo"
           ? "每日更新各地區 Google 熱搜長尾詞｜7 日・30 日車種與賽事關鍵字趨勢表"
-          : "追蹤品牌、焦點、趨勢及熱門話題";
+          : next === "history"
+            ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
+            : "追蹤品牌、焦點、趨勢及熱門話題（九大媒體・永久封存）";
   }
   if (statusEl) {
     statusEl.textContent =
@@ -193,11 +221,14 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "模式：全球銷售樞紐與地圖分析（2023–2025）"
         : next === "seo"
           ? "模式：每日 SEO 關鍵字趨勢（7日／30日）"
-          : "模式：每日產業情報與 3D 逆向實驗室";
+          : next === "history"
+            ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
+            : "模式：每日產業情報與 3D 逆向實驗室（九大媒體）";
   }
 
   if (updateHash) {
-    const targetHash = next === "sales" ? "#sales" : next === "seo" ? "#seo" : "#daily";
+    const targetHash =
+      next === "sales" ? "#sales" : next === "seo" ? "#seo" : next === "history" ? "#history" : "#daily";
     if (window.location.hash !== targetHash) {
       history.replaceState(null, "", targetHash);
     }
@@ -209,6 +240,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   } else if (next === "seo" && seoMain) {
     const mod = await import("./seo_dashboard.js?v=2.5.0");
     await mod.mountSeoDashboard(seoMain);
+  } else if (next === "history" && historyMain) {
+    const mod = await import("./history_dashboard.js?v=2.6.0");
+    await mod.mountHistoryDashboard(historyMain, { onOpenDailyReport: openHistoricalDailyReport });
   } else if (next === "daily") {
     requestAnimationFrame(() => viewer?._handleResize?.());
   }
@@ -227,6 +261,8 @@ async function init() {
       switchTopPage("sales", { updateHash: false });
     } else if (window.location.hash === "#seo") {
       switchTopPage("seo", { updateHash: false });
+    } else if (window.location.hash === "#history") {
+      switchTopPage("history", { updateHash: false });
     } else if (window.location.hash === "#daily") {
       switchTopPage("daily", { updateHash: false });
     }
@@ -236,6 +272,8 @@ async function init() {
     switchTopPage("sales", { updateHash: false });
   } else if (window.location.hash.startsWith("#seo")) {
     switchTopPage("seo", { updateHash: false });
+  } else if (window.location.hash.startsWith("#history")) {
+    switchTopPage("history", { updateHash: false });
   }
 
   viewer = new BikeStudioViewer(
@@ -249,7 +287,11 @@ async function init() {
     if (idxResp.ok) {
       const idxData = await idxResp.json();
       const sel = document.getElementById("archive-select");
-      sel.innerHTML = (idxData.archives || [])
+      // Main page dropdown displays recent (< 60 days) editions; >= 60d editions live in History Database tab
+      const allArchives = idxData.archives || [];
+      const recentArchives = allArchives.filter((a) => !a.is_over_60d);
+      const shownArchives = recentArchives.length ? recentArchives : allArchives.slice(0, 60);
+      sel.innerHTML = shownArchives
         .map(
           (a) =>
             `<option value="${esc(a.file)}">${esc(a.date)}（${a.complete_bikes} 整車 / ${a.total_articles} 篇）</option>`
@@ -340,8 +382,8 @@ function renderMastheadSources() {
     .join("");
   const winStr =
     currentReport.window_start_cst && currentReport.window_end_cst
-      ? ` · 僅保留近 ${currentReport.retention_days || 7} 日（${currentReport.window_start_cst}～${currentReport.window_end_cst}）`
-      : " · 僅保留近 7 日新聞";
+      ? ` · 本期新聞區間：近 ${currentReport.article_window_days || currentReport.retention_days || 7} 日（${currentReport.window_start_cst}～${currentReport.window_end_cst}）· 歷史永久保留（≥60 天歸檔至歷史資料庫）`
+      : " · 歷史永久保留（≥60 天歸檔至歷史資料庫）";
   const newCnt = currentReport.new_articles_count ?? (currentReport.articles || []).filter((a) => a.is_new).length;
   const newStr = newCnt > 0 ? ` · 較前日新增 ${newCnt} 則` : "";
   document.getElementById("generated-meta").textContent =
@@ -448,7 +490,7 @@ function renderBikeSelector() {
   const strip = document.getElementById("bike-selector-strip");
   const bikes = currentReport.complete_bikes || [];
   if (!bikes.length) {
-    strip.innerHTML = `<div class="conclusion-card">本日 7 站報導中尚無新增整車評測或發布。</div>`;
+    strip.innerHTML = `<div class="conclusion-card">本日 9 站報導中尚無新增整車評測或發布。</div>`;
     return;
   }
   strip.innerHTML = bikes
@@ -912,20 +954,20 @@ function buildWebSlides() {
     navLabel: "01 封面總覽",
     sourceHtml: `資料來源：${allSourcesFooterHtml()} ｜ 擷取日期：${esc(dateStr)}`,
     bodyHtml: `
-      <div class="slide-kicker">每日全球自行車產業情報簡報（七站統一翻譯繁體中文）</div>
+      <div class="slide-kicker">每日全球自行車產業情報簡報（九站統一翻譯繁體中文）</div>
       <h2 class="slide-h2" style="font-size:30px;margin-top:8px;">全球自行車每日中文情報站</h2>
       <p style="color:var(--ink-secondary);margin:0 0 22px;font-size:14px;">
         追蹤品牌、焦點、趨勢及熱門話題 ｜ 更新時間：${esc(currentReport.generated_at_cst || dateStr)}
       </p>
       <div class="kpi-strip" style="margin-bottom:18px;">
-        <div class="kpi-card"><div class="kpi-label">七站抓取篇數</div><div class="kpi-value">${c.total_articles}</div></div>
+        <div class="kpi-card"><div class="kpi-label">九站抓取篇數</div><div class="kpi-value">${c.total_articles}</div></div>
         <div class="kpi-card"><div class="kpi-label">整車 3D 建模</div><div class="kpi-value accent">${c.complete_bikes}</div></div>
         <div class="kpi-card"><div class="kpi-label">活躍品牌數</div><div class="kpi-value">${c.brands_tracked}</div></div>
         <div class="kpi-card"><div class="kpi-label">賽事與展會</div><div class="kpi-value">${c.events_tracked}</div></div>
         <div class="kpi-card"><div class="kpi-label">評測／新品</div><div class="kpi-value">${c.reviews + c.launches}</div></div>
       </div>
       <div class="conclusion-card">
-        <span class="conclusion-tag">七大監測媒體與語系轉換</span>
+        <span class="conclusion-tag">九大監測媒體與語系轉換</span>
         <p>${(currentReport.sources || []).map((s) => `<strong>${esc(s.name)}</strong>（${s.item_count} 篇 · ${langTag(s.lang)}）`).join(" ｜ ")}</p>
       </div>
     `,
