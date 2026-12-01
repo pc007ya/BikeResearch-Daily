@@ -70,6 +70,18 @@ def save_seo_snapshot(docs_dir: Path, payload: dict[str, Any], date_str: str | N
     return snap_path
 
 
+def save_micromobility_seo_snapshot(docs_dir: Path, payload: dict[str, Any], date_str: str | None = None) -> Path:
+    """Permanently archive a dated Micro-mobility SEO snapshot under docs/data/archive/micromobility_seo/."""
+    snap_date = date_str or payload.get("date") or datetime.now(CST).strftime("%Y-%m-%d")
+    if _parse_date(snap_date) is None:
+        snap_date = datetime.now(CST).strftime("%Y-%m-%d")
+    mm_arch_dir = docs_dir / "data" / "archive" / "micromobility_seo"
+    mm_arch_dir.mkdir(parents=True, exist_ok=True)
+    snap_path = mm_arch_dir / f"{snap_date}.json"
+    snap_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return snap_path
+
+
 def rebuild_history_index(
     docs_dir: Path,
     *,
@@ -84,6 +96,7 @@ def rebuild_history_index(
     archive_dir = data_dir / "archive"
     sales_arch_dir = archive_dir / "sales"
     seo_arch_dir = archive_dir / "seo"
+    mm_seo_arch_dir = archive_dir / "micromobility_seo"
 
     daily_files = sorted(
         (p for p in archive_dir.glob("20*.json") if _DATE_RE.fullmatch(p.stem)),
@@ -103,7 +116,18 @@ def rebuild_history_index(
         reverse=True,
     ) if seo_arch_dir.is_dir() else []
 
-    all_date_stems = [p.stem for p in daily_files] + [p.stem for p in sales_files] + [p.stem for p in seo_files]
+    mm_seo_files = sorted(
+        (p for p in mm_seo_arch_dir.glob("20*.json") if _DATE_RE.fullmatch(p.stem)),
+        key=lambda p: p.stem,
+        reverse=True,
+    ) if mm_seo_arch_dir.is_dir() else []
+
+    all_date_stems = (
+        [p.stem for p in daily_files]
+        + [p.stem for p in sales_files]
+        + [p.stem for p in seo_files]
+        + [p.stem for p in mm_seo_files]
+    )
     ref_dt = _parse_date(reference_date or "")
     if ref_dt is None and all_date_stems:
         ref_dt = _parse_date(max(all_date_stems))
@@ -320,6 +344,60 @@ def rebuild_history_index(
             }
         )
 
+    mm_seo_entries: list[dict[str, Any]] = []
+    for mf in mm_seo_files:
+        try:
+            md = json.loads(mf.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        day_str = str(md.get("date") or mf.stem)
+        day_dt = _parse_date(day_str) or _parse_date(mf.stem)
+        if day_dt is None:
+            continue
+        age_days = max(0, (ref_dt - day_dt).days)
+        is_over_60d = age_days >= archive_threshold_days
+        ym = day_str[:7]
+        year_months.add(ym)
+
+        rows = md.get("rows") or []
+        meta = md.get("meta") or {}
+        top_movers = sorted(rows, key=lambda r: (r.get("wow_pct") or 0, r.get("score_7d") or 0), reverse=True)[:4]
+        movers_summary = [
+            {
+                "country_zh": m.get("country_zh", ""),
+                "category_short": m.get("category_short", ""),
+                "wow_pct": m.get("wow_pct", 0),
+                "score_7d": m.get("score_7d", 0),
+            }
+            for m in top_movers
+        ]
+        search_parts = [day_str, ym, "微型移動", "Micro-mobility", md.get("window_7d", ""), md.get("window_30d", "")]
+        for r in rows:
+            search_parts.append(f"{r.get('country_zh', '')} {r.get('category_short', '')}")
+            for kw in (r.get("top_keywords") or [])[:3]:
+                if kw.get("query_zh"):
+                    search_parts.append(str(kw["query_zh"]))
+                if kw.get("query"):
+                    search_parts.append(str(kw["query"]))
+
+        mm_seo_entries.append(
+            {
+                "type": "micromobility_seo",
+                "date": day_str,
+                "year_month": ym,
+                "age_days": age_days,
+                "is_over_60d": is_over_60d,
+                "file": f"data/archive/micromobility_seo/{mf.name}",
+                "generated_at_cst": md.get("generated_at_cst") or day_str,
+                "window_7d": md.get("window_7d", ""),
+                "window_30d": md.get("window_30d", ""),
+                "pairs_count": int(meta.get("pairs_count", len(rows))),
+                "total_hot_keywords": int(meta.get("total_hot_keywords", 0)),
+                "top_movers": movers_summary,
+                "search_text": _compact_search(search_parts, limit=3000),
+            }
+        )
+
     latest_daily_date = daily_entries[0]["date"] if daily_entries else ref_date_str
 
     # 1. Write backward-compatible docs/data/index.json (ALL permanent daily archives)
@@ -340,9 +418,9 @@ def rebuild_history_index(
         encoding="utf-8",
     )
 
-    # 2. Write unified docs/data/history_index.json for the 4th top-level History Database tab
+    # 2. Write unified docs/data/history_index.json for the History Database tab
     history_payload = {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "updated_at_cst": now_cst.strftime("%Y-%m-%d %H:%M CST"),
         "reference_date": ref_date_str,
         "archive_threshold_days": archive_threshold_days,
@@ -357,11 +435,14 @@ def rebuild_history_index(
             "sales_over_60d": sum(1 for x in sales_entries if x["is_over_60d"]),
             "seo_total": len(seo_entries),
             "seo_over_60d": sum(1 for x in seo_entries if x["is_over_60d"]),
+            "micromobility_seo_total": len(mm_seo_entries),
+            "micromobility_seo_over_60d": sum(1 for x in mm_seo_entries if x["is_over_60d"]),
         },
         "year_months": sorted(year_months, reverse=True),
         "daily": daily_entries,
         "sales": sales_entries,
         "seo": seo_entries,
+        "micromobility_seo": mm_seo_entries,
     }
     (data_dir / "history_index.json").write_text(
         json.dumps(history_payload, ensure_ascii=False, indent=2) + "\n",

@@ -66,16 +66,24 @@ input {
 
 body[data-page="daily"] .sales-only,
 body[data-page="daily"] .seo-only,
+body[data-page="daily"] .micromobility-only,
 body[data-page="daily"] .history-only,
 body[data-page="sales"] .daily-only,
 body[data-page="sales"] .seo-only,
+body[data-page="sales"] .micromobility-only,
 body[data-page="sales"] .history-only,
 body[data-page="seo"] .daily-only,
 body[data-page="seo"] .sales-only,
+body[data-page="seo"] .micromobility-only,
 body[data-page="seo"] .history-only,
+body[data-page="micromobility"] .daily-only,
+body[data-page="micromobility"] .sales-only,
+body[data-page="micromobility"] .seo-only,
+body[data-page="micromobility"] .history-only,
 body[data-page="history"] .daily-only,
 body[data-page="history"] .sales-only,
-body[data-page="history"] .seo-only {
+body[data-page="history"] .seo-only,
+body[data-page="history"] .micromobility-only {
   display: none !important;
 }
 
@@ -4175,7 +4183,31 @@ main {
   }
 }
 
+/* =========================================================================
+   Micro-mobility SEO Tab & 8-Source Media/Community Pulse
+   ========================================================================= */
+.top-page-tab .tab-dot.micromobility {
+  background: #0e7490;
+}
 
+.mm-media-card {
+  margin-bottom: 18px;
+}
 
+.mm-media-head {
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
 
+.mm-source-chips {
+  margin-top: 8px;
+  margin-bottom: 10px;
+}
 
+.mm-media-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}

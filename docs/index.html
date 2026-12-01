@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2.6.2" />
+  <link rel="stylesheet" href="styles.css?v=2.7.0" />
   <script type="importmap">
     {
       "imports": {
@@ -22,6 +22,7 @@
   <script>
     if (window.location.hash.startsWith("#sales")) document.body.dataset.page = "sales";
     else if (window.location.hash.startsWith("#seo")) document.body.dataset.page = "seo";
+    else if (window.location.hash.startsWith("#micromobility")) document.body.dataset.page = "micromobility";
     else if (window.location.hash.startsWith("#history")) document.body.dataset.page = "history";
   </script>
   <header class="masthead">
@@ -37,12 +38,16 @@
             <span class="tab-sub">歐／美／亞太・3D 柱狀・樞紐表</span>
           </button>
           <button class="top-page-tab" data-page="seo">
-            <span class="tab-dot seo"></span>全球 SEO 關鍵字趨勢
-            <span class="tab-sub">當日分析・流量預測・7日／30日</span>
+            <span class="tab-dot seo"></span>自行車 SEO 關鍵字趨勢
+            <span class="tab-sub">當日分析・流量預測・四象限</span>
+          </button>
+          <button class="top-page-tab" data-page="micromobility">
+            <span class="tab-dot micromobility"></span>微型移動 SEO 趨勢
+            <span class="tab-sub">Micro-mobility・八大媒體社群・預測</span>
           </button>
           <button class="top-page-tab" data-page="history">
             <span class="tab-dot history"></span>歷史資料庫
-            <span class="tab-sub">永久封存・60天以上歸檔・全文檢索</span>
+            <span class="tab-sub">永久封存・60天以上歸檔</span>
           </button>
         </nav>
         <div class="top-page-status" id="top-page-status">模式：每日產業情報</div>
@@ -85,6 +90,15 @@
           <a href="#seo-overview-anchor">7日 vs 30日總覽</a>
           <a href="#seo-table-anchor">趨勢與預測總表</a>
           <a href="#seo-keywords-anchor">熱搜長尾詞</a>
+        </nav>
+      </div>
+      <div class="masthead-controls micromobility-only hidden" id="micromobility-masthead-controls">
+        <nav class="nav-links" aria-label="微型移動 SEO 導覽">
+          <a href="#mm-brief-anchor">當日分析與流量預測</a>
+          <a href="#mm-quadrant-anchor">四象限軌跡動畫</a>
+          <a href="#mm-media-anchor">八大媒體與社群</a>
+          <a href="#mm-table-anchor">趨勢與預測總表</a>
+          <a href="#mm-keywords-anchor">熱搜長尾詞</a>
         </nav>
       </div>
       <div class="masthead-controls history-only hidden" id="history-masthead-controls">
@@ -282,6 +296,8 @@
 
   <main class="container seo-only hidden" id="page-seo" aria-label="全球 SEO 關鍵字趨勢分析"></main>
 
+  <main class="container micromobility-only hidden" id="page-micromobility" aria-label="微型移動 SEO 關鍵字趨勢分析"></main>
+
   <main class="container history-only hidden" id="page-history" aria-label="歷史資料庫"></main>
 
   <!-- Interactive 16:9 Slide Deck Overlay (with explicit source footer on EVERY slide) -->
@@ -356,13 +372,30 @@
         <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
     </div>
+    <div class="container site-footer-inner micromobility-only hidden" id="footer-micromobility">
+      <div class="footer-sources-row">
+        <strong>微型移動八大專責媒體與社群來源：</strong>
+        <a href="https://micromobility.io/regions/asia" target="_blank" rel="noopener">Micromobility Industries / Asia (micromobility.io)</a>
+        <a href="https://riderguide.com/" target="_blank" rel="noopener">Rider Guide (riderguide.com)</a>
+        <a href="https://eridehero.com/" target="_blank" rel="noopener">ERideHero (eridehero.com)</a>
+        <a href="https://zagdaily.com/" target="_blank" rel="noopener">Zag Daily (zagdaily.com)</a>
+        <a href="https://blog.fluctuo.com/" target="_blank" rel="noopener">Fluctuo Blog (blog.fluctuo.com)</a>
+        <a href="https://electroheads.com/" target="_blank" rel="noopener">Electroheads (electroheads.com)</a>
+        <a href="https://www.reddit.com/r/ElectricScooters/" target="_blank" rel="noopener">Reddit 微型移動社群</a>
+        <a href="https://www.mobile01.com/" target="_blank" rel="noopener">Mobile01 行動載具討論</a>
+      </div>
+      <div>
+        全球微型移動（Micro-mobility）SEO 關鍵字趨勢分析 · 每日 07:00 CST 自動更新 9 大市場 × 10 大微型移動類別熱度、流量預測與八大媒體社群脈動 ·
+        <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
     <div class="container site-footer-inner history-only hidden" id="footer-history">
       <div class="footer-sources-row">
         <strong>永久歷史資料庫收錄範圍：</strong>
         <span>每日情報 JSON（九大媒體全中文）</span>
         <span>每日簡報 PPTX</span>
         <span>每週銷售市場快照</span>
-        <span>每日 SEO 關鍵字快照</span>
+        <span>每日自行車與微型移動 SEO 關鍵字快照</span>
       </div>
       <div>
         全球自行車每日中文情報站 · 全站歷史資料全面不刪除 · 超過 60 天舊資料自動歸檔於歷史資料庫 ·
@@ -371,6 +404,6 @@
     </div>
   </footer>
 
-  <script type="module" src="app.js?v=2.6.2"></script>
+  <script type="module" src="app.js?v=2.7.0"></script>
 </body>
 </html>

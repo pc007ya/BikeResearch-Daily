@@ -344,6 +344,13 @@ def run_pipeline(
     except Exception as exc:
         print(f"   ! Warning: daily SEO trends refresh failed (non-fatal): {exc}", file=sys.stderr)
 
+    # Refresh daily multi-region Micro-mobility SEO keyword trends & 8-source media pulse
+    try:
+        from pipeline.micromobility_seo import run_micromobility_seo_trends
+        run_micromobility_seo_trends(docs_dir)
+    except Exception as exc:
+        print(f"   ! Warning: daily Micro-mobility SEO refresh failed (non-fatal): {exc}", file=sys.stderr)
+
     # Rebuild permanent index.json & unified history_index.json (Daily JSON, PPTX, Weekly Sales & Daily SEO)
     history_meta = rebuild_history_index(
         docs_dir,

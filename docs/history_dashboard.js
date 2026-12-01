@@ -36,14 +36,15 @@ function fmtYearMonth(ym) {
 function typeLabel(t) {
   if (t === "daily") return "每日情報 + PPTX";
   if (t === "sales") return "每週銷售快照";
-  if (t === "seo") return "每日 SEO 快照";
+  if (t === "seo") return "自行車 SEO 快照";
+  if (t === "micromobility_seo") return "微型移動 SEO 快照";
   return t;
 }
 
 function typeBadgeClass(t) {
   if (t === "daily") return "badge-measured";
   if (t === "sales") return "badge-accent";
-  if (t === "seo") return "badge-comp";
+  if (t === "seo" || t === "micromobility_seo") return "badge-comp";
   return "badge-neutral";
 }
 
@@ -53,10 +54,11 @@ function collectAllRecords() {
     ...(historyIndex.daily || []),
     ...(historyIndex.sales || []),
     ...(historyIndex.seo || []),
+    ...(historyIndex.micromobility_seo || []),
   ];
   list.sort((a, b) => {
     if (b.date !== a.date) return b.date.localeCompare(a.date);
-    const order = { daily: 0, sales: 1, seo: 2 };
+    const order = { daily: 0, sales: 1, seo: 2, micromobility_seo: 3 };
     return (order[a.type] ?? 9) - (order[b.type] ?? 9);
   });
   return list;
@@ -68,7 +70,8 @@ function getFilteredRecords() {
   const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
   return all.filter((item) => {
     if (state.scope === "over60" && !item.is_over_60d) return false;
-    if (state.assetType !== "all" && item.type !== state.assetType) return false;
+    if (state.assetType === "seo" && item.type !== "seo" && item.type !== "micromobility_seo") return false;
+    else if (state.assetType !== "all" && state.assetType !== "seo" && item.type !== state.assetType) return false;
     if (state.yearMonth !== "all" && item.year_month !== state.yearMonth) return false;
     if (tokens.length) {
       const hay = `${item.date} ${item.year_month} ${item.search_text || ""}`.toLowerCase();
@@ -164,8 +167,13 @@ function renderKpis() {
   const c = historyIndex?.counts || {};
   const threshold = historyIndex?.archive_threshold_days ?? 60;
   const cutoff = historyIndex?.cutoff_date_60d || "—";
-  const over60Total = (c.daily_over_60d || 0) + (c.sales_over_60d || 0) + (c.seo_over_60d || 0);
-  const allTotal = (c.daily_total || 0) + (c.sales_total || 0) + (c.seo_total || 0);
+  const over60Total =
+    (c.daily_over_60d || 0) +
+    (c.sales_over_60d || 0) +
+    (c.seo_over_60d || 0) +
+    (c.micromobility_seo_over_60d || 0);
+  const seoCombinedTotal = (c.seo_total || 0) + (c.micromobility_seo_total || 0);
+  const allTotal = (c.daily_total || 0) + (c.sales_total || 0) + seoCombinedTotal;
 
   document.getElementById("history-kpi-strip").innerHTML = `
     <div class="kpi-card">
@@ -190,8 +198,8 @@ function renderKpis() {
     </div>
     <div class="kpi-card">
       <div class="kpi-label">每日 SEO 歷史快照</div>
-      <div class="kpi-value">${c.seo_total || 0}</div>
-      <div class="history-kpi-sub">總永久存檔數：${allTotal} 筆</div>
+      <div class="kpi-value">${seoCombinedTotal}</div>
+      <div class="history-kpi-sub">自行車 ${c.seo_total || 0} + 微型移動 ${c.micromobility_seo_total || 0} · 總存檔 ${allTotal} 筆</div>
     </div>
   `;
 
@@ -230,7 +238,11 @@ function renderList() {
 
   const records = getFilteredRecords();
   const c = historyIndex?.counts || {};
-  const allTotal = (c.daily_total || 0) + (c.sales_total || 0) + (c.seo_total || 0);
+  const allTotal =
+    (c.daily_total || 0) +
+    (c.sales_total || 0) +
+    (c.seo_total || 0) +
+    (c.micromobility_seo_total || 0);
   const threshold = historyIndex?.archive_threshold_days ?? 60;
   const cutoff = historyIndex?.cutoff_date_60d || "";
 
@@ -365,7 +377,7 @@ function renderList() {
                 `;
                 actionsHtml = `
                   <div class="history-row-actions">
-                    <button type="button" class="btn btn-primary btn-sm" data-view-item="seo:${esc(item.date)}">載入檢視</button>
+                    <button type="button" class="btn btn-primary btn-sm" data-view-item="${esc(item.type)}:${esc(item.date)}">載入檢視</button>
                     <a class="btn btn-sm" href="${esc(item.file)}" download>下載 JSON</a>
                   </div>
                 `;
@@ -674,8 +686,8 @@ function renderSeoSnapshotViewer(panel, item, payload) {
     <div class="history-viewer-head">
       <div>
         <div class="section-kicker">HISTORICAL DAILY SEO SNAPSHOT · ${esc(payload.date || item.date)}</div>
-        <h3 class="wb-title">每日 SEO 關鍵字歷史快照：${esc(payload.date || item.date)}</h3>
-        <div class="timestamp-meta">7 日區間：${esc(payload.window_7d || "—")} ｜ 30 日區間：${esc(payload.window_30d || "—")} ｜ 共 ${rows.length} 組市場×車種</div>
+        <h3 class="wb-title">${item.type === "micromobility_seo" ? "每日微型移動 SEO 關鍵字歷史快照" : "每日自行車 SEO 關鍵字歷史快照"}：${esc(payload.date || item.date)}</h3>
+        <div class="timestamp-meta">7 日區間：${esc(payload.window_7d || "—")} ｜ 30 日區間：${esc(payload.window_30d || "—")} ｜ 共 ${rows.length} 組市場×類別</div>
       </div>
       <div class="history-row-actions">
         <a class="btn btn-primary" href="${esc(item.file)}" download>下載此期 SEO JSON</a>

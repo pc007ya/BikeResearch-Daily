@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0",
-  "updated_at_cst": "2026-11-30 11:54 CST",
-  "reference_date": "2026-11-30",
+  "schema_version": "1.1",
+  "updated_at_cst": "2026-12-01 10:12 CST",
+  "reference_date": "2026-12-01",
   "archive_threshold_days": 60,
-  "cutoff_date_60d": "2026-10-01",
+  "cutoff_date_60d": "2026-10-02",
   "permanent_retention": true,
   "counts": {
     "daily_total": 8,
@@ -13,9 +13,12 @@
     "sales_total": 1,
     "sales_over_60d": 0,
     "seo_total": 2,
-    "seo_over_60d": 0
+    "seo_over_60d": 0,
+    "micromobility_seo_total": 1,
+    "micromobility_seo_over_60d": 0
   },
   "year_months": [
+    "2026-12",
     "2026-11"
   ],
   "daily": [
@@ -23,7 +26,7 @@
       "type": "daily",
       "date": "2026-11-30",
       "year_month": "2026-11",
-      "age_days": 0,
+      "age_days": 1,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-30 11:53 CST",
       "total_articles": 121,
@@ -73,7 +76,7 @@
       "type": "daily",
       "date": "2026-11-29",
       "year_month": "2026-11",
-      "age_days": 1,
+      "age_days": 2,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-29 11:26 CST",
       "total_articles": 89,
@@ -120,7 +123,7 @@
       "type": "daily",
       "date": "2026-11-28",
       "year_month": "2026-11",
-      "age_days": 2,
+      "age_days": 3,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-28 12:28 CST",
       "total_articles": 90,
@@ -166,7 +169,7 @@
       "type": "daily",
       "date": "2026-11-27",
       "year_month": "2026-11",
-      "age_days": 3,
+      "age_days": 4,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-27 12:43 CST",
       "total_articles": 90,
@@ -210,7 +213,7 @@
       "type": "daily",
       "date": "2026-11-26",
       "year_month": "2026-11",
-      "age_days": 4,
+      "age_days": 5,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-26 12:39 CST",
       "total_articles": 90,
@@ -255,7 +258,7 @@
       "type": "daily",
       "date": "2026-11-25",
       "year_month": "2026-11",
-      "age_days": 5,
+      "age_days": 6,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-25 13:12 CST",
       "total_articles": 96,
@@ -298,7 +301,7 @@
       "type": "daily",
       "date": "2026-11-24",
       "year_month": "2026-11",
-      "age_days": 6,
+      "age_days": 7,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-24 14:41 CST",
       "total_articles": 99,
@@ -345,7 +348,7 @@
       "type": "daily",
       "date": "2026-11-23",
       "year_month": "2026-11",
-      "age_days": 7,
+      "age_days": 8,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-23 15:34 CST",
       "total_articles": 103,
@@ -396,7 +399,7 @@
       "type": "sales",
       "date": "2026-11-27",
       "year_month": "2026-11",
-      "age_days": 3,
+      "age_days": 4,
       "is_over_60d": false,
       "file": "data/archive/sales/2026-11-27.json",
       "last_synced_at_cst": "2026-11-27 15:32 CST",
@@ -415,7 +418,7 @@
       "type": "seo",
       "date": "2026-11-30",
       "year_month": "2026-11",
-      "age_days": 0,
+      "age_days": 1,
       "is_over_60d": false,
       "file": "data/archive/seo/2026-11-30.json",
       "generated_at_cst": "2026-11-30 11:54 CST",
@@ -455,7 +458,7 @@
       "type": "seo",
       "date": "2026-11-29",
       "year_month": "2026-11",
-      "age_days": 1,
+      "age_days": 2,
       "is_over_60d": false,
       "file": "data/archive/seo/2026-11-29.json",
       "generated_at_cst": "2026-11-29 11:27 CST",
@@ -490,6 +493,48 @@
         }
       ],
       "search_text": "2026-11-29 | 2026-11 | 2026-11-23 ～ 2026-11-29 | 2026-10-31 ～ 2026-11-29 | 德國 自行車 | 特大號自行車 | fahrrad xxl | 買一輛自行車 | fahrrad kaufen | 自行車拖車 | fahrrad anhänger | 德國 自行車賽事 | 今天的自行車比賽 | radsport rennen heute | 2026 年自行車比賽 | radsport rennen 2026 | 2027 年自行車比賽 | radsport rennen 2027 | 德國 電動車 | 電輔車 (e-Bike)測試冠軍 | e-bike testsieger | 電輔車 (e-Bike)人 | e-bike herren | 電輔車 (e-Bike)女性 | e-bike damen | 德國 登山車 | 登山車 (MTB) 26 英寸 | mountainbike 26 zoll | 登山車頭盔 | mountainbike helm | 登山車兒童 | mountainbike kinder | 德國 公路車 | 公路車頭盔 | rennrad helm | 賽車新聞 | rennrad news | 買一輛賽車 | rennrad kaufen | 德國 城市車 | 女士城市自行車 | citybike damen | 城市自行車男子 | citybike herren | 女式城市自行車 28 英寸 | citybike damen 28 zoll | 德國 通勤車 | 皮帶傳動通勤自行車 | pendlerfahrrad mit riemenantrieb | 通勤自行車測試 | pendler fahrrad test | 運動型通勤自行車 | sportliches pendlerfahrrad | 德國 貨物車 | 貨運自行車 電輔車 (e-Bike) | lastenrad e bike | 兒童貨運自行車 | lastenrad kinder | 電動貨運自行車 | lastenrad elektro | 德國 零配件 | 自行車零件店 | fahrradteile shop | 自行車零件 24 | fahrradteile 24 | 自行車零件網路商店 | fahrradteile online shop | 德國 活動／展會 | 2026年自行車展 | fahrradmesse 2026 | 2027年自行車展 | fahrradmesse 2027 | 2027年科隆自行車展 | fahrradmesse köln 2027 | 英國 自行車 | 我附近的自行車店 | bicycle shop near me | 自行車仰臥起坐 | bicycle crunches | 弗吉尼亞州阿什本自行車店 | bicycle shop ashburn va | 英國 自行車賽事 | 自行車賽今日直播 | cycling race live today | cycling race today | 2026 年蒙特婁自行車賽 | cycling race montreal 2026 | 英國 電動車 | 電輔車 (e-Bike)計劃 | e-bike scheme | 2026 年電輔車 (e-Bike)計劃 | e-bike scheme 2026 | 我附近的電輔車 (e-Bike)商店 | e-bike stores near me | 英國 登山車 | 我附近的登山車 (MTB)道 | mountain bike trails near me | mountain bike helmet | 華盛頓登山車 (MTB)道 | mountain bike trails washington | 英國 公路車 | road bike helmet | road bike sale | road bike cycle | 英國 城市車 | city bike nyc | city bike near me | 城市自行車 | city bike cycle | 英國 通勤車 | 通勤自行車頭盔 | commuter bike helmet | commuter bike meaning | 通勤自行車阿達拉 | commuter bike adalah | 英國 貨物車 | 貨運自行車電動 | cargo bike electric | cargo bike for kids | 貨運自行車拖車 | cargo bike trailer | 英國 零配件 | 我附近的自行車零件店 | bike parts shop near me | 自行車零件名稱 | bike parts name | bike parts online | 英國 活動／展會 | 蒙特婁自行車賽事 | cycling event montreal | cycling event today | 今天我附近的自行車活動 | cycling event today near me | 法國 自行車 | 電輔車 (e-Bike) | vélo électrique | 2026 年黃金自行車 | vélo d'or 2026 | 金色自行車 | vélo d'or | 法國 自行車賽事 | course cycliste aujourd'hui | 今天的自行車賽現場直播 | course cycliste aujourd'hui en direct | 這個週末的自行車比賽 | course cycliste ce week-end | 法國 電動車 | 迪卡儂電輔車 (e-Bike) | vélo électrique decathlon | 跨運動電輔車 (e-Bike) | vélo électrique intersport | 迪卡儂 女子電輔車 (e-Bike) | vélo électrique femme decathlon | 法國 登山車 | 電輔越野車 (e-MTB) | vtt electrique | 迪卡儂登山車 | vtt decathlon | 迪卡儂電輔越野車 (e-MTB) | vtt electrique decathlon | 法國 公路車 | 二手公路車 | vélo de route occasion | 迪卡儂公路車 | vélo de route decathlon | 便宜的公路車 | vélo de route pas cher | 法國 城市車 | 女子城市自行車 | vélo de ville femme | 電動城市自行車 | vélo de ville électrique | 男子城市自行車 | vélo de ville homme | 法國 通勤車 | 迪卡儂 | vélotaf decathlon | vélotaf électrique | velotaf 什麼自行車 | vélotaf quel vélo | 法國 貨物車 | 迪卡儂貨運自行車 | "
+    }
+  ],
+  "micromobility_seo": [
+    {
+      "type": "micromobility_seo",
+      "date": "2026-12-01",
+      "year_month": "2026-12",
+      "age_days": 0,
+      "is_over_60d": false,
+      "file": "data/archive/micromobility_seo/2026-12-01.json",
+      "generated_at_cst": "2026-12-01 09:52 CST",
+      "window_7d": "2026-11-25 ～ 2026-12-01",
+      "window_30d": "2026-11-02 ～ 2026-12-01",
+      "pairs_count": 90,
+      "total_hot_keywords": 512,
+      "top_movers": [
+        {
+          "country_zh": "德國",
+          "category_short": "電動滑板車",
+          "wow_pct": 180.0,
+          "score_7d": 100.0
+        },
+        {
+          "country_zh": "英國",
+          "category_short": "電動滑板車",
+          "wow_pct": 180.0,
+          "score_7d": 96.0
+        },
+        {
+          "country_zh": "法國",
+          "category_short": "微型移動",
+          "wow_pct": 180.0,
+          "score_7d": 71.6
+        },
+        {
+          "country_zh": "荷蘭",
+          "category_short": "都會電輔車",
+          "wow_pct": 180.0,
+          "score_7d": 61.6
+        }
+      ],
+      "search_text": "2026-12-01 | 2026-12 | 微型移動 | Micro-mobility | 2026-11-25 ～ 2026-12-01 | 2026-11-02 ～ 2026-12-01 | 德國 微型移動 | 微型移動車輛 | mikromobilität fahrzeuge | 微移動斯圖加特 | mikromobilität stuttgart | 微移動定義 | mikromobilität definition | 德國 電動滑板車 | 街頭合法電動滑板車 | e-scooter mit straßenzulassung | 小米電動滑板車 | e-scooter xiaomi | 附近有電動滑板車車間 | e-scooter werkstatt in der nähe | 德國 都會電輔車 | 城市電輔車 (e-Bike)女性 | city e-bike damen | 城市電輔車 (e-Bike) Cita 6.8i Ultimate | city e-bike cita 6.8i ultimate | 城市電輔車 (e-Bike) Cita 2403 Active | city e-bike cita 2403 active | 德國 輕型電摩 | 電動滑板車未來 | elektroroller futura | 電動滑板車 45 公里/小時 | elektroroller 45 km/h | 電動滑板車125 | elektroroller 125 | 德國 共享運具 | 每月租賃電動滑板車 | e-scooter mieten monatlich | 租一輛電動滑板車 1 天 | e-scooter mieten 1 tag | 長期租用電動滑板車 | e-scooter mieten langzeit | 德國 獨輪車/PEV | 電動獨輪車街頭合法 | elektrisches einrad straßenzulassung | 附把手的電動獨輪車 | elektrisches einrad mit lenker | 電動獨輪車德國 | elektrisches einrad deutschland | 德國 電動滑板 | 電動滑板街頭合法 | e-skateboard straßenzulassung | 電動滑板德國核准 | e-skateboard deutschland zulassung | 電動滑板越野 | e-skateboard offroad | 德國 最後一哩載貨 | 購買二手電動貨運自行車 | e-lastenrad gebraucht kaufen | 電動貨運自行車測試冠軍 | e-lastenrad testsieger | 2名兒童的電動貨運自行車 | e-lastenrad für 2 kinder | 德國 換電與電池 | 電動滑板車電池36v | e-scooter akku 36v | 附近有電動滑板車電池維修 | e-scooter akku reparatur in der nähe | 電動滑板車電池48v 20ah | e-scooter akku 48v 20ah | 德國 法規與安全 | 奧地利電動滑板車法 2026 | e-scooter gesetz österreich 2026 | 德國 2026 年電動滑板車法 | e-scooter gesetz 2026 deutschland | 瑞士電動滑板車法 | e-scooter gesetz schweiz | 英國 微型移動 | 微移動裝置 | micromobility devices | 微移動的意義 | micromobility meaning | micromobility vehicles | 英國 電動滑板車 | 電動滑板車價格 | electric scooter price | 成人電動滑板車 | electric scooter for adults | 印度電動滑板車價格 | electric scooter price in india | 英國 都會電輔車 | 通勤電輔車 (e-Bike) 3 級 | commuter e-bike class 3 | 通勤電輔車 (e-Bike) | commuter e bike | 紐西蘭通勤電輔車 (e-Bike) | commuter e bike nz | 英國 輕型電摩 | 成人電動輔助車 | electric moped for adults | 英國電動輔助車 | electric moped uk | 電動輕型機車 | electric moped scooter | 英國 共享運具 | 石灰滑板車應用程式 | lime scooter app | 石灰滑板車價格 | lime scooter price | 石灰滑板車成本 | lime scooter cost | 英國 獨輪車/PEV | 電動獨輪車最高時速 | electric unicycle top speed | 電動獨輪車價格 | electric unicycle price | 印度電動獨輪車價格 | electric unicycle price in india | 英國 電動滑板 | 成人電動滑板 | electric skateboard for adults | 帶遙控的電動滑板 | electric skateboard with remote | 英國電動滑板 | electric skateboard uk | 英國 最後一哩載貨 | 英國電動貨運自行車 | electric cargo bike uk | 成人電動貨運自行車 | electric cargo bike for adults | 澳洲電動貨運自行車 | electric cargo bike australia | 英國 換電與電池 | 電動滑板車電池價格 | e-scooter battery price | 電動滑板車電池更換 | e-scooter battery replacement | 埃塞克斯電動滑板車電池起火 | e-scooter battery fire essex | 英國 法規與安全 | 英國電動滑板車法 | e-scooter law uk | 電動滑板車法 | e scooter law | 2026 年電動滑板車法律變更 | e scooter law change 2026 | 法國 微型移動 | micromobilité définition | 微型電動車 | micro mobilité électrique | 恆星微移動 | stellantis micro mobilité | 法國 電動滑板車 | 兒童電動滑板車 | trottinette électrique enfant | trottinette électrique xiaomi | 迪卡儂電動滑板車 | trottinette électrique decathlon | 法國 都會電輔車 | 男子城市電輔車 "
     }
   ]
 }
