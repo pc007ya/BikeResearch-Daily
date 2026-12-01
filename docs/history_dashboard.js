@@ -38,11 +38,12 @@ function typeLabel(t) {
   if (t === "sales") return "每週銷售快照";
   if (t === "seo") return "自行車 SEO 快照";
   if (t === "micromobility_seo") return "微型移動 SEO 快照";
+  if (t === "mm_daily") return "微型移動每日情報";
   return t;
 }
 
 function typeBadgeClass(t) {
-  if (t === "daily") return "badge-measured";
+  if (t === "daily" || t === "mm_daily") return "badge-measured";
   if (t === "sales") return "badge-accent";
   if (t === "seo" || t === "micromobility_seo") return "badge-comp";
   return "badge-neutral";
@@ -55,10 +56,11 @@ function collectAllRecords() {
     ...(historyIndex.sales || []),
     ...(historyIndex.seo || []),
     ...(historyIndex.micromobility_seo || []),
+    ...(historyIndex.mm_daily || []),
   ];
   list.sort((a, b) => {
     if (b.date !== a.date) return b.date.localeCompare(a.date);
-    const order = { daily: 0, sales: 1, seo: 2, micromobility_seo: 3 };
+    const order = { daily: 0, mm_daily: 1, sales: 2, seo: 3, micromobility_seo: 4 };
     return (order[a.type] ?? 9) - (order[b.type] ?? 9);
   });
   return list;
@@ -70,8 +72,9 @@ function getFilteredRecords() {
   const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
   return all.filter((item) => {
     if (state.scope === "over60" && !item.is_over_60d) return false;
-    if (state.assetType === "seo" && item.type !== "seo" && item.type !== "micromobility_seo") return false;
-    else if (state.assetType !== "all" && state.assetType !== "seo" && item.type !== state.assetType) return false;
+    if (state.assetType === "daily" && item.type !== "daily" && item.type !== "mm_daily") return false;
+    else if (state.assetType === "seo" && item.type !== "seo" && item.type !== "micromobility_seo") return false;
+    else if (state.assetType !== "all" && state.assetType !== "daily" && state.assetType !== "seo" && item.type !== state.assetType) return false;
     if (state.yearMonth !== "all" && item.year_month !== state.yearMonth) return false;
     if (tokens.length) {
       const hay = `${item.date} ${item.year_month} ${item.search_text || ""}`.toLowerCase();
@@ -338,6 +341,29 @@ function renderList() {
                     }
                   </div>
                 `;
+              } else if (item.type === "mm_daily") {
+                metricsHtml = `
+                  <div class="mono" style="font-size:12px;">
+                    <strong>${item.items_count || 0}</strong> 則動態<br/>
+                    <span style="color:var(--ink-muted);">${item.active_brands || 0} 個活躍品牌</span>
+                  </div>
+                `;
+                const bTags = (item.top_brands || [])
+                  .slice(0, 4)
+                  .map((b) => `<span class="badge badge-neutral">${esc(b.name_zh)} (${b.count_7d})</span>`)
+                  .join("");
+                const headline = (item.headline_preview || [])[0] || "微型移動大品牌每日動態快照";
+                previewHtml = `
+                  <div class="tag-list" style="margin-bottom:4px;">${bTags}</div>
+                  <div class="takeaway-line">${esc(headline)}</div>
+                  ${matchHtml}
+                `;
+                actionsHtml = `
+                  <div class="history-row-actions">
+                    <button type="button" class="btn btn-primary btn-sm" data-view-item="mm_daily:${esc(item.date)}">載入檢視</button>
+                    <a class="btn btn-sm" href="${esc(item.file)}" download>下載 JSON</a>
+                  </div>
+                `;
               } else if (item.type === "sales") {
                 metricsHtml = `
                   <div class="mono" style="font-size:12px;">
@@ -444,11 +470,57 @@ async function loadSnapshotViewer(item) {
 
   if (item.type === "daily") {
     renderDailySnapshotViewer(panel, item, payload);
+  } else if (item.type === "mm_daily") {
+    renderMmDailySnapshotViewer(panel, item, payload);
   } else if (item.type === "sales") {
     renderSalesSnapshotViewer(panel, item, payload);
   } else {
     renderSeoSnapshotViewer(panel, item, payload);
   }
+}
+
+function renderMmDailySnapshotViewer(panel, item, payload) {
+  const items = payload.items || [];
+  const summary = payload.summary_lines || [];
+  panel.innerHTML = `
+    <div class="history-viewer-head">
+      <div>
+        <div class="section-kicker">HISTORICAL MICRO-MOBILITY DAILY INTEL · ${esc(payload.date || item.date)}</div>
+        <h3 class="wb-title">微型移動每日情報歷史快照：${esc(payload.date || item.date)}</h3>
+        <div class="timestamp-meta">共 ${items.length} 則大品牌動態 ｜ ${esc(payload.generated_at_cst || "")}</div>
+      </div>
+      <div class="history-row-actions">
+        <a class="btn btn-primary" href="${esc(item.file)}" download>下載此期 JSON</a>
+      </div>
+    </div>
+    ${summary.length ? `<ul class="mmd-summary-list" style="margin-bottom:14px;">${summary.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th style="width:94px;">日期</th>
+            <th style="width:140px;">品牌</th>
+            <th>繁體中文標題（對照原文）</th>
+            <th style="width:120px;">來源</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${items
+            .slice(0, 45)
+            .map(
+              (it) => `
+              <tr>
+                <td class="mono">${esc(it.date || "—")}</td>
+                <td>${(it.brands || []).map((b) => `<span class="badge badge-neutral">${esc(b)}</span>`).join(" ") || "—"}</td>
+                <td><a class="article-title-link" style="margin:0;" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title_zh || it.title)}</a></td>
+                <td style="font-size:12px;">${esc(it.publisher || it.source_name || "—")}</td>
+              </tr>`
+            )
+            .join("")}
+        </tbody>
+      </table>
+    </div>
+  `;
 }
 
 function renderDailySnapshotViewer(panel, item, report) {

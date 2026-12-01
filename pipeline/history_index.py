@@ -82,6 +82,19 @@ def save_micromobility_seo_snapshot(docs_dir: Path, payload: dict[str, Any], dat
     return snap_path
 
 
+def save_mm_daily_snapshot(docs_dir: Path, payload: dict[str, Any], date_str: str | None = None) -> Path:
+    """Permanently archive a dated Micro-mobility Daily Intelligence snapshot under docs/data/archive/mm_daily/."""
+    snap_date = date_str or payload.get("date") or datetime.now(CST).strftime("%Y-%m-%d")
+    if _parse_date(snap_date) is None:
+        snap_date = datetime.now(CST).strftime("%Y-%m-%d")
+    arch_dir = docs_dir / "data" / "archive" / "mm_daily"
+    arch_dir.mkdir(parents=True, exist_ok=True)
+    snap_path = arch_dir / f"{snap_date}.json"
+    clean = {k: v for k, v in payload.items() if not k.startswith("_")}
+    snap_path.write_text(json.dumps(clean, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return snap_path
+
+
 def rebuild_history_index(
     docs_dir: Path,
     *,
@@ -97,6 +110,7 @@ def rebuild_history_index(
     sales_arch_dir = archive_dir / "sales"
     seo_arch_dir = archive_dir / "seo"
     mm_seo_arch_dir = archive_dir / "micromobility_seo"
+    mm_daily_arch_dir = archive_dir / "mm_daily"
 
     daily_files = sorted(
         (p for p in archive_dir.glob("20*.json") if _DATE_RE.fullmatch(p.stem)),
@@ -398,6 +412,50 @@ def rebuild_history_index(
             }
         )
 
+    mm_daily_files = sorted(
+        (p for p in mm_daily_arch_dir.glob("20*.json") if _DATE_RE.fullmatch(p.stem)),
+        key=lambda p: p.stem,
+        reverse=True,
+    ) if mm_daily_arch_dir.is_dir() else []
+    mm_daily_entries: list[dict[str, Any]] = []
+    for mf in mm_daily_files:
+        try:
+            md = json.loads(mf.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        day_str = str(md.get("date") or mf.stem)
+        day_dt = _parse_date(day_str) or _parse_date(mf.stem)
+        if day_dt is None:
+            continue
+        age_days = max(0, (ref_dt - day_dt).days)
+        ym = day_str[:7]
+        year_months.add(ym)
+        items = md.get("items") or []
+        board = md.get("brand_board") or []
+        search_parts = [day_str, ym, "微型移動每日情報", "Micro-mobility"]
+        for it in items[:80]:
+            search_parts.append(str(it.get("title_zh") or ""))
+            search_parts.append(str(it.get("title") or ""))
+        mm_daily_entries.append(
+            {
+                "type": "mm_daily",
+                "date": day_str,
+                "year_month": ym,
+                "age_days": age_days,
+                "is_over_60d": age_days >= archive_threshold_days,
+                "file": f"data/archive/mm_daily/{mf.name}",
+                "generated_at_cst": md.get("generated_at_cst") or day_str,
+                "items_count": len(items),
+                "active_brands": sum(1 for b in board if b.get("count_30d")),
+                "top_brands": [
+                    {"name_zh": b.get("name_zh", ""), "count_7d": b.get("count_7d", 0)}
+                    for b in board[:4] if b.get("count_7d")
+                ],
+                "headline_preview": (md.get("summary_lines") or [])[:2],
+                "search_text": _compact_search(search_parts, limit=3000),
+            }
+        )
+
     latest_daily_date = daily_entries[0]["date"] if daily_entries else ref_date_str
 
     # 1. Write backward-compatible docs/data/index.json (ALL permanent daily archives)
@@ -437,12 +495,15 @@ def rebuild_history_index(
             "seo_over_60d": sum(1 for x in seo_entries if x["is_over_60d"]),
             "micromobility_seo_total": len(mm_seo_entries),
             "micromobility_seo_over_60d": sum(1 for x in mm_seo_entries if x["is_over_60d"]),
+            "mm_daily_total": len(mm_daily_entries),
+            "mm_daily_over_60d": sum(1 for x in mm_daily_entries if x["is_over_60d"]),
         },
         "year_months": sorted(year_months, reverse=True),
         "daily": daily_entries,
         "sales": sales_entries,
         "seo": seo_entries,
         "micromobility_seo": mm_seo_entries,
+        "mm_daily": mm_daily_entries,
     }
     (data_dir / "history_index.json").write_text(
         json.dumps(history_payload, ensure_ascii=False, indent=2) + "\n",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "updated_at_cst": "2026-12-01 10:12 CST",
+  "updated_at_cst": "2026-12-01 15:08 CST",
   "reference_date": "2026-12-01",
   "archive_threshold_days": 60,
   "cutoff_date_60d": "2026-10-02",
@@ -15,7 +15,9 @@
     "seo_total": 2,
     "seo_over_60d": 0,
     "micromobility_seo_total": 1,
-    "micromobility_seo_over_60d": 0
+    "micromobility_seo_over_60d": 0,
+    "mm_daily_total": 1,
+    "mm_daily_over_60d": 0
   },
   "year_months": [
     "2026-12",
@@ -503,38 +505,74 @@
       "age_days": 0,
       "is_over_60d": false,
       "file": "data/archive/micromobility_seo/2026-12-01.json",
-      "generated_at_cst": "2026-12-01 09:52 CST",
+      "generated_at_cst": "2026-12-01 15:07 CST",
       "window_7d": "2026-11-25 ～ 2026-12-01",
       "window_30d": "2026-11-02 ～ 2026-12-01",
       "pairs_count": 90,
       "total_hot_keywords": 512,
       "top_movers": [
         {
-          "country_zh": "德國",
+          "country_zh": "澳洲",
           "category_short": "電動滑板車",
           "wow_pct": 180.0,
-          "score_7d": 100.0
+          "score_7d": 94.1
         },
         {
-          "country_zh": "英國",
+          "country_zh": "加拿大",
           "category_short": "電動滑板車",
           "wow_pct": 180.0,
-          "score_7d": 96.0
+          "score_7d": 93.2
+        },
+        {
+          "country_zh": "美國",
+          "category_short": "電動滑板車",
+          "wow_pct": 180.0,
+          "score_7d": 89.1
         },
         {
           "country_zh": "法國",
           "category_short": "微型移動",
           "wow_pct": 180.0,
-          "score_7d": 71.6
-        },
-        {
-          "country_zh": "荷蘭",
-          "category_short": "都會電輔車",
-          "wow_pct": 180.0,
-          "score_7d": 61.6
+          "score_7d": 72.5
         }
       ],
-      "search_text": "2026-12-01 | 2026-12 | 微型移動 | Micro-mobility | 2026-11-25 ～ 2026-12-01 | 2026-11-02 ～ 2026-12-01 | 德國 微型移動 | 微型移動車輛 | mikromobilität fahrzeuge | 微移動斯圖加特 | mikromobilität stuttgart | 微移動定義 | mikromobilität definition | 德國 電動滑板車 | 街頭合法電動滑板車 | e-scooter mit straßenzulassung | 小米電動滑板車 | e-scooter xiaomi | 附近有電動滑板車車間 | e-scooter werkstatt in der nähe | 德國 都會電輔車 | 城市電輔車 (e-Bike)女性 | city e-bike damen | 城市電輔車 (e-Bike) Cita 6.8i Ultimate | city e-bike cita 6.8i ultimate | 城市電輔車 (e-Bike) Cita 2403 Active | city e-bike cita 2403 active | 德國 輕型電摩 | 電動滑板車未來 | elektroroller futura | 電動滑板車 45 公里/小時 | elektroroller 45 km/h | 電動滑板車125 | elektroroller 125 | 德國 共享運具 | 每月租賃電動滑板車 | e-scooter mieten monatlich | 租一輛電動滑板車 1 天 | e-scooter mieten 1 tag | 長期租用電動滑板車 | e-scooter mieten langzeit | 德國 獨輪車/PEV | 電動獨輪車街頭合法 | elektrisches einrad straßenzulassung | 附把手的電動獨輪車 | elektrisches einrad mit lenker | 電動獨輪車德國 | elektrisches einrad deutschland | 德國 電動滑板 | 電動滑板街頭合法 | e-skateboard straßenzulassung | 電動滑板德國核准 | e-skateboard deutschland zulassung | 電動滑板越野 | e-skateboard offroad | 德國 最後一哩載貨 | 購買二手電動貨運自行車 | e-lastenrad gebraucht kaufen | 電動貨運自行車測試冠軍 | e-lastenrad testsieger | 2名兒童的電動貨運自行車 | e-lastenrad für 2 kinder | 德國 換電與電池 | 電動滑板車電池36v | e-scooter akku 36v | 附近有電動滑板車電池維修 | e-scooter akku reparatur in der nähe | 電動滑板車電池48v 20ah | e-scooter akku 48v 20ah | 德國 法規與安全 | 奧地利電動滑板車法 2026 | e-scooter gesetz österreich 2026 | 德國 2026 年電動滑板車法 | e-scooter gesetz 2026 deutschland | 瑞士電動滑板車法 | e-scooter gesetz schweiz | 英國 微型移動 | 微移動裝置 | micromobility devices | 微移動的意義 | micromobility meaning | micromobility vehicles | 英國 電動滑板車 | 電動滑板車價格 | electric scooter price | 成人電動滑板車 | electric scooter for adults | 印度電動滑板車價格 | electric scooter price in india | 英國 都會電輔車 | 通勤電輔車 (e-Bike) 3 級 | commuter e-bike class 3 | 通勤電輔車 (e-Bike) | commuter e bike | 紐西蘭通勤電輔車 (e-Bike) | commuter e bike nz | 英國 輕型電摩 | 成人電動輔助車 | electric moped for adults | 英國電動輔助車 | electric moped uk | 電動輕型機車 | electric moped scooter | 英國 共享運具 | 石灰滑板車應用程式 | lime scooter app | 石灰滑板車價格 | lime scooter price | 石灰滑板車成本 | lime scooter cost | 英國 獨輪車/PEV | 電動獨輪車最高時速 | electric unicycle top speed | 電動獨輪車價格 | electric unicycle price | 印度電動獨輪車價格 | electric unicycle price in india | 英國 電動滑板 | 成人電動滑板 | electric skateboard for adults | 帶遙控的電動滑板 | electric skateboard with remote | 英國電動滑板 | electric skateboard uk | 英國 最後一哩載貨 | 英國電動貨運自行車 | electric cargo bike uk | 成人電動貨運自行車 | electric cargo bike for adults | 澳洲電動貨運自行車 | electric cargo bike australia | 英國 換電與電池 | 電動滑板車電池價格 | e-scooter battery price | 電動滑板車電池更換 | e-scooter battery replacement | 埃塞克斯電動滑板車電池起火 | e-scooter battery fire essex | 英國 法規與安全 | 英國電動滑板車法 | e-scooter law uk | 電動滑板車法 | e scooter law | 2026 年電動滑板車法律變更 | e scooter law change 2026 | 法國 微型移動 | micromobilité définition | 微型電動車 | micro mobilité électrique | 恆星微移動 | stellantis micro mobilité | 法國 電動滑板車 | 兒童電動滑板車 | trottinette électrique enfant | trottinette électrique xiaomi | 迪卡儂電動滑板車 | trottinette électrique decathlon | 法國 都會電輔車 | 男子城市電輔車 "
+      "search_text": "2026-12-01 | 2026-12 | 微型移動 | Micro-mobility | 2026-11-25 ～ 2026-12-01 | 2026-11-02 ～ 2026-12-01 | 德國 微型移動 | 微型移動車輛 | mikromobilität fahrzeuge | 微移動斯圖加特 | mikromobilität stuttgart | 微移動定義 | mikromobilität definition | 德國 電動滑板車 | 街頭合法電動滑板車 | e-scooter mit straßenzulassung | 小米電動滑板車 | e-scooter xiaomi | 附近有電動滑板車車間 | e-scooter werkstatt in der nähe | 德國 都會電輔車 | 城市電輔車 (e-Bike)女性 | city e-bike damen | 城市電輔車 (e-Bike) Cita 6.8i Ultimate | city e-bike cita 6.8i ultimate | 城市電輔車 (e-Bike)cita 6.8i終極測試 | city e-bike cita 6.8i ultimate test | 德國 輕型電摩 | 電動滑板車未來 | elektroroller futura | 電動滑板車 45 公里/小時 | elektroroller 45 km/h | 電動滑板車125 | elektroroller 125 | 德國 共享運具 | 每月租賃電動滑板車 | e-scooter mieten monatlich | 租一輛電動滑板車 1 天 | e-scooter mieten 1 tag | 長期租用電動滑板車 | e-scooter mieten langzeit | 德國 獨輪車/PEV | 電動獨輪車街頭合法 | elektrisches einrad straßenzulassung | 附把手的電動獨輪車 | elektrisches einrad mit lenker | 電動獨輪車德國 | elektrisches einrad deutschland | 德國 電動滑板 | 電動滑板街頭合法 | e-skateboard straßenzulassung | 電動滑板德國核准 | e-skateboard deutschland zulassung | 電動滑板越野 | e-skateboard offroad | 德國 最後一哩載貨 | 購買二手電動貨運自行車 | e-lastenrad gebraucht kaufen | 電動貨運自行車測試冠軍 | e-lastenrad testsieger | 2名兒童的電動貨運自行車 | e-lastenrad für 2 kinder | 德國 換電與電池 | 電動滑板車電池36v | e-scooter akku 36v | 電動滑板車電池48v | e-scooter akku 48v | 附近有電動滑板車電池維修 | e-scooter akku reparatur in der nähe | 德國 法規與安全 | 奧地利電動滑板車法 2026 | e-scooter gesetz österreich 2026 | 德國 2026 年電動滑板車法 | e-scooter gesetz 2026 deutschland | 瑞士電動滑板車法 | e-scooter gesetz schweiz | 英國 微型移動 | 微移動裝置 | micromobility devices | 微移動的意義 | micromobility meaning | micromobility vehicles | 英國 電動滑板車 | 電動滑板車價格 | electric scooter price | 兒童電動滑板車 | electric scooter for kids | 成人電動滑板車 | electric scooter for adults | 英國 都會電輔車 | 通勤電輔車 (e-Bike) 3 級 | commuter e-bike class 3 | 通勤電輔車 (e-Bike) | commuter e bike | 紐西蘭通勤電輔車 (e-Bike) | commuter e bike nz | 英國 輕型電摩 | 成人電動輔助車 | electric moped for adults | 英國電動輔助車 | electric moped uk | 電動輕型機車 | electric moped scooter | 英國 共享運具 | 石灰滑板車應用程式 | lime scooter app | 石灰滑板車價格 | lime scooter price | 石灰滑板車成本 | lime scooter cost | 英國 獨輪車/PEV | 電動獨輪車最高時速 | electric unicycle top speed | 電動獨輪車價格 | electric unicycle price | 印度電動獨輪車價格 | electric unicycle price in india | 英國 電動滑板 | 成人電動滑板 | electric skateboard for adults | 帶遙控的電動滑板 | electric skateboard with remote | 英國電動滑板 | electric skateboard uk | 英國 最後一哩載貨 | 英國電動貨運自行車 | electric cargo bike uk | 成人電動貨運自行車 | electric cargo bike for adults | 澳洲電動貨運自行車 | electric cargo bike australia | 英國 換電與電池 | 電動滑板車電池價格 | e-scooter battery price | 電動滑板車電池更換 | e-scooter battery replacement | 埃塞克斯電動滑板車電池起火 | e-scooter battery fire essex | 英國 法規與安全 | 英國電動滑板車法 | e-scooter law uk | 電動滑板車法 | e scooter law | 2026 年電動滑板車法律變更 | e scooter law change 2026 | 法國 微型移動 | micromobilité définition | 微型電動車 | micro mobilité électrique | 恆星微移動 | stellantis micro mobilité | 法國 電動滑板車 | trottinette électrique enfant | trottinette électrique xiaomi | 迪卡儂電動滑板車 | trottinette électrique decathlon | 法國 都會電輔車 | 男子城市電輔車 (e-Bike) | vélo électriqu"
+    }
+  ],
+  "mm_daily": [
+    {
+      "type": "mm_daily",
+      "date": "2026-12-01",
+      "year_month": "2026-12",
+      "age_days": 0,
+      "is_over_60d": false,
+      "file": "data/archive/mm_daily/2026-12-01.json",
+      "generated_at_cst": "2026-12-01 15:08 CST",
+      "items_count": 82,
+      "active_brands": 11,
+      "top_brands": [
+        {
+          "name_zh": "Lime",
+          "count_7d": 6
+        },
+        {
+          "name_zh": "Voi",
+          "count_7d": 5
+        },
+        {
+          "name_zh": "Gogoro 睿能",
+          "count_7d": 5
+        },
+        {
+          "name_zh": "Bolt",
+          "count_7d": 4
+        }
+      ],
+      "headline_preview": [
+        "近 7 日聲量最高品牌：Lime（6 則），最新動態「Lime、Bolt 和 Voi 贏得杜塞爾多夫合約」。",
+        "城市標案／營運許可焦點：「Lime、Bolt 和 Voi 贏得杜塞爾多夫合約」；「杜塞爾多夫與 Lime、Bolt 和 Voi 續約共享微型交通合約」；「紐約和 Lyft 在 2029 年之前重置 Citi Bike 的價格」。"
+      ],
+      "search_text": "2026-12-01 | 2026-12 | 微型移動每日情報 | Micro-mobility | Lime、Bolt 和 Voi 贏得杜塞爾多夫合約 | Lime, Bolt and Voi Win Düsseldorf Contracts | 乘坐 Lime 摩托車的女子受重傷；塔爾薩司機因嚴重酒駕被捕 | Woman on Lime scooter critically injured; Tulsa driver arrested on aggravated DUI | 博爾特今年聖誕節將為電動滑板車騎士引入更嚴格的安全措施 - 利物浦指南 | Bolt is introducing stricter safety measures for e-scooter riders this Christmas - The Guide Liverpool | | VanMoof S6 電輔車 (e-Bike)評測 | VanMoof S6 e-bike review | 密爾瓦基石灰滑板車事故；男子認罪並被判緩刑 | Milwaukee Lime Scooter crash; man pleads guilty, sentenced to probation | 2026年荷蘭摩托車市場：Yamaha、雅迪和CF Moto引領成長，電動車銷量飆漲29.8% | Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth | 從智慧車隊到自適應網路：人工智慧如何改變微型交通，Anders Ivarsson，Voi Technology 首席技術官 | From Smarter Fleets to Adaptive Networks: How AI Could Transform Micromobility, Anders Ivarsson, CTO, Voi Technology | Gogoro Inc.的普通股股東可獲得的稀釋淨收入 – BOATS:GGR | 周末先空出來！Gogoro「快閃太空城百GO夜行」9/12登陸桃園 | 杜塞爾多夫與 Lime、Bolt 和 Voi 續約共享微型交通合約 | Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi | Voi 電動滑板車和電輔車 (e-Bike)將在牛津郡擴張 | Voi e-scooters and e-bikes set for expansion across Oxfordshire | 自行車租賃業者 Voi 表示，殘障人士可以從電動滑板車中受益 | Disabled people could benefit from e-scooters, say cycle hire operators Voi | Segway 的母公司設計了一款帶有車頂和躺椅的 TRON 輕型自行車 | Segway’s parent company designed a TRON Light Cycle with a roof and a recliner | 討論牆 | 瞄準女性用戶 Gogoro VIVA MIX 推「靈魂紫限定版」新色 | 設計人們喜歡騎的自行車：VanMoof 方法，Marjolein Deun，Micromobility Europe 2026 | Designing Bikes People Love to Ride: The VanMoof Approach, Marjolein Deun, Micromobility Europe 2026 | 宣布 2027 年歐洲微型交通大會 - 重返柏林 🎉 | Announcing Micromobility Europe 2027 - Returning to Berlin 🎉 | 雅迪Voltguard U80電動摩托車完成了1,931公里的越南旅程。 | The Yadea Voltguard U80 electric motorbike completed a 1,931 km cross-Vietnam journey. | Wheel-E Podcast：Juiced Scrambler Mini，還暫停電輔車 (e-Bike)等等 | Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more | 一睹明尼亞波利斯的微交通 | A glimpse into micromobility in Minneapolis | 停車和充電基礎設施如何改變城市，Standab 執行長 Marcus Adolfsson | How Parking and Charging Infrastructure Is Changing Cities, Marcus Adolfsson, CEO at Standab | 活動人士呼籲模式轉變成為英國氣候戰略的“核心” | Campaigners call for mode shift to be “central” to UK climate strategy | 釀酒人遊行當天，Lime 滑板車騎士行駛了 17,000 多英里 | Lime scooter riders traveled more than 17,000 miles day of Brewers parade | Gogoro 年度最狂電車盛事 「快閃太空城 百 GO 夜行」9/12 席捲桃園！ | 倫敦提前四年超越 160 萬輛自行車的目標 | London Surpasses Its 1.6m Cycling Target Four Years Early | 調整城市配送規模：Minimal 希望如何重新思考城市物流，Patrick Bion，Minimal 聯合創始人兼首席執行官 | Right-Sizing Urban Deliveries: How Minimal Wants to Rethink City Logistics, Patrick Bion, Co-Founder & CEO, Minimal | 倫敦共享電輔車 (e-Bike)革命中缺少的一環？騎手訓練 | The missing piece in London’s shared e-bike revolution? Rider training | 倫敦提前四年實現 2030 年自行車目標 | London hits 2030 cycling target four years early | 達拉斯送貨機器人欺負 Lime 摩托車 | Delivery robot bullies past Lime scooter in Dallas | Dott 轉向 Revolut 來吸引新的共享單車騎手 | Dott turns to Revolut to attract new sha"
     }
   ]
 }

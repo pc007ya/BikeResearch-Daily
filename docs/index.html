@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2.7.0" />
+  <link rel="stylesheet" href="styles.css?v=2.8.0" />
   <script type="importmap">
     {
       "imports": {
@@ -22,6 +22,7 @@
   <script>
     if (window.location.hash.startsWith("#sales")) document.body.dataset.page = "sales";
     else if (window.location.hash.startsWith("#seo")) document.body.dataset.page = "seo";
+    else if (window.location.hash.startsWith("#mm-daily")) document.body.dataset.page = "mm-daily";
     else if (window.location.hash.startsWith("#micromobility")) document.body.dataset.page = "micromobility";
     else if (window.location.hash.startsWith("#history")) document.body.dataset.page = "history";
   </script>
@@ -44,6 +45,10 @@
           <button class="top-page-tab" data-page="micromobility">
             <span class="tab-dot micromobility"></span>微型移動 SEO 趨勢
             <span class="tab-sub">Micro-mobility・八大媒體社群・預測</span>
+          </button>
+          <button class="top-page-tab" data-page="mm-daily">
+            <span class="tab-dot mm-daily"></span>微型移動每日情報
+            <span class="tab-sub">Lime・Also・14 大品牌動向</span>
           </button>
           <button class="top-page-tab" data-page="history">
             <span class="tab-dot history"></span>歷史資料庫
@@ -99,6 +104,13 @@
           <a href="#mm-media-anchor">八大媒體與社群</a>
           <a href="#mm-table-anchor">趨勢與預測總表</a>
           <a href="#mm-keywords-anchor">熱搜長尾詞</a>
+        </nav>
+      </div>
+      <div class="masthead-controls mm-daily-only hidden" id="mm-daily-masthead-controls">
+        <nav class="nav-links" aria-label="微型移動每日情報導覽">
+          <a href="#mmd-summary-anchor">當日結論與摘要</a>
+          <a href="#mmd-brands-anchor">14 大品牌雷達</a>
+          <a href="#mmd-feed-anchor">品牌與標案情報總表</a>
         </nav>
       </div>
       <div class="masthead-controls history-only hidden" id="history-masthead-controls">
@@ -298,6 +310,8 @@
 
   <main class="container micromobility-only hidden" id="page-micromobility" aria-label="微型移動 SEO 關鍵字趨勢分析"></main>
 
+  <main class="container mm-daily-only hidden" id="page-mm-daily" aria-label="微型移動每日情報"></main>
+
   <main class="container history-only hidden" id="page-history" aria-label="歷史資料庫"></main>
 
   <!-- Interactive 16:9 Slide Deck Overlay (with explicit source footer on EVERY slide) -->
@@ -389,13 +403,27 @@
         <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
     </div>
+    <div class="container site-footer-inner mm-daily-only hidden" id="footer-mm-daily">
+      <div class="footer-sources-row">
+        <strong>微型移動每日情報核心來源：</strong>
+        <a href="https://www.li.me/" target="_blank" rel="noopener">Lime (li.me)</a>
+        <a href="https://ridealso.com/" target="_blank" rel="noopener">Also (ridealso.com)</a>
+        <a href="https://micromobility.io/news" target="_blank" rel="noopener">Micromobility Industries Newsroom (micromobility.io/news)</a>
+        <a href="https://zagdaily.com/" target="_blank" rel="noopener">Zag Daily (zagdaily.com)</a>
+        <span>14 大微型移動品牌即時動態線（已自動排除自動駕駛／Robotaxi 議題）</span>
+      </div>
+      <div>
+        微型移動每日情報 · 每日 07:00 CST 自動更新全球大品牌動向、城市標案與財報資訊並統一翻譯為繁體中文 ·
+        <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
     <div class="container site-footer-inner history-only hidden" id="footer-history">
       <div class="footer-sources-row">
         <strong>永久歷史資料庫收錄範圍：</strong>
         <span>每日情報 JSON（九大媒體全中文）</span>
         <span>每日簡報 PPTX</span>
         <span>每週銷售市場快照</span>
-        <span>每日自行車與微型移動 SEO 關鍵字快照</span>
+        <span>每日自行車與微型移動 SEO／每日情報快照</span>
       </div>
       <div>
         全球自行車每日中文情報站 · 全站歷史資料全面不刪除 · 超過 60 天舊資料自動歸檔於歷史資料庫 ·
@@ -404,6 +432,6 @@
     </div>
   </footer>
 
-  <script type="module" src="app.js?v=2.7.0"></script>
+  <script type="module" src="app.js?v=2.8.0"></script>
 </body>
 </html>

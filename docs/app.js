@@ -168,15 +168,18 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "seo"
         : page === "micromobility"
           ? "micromobility"
-          : page === "history"
-            ? "history"
-            : "daily";
+          : page === "mm-daily"
+            ? "mm-daily"
+            : page === "history"
+              ? "history"
+              : "daily";
   activeTopPage = next;
   document.body.dataset.page = next;
 
   const salesMain = document.getElementById("page-sales");
   const seoMain = document.getElementById("page-seo");
   const mmMain = document.getElementById("page-micromobility");
+  const mmDailyMain = document.getElementById("page-mm-daily");
   const historyMain = document.getElementById("page-history");
   const statusEl = document.getElementById("top-page-status");
   const titleEl = document.getElementById("brand-title");
@@ -199,6 +202,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   document.querySelectorAll(".micromobility-only").forEach((el) => {
     el.classList.toggle("hidden", next !== "micromobility");
   });
+  document.querySelectorAll(".mm-daily-only").forEach((el) => {
+    el.classList.toggle("hidden", next !== "mm-daily");
+  });
   document.querySelectorAll(".history-only").forEach((el) => {
     el.classList.toggle("hidden", next !== "history");
   });
@@ -215,9 +221,11 @@ async function switchTopPage(page, { updateHash = true } = {}) {
           ? "全球自行車 SEO 關鍵字趨勢分析"
           : next === "micromobility"
             ? "微型移動（Micro-mobility）SEO 關鍵字趨勢分析"
-            : next === "history"
-              ? "全球自行車永久歷史資料庫"
-              : "全球自行車每日中文情報站";
+            : next === "mm-daily"
+              ? "微型移動每日情報（全球大品牌動向）"
+              : next === "history"
+                ? "全球自行車永久歷史資料庫"
+                : "全球自行車每日中文情報站";
   }
   if (subEl) {
     subEl.textContent =
@@ -227,9 +235,11 @@ async function switchTopPage(page, { updateHash = true } = {}) {
           ? "每日更新各地區 Google 熱搜長尾詞｜當日分析・流量預測・四象限軌跡動畫"
           : next === "micromobility"
             ? "電動滑板車・都會電輔・輕型電摩・共享運具・PEV｜整合八大微型移動媒體與社群熱議"
-            : next === "history"
-              ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
-              : "追蹤品牌、焦點、趨勢及熱門話題（九大媒體・永久封存）";
+            : next === "mm-daily"
+              ? "Lime・Also（Rivian 分拆）・Micromobility.io Newsroom・Zag Daily 與 14 大品牌動向（已排除自動駕駛）"
+              : next === "history"
+                ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
+                : "追蹤品牌、焦點、趨勢及熱門話題（九大媒體・永久封存）";
   }
   if (statusEl) {
     statusEl.textContent =
@@ -239,9 +249,11 @@ async function switchTopPage(page, { updateHash = true } = {}) {
           ? "模式：自行車 SEO 關鍵字趨勢（7日／30日＋流量預測）"
           : next === "micromobility"
             ? "模式：微型移動 SEO 趨勢與八大媒體社群脈動"
-            : next === "history"
-              ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
-              : "模式：每日產業情報與 3D 逆向實驗室（九大媒體）";
+            : next === "mm-daily"
+              ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌）"
+              : next === "history"
+                ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
+                : "模式：每日產業情報與 3D 逆向實驗室（九大媒體）";
   }
 
   if (updateHash) {
@@ -252,9 +264,11 @@ async function switchTopPage(page, { updateHash = true } = {}) {
           ? "#seo"
           : next === "micromobility"
             ? "#micromobility"
-            : next === "history"
-              ? "#history"
-              : "#daily";
+            : next === "mm-daily"
+              ? "#mm-daily"
+              : next === "history"
+                ? "#history"
+                : "#daily";
     if (window.location.hash !== targetHash) {
       history.replaceState(null, "", targetHash);
     }
@@ -267,10 +281,13 @@ async function switchTopPage(page, { updateHash = true } = {}) {
     const mod = await import("./seo_dashboard.js?v=2.6.2");
     await mod.mountSeoDashboard(seoMain);
   } else if (next === "micromobility" && mmMain) {
-    const mod = await import("./micromobility_seo_dashboard.js?v=2.7.0");
+    const mod = await import("./micromobility_seo_dashboard.js?v=2.8.0");
     await mod.mountMicromobilitySeoDashboard(mmMain);
+  } else if (next === "mm-daily" && mmDailyMain) {
+    const mod = await import("./mm_daily_dashboard.js?v=2.8.0");
+    await mod.mountMmDailyDashboard(mmDailyMain);
   } else if (next === "history" && historyMain) {
-    const mod = await import("./history_dashboard.js?v=2.7.0");
+    const mod = await import("./history_dashboard.js?v=2.8.0");
     await mod.mountHistoryDashboard(historyMain, { onOpenDailyReport: openHistoricalDailyReport });
   } else if (next === "daily") {
     requestAnimationFrame(() => viewer?._handleResize?.());
@@ -290,6 +307,8 @@ async function init() {
       switchTopPage("sales", { updateHash: false });
     } else if (window.location.hash === "#seo") {
       switchTopPage("seo", { updateHash: false });
+    } else if (window.location.hash === "#mm-daily") {
+      switchTopPage("mm-daily", { updateHash: false });
     } else if (window.location.hash === "#micromobility") {
       switchTopPage("micromobility", { updateHash: false });
     } else if (window.location.hash === "#history") {
@@ -303,6 +322,8 @@ async function init() {
     switchTopPage("sales", { updateHash: false });
   } else if (window.location.hash.startsWith("#seo")) {
     switchTopPage("seo", { updateHash: false });
+  } else if (window.location.hash.startsWith("#mm-daily")) {
+    switchTopPage("mm-daily", { updateHash: false });
   } else if (window.location.hash.startsWith("#micromobility")) {
     switchTopPage("micromobility", { updateHash: false });
   } else if (window.location.hash.startsWith("#history")) {

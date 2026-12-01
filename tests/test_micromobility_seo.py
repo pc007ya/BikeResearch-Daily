@@ -91,6 +91,54 @@ class TestMicromobilitySeo(unittest.TestCase):
         self.assertGreaterEqual(len(idx["micromobility_seo"]), 1)
         counts = idx.get("counts", {})
         self.assertEqual(counts.get("micromobility_seo_total"), len(idx["micromobility_seo"]))
+        self.assertIn("mm_daily", idx)
+        self.assertGreaterEqual(len(idx["mm_daily"]), 1)
+        self.assertEqual(counts.get("mm_daily_total"), len(idx["mm_daily"]))
+
+    def test_autonomous_driving_filter_and_live_json_cleanliness(self):
+        from pipeline.mm_relevance import is_autonomous_topic, is_relevant_mm_item
+
+        # Explicitly reject autonomous / robotaxi / junk static pages
+        for bad in (
+            "WeRide gains certification for autonomous vehicle software updates",
+            "Bolt starts self-driving operations in Luxembourg",
+            "Waymo expands driverless robotaxi service in Austin",
+            "User Agreement",
+            "Wallet Terms & Conditions",
+            "Dean Kamen | Biography, Segway, & Facts",
+        ):
+            self.assertFalse(is_relevant_mm_item(bad), f"Should have filtered out: {bad}")
+
+        # Keep genuine micro-mobility stories
+        for good in (
+            "Lime, Bolt and Voi Win Düsseldorf Contracts",
+            "Rivian Spinoff ALSO Pauses TM-B E-Bike Shipments to Fix Charging Issues",
+            "Apollo Phantom 2.0 electric scooter review",
+        ):
+            self.assertTrue(is_relevant_mm_item(good), f"Should have kept: {good}")
+
+        # Verify live micromobility_seo_trends.json media_pulse has zero autonomous items
+        seo_data = json.loads(MM_DATA_PATH.read_text(encoding="utf-8"))
+        for it in seo_data.get("media_pulse", []):
+            self.assertFalse(
+                is_autonomous_topic(it.get("title", "")),
+                f"Autonomous topic leaked into media_pulse: {it.get('title')}",
+            )
+
+        # Verify live mm_daily_intel.json schema & cleanliness
+        mm_daily_path = DOCS_DIR / "data" / "mm_daily_intel.json"
+        self.assertTrue(mm_daily_path.exists())
+        daily = json.loads(mm_daily_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(daily.get("brands", [])), 14)
+        brand_urls = [b["url"] for b in daily["brands"]]
+        self.assertIn("https://www.li.me/", brand_urls)
+        self.assertIn("https://ridealso.com/", brand_urls)
+        self.assertGreater(len(daily.get("items", [])), 30)
+        for it in daily["items"]:
+            self.assertFalse(
+                is_autonomous_topic(it.get("title", "")),
+                f"Autonomous topic leaked into mm_daily_intel: {it.get('title')}",
+            )
 
 
 if __name__ == "__main__":

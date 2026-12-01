@@ -53,6 +53,7 @@ from pipeline.seo_trends import (
     build_daily_analysis_and_forecast,
     compute_row_forecast,
 )
+from pipeline.mm_relevance import is_relevant_mm_item
 from pipeline.translator import ZhTranslator
 
 WEB_HEADERS = {
@@ -384,9 +385,10 @@ MICROMOBILITY_MEDIA_SOURCES: list[dict[str, Any]] = [
         "home_url": "https://micromobility.io/",
         "feed_urls": [
             "https://news.google.com/rss/search?q="
-            + urllib.parse.quote("site:micromobility.io when:60d")
+            + urllib.parse.quote("site:micromobility.io/news when:60d")
             + "&hl=en-US&gl=US&ceid=US:en",
         ],
+        "min_title_words": 4,
         "lang": "en",
         "region_tag": "global",
         "focus": "全球與亞洲微型移動產業峰會、投資與生態系地圖",
@@ -423,6 +425,7 @@ MICROMOBILITY_MEDIA_SOURCES: list[dict[str, Any]] = [
         "name": "Fluctuo Blog",
         "url": "https://blog.fluctuo.com/",
         "feed_urls": ["https://blog.fluctuo.com/rss/"],
+        "max_age_days": 730,
         "lang": "en",
         "region_tag": "europe",
         "focus": "歐洲共享微型移動車隊數據、騎乘率與城市標案分析",
@@ -446,14 +449,14 @@ MICROMOBILITY_MEDIA_SOURCES: list[dict[str, Any]] = [
         "url": "https://www.reddit.com/r/ElectricScooters/",
         "feed_urls": [
             "https://news.google.com/rss/search?q="
-            + urllib.parse.quote(
-                "(site:reddit.com/r/ElectricScooters OR site:reddit.com/r/micromobility OR site:reddit.com/r/ElectricUnicycle OR site:reddit.com/r/onewheel) when:30d"
-            )
-            + "&hl=en-US&gl=US&ceid=US:en",
+            + urllib.parse.quote(f"site:reddit.com/r/{sub} when:30d")
+            + "&hl=en-US&gl=US&ceid=US:en"
+            for sub in ("ElectricScooters", "ElectricUnicycle", "onewheel", "ebikes")
         ],
+        "per_feed_limit": 3,
         "lang": "en",
         "region_tag": "global",
-        "focus": "r/ElectricScooters・r/micromobility・r/ElectricUnicycle 實戰口碑",
+        "focus": "r/ElectricScooters・r/ElectricUnicycle・r/onewheel・r/ebikes 實戰口碑",
     },
     {
         "id": "mobile01_mm",
@@ -461,11 +464,12 @@ MICROMOBILITY_MEDIA_SOURCES: list[dict[str, Any]] = [
         "url": "https://www.mobile01.com/",
         "feed_urls": [
             "https://news.google.com/rss/search?q="
-            + urllib.parse.quote(
-                "site:mobile01.com (電動滑板車 OR 微型電動二輪車 OR 電輔車 OR 電動輔助自行車 OR 獨輪車 OR 平衡車)"
-            )
-            + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            + urllib.parse.quote(f"site:mobile01.com {kw}")
+            + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+            for kw in ("電動滑板車 when:365d", "微型電動二輪車 when:365d", "電輔車 when:365d", "Gogoro when:60d", "電動機車 when:60d")
         ],
+        "per_feed_limit": 4,
+        "require_title_re": r"電動|電輔|滑板車|微型|Gogoro|換電|eReady|EV|獨輪|平衡車|電池|二輪",
         "lang": "zh-TW",
         "region_tag": "apac",
         "focus": "台灣 Mobile01 電動滑板車、微電車、電輔車與行動載具熱議",
@@ -515,7 +519,9 @@ def _parse_media_feed(url: str, source: dict[str, Any], limit: int = 10) -> list
     nodes = root.findall(".//item") + root.findall(f".//{atom_ns}entry")
     out: list[dict[str, Any]] = []
     is_gnews = "news.google.com" in url
-    for node in nodes[:limit]:
+    for node in nodes[: limit * 4]:
+        if len(out) >= limit:
+            break
         raw_title = (node.findtext("title") or node.findtext(f"{atom_ns}title") or "").strip()
         title = html.unescape(re.sub(r"\s+", " ", raw_title))
         if is_gnews:
@@ -539,6 +545,17 @@ def _parse_media_feed(url: str, source: dict[str, Any], limit: int = 10) -> list
         summary = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", summary_raw))).strip()[:180]
         if not title or not link:
             continue
+        pub_date = _parse_iso_pub(pub_raw)
+        if not is_relevant_mm_item(
+            title,
+            summary,
+            date_str=pub_date,
+            min_title_words=int(source.get("min_title_words", 0)),
+            max_age_days=source.get("max_age_days", 365),
+        ):
+            continue
+        if source.get("require_title_re") and not re.search(source["require_title_re"], title, re.I):
+            continue
         cat_id = _classify_mm_category(f"{title} {summary}")
         out.append(
             {
@@ -549,7 +566,7 @@ def _parse_media_feed(url: str, source: dict[str, Any], limit: int = 10) -> list
                 "region_tag": source["region_tag"],
                 "title": title,
                 "url": link,
-                "date": _parse_iso_pub(pub_raw),
+                "date": pub_date,
                 "summary": summary,
                 "category_id": cat_id,
             }
@@ -566,7 +583,7 @@ def fetch_micromobility_media_pulse(max_per_source: int = 8) -> tuple[list[dict[
         err_msg = None
         for f_url in src["feed_urls"]:
             try:
-                for it in _parse_media_feed(f_url, src, limit=max_per_source):
+                for it in _parse_media_feed(f_url, src, limit=int(src.get("per_feed_limit", max_per_source))):
                     key = it["url"].rstrip("/")
                     if key not in merged:
                         merged[key] = it

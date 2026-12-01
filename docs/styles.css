@@ -67,23 +67,33 @@ input {
 body[data-page="daily"] .sales-only,
 body[data-page="daily"] .seo-only,
 body[data-page="daily"] .micromobility-only,
+body[data-page="daily"] .mm-daily-only,
 body[data-page="daily"] .history-only,
 body[data-page="sales"] .daily-only,
 body[data-page="sales"] .seo-only,
 body[data-page="sales"] .micromobility-only,
+body[data-page="sales"] .mm-daily-only,
 body[data-page="sales"] .history-only,
 body[data-page="seo"] .daily-only,
 body[data-page="seo"] .sales-only,
 body[data-page="seo"] .micromobility-only,
+body[data-page="seo"] .mm-daily-only,
 body[data-page="seo"] .history-only,
 body[data-page="micromobility"] .daily-only,
 body[data-page="micromobility"] .sales-only,
 body[data-page="micromobility"] .seo-only,
+body[data-page="micromobility"] .mm-daily-only,
 body[data-page="micromobility"] .history-only,
+body[data-page="mm-daily"] .daily-only,
+body[data-page="mm-daily"] .sales-only,
+body[data-page="mm-daily"] .seo-only,
+body[data-page="mm-daily"] .micromobility-only,
+body[data-page="mm-daily"] .history-only,
 body[data-page="history"] .daily-only,
 body[data-page="history"] .sales-only,
 body[data-page="history"] .seo-only,
-body[data-page="history"] .micromobility-only {
+body[data-page="history"] .micromobility-only,
+body[data-page="history"] .mm-daily-only {
   display: none !important;
 }
 
@@ -4211,3 +4221,149 @@ main {
   gap: 6px;
   margin-bottom: 12px;
 }
+
+/* =========================================================================
+   Micro-mobility Daily Intelligence Tab (6th Top-Level Tab)
+   ========================================================================= */
+.top-page-tab .tab-dot.mm-daily {
+  background: #1fb84a;
+}
+
+.mmd-brief-card {
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+
+.mmd-direct-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mmd-summary-list {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
+
+.mmd-brand-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mmd-brand-card {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  padding: 11px 13px;
+  cursor: pointer;
+  transition: border-color 0.14s, background 0.14s, transform 0.12s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mmd-brand-card:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+}
+
+.mmd-brand-card.active {
+  border-color: #1fb84a;
+  background: rgba(31, 184, 74, 0.07);
+}
+
+.mmd-brand-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mmd-brand-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
+.mmd-brand-seg {
+  font-size: 10.5px;
+  color: var(--ink-muted);
+}
+
+.mmd-brand-link {
+  font-size: 11px;
+  color: var(--ink-secondary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mmd-brand-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.mmd-brand-metrics {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+.mmd-brand-latest {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ink-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.mmd-feed-head {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mmd-feed-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.mmd-event-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 12px;
+}
+
+.mmd-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.mmd-search-input {
+  flex: 1 1 260px;
+}
+
+.mmd-inline-brand {
+  cursor: pointer;
+  background: var(--bg-subtle);
+}
+

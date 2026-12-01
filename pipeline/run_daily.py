@@ -351,6 +351,13 @@ def run_pipeline(
     except Exception as exc:
         print(f"   ! Warning: daily Micro-mobility SEO refresh failed (non-fatal): {exc}", file=sys.stderr)
 
+    # Refresh Micro-mobility Daily Intelligence (Lime, Also, micromobility.io newsroom & major brands)
+    try:
+        from pipeline.mm_daily_intel import run_mm_daily_intel
+        run_mm_daily_intel(docs_dir)
+    except Exception as exc:
+        print(f"   ! Warning: Micro-mobility daily intelligence refresh failed (non-fatal): {exc}", file=sys.stderr)
+
     # Rebuild permanent index.json & unified history_index.json (Daily JSON, PPTX, Weekly Sales & Daily SEO)
     history_meta = rebuild_history_index(
         docs_dir,
