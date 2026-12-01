@@ -1,18 +1,18 @@
 {
   "schema_version": "1.1",
-  "updated_at_cst": "2026-12-01 15:08 CST",
+  "updated_at_cst": "2026-12-01 19:28 CST",
   "reference_date": "2026-12-01",
   "archive_threshold_days": 60,
   "cutoff_date_60d": "2026-10-02",
   "permanent_retention": true,
   "counts": {
-    "daily_total": 8,
+    "daily_total": 9,
     "daily_over_60d": 0,
-    "daily_recent": 8,
-    "pptx_total": 8,
+    "daily_recent": 9,
+    "pptx_total": 9,
     "sales_total": 1,
     "sales_over_60d": 0,
-    "seo_total": 2,
+    "seo_total": 3,
     "seo_over_60d": 0,
     "micromobility_seo_total": 1,
     "micromobility_seo_over_60d": 0,
@@ -24,6 +24,56 @@
     "2026-11"
   ],
   "daily": [
+    {
+      "type": "daily",
+      "date": "2026-12-01",
+      "year_month": "2026-12",
+      "age_days": 0,
+      "is_over_60d": false,
+      "generated_at_cst": "2026-12-01 19:26 CST",
+      "total_articles": 122,
+      "complete_bikes": 10,
+      "new_articles": 65,
+      "sources_count": 9,
+      "file": "data/archive/2026-12-01.json",
+      "pptx_file": "data/archive/2026-12-01_briefing.pptx",
+      "has_pptx": true,
+      "top_brands": [
+        "Shimano",
+        "Trek",
+        "Rapha",
+        "Canyon",
+        "Specialized",
+        "UAE Team Emirates"
+      ],
+      "bike_models": [
+        "“Nothing “Nothing to worry about down here!” The worst mountain bike advi",
+        "Pogačar Pogačar announces his return to Roubaix",
+        "The The 30 Mountain Bike Towns Riders Travelled to Most in 2026",
+        "DeSalvo DeSalvo Custom Steel Gravel Bike",
+        "UAE Team Emirates 'I know my chances of winning are slim'",
+        "Specialized This Cyber Monday Specialized deal slashes the price of our 'bes",
+        "Giant A carbon road bike for 2,000 euros",
+        "Santa Cruz The Gen 6 Santa Cruz Tallboy is VPP-Free and Thriving"
+      ],
+      "events": [
+        "五大古典賽 (Monuments)",
+        "環法自由車賽 (Tour de France)",
+        "UCI 公路越野世界盃 (Cyclo-cross World Cup)",
+        "NICA 青少年山地車聯盟賽事",
+        "環義自由車賽 (Giro d'Italia)"
+      ],
+      "conclusions_preview": [
+        "本期辨識 10 款重點整車，全部完成參數表格化與參數化 3D 逆向建模",
+        "今日高聲量品牌：Shimano、Trek、Rapha、Canyon、Specialized、UAE Team Emirates"
+      ],
+      "headline_preview": [
+        "波加查拍出“97胜”纪念战车，为纪念芬利·塔林基金筹款",
+        "32英寸山地车或倒逼传动系统革新：13速套件与9-55T飞轮要来了？",
+        "协会关于公路车项目后备人才公开选拔的通知"
+      ],
+      "search_text": "2026-12-01 | 2026-12 | Shimano | Trek | Rapha | Canyon | Specialized | UAE Team Emirates | “Nothing “Nothing to worry about down here!” The worst mountain bike advi | Pogačar Pogačar announces his return to Roubaix | The The 30 Mountain Bike Towns Riders Travelled to Most in 2026 | DeSalvo DeSalvo Custom Steel Gravel Bike | UAE Team Emirates 'I know my chances of winning are slim' | Specialized This Cyber Monday Specialized deal slashes the price of our 'bes | Giant A carbon road bike for 2,000 euros | Santa Cruz The Gen 6 Santa Cruz Tallboy is VPP-Free and Thriving | Shimano ENVO Announces Their First Full Suspension eMTB | Shimano First Look | Shimano releases the updated EP810 e-MTB motor | 五大古典賽 (Monuments) | 環法自由車賽 (Tour de France) | UCI 公路越野世界盃 (Cyclo-cross World Cup) | NICA 青少年山地車聯盟賽事 | 環義自由車賽 (Giro d'Italia) | 本期辨識 10 款重點整車，全部完成參數表格化與參數化 3D 逆向建模 | 今日高聲量品牌：Shimano、Trek、Rapha、Canyon、Specialized、UAE Team Emirates | Bikerumor | Pinkbike | Cyclingnews | eMTB-News.de | E-MOUNTAINBIKE | road.cc | 美騎網 Biketo | TOUR Magazin | Flow Mountain Bike | 波加查拍出“97胜”纪念战车，为纪念芬利·塔林基金筹款 | 32英寸山地车或倒逼传动系统革新：13速套件与9-55T飞轮要来了？ | 协会关于公路车项目后备人才公开选拔的通知 | 重返泥泞：范阿尔特官宣冬季公路越野赛历 | 博塔斯騎瓜車從大馬\" 通勤\"到新加坡 | 博塔斯骑瓜车从大马\" 通勤\"到新加坡 | 2027的波加查還能勢不可擋嗎？ | 2027的波加查还能势不可挡吗？ | 耐吉2027年聯手Visma車隊進軍Gravel賽 | 耐克2027年联手Visma车队进军Gravel赛 | BICECO【K車架】系列折疊車 | BICECO【K车架】系列折叠车 | 大行「快車道」技術 | 革新車架結構 | 大行“快车道”技术 | 革新车架结构 | 18歲以下禁簽？自行车坛“抢童大战”逼经纪人向UCI求救 | 18岁以下禁签？自行车坛“抢童大战”逼经纪人向UCI求救 | Accell破产连锁反应波及西班牙，140年历史的Comet急寻新东家 | 阿斯塔納爬坡手生物護照異常被指控 | 阿斯塔纳爬坡手生物护照异常遭指控 | 31歲冬奧冠軍雅克蘭轉行職業公路車 | 31岁冬奥冠军雅克兰转行职业公路车 | 宝琳改姓“范巴勒” 女子队重回Rabobank | 怒小咖2026中國公路車公開賽總決賽（怒江·瀘水）完美收官，年度頒獎典禮同夜綻放 | 怒小咖2026中国公路自行车公开赛总决赛（怒江·泸水）完美收官，年度颁奖仪式同夜绽放 | 電助力資訊一週速覽 | ADO將光達技術應用於電助力自行車 | 电助力资讯一周速览 | ADO将激光雷达技术应用于电助力自行车 | 頂峰相見！轮峰ROTOR成都洲际队加冕中国公路自行车职业联赛年度总冠军 | 顶峰相见！轮峰ROTOR成都洲际队加冕中国公路自行车职业联赛年度总冠军 | 波加查、沃勒林獲2026年金自行車獎 波加查確認將重返巴黎-魯貝 | 波加查、沃勒林获2026金自行车奖 波加查确认将重返巴黎-鲁贝 | 拉博銀行取代Visma冠名，但僅限沃斯與寶琳所在女子車隊 | 拉博银行取代Visma冠名，但仅限沃斯与宝琳所在女子车队 | Garmin推出「帶狗騎車」功能 | Garmin推出“带狗骑行”功能 | 對 2026 年每一支世巡賽球隊的表現進行評分——誰表現不佳，誰表現出色？ | Rating every WorldTour team's performance in 2026 – Who underachieved and who punched above their weight? | 「你是個真正的膽小鬼，我希望我們能找到你」：福明·本·奧康納 (Ben O’Connor) 在訓練事故後猛烈抨擊肇事逃逸司機 + 直播博客上有更多內容 | “You’re a true coward and I hope we find you”: Fuming Ben O’Connor blasts hit-and-run driver after training crash + more on the live blog | Rapha Pro Team Shadow 冬季夾克評測：良好的背部保護，短領 | Rapha Pro Team Shadow Winter Jacket review: good back protection, short collar | 影片：捷克自由式滑雪在“Tůr jede na Sever II”中蓬勃發展 | Video: Czech Freeride Is Alive & Well in 'Tůr jede na Sever II' | 道路鹽害：這些自行車零件在冬季尤其面臨風險 | Road salt damage: These bike parts are particularly at risk in winter | 「我知道我必須做得更好」——胡安·阿尤索 (Juan Ayuso) 在 Lidl-Trek 的第一年經歷了坎坷，他效仿 Evenepoel 在環法自行車賽上的表現，努力不為自己感到難過 | 'I know I have to do better' – Juan Ayuso on his rocky first year with Lidl-Trek, emulating Evenepoel’s Tour de France build-up, and trying not to feel sorry for himself | 這個鋁製傳奇還能做什麼？Cannondale Caad14 105 回顧 | What else can this aluminium legend do? A review of the Cannondale Caad14 105 | Spatz Atak Pak 防雨外套和馬鞍包系統評測 – 將防雨外套綁在自行車上，釋放一些口袋空間 | Spatz Atak Pak Rain Jacket and Saddle Bag System review – free some pocket space by strapping your rain jacket to your bike | 評測：Norrøna Fjøra Flex1 褲子和 Fjøra Equalizer 輕長袖 | Review: Norrøna Fjøra Flex1 Pants and Fjøra Equaliser Lightweight Long Sleeve | CX Pro Bike Check：世界盃之夜冠軍 Marie Schreiber 的 Specialized Crux 4.1 | CX Pro Bike Check: Specialized Crux 4.1 of World Cup Night Winner Marie Schreiber | 「20 年前，自行車運動主要由穿著氨綸套裝的老年男性主導！」Rose Bikes 老闆談自行車運動的包容性未來以及他為何「100%樂觀」火箭隊將參加 2027 年環法自行車賽 | “20 years ago, cycling was dominated by older males in spandex suits!” Rose Bikes boss on cycling’s inclusive future and why he’s “100% optimistic” Rockets will race 2027 Tour de F"
+    },
     {
       "type": "daily",
       "date": "2026-11-30",
@@ -418,6 +468,46 @@
   "seo": [
     {
       "type": "seo",
+      "date": "2026-12-01",
+      "year_month": "2026-12",
+      "age_days": 0,
+      "is_over_60d": false,
+      "file": "data/archive/seo/2026-12-01.json",
+      "generated_at_cst": "2026-12-01 19:28 CST",
+      "window_7d": "2026-11-25 ～ 2026-12-01",
+      "window_30d": "2026-11-02 ～ 2026-12-01",
+      "pairs_count": 90,
+      "total_hot_keywords": 526,
+      "top_movers": [
+        {
+          "country_zh": "台灣",
+          "category_short": "電動車",
+          "wow_pct": 180.0,
+          "score_7d": 40.6
+        },
+        {
+          "country_zh": "台灣",
+          "category_short": "登山車",
+          "wow_pct": 180.0,
+          "score_7d": 30.1
+        },
+        {
+          "country_zh": "台灣",
+          "category_short": "自行車賽事",
+          "wow_pct": 180.0,
+          "score_7d": 26.6
+        },
+        {
+          "country_zh": "法國",
+          "category_short": "城市車",
+          "wow_pct": 180.0,
+          "score_7d": 25.3
+        }
+      ],
+      "search_text": "2026-12-01 | 2026-12 | 2026-11-25 ～ 2026-12-01 | 2026-11-02 ～ 2026-12-01 | 德國 自行車 | 特大號自行車 | fahrrad xxl | 買一輛自行車 | fahrrad kaufen | 自行車拖車 | fahrrad anhänger | 德國 自行車賽事 | 今天的自行車比賽 | radsport rennen heute | 2027 年自行車比賽 | radsport rennen 2027 | 2026 年自行車比賽 | radsport rennen 2026 | 德國 電動車 | 電輔車 (e-Bike)女性 | e-bike damen | 電輔車 (e-Bike)測試冠軍 | e-bike testsieger | 電輔車 (e-Bike)人 | e-bike herren | 德國 登山車 | 登山車 (MTB) 26 英寸 | mountainbike 26 zoll | 登山車兒童 | mountainbike kinder | 登山車頭盔 | mountainbike helm | 德國 公路車 | 賽車新聞 | rennrad news | 公路車頭盔 | rennrad helm | 買一輛賽車 | rennrad kaufen | 德國 城市車 | 女士城市自行車 | citybike damen | 城市自行車男子 | citybike herren | 城市自行車達姆施塔特 | citybike darmstadt | 德國 通勤車 | 皮帶傳動通勤自行車 | pendlerfahrrad mit riemenantrieb | 通勤自行車測試 | pendler fahrrad test | 運動型通勤自行車 | sportliches pendlerfahrrad | 德國 貨物車 | 貨運自行車 電輔車 (e-Bike) | lastenrad e bike | 兒童貨運自行車 | lastenrad kinder | 電動貨運自行車 | lastenrad elektro | 德國 零配件 | 自行車零件店 | fahrradteile shop | 自行車零件 24 | fahrradteile 24 | 自行車零件網路商店 | fahrradteile online shop | 德國 活動／展會 | 2026年自行車展 | fahrradmesse 2026 | 2027年自行車展 | fahrradmesse 2027 | 2027 年杜塞爾多夫自行車展 | fahrradmesse düsseldorf 2027 | 英國 自行車 | 我附近的自行車店 | bicycle shop near me | 自行車仰臥起坐 | bicycle crunches | 兒童自行車 | bicycle for kids | 英國 自行車賽事 | 自行車賽今日直播 | cycling race live today | cycling race today | 2026 年蒙特婁自行車賽 | cycling race montreal 2026 | 英國 電動車 | 電輔車 (e-Bike)計劃 | e-bike scheme | 2026 年電輔車 (e-Bike)計劃 | e-bike scheme 2026 | 我附近的電輔車 (e-Bike)商店 | e-bike stores near me | 英國 登山車 | 我附近的登山車 (MTB)道 | mountain bike trails near me | mountain bike helmet | 德州登山車 (MTB)道 | mountain bike trails texas | 英國 公路車 | road bike helmet | road bike cycle | road bike sale | 英國 城市車 | city bike nyc | city bike near me | 城市自行車 | city bike cycle | 英國 通勤車 | 通勤自行車頭盔 | commuter bike helmet | commuter bike meaning | 通勤自行車阿達拉 | commuter bike adalah | 英國 貨物車 | 貨運自行車電動 | cargo bike electric | cargo bike for kids | 貨運自行車拖車 | cargo bike trailer | 英國 零配件 | 我附近的自行車零件店 | bike parts shop near me | 自行車零件名稱 | bike parts name | bike parts online | 英國 活動／展會 | 蒙特婁自行車賽事 | cycling event montreal | cycling event today | 今天我附近的自行車活動 | cycling event today near me | 法國 自行車 | 電輔車 (e-Bike) | vélo électrique | 迪卡儂電輔車 (e-Bike) | vélo électrique decathlon | 跨運動電輔車 (e-Bike) | vélo électrique intersport | 法國 自行車賽事 | course cycliste aujourd'hui | 今天的自行車賽現場直播 | course cycliste aujourd'hui en direct | 這個週末的自行車比賽 | course cycliste ce week-end | 法國 電動車 | 迪卡儂 女子電輔車 (e-Bike) | vélo électrique femme decathlon | 法國 登山車 | 電輔越野車 (e-MTB) | vtt electrique | 迪卡儂登山車 | vtt decathlon | 迪卡儂電輔越野車 (e-MTB) | vtt electrique decathlon | 法國 公路車 | 二手公路車 | vélo de route occasion | 迪卡儂公路車 | vélo de route decathlon | 便宜的公路車 | vélo de route pas cher | 法國 城市車 | 女子城市自行車 | vélo de ville femme | 電動城市自行車 | vélo de ville électrique | 男子城市自行車 | vélo de ville homme | 法國 通勤車 | vélotaf électrique | 礫石越野車 (Gravel) | vélotaf gravel | velotaf 什麼自行車 | vélotaf quel vélo | 法國 貨物車 | 迪卡儂貨運自行車 | vélo cargo decathlon | vélo cargo électrique | 迪卡儂電動貨運自行車 | "
+    },
+    {
+      "type": "seo",
       "date": "2026-11-30",
       "year_month": "2026-11",
       "age_days": 1,
@@ -505,38 +595,38 @@
       "age_days": 0,
       "is_over_60d": false,
       "file": "data/archive/micromobility_seo/2026-12-01.json",
-      "generated_at_cst": "2026-12-01 15:07 CST",
+      "generated_at_cst": "2026-12-01 19:28 CST",
       "window_7d": "2026-11-25 ～ 2026-12-01",
       "window_30d": "2026-11-02 ～ 2026-12-01",
       "pairs_count": 90,
       "total_hot_keywords": 512,
       "top_movers": [
         {
-          "country_zh": "澳洲",
-          "category_short": "電動滑板車",
-          "wow_pct": 180.0,
-          "score_7d": 94.1
-        },
-        {
-          "country_zh": "加拿大",
-          "category_short": "電動滑板車",
-          "wow_pct": 180.0,
-          "score_7d": 93.2
-        },
-        {
           "country_zh": "美國",
           "category_short": "電動滑板車",
           "wow_pct": 180.0,
-          "score_7d": 89.1
+          "score_7d": 92.6
         },
         {
           "country_zh": "法國",
           "category_short": "微型移動",
           "wow_pct": 180.0,
-          "score_7d": 72.5
+          "score_7d": 75.0
+        },
+        {
+          "country_zh": "台灣",
+          "category_short": "都會電輔車",
+          "wow_pct": 180.0,
+          "score_7d": 39.4
+        },
+        {
+          "country_zh": "德國",
+          "category_short": "輕型電摩",
+          "wow_pct": 180.0,
+          "score_7d": 38.4
         }
       ],
-      "search_text": "2026-12-01 | 2026-12 | 微型移動 | Micro-mobility | 2026-11-25 ～ 2026-12-01 | 2026-11-02 ～ 2026-12-01 | 德國 微型移動 | 微型移動車輛 | mikromobilität fahrzeuge | 微移動斯圖加特 | mikromobilität stuttgart | 微移動定義 | mikromobilität definition | 德國 電動滑板車 | 街頭合法電動滑板車 | e-scooter mit straßenzulassung | 小米電動滑板車 | e-scooter xiaomi | 附近有電動滑板車車間 | e-scooter werkstatt in der nähe | 德國 都會電輔車 | 城市電輔車 (e-Bike)女性 | city e-bike damen | 城市電輔車 (e-Bike) Cita 6.8i Ultimate | city e-bike cita 6.8i ultimate | 城市電輔車 (e-Bike)cita 6.8i終極測試 | city e-bike cita 6.8i ultimate test | 德國 輕型電摩 | 電動滑板車未來 | elektroroller futura | 電動滑板車 45 公里/小時 | elektroroller 45 km/h | 電動滑板車125 | elektroroller 125 | 德國 共享運具 | 每月租賃電動滑板車 | e-scooter mieten monatlich | 租一輛電動滑板車 1 天 | e-scooter mieten 1 tag | 長期租用電動滑板車 | e-scooter mieten langzeit | 德國 獨輪車/PEV | 電動獨輪車街頭合法 | elektrisches einrad straßenzulassung | 附把手的電動獨輪車 | elektrisches einrad mit lenker | 電動獨輪車德國 | elektrisches einrad deutschland | 德國 電動滑板 | 電動滑板街頭合法 | e-skateboard straßenzulassung | 電動滑板德國核准 | e-skateboard deutschland zulassung | 電動滑板越野 | e-skateboard offroad | 德國 最後一哩載貨 | 購買二手電動貨運自行車 | e-lastenrad gebraucht kaufen | 電動貨運自行車測試冠軍 | e-lastenrad testsieger | 2名兒童的電動貨運自行車 | e-lastenrad für 2 kinder | 德國 換電與電池 | 電動滑板車電池36v | e-scooter akku 36v | 電動滑板車電池48v | e-scooter akku 48v | 附近有電動滑板車電池維修 | e-scooter akku reparatur in der nähe | 德國 法規與安全 | 奧地利電動滑板車法 2026 | e-scooter gesetz österreich 2026 | 德國 2026 年電動滑板車法 | e-scooter gesetz 2026 deutschland | 瑞士電動滑板車法 | e-scooter gesetz schweiz | 英國 微型移動 | 微移動裝置 | micromobility devices | 微移動的意義 | micromobility meaning | micromobility vehicles | 英國 電動滑板車 | 電動滑板車價格 | electric scooter price | 兒童電動滑板車 | electric scooter for kids | 成人電動滑板車 | electric scooter for adults | 英國 都會電輔車 | 通勤電輔車 (e-Bike) 3 級 | commuter e-bike class 3 | 通勤電輔車 (e-Bike) | commuter e bike | 紐西蘭通勤電輔車 (e-Bike) | commuter e bike nz | 英國 輕型電摩 | 成人電動輔助車 | electric moped for adults | 英國電動輔助車 | electric moped uk | 電動輕型機車 | electric moped scooter | 英國 共享運具 | 石灰滑板車應用程式 | lime scooter app | 石灰滑板車價格 | lime scooter price | 石灰滑板車成本 | lime scooter cost | 英國 獨輪車/PEV | 電動獨輪車最高時速 | electric unicycle top speed | 電動獨輪車價格 | electric unicycle price | 印度電動獨輪車價格 | electric unicycle price in india | 英國 電動滑板 | 成人電動滑板 | electric skateboard for adults | 帶遙控的電動滑板 | electric skateboard with remote | 英國電動滑板 | electric skateboard uk | 英國 最後一哩載貨 | 英國電動貨運自行車 | electric cargo bike uk | 成人電動貨運自行車 | electric cargo bike for adults | 澳洲電動貨運自行車 | electric cargo bike australia | 英國 換電與電池 | 電動滑板車電池價格 | e-scooter battery price | 電動滑板車電池更換 | e-scooter battery replacement | 埃塞克斯電動滑板車電池起火 | e-scooter battery fire essex | 英國 法規與安全 | 英國電動滑板車法 | e-scooter law uk | 電動滑板車法 | e scooter law | 2026 年電動滑板車法律變更 | e scooter law change 2026 | 法國 微型移動 | micromobilité définition | 微型電動車 | micro mobilité électrique | 恆星微移動 | stellantis micro mobilité | 法國 電動滑板車 | trottinette électrique enfant | trottinette électrique xiaomi | 迪卡儂電動滑板車 | trottinette électrique decathlon | 法國 都會電輔車 | 男子城市電輔車 (e-Bike) | vélo électriqu"
+      "search_text": "2026-12-01 | 2026-12 | 微型移動 | Micro-mobility | 2026-11-25 ～ 2026-12-01 | 2026-11-02 ～ 2026-12-01 | 德國 微型移動 | 微型移動車輛 | mikromobilität fahrzeuge | 微移動斯圖加特 | mikromobilität stuttgart | 微移動定義 | mikromobilität definition | 德國 電動滑板車 | 街頭合法電動滑板車 | e-scooter mit straßenzulassung | 小米電動滑板車 | e-scooter xiaomi | 附近有電動滑板車車間 | e-scooter werkstatt in der nähe | 德國 都會電輔車 | 城市電輔車 (e-Bike)女性 | city e-bike damen | 城市電輔車 (e-Bike) Cita 6.8i Ultimate | city e-bike cita 6.8i ultimate | 城市電輔車 (e-Bike)cita 6.8i終極測試 | city e-bike cita 6.8i ultimate test | 德國 輕型電摩 | 電動滑板車未來 | elektroroller futura | 電動滑板車 45 公里/小時 | elektroroller 45 km/h | 電動滑板車125 | elektroroller 125 | 德國 共享運具 | 每月租賃電動滑板車 | e-scooter mieten monatlich | 租一輛電動滑板車 1 天 | e-scooter mieten 1 tag | 長期租用電動滑板車 | e-scooter mieten langzeit | 德國 獨輪車/PEV | 電動獨輪車街頭合法 | elektrisches einrad straßenzulassung | 附把手的電動獨輪車 | elektrisches einrad mit lenker | 電動獨輪車德國 | elektrisches einrad deutschland | 德國 電動滑板 | 電動滑板街頭合法 | e-skateboard straßenzulassung | 電動滑板德國核准 | e-skateboard deutschland zulassung | 電動滑板越野 | e-skateboard offroad | 德國 最後一哩載貨 | 購買二手電動貨運自行車 | e-lastenrad gebraucht kaufen | 電動貨運自行車測試冠軍 | e-lastenrad testsieger | 2名兒童的電動貨運自行車 | e-lastenrad für 2 kinder | 德國 換電與電池 | 電動滑板車電池36v | e-scooter akku 36v | 電動滑板車電池48v | e-scooter akku 48v | 附近有電動滑板車電池維修 | e-scooter akku reparatur in der nähe | 德國 法規與安全 | 奧地利電動滑板車法 2026 | e-scooter gesetz österreich 2026 | 德國 2026 年電動滑板車法 | e-scooter gesetz 2026 deutschland | 瑞士電動滑板車法 | e-scooter gesetz schweiz | 英國 微型移動 | 微移動裝置 | micromobility devices | 微移動的意義 | micromobility meaning | micromobility vehicles | 英國 電動滑板車 | 電動滑板車價格 | electric scooter price | 成人電動滑板車 | electric scooter for adults | 印度電動滑板車價格 | electric scooter price in india | 英國 都會電輔車 | 通勤電輔車 (e-Bike) 3 級 | commuter e-bike class 3 | 通勤電輔車 (e-Bike) | commuter e bike | 紐西蘭通勤電輔車 (e-Bike) | commuter e bike nz | 英國 輕型電摩 | 成人電動輔助車 | electric moped for adults | 英國電動輔助車 | electric moped uk | 電動輕型機車 | electric moped scooter | 英國 共享運具 | 石灰滑板車應用程式 | lime scooter app | 石灰滑板車價格 | lime scooter price | 石灰滑板車成本 | lime scooter cost | 英國 獨輪車/PEV | 電動獨輪車最高時速 | electric unicycle top speed | 電動獨輪車價格 | electric unicycle price | 印度電動獨輪車價格 | electric unicycle price in india | 英國 電動滑板 | 成人電動滑板 | electric skateboard for adults | 帶遙控的電動滑板 | electric skateboard with remote | 英國電動滑板 | electric skateboard uk | 英國 最後一哩載貨 | 英國電動貨運自行車 | electric cargo bike uk | 成人電動貨運自行車 | electric cargo bike for adults | 澳洲電動貨運自行車 | electric cargo bike australia | 英國 換電與電池 | 電動滑板車電池價格 | e-scooter battery price | 電動滑板車電池更換 | e-scooter battery replacement | 埃塞克斯電動滑板車電池起火 | e-scooter battery fire essex | 英國 法規與安全 | 英國電動滑板車法 | e-scooter law uk | 電動滑板車法 | e scooter law | 2026 年電動滑板車法律變更 | e scooter law change 2026 | 法國 微型移動 | micromobilité définition | 微型電動車 | micro mobilité électrique | 恆星微移動 | stellantis micro mobilité | 法國 電動滑板車 | 兒童電動滑板車 | trottinette électrique enfant | trottinette électrique xiaomi | 迪卡儂電動滑板車 | trottinette électrique decathlon | 法國 都會電輔車 | 男子城市電輔車 (e-Bike"
     }
   ],
   "mm_daily": [
@@ -547,8 +637,8 @@
       "age_days": 0,
       "is_over_60d": false,
       "file": "data/archive/mm_daily/2026-12-01.json",
-      "generated_at_cst": "2026-12-01 15:08 CST",
-      "items_count": 82,
+      "generated_at_cst": "2026-12-01 19:28 CST",
+      "items_count": 78,
       "active_brands": 11,
       "top_brands": [
         {
@@ -572,7 +662,7 @@
         "近 7 日聲量最高品牌：Lime（6 則），最新動態「Lime、Bolt 和 Voi 贏得杜塞爾多夫合約」。",
         "城市標案／營運許可焦點：「Lime、Bolt 和 Voi 贏得杜塞爾多夫合約」；「杜塞爾多夫與 Lime、Bolt 和 Voi 續約共享微型交通合約」；「紐約和 Lyft 在 2029 年之前重置 Citi Bike 的價格」。"
       ],
-      "search_text": "2026-12-01 | 2026-12 | 微型移動每日情報 | Micro-mobility | Lime、Bolt 和 Voi 贏得杜塞爾多夫合約 | Lime, Bolt and Voi Win Düsseldorf Contracts | 乘坐 Lime 摩托車的女子受重傷；塔爾薩司機因嚴重酒駕被捕 | Woman on Lime scooter critically injured; Tulsa driver arrested on aggravated DUI | 博爾特今年聖誕節將為電動滑板車騎士引入更嚴格的安全措施 - 利物浦指南 | Bolt is introducing stricter safety measures for e-scooter riders this Christmas - The Guide Liverpool | | VanMoof S6 電輔車 (e-Bike)評測 | VanMoof S6 e-bike review | 密爾瓦基石灰滑板車事故；男子認罪並被判緩刑 | Milwaukee Lime Scooter crash; man pleads guilty, sentenced to probation | 2026年荷蘭摩托車市場：Yamaha、雅迪和CF Moto引領成長，電動車銷量飆漲29.8% | Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth | 從智慧車隊到自適應網路：人工智慧如何改變微型交通，Anders Ivarsson，Voi Technology 首席技術官 | From Smarter Fleets to Adaptive Networks: How AI Could Transform Micromobility, Anders Ivarsson, CTO, Voi Technology | Gogoro Inc.的普通股股東可獲得的稀釋淨收入 – BOATS:GGR | 周末先空出來！Gogoro「快閃太空城百GO夜行」9/12登陸桃園 | 杜塞爾多夫與 Lime、Bolt 和 Voi 續約共享微型交通合約 | Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi | Voi 電動滑板車和電輔車 (e-Bike)將在牛津郡擴張 | Voi e-scooters and e-bikes set for expansion across Oxfordshire | 自行車租賃業者 Voi 表示，殘障人士可以從電動滑板車中受益 | Disabled people could benefit from e-scooters, say cycle hire operators Voi | Segway 的母公司設計了一款帶有車頂和躺椅的 TRON 輕型自行車 | Segway’s parent company designed a TRON Light Cycle with a roof and a recliner | 討論牆 | 瞄準女性用戶 Gogoro VIVA MIX 推「靈魂紫限定版」新色 | 設計人們喜歡騎的自行車：VanMoof 方法，Marjolein Deun，Micromobility Europe 2026 | Designing Bikes People Love to Ride: The VanMoof Approach, Marjolein Deun, Micromobility Europe 2026 | 宣布 2027 年歐洲微型交通大會 - 重返柏林 🎉 | Announcing Micromobility Europe 2027 - Returning to Berlin 🎉 | 雅迪Voltguard U80電動摩托車完成了1,931公里的越南旅程。 | The Yadea Voltguard U80 electric motorbike completed a 1,931 km cross-Vietnam journey. | Wheel-E Podcast：Juiced Scrambler Mini，還暫停電輔車 (e-Bike)等等 | Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more | 一睹明尼亞波利斯的微交通 | A glimpse into micromobility in Minneapolis | 停車和充電基礎設施如何改變城市，Standab 執行長 Marcus Adolfsson | How Parking and Charging Infrastructure Is Changing Cities, Marcus Adolfsson, CEO at Standab | 活動人士呼籲模式轉變成為英國氣候戰略的“核心” | Campaigners call for mode shift to be “central” to UK climate strategy | 釀酒人遊行當天，Lime 滑板車騎士行駛了 17,000 多英里 | Lime scooter riders traveled more than 17,000 miles day of Brewers parade | Gogoro 年度最狂電車盛事 「快閃太空城 百 GO 夜行」9/12 席捲桃園！ | 倫敦提前四年超越 160 萬輛自行車的目標 | London Surpasses Its 1.6m Cycling Target Four Years Early | 調整城市配送規模：Minimal 希望如何重新思考城市物流，Patrick Bion，Minimal 聯合創始人兼首席執行官 | Right-Sizing Urban Deliveries: How Minimal Wants to Rethink City Logistics, Patrick Bion, Co-Founder & CEO, Minimal | 倫敦共享電輔車 (e-Bike)革命中缺少的一環？騎手訓練 | The missing piece in London’s shared e-bike revolution? Rider training | 倫敦提前四年實現 2030 年自行車目標 | London hits 2030 cycling target four years early | 達拉斯送貨機器人欺負 Lime 摩托車 | Delivery robot bullies past Lime scooter in Dallas | Dott 轉向 Revolut 來吸引新的共享單車騎手 | Dott turns to Revolut to attract new sha"
+      "search_text": "2026-12-01 | 2026-12 | 微型移動每日情報 | Micro-mobility | Lime、Bolt 和 Voi 贏得杜塞爾多夫合約 | Lime, Bolt and Voi Win Düsseldorf Contracts | 乘坐 Lime 摩托車的女子受重傷；塔爾薩司機因嚴重酒駕被捕 | Woman on Lime scooter critically injured; Tulsa driver arrested on aggravated DUI | 博爾特今年聖誕節將為電動滑板車騎士引入更嚴格的安全措施 - 利物浦指南 | Bolt is introducing stricter safety measures for e-scooter riders this Christmas - The Guide Liverpool | | VanMoof S6 電輔車 (e-Bike)評測 | VanMoof S6 e-bike review | 密爾瓦基石灰滑板車事故；男子認罪並被判緩刑 | Milwaukee Lime Scooter crash; man pleads guilty, sentenced to probation | 2026年荷蘭摩托車市場：Yamaha、雅迪和CF Moto引領成長，電動車銷量飆漲29.8% | Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth | 從智慧車隊到自適應網路：人工智慧如何改變微型交通，Anders Ivarsson，Voi Technology 首席技術官 | From Smarter Fleets to Adaptive Networks: How AI Could Transform Micromobility, Anders Ivarsson, CTO, Voi Technology | Gogoro Inc.的普通股股東可獲得的稀釋淨收入 – BOATS:GGR | 周末先空出來！Gogoro「快閃太空城百GO夜行」9/12登陸桃園 | 杜塞爾多夫與 Lime、Bolt 和 Voi 續約共享微型交通合約 | Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi | Voi 電動滑板車和電輔車 (e-Bike)將在牛津郡擴張 | Voi e-scooters and e-bikes set for expansion across Oxfordshire | 自行車租賃業者 Voi 表示，殘障人士可以從電動滑板車中受益 | Disabled people could benefit from e-scooters, say cycle hire operators Voi | Segway 的母公司設計了一款帶有車頂和躺椅的 TRON 輕型自行車 | Segway’s parent company designed a TRON Light Cycle with a roof and a recliner | 設計人們喜歡騎的自行車：VanMoof 方法，Marjolein Deun，Micromobility Europe 2026 | Designing Bikes People Love to Ride: The VanMoof Approach, Marjolein Deun, Micromobility Europe 2026 | 宣布 2027 年歐洲微型交通大會 - 重返柏林 🎉 | Announcing Micromobility Europe 2027 - Returning to Berlin 🎉 | 討論牆 | Gogoro 攜 Zomato 外送平台及 Kotak Mahindra Prime 金融服務公司加速電動機車普及 | Wheel-E Podcast：Juiced Scrambler Mini，還暫停電輔車 (e-Bike)等等 | Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more | 一睹明尼亞波利斯的微交通 | A glimpse into micromobility in Minneapolis | 停車和充電基礎設施如何改變城市，Standab 執行長 Marcus Adolfsson | How Parking and Charging Infrastructure Is Changing Cities, Marcus Adolfsson, CEO at Standab | 活動人士呼籲模式轉變成為英國氣候戰略的“核心” | Campaigners call for mode shift to be “central” to UK climate strategy | 釀酒人遊行當天，Lime 滑板車騎士行駛了 17,000 多英里 | Lime scooter riders traveled more than 17,000 miles day of Brewers parade | Mamdani 將 Citi Bike 會員的電輔車 (e-Bike)價格凍結為 3.65 美元/次 | Mamdani Freezes E-Bike Rates for Citi Bike Members at $3.65/Ride | Gogoro 年度最狂電車盛事 「快閃太空城 百 GO 夜行」9/12 席捲桃園！ | 倫敦提前四年超越 160 萬輛自行車的目標 | London Surpasses Its 1.6m Cycling Target Four Years Early | 調整城市配送規模：Minimal 希望如何重新思考城市物流，Patrick Bion，Minimal 聯合創始人兼首席執行官 | Right-Sizing Urban Deliveries: How Minimal Wants to Rethink City Logistics, Patrick Bion, Co-Founder & CEO, Minimal | 倫敦共享電輔車 (e-Bike)革命中缺少的一環？騎手訓練 | The missing piece in London’s shared e-bike revolution? Rider training | 倫敦提前四年實現 2030 年自行車目標 | London hits 2030 cycling target four years early | 達拉斯送貨機器人欺負 Lime 摩托車 | Delivery robot bullies past Lime scooter in Dallas | Dott 轉向 Revolut 來吸引新的共享單車騎手 | Dott turns to Revolut to "
     }
   ]
 }

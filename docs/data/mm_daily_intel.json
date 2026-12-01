@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T07:08:12+00:00",
-  "generated_at_cst": "2026-12-01 15:08 CST",
+  "generated_at_utc": "2026-12-01T11:28:57+00:00",
+  "generated_at_cst": "2026-12-01 19:28 CST",
   "window_days": 45,
   "summary_lines": [
     "近 7 日聲量最高品牌：Lime（6 則），最新動態「Lime、Bolt 和 Voi 贏得杜塞爾多夫合約」。",
     "城市標案／營運許可焦點：「Lime、Bolt 和 Voi 贏得杜塞爾多夫合約」；「杜塞爾多夫與 Lime、Bolt 和 Voi 續約共享微型交通合約」；「紐約和 Lyft 在 2029 年之前重置 Citi Bike 的價格」。",
     "資本與財報動向：「倫敦共享電輔車 (e-Bike)革命中缺少的一環？騎手訓練」；「一千件小事：Fredrik Hjelm 如何建造 Voi」。",
-    "週聲量升溫品牌：Lime（+4）、Voi（+2）、Gogoro 睿能（+5）。",
-    "今日新增 4 則、近 45 日共收錄 82 則品牌與產業情報（已排除自動駕駛／Robotaxi 等非微型移動議題）。"
+    "週聲量升溫品牌：Lime（+3）、Voi（+2）、Gogoro 睿能（+5）。",
+    "今日新增 4 則、近 45 日共收錄 78 則品牌與產業情報（已排除自動駕駛／Robotaxi 等非微型移動議題）。"
   ],
   "brands": [
     {
@@ -185,12 +185,12 @@
   ],
   "event_counts": {
     "contract": 5,
-    "finance": 15,
+    "finance": 14,
     "product": 8,
-    "expansion": 5,
+    "expansion": 4,
     "safety": 7,
     "data": 9,
-    "other": 33
+    "other": 31
   },
   "brand_board": [
     {
@@ -202,14 +202,14 @@
       "url": "https://www.li.me/",
       "color": "#1fb84a",
       "count_7d": 6,
-      "count_prev_7d": 2,
-      "count_30d": 13,
-      "momentum": 4,
+      "count_prev_7d": 3,
+      "count_30d": 14,
+      "momentum": 3,
       "top_event_type": "finance",
       "event_counts": {
         "contract": 2,
         "safety": 3,
-        "data": 1,
+        "data": 2,
         "other": 1,
         "finance": 5,
         "product": 1
@@ -229,16 +229,15 @@
       "color": "#f26961",
       "count_7d": 5,
       "count_prev_7d": 3,
-      "count_30d": 11,
+      "count_30d": 9,
       "momentum": 2,
       "top_event_type": "other",
       "event_counts": {
         "contract": 2,
-        "other": 5,
+        "other": 4,
         "safety": 1,
         "finance": 1,
-        "product": 1,
-        "data": 1
+        "product": 1
       },
       "latest_title": "Lime, Bolt and Voi Win Düsseldorf Contracts",
       "latest_title_zh": "Lime、Bolt 和 Voi 贏得杜塞爾多夫合約",
@@ -298,16 +297,15 @@
       "hq": "美國",
       "url": "https://www.lyft.com/bikes",
       "color": "#ff00bf",
-      "count_7d": 2,
+      "count_7d": 3,
       "count_prev_7d": 9,
       "count_30d": 12,
-      "momentum": -7,
-      "top_event_type": "data",
+      "momentum": -6,
+      "top_event_type": "other",
       "event_counts": {
         "data": 4,
-        "contract": 3,
-        "other": 4,
-        "expansion": 1
+        "other": 5,
+        "contract": 3
       },
       "latest_title": "Announcing Micromobility Europe 2027 - Returning to Berlin 🎉",
       "latest_title_zh": "宣布 2027 年歐洲微型交通大會 - 重返柏林 🎉",
@@ -339,30 +337,6 @@
       "latest_url": "https://micromobility.io/news/announcing-micromobility-europe-2027-returning-to-berlin"
     },
     {
-      "id": "yadea",
-      "name": "Yadea",
-      "name_zh": "Yadea 雅迪",
-      "segment": "整車製造",
-      "hq": "中國",
-      "url": "https://www.yadea.com/",
-      "color": "#0050a0",
-      "count_7d": 2,
-      "count_prev_7d": 1,
-      "count_30d": 5,
-      "momentum": 1,
-      "top_event_type": "other",
-      "event_counts": {
-        "other": 2,
-        "safety": 1,
-        "product": 1,
-        "finance": 1
-      },
-      "latest_title": "Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth",
-      "latest_title_zh": "2026年荷蘭摩托車市場：Yamaha、雅迪和CF Moto引領成長，電動車銷量飆漲29.8%",
-      "latest_date": "2026-11-30",
-      "latest_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHNFE0ajdkVHFNTU9SalNYU3dTaGhpYnRGcldCMk44MEVhaDJVVWNJMk9MR2NOOVNwNzZiWm5lbWRuMmpJWkdoWE14YUJqUEZzdEZDU0xvNUZhUW9hbGI2YmZhUXc2clBnUFo3UW9Yc1NUU1RYYWc?oc=5"
-    },
-    {
       "id": "vanmoof",
       "name": "VanMoof",
       "name_zh": "VanMoof",
@@ -385,29 +359,6 @@
       "latest_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUXVJSjl3Mm5YWjNTdGdLZ3VmOE91TjBVMUlKQXFTZVNrQTBzU04tbnBZajJhWkF1cHdhSkRYTmNSNjBPd2xNNjRQS2R2WXhZcTc5c2NxX1BsZ3V2Rkg2eGhBekNtbGYzcldmMjZBVlRLQQ?oc=5"
     },
     {
-      "id": "also",
-      "name": "Also",
-      "name_zh": "Also（Rivian 分拆）",
-      "segment": "電輔車／新創品牌",
-      "hq": "美國",
-      "url": "https://ridealso.com/",
-      "color": "#111827",
-      "count_7d": 1,
-      "count_prev_7d": 3,
-      "count_30d": 7,
-      "momentum": -2,
-      "top_event_type": "other",
-      "event_counts": {
-        "expansion": 2,
-        "product": 2,
-        "other": 3
-      },
-      "latest_title": "Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more",
-      "latest_title_zh": "Wheel-E Podcast：Juiced Scrambler Mini，還暫停電輔車 (e-Bike)等等",
-      "latest_date": "2026-11-27",
-      "latest_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVRhNjhjQ2hjUFBYUXN2TFZyb01aaWtsSzQ1TE9OdlVZb2RvMnh5WjVpREs1R3lmbVZZeXpLT1ZyWWFHRkEzS0E4RUg0UFNrTUh2WGhhR0t6UGdxck0wUkhfSmJIdE81R1MyTHRpWkh2X2FyQ01KQkxsRE9yUDNjVDJkazZZR09KZHBhUjNSdzZjWkR6ODlzYmVn?oc=5"
-    },
-    {
       "id": "segway",
       "name": "Segway-Ninebot",
       "name_zh": "Segway-Ninebot 九號",
@@ -416,9 +367,9 @@
       "url": "https://www.segway.com/",
       "color": "#e2231a",
       "count_7d": 1,
-      "count_prev_7d": 5,
+      "count_prev_7d": 6,
       "count_30d": 7,
-      "momentum": -4,
+      "momentum": -5,
       "top_event_type": "other",
       "event_counts": {
         "other": 5,
@@ -431,6 +382,53 @@
       "latest_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJrTHc2T2lHeGJWYlVQNVF3RXpndG9zSVljTXB5QUZjQmZ4QnFFY3RGRE9ITVRCZndZc21WbzRua0ppVGI2WDJWcXAwNWRaT2dTMGV3X2FJcFBDNU5LZXp3ZnlPaVVOWVYyd1d2b1RlRkxvRG1fc3JST3lqTmUwMVF1Zm4wcFY5aWZuc1VxX1ZObDVEVlIyb2xtdmU5aDE0VmczMFhRY0w1VFhZcEhoU19pUUhVX1hu0gG-AUFVX3lxTE9uR3ZaX3hTM0tSOHA5VDFtbnhBNFFQZjFrZjJPaGpiNFEydHJzVXotcEVoNnE3bDZuVW1RQ2hWQmpPcG4tWTRTNUdPaURxM2NxZGVaWXZ5eFQ5RHF2SDZZUXp5bUw0MGN5aDZ0cHdxdVpjYmV2emtIQ2Itd3ZuSFhBNGRfRE1iYmFybVg2SFFMdUJiUVV2a2RsNXFnVnpSaHVRY0hhS3BvNkVtYzl3V1BtbU05azlnSHBlNGpvaEE?oc=5"
     },
     {
+      "id": "also",
+      "name": "Also",
+      "name_zh": "Also（Rivian 分拆）",
+      "segment": "電輔車／新創品牌",
+      "hq": "美國",
+      "url": "https://ridealso.com/",
+      "color": "#111827",
+      "count_7d": 1,
+      "count_prev_7d": 3,
+      "count_30d": 6,
+      "momentum": -2,
+      "top_event_type": "expansion",
+      "event_counts": {
+        "expansion": 2,
+        "product": 2,
+        "other": 2
+      },
+      "latest_title": "Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more",
+      "latest_title_zh": "Wheel-E Podcast：Juiced Scrambler Mini，還暫停電輔車 (e-Bike)等等",
+      "latest_date": "2026-11-27",
+      "latest_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVRhNjhjQ2hjUFBYUXN2TFZyb01aaWtsSzQ1TE9OdlVZb2RvMnh5WjVpREs1R3lmbVZZeXpLT1ZyWWFHRkEzS0E4RUg0UFNrTUh2WGhhR0t6UGdxck0wUkhfSmJIdE81R1MyTHRpWkh2X2FyQ01KQkxsRE9yUDNjVDJkazZZR09KZHBhUjNSdzZjWkR6ODlzYmVn?oc=5"
+    },
+    {
+      "id": "yadea",
+      "name": "Yadea",
+      "name_zh": "Yadea 雅迪",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.yadea.com/",
+      "color": "#0050a0",
+      "count_7d": 1,
+      "count_prev_7d": 1,
+      "count_30d": 4,
+      "momentum": 0,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 1,
+        "safety": 1,
+        "product": 1,
+        "finance": 1
+      },
+      "latest_title": "Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth",
+      "latest_title_zh": "2026年荷蘭摩托車市場：Yamaha、雅迪和CF Moto引領成長，電動車銷量飆漲29.8%",
+      "latest_date": "2026-11-30",
+      "latest_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHNFE0ajdkVHFNTU9SalNYU3dTaGhpYnRGcldCMk44MEVhaDJVVWNJMk9MR2NOOVNwNzZiWm5lbWRuMmpJWkdoWE14YUJqUEZzdEZDU0xvNUZhUW9hbGI2YmZhUXc2clBnUFo3UW9Yc1NUU1RYYWc?oc=5"
+    },
+    {
       "id": "niu",
       "name": "NIU",
       "name_zh": "NIU 小牛電動",
@@ -440,11 +438,11 @@
       "color": "#d7000f",
       "count_7d": 0,
       "count_prev_7d": 0,
-      "count_30d": 9,
+      "count_30d": 8,
       "momentum": 0,
       "top_event_type": "finance",
       "event_counts": {
-        "finance": 7,
+        "finance": 6,
         "other": 2
       },
       "latest_title": "Niu Tech (NIU) Q3 2026 Earnings Call Transcript",
@@ -536,26 +534,26 @@
       "name": "Lime",
       "fetched": 20,
       "errors": 0,
-      "kept": 13
+      "kept": 14
     },
     {
       "id": "also",
       "name": "Also",
       "fetched": 10,
       "errors": 0,
-      "kept": 7
+      "kept": 6
     },
     {
       "id": "voi",
       "name": "Voi",
       "fetched": 10,
       "errors": 0,
-      "kept": 11
+      "kept": 9
     },
     {
       "id": "dott",
       "name": "Dott / Tier",
-      "fetched": 9,
+      "fetched": 10,
       "errors": 0,
       "kept": 6
     },
@@ -592,7 +590,7 @@
       "name": "NIU",
       "fetched": 10,
       "errors": 0,
-      "kept": 9
+      "kept": 8
     },
     {
       "id": "gogoro",
@@ -606,7 +604,7 @@
       "name": "Yadea",
       "fetched": 9,
       "errors": 0,
-      "kept": 5
+      "kept": 4
     },
     {
       "id": "vanmoof",
@@ -653,10 +651,10 @@
     },
     {
       "title": "Woman on Lime scooter critically injured; Tulsa driver arrested on aggravated DUI",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUnQwNkptdG10ZXAtcm9tbnJ2RUVES1hsYnNDR3I2bGlRSUpseDkwV2hiOHhUVEVXdUU5UDZOazRuOVhZRDQzUU1DZmlBN0lzQkR4amdvMGpZMTgwX3hyUzFCRFBTZEZuSll1ekx3MHhXQnNrODVtNWNIVjdGbFVmeHhUN3RaVUFxQnh0eEczX2VpMmFrUWtjc3VBcUtQUW5yaE5rTmdXLTQxZ2l6VVVOZFR6aw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVR4S1JXQ3k1cHktVm54NFFrV3RSMlJZQjNyWWVxNUkwdjdvNHJJUzZieU9VdC1TaHNwek9FakJTcDY0ZGRydlk3RklOYmd4d3B4TWpQMGM0NjI2RTRBVXFhTnNfZTYyd2ZuRElHdDVqY3BGakFhRTRBT0hNblV1WTVmeEt0cTZuVkx4SFE1RGhrOFdSOGtjRlJrWnZuX1JrUlQtcWJpWXpYM2RXSUE?oc=5",
       "date": "2026-12-01",
       "summary": "",
-      "publisher": "www.fox23.com",
+      "publisher": "KOKI FOX 23",
       "source_id": "brand:lime",
       "source_name": "Google News",
       "brands": [
@@ -858,23 +856,6 @@
       "is_new": false
     },
     {
-      "title": "討論牆 | 瞄準女性用戶 Gogoro VIVA MIX 推「靈魂紫限定版」新色",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XdkpjZ3N1a2xjZnc3WEYtYy0ycjd2bVA1RTlZZ090QnlWUG9sMU9OYWZzMzBiRWNDM0NaaW1Bc2piZDByVkhfbEM0djN2VTZHLXZGNk9pYUFZY2JONkJUeS1QcGs?oc=5",
-      "date": "2026-11-28",
-      "summary": "",
-      "publisher": "LINE TODAY",
-      "source_id": "brand:gogoro",
-      "source_name": "Google News",
-      "brands": [
-        "gogoro"
-      ],
-      "event_type": "other",
-      "lang": "zh-TW",
-      "title_zh": "討論牆 | 瞄準女性用戶 Gogoro VIVA MIX 推「靈魂紫限定版」新色",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
       "title": "Designing Bikes People Love to Ride: The VanMoof Approach, Marjolein Deun, Micromobility Europe 2026",
       "url": "https://micromobility.io/news/designing-bikes-people-love-to-ride-the-vanmoof-approach-marjolein-deun-micromobility-europe-2026",
       "date": "2026-11-28",
@@ -910,19 +891,19 @@
       "is_new": false
     },
     {
-      "title": "The Yadea Voltguard U80 electric motorbike completed a 1,931 km cross-Vietnam journey.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFBjTXhXTS1qRjIzN0JHbkh1OWp2bXZpVEdaNGo1dWo0N09sX05ydTJ2dWRLM1U4bk5xZjdLZWZ2TnNSczJUSG1pc2VueFNwN1lScDdaeHlXMzJqMDNmNkZLb3NseWpkRWs1ekE3Sm41elJ6aER1QUdkS3ZEVTVMUWJSTnFyQnZ4dGNJN0h4NjNjZw?oc=5",
+      "title": "討論牆 | Gogoro 攜 Zomato 外送平台及 Kotak Mahindra Prime 金融服務公司加速電動機車普及",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vM1p2UlVjMkNmMURZOFhJRjgyVnp5TnFkNGZxRkdjbGZzNEViVDJlcWZKU2lxOTM0TWZLN1JsaGZIMDZPVHlLRFU1eXdMY3dLaVAxcVVXTW84bzVzS3JCcld0YUZTRXFDckVjaDhJMmxiRXY1MEsxbw?oc=5",
       "date": "2026-11-27",
       "summary": "",
-      "publisher": "Vietnam.vn",
-      "source_id": "brand:yadea",
+      "publisher": "LINE TODAY",
+      "source_id": "brand:gogoro",
       "source_name": "Google News",
       "brands": [
-        "yadea"
+        "gogoro"
       ],
       "event_type": "other",
-      "lang": "en",
-      "title_zh": "雅迪Voltguard U80電動摩托車完成了1,931公里的越南旅程。",
+      "lang": "zh-TW",
+      "title_zh": "討論牆 | Gogoro 攜 Zomato 外送平台及 Kotak Mahindra Prime 金融服務公司加速電動機車普及",
       "summary_zh": "",
       "is_new": false
     },
@@ -1002,6 +983,23 @@
       "event_type": "data",
       "lang": "en",
       "title_zh": "釀酒人遊行當天，Lime 滑板車騎士行駛了 17,000 多英里",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Mamdani Freezes E-Bike Rates for Citi Bike Members at $3.65/Ride",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnRwVkFoMjF4S014V2ZhaVVjcDFSWGU4RTBvT2F5U3p6VjNxWjNpQlJMMExzNWM0LWQ4RHNyb053NFM3bFFoWWxxQXJNRmp4dlBTejJ1TUhySk5PWG8ybWx5bjB6TndTRG9wTFdvN2dXSFBFNjVPZWhXUWxNeXhnVDl6WExKckUteVdmMzNVRVVWTzQxZWZXenE3VVBjcER6d0JiZTFn?oc=5",
+      "date": "2026-11-26",
+      "summary": "",
+      "publisher": "OurTownNY",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Mamdani 將 Citi Bike 會員的電輔車 (e-Bike)價格凍結為 3.65 美元/次",
       "summary_zh": "",
       "is_new": false
     },
@@ -1254,23 +1252,6 @@
       "is_new": false
     },
     {
-      "title": "Citi Bike rides capped at $3.65 after city strikes deal with Lyft",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQnRTYVZ0dHVQUHZCcjEybWh0aXpkYTFiT2pjQmlOR3FzOG1KSlZqblAzd2c1cmZZazFYejJKeXh6LXdMM3BValpoWGhFc2prbmU5dTBVUl9ja09OZ1VxNW5UaTNRYkdNZUtGT1VJVnlETGYxakhTSjdpVVdRbENXaEpxRlJpUkEtbXBGOWxvOTd1c0JONHRQTGNXYlhTNXlSeW92Vg?oc=5",
-      "date": "2026-11-24",
-      "summary": "",
-      "publisher": "Queens Daily Eagle",
-      "source_id": "brand:lyft",
-      "source_name": "Google News",
-      "brands": [
-        "lyft"
-      ],
-      "event_type": "data",
-      "lang": "en",
-      "title_zh": "市政府與 Lyft 達成協議後，Citi Bike 的騎行上限為 3.65 美元",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
       "title": "Mayor Zohran Mamdani Forced Lyft to the Negotiating Table—And Citi Bike Riders Won",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16Z0o4NDA1eWNQOXdXYXVWRThxajhtbzhYeE5HMktfcmwzNU81UXJMQk5aOFNCbTlYUW5JYU94ZzFWbXIwb21RQ2V5ZDVDSEJCc1RVNHplOTlDS3pDNnk0?oc=5",
       "date": "2026-11-24",
@@ -1284,6 +1265,23 @@
       "event_type": "contract",
       "lang": "en",
       "title_zh": "市長 Zohran Mamdani 迫使 Lyft 坐上談判桌，花旗自行車騎士獲勝",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "New York City caps prices on Citi Bike rides",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWxtLUg4ZTF2NXoxYzJxQnZ3aUZXeW9rYzRFYnFRejlvUUtxYnNNNkliS1kzbGZNTW16cTNHcnVna2QwcE1rQ2hRdU52SUJpMGUzQmtaX1U2RFBSTF9uSWtJWWZvRHI3em96THprTUZrSVRwM2xOQ29qZXVTVW1XU19mX3ZOa0FOY2pUQlNEZW9aZnVzQ2xPbVdyMFNoYzhwd0luVmN3NHnSAa4BQVVfeXFMUGZOVUFDeUoydWlEY29iU21ZMEFVaWZUeEx2VkR5QWtLcjNfeDR5YmZKbFRpOUI5eGxzeHh5ejc1cTRBMC0xMU5hY3lNeDdlTEpNaDBkWW9IY0dxZ0VpQ3JuWW53M0J6X05MdVRKejZzVEdjNnp2cDVtUTNNOVlEbjJwWG5oVmpTRktEbC1kQXVpMlRabzRNSE1JNDQ4cWstSHVWdUM2ZldoMkhKTHhB?oc=5",
+      "date": "2026-11-24",
+      "summary": "",
+      "publisher": "upi",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "紐約市限制 Citi Bike 騎行價格",
       "summary_zh": "",
       "is_new": false
     },
@@ -1305,11 +1303,11 @@
       "is_new": false
     },
     {
-      "title": "New York City caps prices on Citi Bike rides",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWxtLUg4ZTF2NXoxYzJxQnZ3aUZXeW9rYzRFYnFRejlvUUtxYnNNNkliS1kzbGZNTW16cTNHcnVna2QwcE1rQ2hRdU52SUJpMGUzQmtaX1U2RFBSTF9uSWtJWWZvRHI3em96THprTUZrSVRwM2xOQ29qZXVTVW1XU19mX3ZOa0FOY2pUQlNEZW9aZnVzQ2xPbVdyMFNoYzhwd0luVmN3NHnSAa4BQVVfeXFMUGZOVUFDeUoydWlEY29iU21ZMEFVaWZUeEx2VkR5QWtLcjNfeDR5YmZKbFRpOUI5eGxzeHh5ejc1cTRBMC0xMU5hY3lNeDdlTEpNaDBkWW9IY0dxZ0VpQ3JuWW53M0J6X05MdVRKejZzVEdjNnp2cDVtUTNNOVlEbjJwWG5oVmpTRktEbC1kQXVpMlRabzRNSE1JNDQ4cWstSHVWdUM2ZldoMkhKTHhB?oc=5",
+      "title": "Citi Bike e-bike rides will be capped at $3.65 for members starting in January",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVlzMUdzYUV4TDRZZzVKbTVpOUc4a2JoSlllYWlCZnpycm1LbHM5UTJfVWF4NjFibld5UUFtRllvWFVjMHU1Y1RHOXVRMkxHcHJpR19VSFFRc2FJcWhOTVY5SFpDcUVOT0VnVnd3R1c0YzFnY19CRTZUTGVESGZIdEFMMklzdGg4ZlhuX2VERk8?oc=5",
       "date": "2026-11-24",
       "summary": "",
-      "publisher": "upi",
+      "publisher": "6sqft",
       "source_id": "brand:lyft",
       "source_name": "Google News",
       "brands": [
@@ -1317,7 +1315,7 @@
       ],
       "event_type": "data",
       "lang": "en",
-      "title_zh": "紐約市限制 Citi Bike 騎行價格",
+      "title_zh": "從 1 月開始，Citi Bike 會員電輔車 (e-Bike)騎行費用上限為 3.65 美元",
       "summary_zh": "",
       "is_new": false
     },
@@ -1407,6 +1405,23 @@
       "is_new": false
     },
     {
+      "title": "Anker S5000 Power Station drops to $2,375; Segway Max G3 Plus e-scooter hits $1,000 low",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVZRVkpzcVlMOVJDaTVRSUxxNGtPc3F5YlRPekxmalYyVk5wOFRybHFINy1zVGFKZDlCUTdndEYzbENjSWRUT2dPcEU1VEdsY1Q3SlNSbnh5RjdWdlVBajhWYVF2Rk5FRUk1TW80RFFPOTUtd0pGLUw0TGMtRmdvQ090VHVkT05IVkFoWkx4NFpWN1Y4d3c2cWt1WVFFcGFEOGtJMWxkRHZDYWhxTmFZSGo3ZUk0UlFMa2c?oc=5",
+      "date": "2026-11-21",
+      "summary": "",
+      "publisher": "KuCoin",
+      "source_id": "brand:segway",
+      "source_name": "Google News",
+      "brands": [
+        "segway"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Anker S5000 Power Station 降至 2,375 美元；Segway Max G3 Plus 電動滑板車跌至 1,000 美元新低",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
       "title": "Rivian-Backed ALSO Hits Another Speed Bump, Pauses E-Bike Deliveries Over Software Issues Affecting Charging (UPDATED)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUpPMGdrd0ZtUnNxNGR3bXJHUW9CZmxsY3ZwcGwxRW1zeWhrbnNOOTBmaUh6YmpwaEdsMGlvZmVRM1N4OXYzUFVNVXNJNnVac2hCYzB1eGNsTDhjVXhlWDVMTGp2ZXdNLTMxX1hLTm9saTV5LWl6MzV0NkNnRnhLQmtQVWpWRzlLb0pDM2Jld2xQY3JmdWpoMA?oc=5",
       "date": "2026-11-20",
@@ -1437,6 +1452,23 @@
       "event_type": "product",
       "lang": "en",
       "title_zh": "Segway E3 Go 評測：一款堅固的中階踏板車",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "The road to carbon-free: Inside Lime's 2026 Sustainability Report",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1h3SGdnRUJwMFF4cVJMcVlVYVVNZjhYV3F2Rm5oSWZHS21Lc21ZcXJSVHRJTHZmLWdEUHVreTJzOHQzZ25tUW1HV21mYWI5WjdZUWhHbjU5c2p4Y1kxQ2lFZGxzVUhma21SQnJxdUVWT3NmWHBtOFNqY2EzcWpvYmNOMFFITDRpRGFTTGNyVQ?oc=5",
+      "date": "2026-11-19",
+      "summary": "",
+      "publisher": "Li.me",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "通往無碳之路：Lime 2026 年永續發展報告內幕",
       "summary_zh": "",
       "is_new": false
     },
@@ -1646,74 +1678,6 @@
       "is_new": false
     },
     {
-      "title": "E-scooter operator Voi can double fleet size across Slough borough",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YXo5TktnQ2RLck9RcG9VSGttYXV6NEZnaGw1UzAxU1QwdjVFLUZQMmQ2ckRiVHBfSHpMQmdKU0dzeVdGS2dXTU1jRVpJQzlDZThGVmVwUmY3UURPR2c?oc=5",
-      "date": "2026-11-17",
-      "summary": "",
-      "publisher": "BBC",
-      "source_id": "brand:voi",
-      "source_name": "Google News",
-      "brands": [
-        "voi"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "电动滑板车运营商 Voi 可以将斯劳区的车队规模扩大一倍",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "3 million rides on Voi e-scooters in North Northamptonshire in six years",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ05GR3ZaWXRyRkpmQ0NKbHd6WXZHQ1FmbWs3VHNYbGZfNzlhWUFLYW1MaTg0bVNROWhyQUNfWkRQUmo1czBLbVhXLTd2NU8xUURKc1hIeElrYjNtTXg3Y0Q5dk4zTlJ5NW9yeW03MnlRUmV5TnpuR1RTMFNVU0ZmeGdlUjZKMHQ3LXJTQ21uazcxbE8wTkdjWFh3enhoS3ZMbW15Tg?oc=5",
-      "date": "2026-11-17",
-      "summary": "",
-      "publisher": "Northamptonshire Telegraph",
-      "source_id": "brand:voi",
-      "source_name": "Google News",
-      "brands": [
-        "voi"
-      ],
-      "event_type": "data",
-      "lang": "en",
-      "title_zh": "六年內，北安普敦郡的 Voi 電動滑板車騎行次數達到 300 萬次",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Evanston expands Divvy bike-share network through new stations",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWp2T2Z3VTBadmZGMEktUG5nVm9BNUJ5a2RBbm5MNFFzRFlhT1p0eHhGQ2h5NUxTWXhCSXBUeG1iYzVzdUVYWHUtTTRYRmt0SW9INDlCajBpbnZBYWsyWlRKUnVWZ0pJOHJpOG80S1dhZ3dScUtYNk5DYjNQbFdMQ1ExSERXZnY0SnJtTi1Ec2pvcWstZmtBTnk4enBHMExKRjJjeHQzNzdjbE1oZmc?oc=5",
-      "date": "2026-11-17",
-      "summary": "",
-      "publisher": "The Daily Northwestern",
-      "source_id": "brand:lyft",
-      "source_name": "Google News",
-      "brands": [
-        "lyft"
-      ],
-      "event_type": "expansion",
-      "lang": "en",
-      "title_zh": "埃文斯顿通过新站点扩大 Divvy 自行车共享网络",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Segway Brings Hands-On Shopping Experience to Nearly 800 Best Buy Stores this Holiday Season",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnM0MGE4cHJJNmcyY1hGa2g2b21Sa2U3aVc5UW5yaEhIQUdlY1RIb1NuWVZqYzdLb1hZcTEzUERwcElYMUJZbDRXcnhyYVhNUEMwVjZITE0tWUJranh4S0Q2MFYwOUFISHRFSklRcFhZdUxtNmdPbEk2eENQTm1yRDZGbkRVdnBkUmk3TFhodEk5VW9YaVBMSVk4SmFOVnc3VmJIbDZGWVVVVmc?oc=5",
-      "date": "2026-11-17",
-      "summary": "",
-      "publisher": "Yahoo Finance",
-      "source_id": "brand:segway",
-      "source_name": "Google News",
-      "brands": [
-        "segway"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "Segway 在这个假期为近 800 家百思买商店带来亲身购物体验",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
       "title": "Niu Tech (NIU) Q3 2026 Earnings Call Transcript",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHM4Sy11MDVFWlFlYm04U0k0ZzJBNlBQTDd6UDlNcmVTdllCZlFmWENIYXRJd3pSek0xWWsyY2FXTUxiX2RDVzM1ejhmZWxWYXYxRGJPYWhfSGZRTjBwS1YxdHZfS2RIcGdjS3RHbTgwSXRObkFFWWx4TE5fT1NRVkFhT1ZCekdDTXdNazlBLW00ZlJSZVNjQmZXYmRvM1E2ZFhGUmNmdw?oc=5",
       "date": "2026-11-17",
@@ -1829,23 +1793,6 @@
       "event_type": "finance",
       "lang": "en",
       "title_zh": "週一小牛科技的股票怎麼樣？- 小牛科技（納斯達克股票代碼：NIU）",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Niu Technologies Reports Third Quarter 2026 Financial Results with Revenues Up 1.2% Year Over Year and Net Loss of RMB 34.0 Million",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWGo3angxdV9vNGg5S3BYZXI0Z2c5a2hIaVVCc29sY1UwdGpCZFQtXzBvVzZzUk0zTDBkX0NNNVlIMXpwYVI2V0ZKQmtOQVVzRDFEeGNoX2FEdzRIVjQ3NnltQzVUSGJscVZ0eWIxdTN1RnI2aVpLc3pseHc3T0x6VGJINXJscDFzNm0yazB6NHNpX1VzdEJodGVIMjlnMDBZeGdsdjFpaHFXV18yOHNsQ2xfeG5UMUMxOHNhZFMwR2VIYUR2cGpMSERvV05kOFptOEt5dFdUamQ1M01lYTBwamtoejM0dzgxNGdrRngySU43TUxmQUdFSjN3?oc=5",
-      "date": "2026-11-16",
-      "summary": "",
-      "publisher": "Quiver Quantitative",
-      "source_id": "brand:niu",
-      "source_name": "Google News",
-      "brands": [
-        "niu"
-      ],
-      "event_type": "finance",
-      "lang": "en",
-      "title_zh": "小牛科技公佈2026年第三季財務業績，營收年增1.2%，淨虧損3,400萬元",
       "summary_zh": "",
       "is_new": false
     },
@@ -1999,23 +1946,6 @@
       "event_type": "other",
       "lang": "en",
       "title_zh": "Rivian 衍生品也想重新發明輪子——但首先，它必須發貨",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Exclusive: Rivian spinout Also was working on an e-moto project in Kenya — until it walked away",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xCeWJuME0xNnVjOG5UWjc2dDRMY055MTJIVnN6eEp2WWdyMHhLSmFSMnl0Q1FCdmVwTXdCVlJUUUM4aC1zZ254d0pLVDM0TTBsLTV6cnZBbE5NM1NkYUZjQjViRWhVZ3NDdGdXVWg4VUxfQ0U4Z1Z2dTJJMDFSelpoWnlaaUFmd2RZMk9zZDhwMGowb2xQcUNiRWZZcEoz?oc=5",
-      "date": "2026-11-03",
-      "summary": "",
-      "publisher": "TechCrunch",
-      "source_id": "brand:also",
-      "source_name": "Google News",
-      "brands": [
-        "also"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "獨家：Rivian 衍生公司也曾在肯亞從事電動摩托車項目 - 直到它離開",
       "summary_zh": "",
       "is_new": false
     }

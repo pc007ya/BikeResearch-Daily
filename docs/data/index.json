@@ -1,13 +1,27 @@
 {
-  "latest_date": "2026-11-30",
+  "latest_date": "2026-12-01",
   "permanent_archive": true,
   "archive_threshold_days": 60,
   "cutoff_date_60d": "2026-10-02",
   "retention_days": 7,
   "article_window_days": 7,
   "window_start_cst": "2026-11-25",
-  "total_archives": 8,
+  "total_archives": 9,
   "archives": [
+    {
+      "date": "2026-12-01",
+      "year_month": "2026-12",
+      "age_days": 0,
+      "is_over_60d": false,
+      "generated_at_cst": "2026-12-01 19:26 CST",
+      "total_articles": 122,
+      "complete_bikes": 10,
+      "new_articles": 65,
+      "sources_count": 9,
+      "file": "data/archive/2026-12-01.json",
+      "pptx_file": "data/archive/2026-12-01_briefing.pptx",
+      "has_pptx": true
+    },
     {
       "date": "2026-11-30",
       "year_month": "2026-11",
