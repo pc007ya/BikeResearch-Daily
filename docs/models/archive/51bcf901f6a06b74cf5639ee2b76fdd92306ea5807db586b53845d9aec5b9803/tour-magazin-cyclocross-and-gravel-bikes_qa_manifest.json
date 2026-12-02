@@ -1,0 +1,665 @@
+{
+  "schema": "BIKE-PARAMETRIC-RE-v2.3",
+  "generated_at": "2026-12-02T17:59:54.120275+00:00",
+  "bike_slug": "tour-magazin-cyclocross-and-gravel-bikes",
+  "brand": "Cyclocross",
+  "model_name": "Cyclocross and gravel bikes",
+  "frame_arch": "aero_gravel_road",
+  "frame_arch_zh": "下移後上叉空力礫石／公路車架",
+  "suspension_type": "hardtail_rigid",
+  "suspension_type_zh": "硬尾／硬叉（無後避震）",
+  "modeled_size": "L",
+  "source_url": "https://www.tour-magazin.de/en/buying-advice/counsellor/cyclocross-and-gravel-bikes-new-wine-in-old-bottles/",
+  "glb_file": "models/tour-magazin-cyclocross-and-gravel-bikes.glb",
+  "preview_image": "models/tour-magazin-cyclocross-and-gravel-bikes_preview.png",
+  "photo_calibration": {
+    "calibrated_photo": "models/tour-magazin-cyclocross-and-gravel-bikes_ref_calibrated.jpg",
+    "overlay_qa_image": "models/tour-magazin-cyclocross-and-gravel-bikes_overlay_qa.png",
+    "source_photo_url": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796129713/tour/gettyimages-2304612532-wp_ebd04d7eaf0690c87b87ce2002eaa21b.jpg",
+    "wheel_score": 531.7,
+    "edge_support": 0.92,
+    "radial_align": 0.82,
+    "frame_edge_overlap": 0.308,
+    "flipped_horizontal": false,
+    "plane_world_bounds": {
+      "width_m": 2.5,
+      "height_m": 1.55,
+      "center_x": 0.0,
+      "center_y": 0.655
+    },
+    "detected_wb_ratio": 2.91,
+    "target_wb_ratio": 2.71
+  },
+  "glb_sha256": "8aa88bfa280944c5279f2cef7482fa3d59b2db3e2c7f16b1f65517199757d595",
+  "glb_bytes": 282684,
+  "blender_script": "models/tour-magazin-cyclocross-and-gravel-bikes_blender_rebuild.py",
+  "object_count": 32,
+  "total_vertices": 9100,
+  "total_faces": 17468,
+  "geometry_resolved": {
+    "head_angle_deg": 71.0,
+    "seat_angle_deg": 73.5,
+    "reach_mm": 395.0,
+    "stack_mm": 575.0,
+    "wheelbase_mm": 1044.9,
+    "chainstay_mm": 432.0,
+    "bb_drop_mm": 72.0,
+    "head_tube_mm": 145.0,
+    "seat_tube_mm": 500.0,
+    "fork_offset_mm": 48.0,
+    "travel_front_mm": 0.0,
+    "travel_rear_mm": 0.0,
+    "wheel_front_in": 32.0,
+    "wheel_rear_in": 32.0,
+    "tire_width_mm": 48.0,
+    "rotor_front_mm": 160.0,
+    "rotor_rear_mm": 160.0
+  },
+  "measured_fields": [
+    "wheel_size"
+  ],
+  "inferred_fields": [
+    "head_angle_deg",
+    "seat_angle_deg",
+    "reach_mm",
+    "stack_mm",
+    "wheelbase_mm",
+    "chainstay_mm",
+    "bb_drop_mm",
+    "head_tube_mm",
+    "seat_tube_mm",
+    "fork_offset_mm",
+    "travel_front_mm",
+    "travel_rear_mm",
+    "tire_width_mm",
+    "rotors_mm"
+  ],
+  "anchors_3d_gltf": {
+    "rear_axle": [
+      -0.5225,
+      0.385,
+      0.0
+    ],
+    "front_axle": [
+      0.5225,
+      0.385,
+      0.0
+    ],
+    "bb": [
+      -0.0965,
+      0.313,
+      0.0
+    ],
+    "headtube_top": [
+      0.2985,
+      0.888,
+      0.0
+    ],
+    "headtube_bottom": [
+      0.3457,
+      0.7509,
+      0.0
+    ],
+    "seattube_top": [
+      -0.2385,
+      0.7924,
+      0.0
+    ],
+    "saddle_center": [
+      -0.2762,
+      0.9962,
+      0.0
+    ],
+    "bar_center": [
+      0.3811,
+      0.9339,
+      0.0
+    ]
+  },
+  "qa_checks": [
+    {
+      "check": "輪胎接地平面驗證 (Y_min)",
+      "target": "0.00 mm",
+      "measured": "0.00 mm",
+      "delta": "0.00 mm",
+      "status": "通過"
+    },
+    {
+      "check": "前後軸距公差 (Wheelbase)",
+      "target": "1044.9 mm",
+      "measured": "1044.9 mm",
+      "delta": "0.00 mm",
+      "status": "通過"
+    },
+    {
+      "check": "車架前伸量座標 (Reach)",
+      "target": "395.0 mm",
+      "measured": "395.0 mm",
+      "delta": "0.00 mm",
+      "status": "通過"
+    },
+    {
+      "check": "車架堆疊高度座標 (Stack)",
+      "target": "575.0 mm",
+      "measured": "575.0 mm",
+      "delta": "0.00 mm",
+      "status": "通過"
+    },
+    {
+      "check": "頭管角度與前叉同軸 (HTA)",
+      "target": "71.00°",
+      "measured": "71.00°",
+      "delta": "0.00°",
+      "status": "通過"
+    },
+    {
+      "check": "立管角度 (STA)",
+      "target": "73.50°",
+      "measured": "73.50°",
+      "delta": "0.00°",
+      "status": "通過"
+    },
+    {
+      "check": "後下叉有效長度 (Chainstay)",
+      "target": "432.0 mm",
+      "measured": "432.0 mm",
+      "delta": "0.00 mm",
+      "status": "通過"
+    },
+    {
+      "check": "五通／曲柄離地淨高 (170mm)",
+      "target": "> 95.0 mm",
+      "measured": "143.0 mm",
+      "delta": "正常",
+      "status": "通過"
+    }
+  ],
+  "scope_qualifications": [
+    "車架拓撲辨識為「下移後上叉空力礫石／公路車架」，後避震機構採用「硬尾／硬叉（無後避震）」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
+    "標記為「實測／官方數據」(1 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(14 項) 依車型級距推估。",
+    "已產生實車照片與 3D 模型之雙輪軸心疊圖，僅供輪廓檢視。",
+    "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
+  ],
+  "object_inventory": [
+    {
+      "name": "front_wheel_tire",
+      "vertices": 1008,
+      "faces": 2016,
+      "bounds_min_m": [
+        0.1375,
+        0.0,
+        -0.0227
+      ],
+      "bounds_max_m": [
+        0.9075,
+        0.77,
+        0.0227
+      ]
+    },
+    {
+      "name": "front_wheel_rim",
+      "vertices": 624,
+      "faces": 1248,
+      "bounds_min_m": [
+        0.1741,
+        0.0366,
+        -0.0149
+      ],
+      "bounds_max_m": [
+        0.8709,
+        0.7334,
+        0.0149
+      ]
+    },
+    {
+      "name": "front_wheel_hub",
+      "vertices": 180,
+      "faces": 344,
+      "bounds_min_m": [
+        0.4955,
+        0.358,
+        -0.053
+      ],
+      "bounds_max_m": [
+        0.5494,
+        0.412,
+        0.053
+      ]
+    },
+    {
+      "name": "front_wheel_spokes",
+      "vertices": 240,
+      "faces": 240,
+      "bounds_min_m": [
+        0.201,
+        0.0635,
+        -0.03
+      ],
+      "bounds_max_m": [
+        0.8439,
+        0.7065,
+        0.03
+      ]
+    },
+    {
+      "name": "front_wheel_brake_rotor",
+      "vertices": 372,
+      "faces": 720,
+      "bounds_min_m": [
+        0.4425,
+        0.305,
+        -0.0438
+      ],
+      "bounds_max_m": [
+        0.6025,
+        0.465,
+        -0.0402
+      ]
+    },
+    {
+      "name": "rear_wheel_tire",
+      "vertices": 1008,
+      "faces": 2016,
+      "bounds_min_m": [
+        -0.9075,
+        0.0,
+        -0.0227
+      ],
+      "bounds_max_m": [
+        -0.1375,
+        0.77,
+        0.0227
+      ]
+    },
+    {
+      "name": "rear_wheel_rim",
+      "vertices": 624,
+      "faces": 1248,
+      "bounds_min_m": [
+        -0.8709,
+        0.0366,
+        -0.0149
+      ],
+      "bounds_max_m": [
+        -0.1741,
+        0.7334,
+        0.0149
+      ]
+    },
+    {
+      "name": "rear_wheel_hub",
+      "vertices": 180,
+      "faces": 344,
+      "bounds_min_m": [
+        -0.5495,
+        0.358,
+        -0.0753
+      ],
+      "bounds_max_m": [
+        -0.4955,
+        0.412,
+        0.0753
+      ]
+    },
+    {
+      "name": "rear_wheel_spokes",
+      "vertices": 240,
+      "faces": 240,
+      "bounds_min_m": [
+        -0.844,
+        0.0635,
+        -0.0422
+      ],
+      "bounds_max_m": [
+        -0.2009,
+        0.7065,
+        0.0422
+      ]
+    },
+    {
+      "name": "rear_wheel_brake_rotor",
+      "vertices": 372,
+      "faces": 720,
+      "bounds_min_m": [
+        -0.6025,
+        0.305,
+        -0.0614
+      ],
+      "bounds_max_m": [
+        -0.4425,
+        0.465,
+        -0.0578
+      ]
+    },
+    {
+      "name": "frame_headtube",
+      "vertices": 170,
+      "faces": 336,
+      "bounds_min_m": [
+        0.2778,
+        0.7428,
+        -0.0248
+      ],
+      "bounds_max_m": [
+        0.3692,
+        0.8951,
+        0.0248
+      ]
+    },
+    {
+      "name": "headset_cups",
+      "vertices": 136,
+      "faces": 264,
+      "bounds_min_m": [
+        0.2739,
+        0.7316,
+        -0.0255
+      ],
+      "bounds_max_m": [
+        0.3727,
+        0.9048,
+        0.0255
+      ]
+    },
+    {
+      "name": "frame_downtube",
+      "vertices": 200,
+      "faces": 396,
+      "bounds_min_m": [
+        -0.1023,
+        0.3082,
+        -0.0228
+      ],
+      "bounds_max_m": [
+        0.3608,
+        0.788,
+        0.0228
+      ]
+    },
+    {
+      "name": "frame_toptube",
+      "vertices": 182,
+      "faces": 360,
+      "bounds_min_m": [
+        -0.2277,
+        0.7299,
+        -0.02
+      ],
+      "bounds_max_m": [
+        0.3106,
+        0.8886,
+        0.02
+      ]
+    },
+    {
+      "name": "frame_seattube",
+      "vertices": 142,
+      "faces": 280,
+      "bounds_min_m": [
+        -0.2548,
+        0.3192,
+        -0.018
+      ],
+      "bounds_max_m": [
+        -0.0774,
+        0.7974,
+        0.018
+      ]
+    },
+    {
+      "name": "rear_chainstays",
+      "vertices": 232,
+      "faces": 448,
+      "bounds_min_m": [
+        -0.5246,
+        0.2992,
+        -0.0807
+      ],
+      "bounds_max_m": [
+        -0.1039,
+        0.3948,
+        0.0807
+      ]
+    },
+    {
+      "name": "rear_seatstays",
+      "vertices": 144,
+      "faces": 280,
+      "bounds_min_m": [
+        -0.5281,
+        0.388,
+        -0.0797
+      ],
+      "bounds_max_m": [
+        -0.199,
+        0.6572,
+        0.0797
+      ]
+    },
+    {
+      "name": "seatpost_collar",
+      "vertices": 62,
+      "faces": 120,
+      "bounds_min_m": [
+        -0.263,
+        0.7785,
+        -0.022
+      ],
+      "bounds_max_m": [
+        -0.2151,
+        0.8102,
+        0.022
+      ]
+    },
+    {
+      "name": "frame_bb_shell",
+      "vertices": 50,
+      "faces": 96,
+      "bounds_min_m": [
+        -0.1225,
+        0.287,
+        -0.035
+      ],
+      "bounds_max_m": [
+        -0.0705,
+        0.339,
+        0.035
+      ]
+    },
+    {
+      "name": "fork_rigid_blades",
+      "vertices": 506,
+      "faces": 996,
+      "bounds_min_m": [
+        0.3242,
+        0.3778,
+        -0.06
+      ],
+      "bounds_max_m": [
+        0.5333,
+        0.7566,
+        0.06
+      ]
+    },
+    {
+      "name": "brake_calipers",
+      "vertices": 16,
+      "faces": 24,
+      "bounds_min_m": [
+        -0.4787,
+        0.4013,
+        -0.0775
+      ],
+      "bounds_max_m": [
+        0.5063,
+        0.4601,
+        -0.029
+      ]
+    },
+    {
+      "name": "drivetrain_crankset",
+      "vertices": 150,
+      "faces": 280,
+      "bounds_min_m": [
+        -0.3052,
+        0.2417,
+        -0.184
+      ],
+      "bounds_max_m": [
+        0.1123,
+        0.3843,
+        0.184
+      ]
+    },
+    {
+      "name": "drivetrain_chainring",
+      "vertices": 170,
+      "faces": 336,
+      "bounds_min_m": [
+        -0.1845,
+        0.225,
+        0.0445
+      ],
+      "bounds_max_m": [
+        -0.0085,
+        0.401,
+        0.0495
+      ]
+    },
+    {
+      "name": "drivetrain_cassette",
+      "vertices": 1200,
+      "faces": 2400,
+      "bounds_min_m": [
+        -0.6065,
+        0.3015,
+        0.0344
+      ],
+      "bounds_max_m": [
+        -0.4385,
+        0.4685,
+        0.0726
+      ]
+    },
+    {
+      "name": "drivetrain_derailleur",
+      "vertices": 100,
+      "faces": 188,
+      "bounds_min_m": [
+        -0.5605,
+        0.247,
+        0.0729
+      ],
+      "bounds_max_m": [
+        -0.4925,
+        0.3469,
+        0.0862
+      ]
+    },
+    {
+      "name": "drivetrain_chain",
+      "vertices": 52,
+      "faces": 96,
+      "bounds_min_m": [
+        -0.5407,
+        0.224,
+        0.0438
+      ],
+      "bounds_max_m": [
+        -0.0961,
+        0.4416,
+        0.0727
+      ]
+    },
+    {
+      "name": "cockpit_stem",
+      "vertices": 140,
+      "faces": 272,
+      "bounds_min_m": [
+        0.2651,
+        0.8865,
+        -0.018
+      ],
+      "bounds_max_m": [
+        0.383,
+        0.9518,
+        0.018
+      ]
+    },
+    {
+      "name": "cockpit_dropbar",
+      "vertices": 156,
+      "faces": 308,
+      "bounds_min_m": [
+        0.3341,
+        0.805,
+        -0.2659
+      ],
+      "bounds_max_m": [
+        0.4829,
+        0.9519,
+        0.2657
+      ]
+    },
+    {
+      "name": "cockpit_shifter_hoods",
+      "vertices": 152,
+      "faces": 288,
+      "bounds_min_m": [
+        0.4401,
+        0.8504,
+        -0.2345
+      ],
+      "bounds_max_m": [
+        0.5051,
+        0.9867,
+        0.2345
+      ]
+    },
+    {
+      "name": "seatpost_aero",
+      "vertices": 66,
+      "faces": 128,
+      "bounds_min_m": [
+        -0.3016,
+        0.7741,
+        -0.011
+      ],
+      "bounds_max_m": [
+        -0.2208,
+        0.9642,
+        0.011
+      ]
+    },
+    {
+      "name": "saddle_rails",
+      "vertices": 52,
+      "faces": 96,
+      "bounds_min_m": [
+        -0.3719,
+        0.9687,
+        -0.0255
+      ],
+      "bounds_max_m": [
+        -0.1876,
+        0.9936,
+        0.0255
+      ]
+    },
+    {
+      "name": "saddle_shell",
+      "vertices": 174,
+      "faces": 340,
+      "bounds_min_m": [
+        -0.4024,
+        0.9802,
+        -0.0673
+      ],
+      "bounds_max_m": [
+        -0.1408,
+        1.0162,
+        0.0673
+      ]
+    }
+  ]
+}
