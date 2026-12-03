@@ -239,21 +239,21 @@ async function switchTopPage(page, { updateHash = true } = {}) {
               ? "Lime・Also（Rivian 分拆）・Micromobility.io Newsroom・Zag Daily 與 14 大品牌動向（已排除自動駕駛）"
               : next === "history"
                 ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
-                : "追蹤品牌、焦點、趨勢及熱門話題（九大媒體・永久封存）";
+                : "追蹤品牌、焦點、趨勢及熱門話題（十大媒體・永久封存）";
   }
   if (statusEl) {
     statusEl.textContent =
       next === "sales"
         ? "模式：全球銷售樞紐與地圖分析（2023–2025）"
         : next === "seo"
-          ? "模式：自行車 SEO 關鍵字趨勢（7日／30日＋流量預測）"
+          ? "模式：自行車 SEO 關鍵字趨勢（7日／30日＋每週五調研報告）"
           : next === "micromobility"
             ? "模式：微型移動 SEO 趨勢與八大媒體社群脈動"
             : next === "mm-daily"
-              ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌）"
+              ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌・CES 2027）"
               : next === "history"
                 ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
-                : "模式：每日產業情報與 3D 逆向實驗室（九大媒體）";
+                : "模式：每日產業情報與 3D 逆向實驗室（十大媒體）";
   }
 
   if (updateHash) {
@@ -278,7 +278,7 @@ async function switchTopPage(page, { updateHash = true } = {}) {
     const mod = await import("./sales_dashboard.js?v=2.4.1");
     await mod.mountSalesDashboard(salesMain);
   } else if (next === "seo" && seoMain) {
-    const mod = await import("./seo_dashboard.js?v=2.6.2");
+    const mod = await import("./seo_dashboard.js?v=2.9.0");
     await mod.mountSeoDashboard(seoMain);
   } else if (next === "micromobility" && mmMain) {
     const mod = await import("./micromobility_seo_dashboard.js?v=2.8.0");

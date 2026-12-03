@@ -1,7 +1,8 @@
-"""RSS + polite HTML crawler for the 9 target cycling intelligence sources."""
+"""RSS + polite HTML crawler for the 10 target cycling intelligence sources."""
 
 from __future__ import annotations
 
+import concurrent.futures
 import email.utils
 import html
 import json
@@ -87,6 +88,14 @@ SOURCES: list[dict[str, str]] = [
         "feed_url": "https://flowmountainbike.com/feed/",
         "lang": "en",
         "focus": "澳洲權威 MTB・e-MTB 深度實測與越野評鑑",
+    },
+    {
+        "id": "bicycle_cluster",
+        "name": "Bicycle Cluster",
+        "url": "https://www.bicyclecluster.com/analytics",
+        "feed_url": "https://www.bicyclecluster.com/sitemap-news.xml",
+        "lang": "en",
+        "focus": "B2B 自行車供應鏈・展會趨勢・OEM/ODM 與產業公開新聞",
     },
 ]
 
@@ -483,6 +492,81 @@ def _fetch_flow_mtb(source: dict[str, str], max_items: int = 20) -> list[dict[st
     return ordered
 
 
+def _fetch_bicycle_cluster(source: dict[str, str], max_items: int = 12) -> list[dict[str, Any]]:
+    """Fetch public industry news articles from Bicycle Cluster via sitemap-news.xml.
+
+    Note: https://www.bicyclecluster.com/analytics requires account login and is not scraped;
+    only publicly accessible /news articles listed in sitemap-news.xml are collected.
+    """
+    resp = requests.get(source["feed_url"], headers=HEADERS, timeout=18)
+    resp.raise_for_status()
+    root = ET.fromstring(resp.content)
+    ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    entries: list[tuple[str, str]] = []
+    for u_el in root.findall(f".//{ns}url") or root.findall(".//url"):
+        loc = (u_el.findtext(f"{ns}loc") or u_el.findtext("loc") or "").strip()
+        lastmod = (u_el.findtext(f"{ns}lastmod") or u_el.findtext("lastmod") or "").strip()
+        if loc and "/news/" in loc:
+            entries.append((lastmod, loc))
+    entries.sort(key=lambda x: x[0], reverse=True)
+    target_entries = entries[: min(max_items, 12)]
+
+    def _fetch_one(pair: tuple[str, str]) -> dict[str, Any] | None:
+        lastmod, link = pair
+        try:
+            r = requests.get(link, headers=HEADERS, timeout=15)
+            r.raise_for_status()
+            soup = BeautifulSoup(r.text, "html.parser")
+        except Exception:
+            return None
+        og_title = soup.find("meta", attrs={"property": "og:title"})
+        title = (og_title.get("content") if og_title else "") or (soup.title.string if soup.title else "")
+        title = re.sub(r"\s*[-|]\s*Bicycle Cluster\s*$", "", html.unescape(str(title or "")), flags=re.I).strip()
+        title = re.sub(r"\s+Bicycle Cluster\s*$", "", title, flags=re.I).strip()
+        if not title or "login" in title.lower():
+            return None
+        og_desc = soup.find("meta", attrs={"property": "og:description"}) or soup.find("meta", attrs={"name": "description"})
+        summary = html.unescape(str(og_desc.get("content") or "")) if og_desc else ""
+        if not summary:
+            paras = [re.sub(r"\s+", " ", p.get_text(" ", strip=True)) for p in soup.find_all("p")]
+            paras = [p for p in paras if len(p) > 45 and "cookie" not in p.lower() and "login" not in p.lower()]
+            summary = " ".join(paras[:2])[:500]
+        og_img = soup.find("meta", attrs={"property": "og:image"})
+        hero = str(og_img.get("content") or "").strip() if og_img else ""
+        if hero and any(b in hero.lower() for b in BAD_IMG_PATTERNS):
+            hero = ""
+        pub_iso = lastmod if lastmod else datetime.now(timezone.utc).isoformat()
+        if len(pub_iso) == 10:
+            pub_iso = f"{pub_iso}T00:00:00+00:00"
+        return {
+            "id": "",
+            "source_id": source["id"],
+            "source_name": source["name"],
+            "source_url": source["url"],
+            "source_lang": source["lang"],
+            "title": title,
+            "url": link,
+            "published_at": pub_iso,
+            "author": "Bicycle Cluster",
+            "categories": ["Industry & Supply Chain"],
+            "summary_raw": summary[:500],
+            "full_text": f"{title} {summary}".strip(),
+            "content_html": "",
+            "images": [hero] if hero else [],
+            "hero_image": hero,
+        }
+
+    items: list[dict[str, Any]] = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for it in pool.map(_fetch_one, target_entries):
+            if it:
+                items.append(it)
+    items.sort(key=lambda x: x["published_at"], reverse=True)
+    for idx, it in enumerate(items):
+        it["id"] = f"{source['id']}_{idx:02d}"
+    return items
+
+
 def fetch_source_feed(source: dict[str, str], max_items: int = 25) -> dict[str, Any]:
     """Fetch and normalize items from a single RSS feed (or custom HTML/JSON parser)."""
     started = time.time()
@@ -500,6 +584,8 @@ def fetch_source_feed(source: dict[str, str], max_items: int = 25) -> dict[str, 
             result["items"] = _fetch_tour_magazin(source, max_items=max_items)
         elif source["id"] == "flow_mtb":
             result["items"] = _fetch_flow_mtb(source, max_items=max_items)
+        elif source["id"] == "bicycle_cluster":
+            result["items"] = _fetch_bicycle_cluster(source, max_items=max_items)
         else:
             resp = requests.get(source["feed_url"], headers=HEADERS, timeout=18)
             resp.raise_for_status()

@@ -1,0 +1,48 @@
+name: Weekly Friday SEO Research Report
+
+on:
+  schedule:
+    # Every Friday 00:30 UTC = 台灣時間每週五 08:30 CST (after 07:00 CST daily SEO crawl)
+    - cron: "30 0 * * 5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "weekly-friday-seo-report"
+  cancel-in-progress: false
+
+jobs:
+  generate-friday-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout current main
+        uses: actions/checkout@v4
+        with:
+          ref: refs/heads/main
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate Weekly Friday SEO Hot-Search Research Report
+        run: python3 -m pipeline.weekly_seo_report --docs-dir docs
+
+      - name: Commit and push weekly Friday SEO report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/data/weekly_seo_report.json docs/data/weekly_seo_report.md docs/data/archive/weekly_reports docs/data/translation_cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(weekly-seo): publish Friday SEO hot-search research report ($(date -u +'%Y-%m-%d'))"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No changes to commit."
+          fi

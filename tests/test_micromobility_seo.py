@@ -169,6 +169,18 @@ class TestMicromobilitySeo(unittest.TestCase):
         for expected in ("Velopower, Inc.", "Envo Drive Systems", "GR1T Motorcycles GmbH", "dashmoto, Inc.", "EcoG GmbH"):
             self.assertIn(expected, names)
 
+    def test_weekly_friday_seo_report_generated(self):
+        rep_json = DOCS_DIR / "data" / "weekly_seo_report.json"
+        rep_md = DOCS_DIR / "data" / "weekly_seo_report.md"
+        self.assertTrue(rep_json.exists())
+        self.assertTrue(rep_md.exists())
+        rep = json.loads(rep_json.read_text(encoding="utf-8"))
+        self.assertTrue(rep.get("executive_summary"))
+        self.assertTrue(rep.get("recommendations"))
+        self.assertGreaterEqual(len(rep.get("cycling_seo", {}).get("top_surgers", [])), 5)
+        self.assertGreaterEqual(len(rep.get("micromobility_seo", {}).get("top_surgers", [])), 5)
+        self.assertIn("每週五 SEO 熱門搜尋調研報告", rep_md.read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -303,6 +303,9 @@ function buildShellHtml() {
         <div class="sales-card seo-brief-card" id="seo-traffic-forecast-card"></div>
       </div>
 
+      <!-- Weekly Friday SEO Hot-Search Research Report -->
+      <div class="sales-card" id="seo-friday-report-anchor" style="margin-bottom:18px;"></div>
+
       <!-- 4-Quadrant Matrix & 7d Tracking + 3d Forecast Motion Trajectory Animation -->
       <div class="sales-card seo-quad-card" id="seo-quadrant-anchor"></div>
 
@@ -1251,6 +1254,93 @@ function renderAll() {
   renderKeywordGrid();
 }
 
+let weeklyReportData = null;
+
+function renderWeeklyFridayReport() {
+  const el = document.getElementById("seo-friday-report-anchor");
+  if (!el) return;
+  if (!weeklyReportData) {
+    el.innerHTML = `<div style="font-size:12.5px;color:var(--ink-muted);">尚無每週五 SEO 熱門搜尋調研報告。</div>`;
+    return;
+  }
+  const r = weeklyReportData;
+  const cyc = r.cycling_seo || {};
+  const mm = r.micromobility_seo || {};
+  const bc = r.bicycle_cluster_highlights || [];
+  const recs = r.recommendations || [];
+  const fmtP = (v) => `${Number(v || 0) >= 0 ? "+" : ""}${Number(v || 0).toFixed(1)}%`;
+
+  el.innerHTML = `
+    <div class="sales-card-head" style="align-items:flex-start;flex-wrap:wrap;gap:10px;">
+      <div>
+        <div class="section-kicker" style="margin-bottom:2px;">WEEKLY FRIDAY SEO RESEARCH REPORT · 每週五 SEO 熱門搜尋調研報告</div>
+        <div class="sub-heading">${esc(r.title || "每週五 SEO 熱門搜尋調研報告")}</div>
+        <div class="sales-card-sub">產出時間：${esc(r.generated_at_cst || r.date)} ｜ ${esc(r.schedule_note || "每週五 08:30 CST 自動產出")} ｜ 整合自行車 SEO、微型移動 SEO、CES 2027 與 Bicycle Cluster 供應鏈動態</div>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <a class="btn btn-accent btn-sm" href="${esc(r.markdown_file || "data/weekly_seo_report.md")}" download="weekly_seo_report_${esc(r.date || "latest")}.md">下載調研報告 (.md)</a>
+        <button type="button" class="btn btn-sm" id="btn-toggle-friday-md">展開完整報告正文</button>
+      </div>
+    </div>
+
+    <ul class="mmd-summary-list" style="margin-bottom:12px;">
+      ${(r.executive_summary || []).map((line) => `<li>${esc(line)}</li>`).join("")}
+    </ul>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-bottom:12px;">
+      <div style="padding:11px 13px;border:1px solid var(--border-hairline);border-radius:8px;background:var(--bg-canvas);">
+        <div style="font-weight:700;font-size:12.5px;margin-bottom:6px;">🚲 自行車 SEO 飆升前 4 名（全球 7日 ${fmtP(cyc.global_forecast_7d_pct)}）</div>
+        ${(cyc.top_surgers || [])
+          .slice(0, 4)
+          .map(
+            (x) =>
+              `<div style="font-size:12px;line-height:1.55;">• <strong>${esc(x.country_zh)}·${esc(x.category_short)}</strong> <span class="mono" style="color:var(--verified);">${fmtP(x.forecast_7d_pct)}</span> — ${esc(x.top_keyword)}</div>`
+          )
+          .join("")}
+      </div>
+      <div style="padding:11px 13px;border:1px solid var(--border-hairline);border-radius:8px;background:var(--bg-canvas);">
+        <div style="font-weight:700;font-size:12.5px;margin-bottom:6px;">🛴 微型移動 SEO 飆升前 4 名（全球 7日 ${fmtP(mm.global_forecast_7d_pct)}）</div>
+        ${(mm.top_surgers || [])
+          .slice(0, 4)
+          .map(
+            (x) =>
+              `<div style="font-size:12px;line-height:1.55;">• <strong>${esc(x.country_zh)}·${esc(x.category_short)}</strong> <span class="mono" style="color:#0e7490;">${fmtP(x.forecast_7d_pct)}</span> — ${esc(x.top_keyword)}</div>`
+          )
+          .join("")}
+      </div>
+      <div style="padding:11px 13px;border:1px solid var(--border-hairline);border-radius:8px;background:var(--bg-canvas);">
+        <div style="font-weight:700;font-size:12.5px;margin-bottom:6px;">🏭 Bicycle Cluster B2B 供應鏈焦點（<a href="https://www.bicyclecluster.com/analytics" target="_blank" rel="noopener">前往網站 ↗</a>）</div>
+        ${bc
+          .slice(0, 4)
+          .map(
+            (x) =>
+              `<div style="font-size:12px;line-height:1.55;">• <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title_zh || x.title)}</a></div>`
+          )
+          .join("") || `<div style="font-size:12px;color:var(--ink-muted);">暫無公開新聞</div>`}
+      </div>
+    </div>
+
+    ${
+      recs.length
+        ? `<div style="padding:10px 13px;border-radius:8px;background:rgba(200,75,40,0.06);border:1px solid rgba(200,75,40,0.18);font-size:12.5px;line-height:1.6;">
+            <strong>本週行動建議：</strong>
+            <ol style="margin:4px 0 0;padding-left:18px;">${recs.map((rc) => `<li>${esc(rc)}</li>`).join("")}</ol>
+          </div>`
+        : ""
+    }
+
+    <pre id="seo-friday-md-box" class="hidden" style="margin-top:12px;padding:14px;border-radius:8px;background:var(--bg-canvas);border:1px solid var(--border-hairline);font-size:12px;line-height:1.6;white-space:pre-wrap;overflow-x:auto;max-height:460px;">${esc(r.markdown || "")}</pre>
+  `;
+
+  const toggleBtn = document.getElementById("btn-toggle-friday-md");
+  const mdBox = document.getElementById("seo-friday-md-box");
+  toggleBtn?.addEventListener("click", () => {
+    if (!mdBox) return;
+    const isHidden = mdBox.classList.toggle("hidden");
+    toggleBtn.textContent = isHidden ? "展開完整報告正文" : "收合完整報告正文";
+  });
+}
+
 export async function mountSeoDashboard(containerEl) {
   mountEl = containerEl;
   if (initialized) return;
@@ -1258,9 +1348,15 @@ export async function mountSeoDashboard(containerEl) {
   mountEl.innerHTML = buildShellHtml();
 
   try {
-    const res = await fetch(`data/seo_trends.json?t=${Date.now()}`);
+    const [res, repRes] = await Promise.all([
+      fetch(`data/seo_trends.json?t=${Date.now()}`),
+      fetch(`data/weekly_seo_report.json?t=${Date.now()}`).catch(() => null),
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     seoData = await res.json();
+    if (repRes && repRes.ok) {
+      weeklyReportData = await repRes.json();
+    }
   } catch (err) {
     mountEl.innerHTML = `<div class="section"><div class="sales-card">載入全球 SEO 關鍵字趨勢資料失敗：${esc(err.message)}</div></div>`;
     initialized = false;
@@ -1272,4 +1368,5 @@ export async function mountSeoDashboard(containerEl) {
 
   bindStaticSeoControls();
   renderAll();
+  renderWeeklyFridayReport();
 }

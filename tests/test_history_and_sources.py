@@ -30,15 +30,19 @@ class _FakeResp:
 class HistoryAndNineSourcesTests(unittest.TestCase):
     def test_nine_sources_configured(self):
         ids = [s["id"] for s in SOURCES]
-        self.assertEqual(len(SOURCES), 9)
+        self.assertEqual(len(SOURCES), 10)
         self.assertIn("tour_magazin", ids)
         self.assertIn("flow_mtb", ids)
+        self.assertIn("bicycle_cluster", ids)
         tour = next(s for s in SOURCES if s["id"] == "tour_magazin")
         flow = next(s for s in SOURCES if s["id"] == "flow_mtb")
+        bc = next(s for s in SOURCES if s["id"] == "bicycle_cluster")
         self.assertEqual(tour["url"], "https://www.tour-magazin.de/en/")
         self.assertEqual(flow["url"], "https://flowmountainbike.com/")
+        self.assertEqual(bc["url"], "https://www.bicyclecluster.com/analytics")
         self.assertIn("TOUR Magazin", ALL_SOURCES_SHORT)
         self.assertIn("Flow Mountain Bike", ALL_SOURCES_SHORT)
+        self.assertIn("Bicycle Cluster", ALL_SOURCES_SHORT)
 
     def test_tour_magazin_next_data_parser(self):
         next_payload = {

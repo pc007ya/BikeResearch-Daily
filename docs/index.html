@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>全球自行車每日中文情報站 — 追蹤品牌、焦點、趨勢及熱門話題</title>
-  <meta name="description" content="全球自行車每日中文情報站：追蹤品牌、焦點、趨勢及熱門話題。每日自動爬取 Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike 九大媒體，統一翻譯為繁體中文並建構整車 3D 逆向模型，所有歷史資料永久保留。" />
+  <meta name="description" content="全球自行車每日中文情報站：追蹤品牌、焦點、趨勢及熱門話題。每日自動爬取 Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike、Bicycle Cluster 十大媒體，統一翻譯為繁體中文並建構整車 3D 逆向模型，所有歷史資料永久保留。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -32,7 +32,7 @@
         <nav class="top-page-tabs" id="top-page-tabs" aria-label="頂層分頁切換">
           <button class="top-page-tab active" data-page="daily">
             <span class="tab-dot"></span>每日情報與 3D 實驗室
-            <span class="tab-sub">九大媒體・配件佔比・3D 逆向</span>
+            <span class="tab-sub">十大媒體・配件佔比・3D 逆向</span>
           </button>
           <button class="top-page-tab" data-page="sales">
             <span class="tab-dot sales"></span>全球銷售樞紐與地圖分析
@@ -91,6 +91,7 @@
       <div class="masthead-controls seo-only hidden" id="seo-masthead-controls">
         <nav class="nav-links" aria-label="SEO 趨勢導覽">
           <a href="#seo-brief-anchor">當日分析與流量預測</a>
+          <a href="#seo-friday-report-anchor">每週五調研報告</a>
           <a href="#seo-quadrant-anchor">四象限軌跡動畫</a>
           <a href="#seo-overview-anchor">7日 vs 30日總覽</a>
           <a href="#seo-table-anchor">趨勢與預測總表</a>
@@ -272,7 +273,7 @@
           <div class="filter-bar" id="article-filters">
             <input type="search" id="filter-search" class="filter-input" placeholder="搜尋中文標題、品牌、車款或賽事..." />
             <select id="filter-source" class="filter-select">
-              <option value="all">全部 9 大媒體</option>
+              <option value="all">全部 10 大媒體</option>
               <option value="bikerumor">Bikerumor（英文轉繁中）</option>
               <option value="pinkbike">Pinkbike（英文轉繁中）</option>
               <option value="cyclingnews">Cyclingnews（英文轉繁中）</option>
@@ -282,6 +283,7 @@
               <option value="biketo">美騎網 Biketo（簡中轉繁中）</option>
               <option value="tour_magazin">TOUR Magazin（英文轉繁中）</option>
               <option value="flow_mtb">Flow Mountain Bike（英文轉繁中）</option>
+              <option value="bicycle_cluster">Bicycle Cluster（B2B 供應鏈公開新聞）</option>
             </select>
             <select id="filter-bucket" class="filter-select">
               <option value="all">全部類別</option>
@@ -338,7 +340,7 @@
   <footer class="site-footer">
     <div class="container site-footer-inner daily-only" id="footer-daily">
       <div class="footer-sources-row">
-        <strong>每日情報九大資料來源標註：</strong>
+        <strong>每日情報十大資料來源標註：</strong>
         <a href="https://bikerumor.com/" target="_blank" rel="noopener">Bikerumor (bikerumor.com)</a>
         <a href="https://www.pinkbike.com/" target="_blank" rel="noopener">Pinkbike (pinkbike.com)</a>
         <a href="https://www.cyclingnews.com/" target="_blank" rel="noopener">Cyclingnews (cyclingnews.com)</a>
@@ -348,6 +350,7 @@
         <a href="https://www.biketo.com/" target="_blank" rel="noopener">美騎網 Biketo (biketo.com)</a>
         <a href="https://www.tour-magazin.de/en/" target="_blank" rel="noopener">TOUR Magazin (tour-magazin.de/en)</a>
         <a href="https://flowmountainbike.com/" target="_blank" rel="noopener">Flow Mountain Bike (flowmountainbike.com)</a>
+        <a href="https://www.bicyclecluster.com/analytics" target="_blank" rel="noopener">Bicycle Cluster (bicyclecluster.com)</a>
       </div>
       <div>
         全球自行車每日中文情報站 · 追蹤品牌、焦點、趨勢及熱門話題 · 每日 07:00 CST 自動更新並統一翻譯為繁體中文 · 歷史存檔永久保留 ·
@@ -421,10 +424,10 @@
     <div class="container site-footer-inner history-only hidden" id="footer-history">
       <div class="footer-sources-row">
         <strong>永久歷史資料庫收錄範圍：</strong>
-        <span>每日情報 JSON（九大媒體全中文）</span>
+        <span>每日情報 JSON（十大媒體全中文）</span>
         <span>每日簡報 PPTX</span>
         <span>每週銷售市場快照</span>
-        <span>每日自行車與微型移動 SEO／每日情報快照</span>
+        <span>每日自行車與微型移動 SEO／每日情報／每週五調研報告快照</span>
       </div>
       <div>
         全球自行車每日中文情報站 · 全站歷史資料全面不刪除 · 超過 60 天舊資料自動歸檔於歷史資料庫 ·
@@ -433,6 +436,6 @@
     </div>
   </footer>
 
-  <script type="module" src="app.js?v=2.8.0"></script>
+  <script type="module" src="app.js?v=2.9.0"></script>
 </body>
 </html>
