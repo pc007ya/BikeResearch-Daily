@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "date": "2026-12-03",
-  "generated_at_utc": "2026-12-02T18:01:07+00:00",
-  "generated_at_cst": "2026-12-03 02:01 CST",
+  "date": "2026-12-04",
+  "generated_at_utc": "2026-12-03T21:59:25+00:00",
+  "generated_at_cst": "2026-12-04 05:59 CST",
   "window_days": 45,
   "summary_lines": [
-    "近 7 日聲量最高品牌：Lime（5 則），最新動態「Lime Scooter 酒後駕車事故導致女子被送往醫院」。",
-    "城市標案／營運許可焦點：「隨著踏板車公司退出數十個市場，博爾特可能會接管伯德許可」；「博爾特收購北美鳥類和旋轉市場」；「博爾特同意購買 Bird 和 Spin 在北美的部分業務」。",
+    "近 7 日聲量最高品牌：Lime（8 則），最新動態「市議會委員會考慮延長 Lyft 營運 Divvy 自行車的期限，但受到踏板車公司 Lime 的反對」。",
+    "城市標案／營運許可焦點：「隨著踏板車公司退出數十個市場，博爾特可能會接管伯德許可」；「隨著博爾特獲得許可證，伯德從美國和歐洲的數十個城市撤回踏板車」；「博爾特收購北美鳥類和旋轉市場」。",
     "資本與財報動向：「Archer 完成對波音 Wisk、Insitu 和 SkyGrid 的收購」；「Lime 将参加即将召开的投资者会议 |星期二, 11/17/2026 - 08:00」。",
-    "週聲量升溫品牌：Lime（+3）、Voi（+4）、Bolt（+4）。",
-    "今日新增 2 則、近 45 日共收錄 76 則品牌與產業情報（已排除自動駕駛／Robotaxi 等非微型移動議題）。"
+    "週聲量升溫品牌：Lime（+8）、Bolt（+6）、Bird（+6）。",
+    "今日新增 1 則、近 45 日共收錄 79 則品牌與產業情報（已排除自動駕駛／Robotaxi 等非微型移動議題）。"
   ],
   "brands": [
     {
@@ -184,13 +184,13 @@
     }
   ],
   "event_counts": {
-    "contract": 7,
-    "finance": 13,
-    "product": 5,
-    "expansion": 4,
-    "safety": 8,
-    "data": 7,
-    "other": 32
+    "contract": 9,
+    "finance": 11,
+    "product": 8,
+    "expansion": 5,
+    "safety": 6,
+    "data": 6,
+    "other": 34
   },
   "brand_board": [
     {
@@ -201,45 +201,23 @@
       "hq": "美國",
       "url": "https://www.li.me/",
       "color": "#1fb84a",
-      "count_7d": 5,
-      "count_prev_7d": 2,
+      "count_7d": 8,
+      "count_prev_7d": 0,
       "count_30d": 11,
-      "momentum": 3,
-      "top_event_type": "safety",
-      "event_counts": {
-        "safety": 4,
-        "contract": 2,
-        "data": 2,
-        "other": 1,
-        "finance": 4
-      },
-      "latest_title": "DUI crash with Lime Scooter sends woman to the hospital",
-      "latest_title_zh": "Lime Scooter 酒後駕車事故導致女子被送往醫院",
-      "latest_date": "2026-12-02",
-      "latest_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXZqck9hQWtKZE1HRnFiQ3d2MmpyRDhXZ2ZhcWIyM0ZKb0g3Q2hPWWFVWXdtOE53b0lvOXNHeGFmRlIwQmxRMHJ2anREYmc2MkR2MU1wOFhXMUxKV0lnUDRjOU9zcWV0eWJMVFhjaEo1eXM5SktBSElaQzZwWThjcm4yd3J5SGhEQWhJ?oc=5"
-    },
-    {
-      "id": "voi",
-      "name": "Voi",
-      "name_zh": "Voi",
-      "segment": "共享營運商",
-      "hq": "瑞典",
-      "url": "https://www.voi.com/",
-      "color": "#f26961",
-      "count_7d": 5,
-      "count_prev_7d": 1,
-      "count_30d": 7,
-      "momentum": 4,
+      "momentum": 8,
       "top_event_type": "other",
       "event_counts": {
+        "other": 3,
+        "expansion": 1,
         "contract": 2,
-        "other": 4,
-        "safety": 1
+        "safety": 2,
+        "data": 1,
+        "finance": 2
       },
-      "latest_title": "Lime, Bolt and Voi Win Düsseldorf Contracts",
-      "latest_title_zh": "Lime、Bolt 和 Voi 贏得杜塞爾多夫合約",
-      "latest_date": "2026-12-01",
-      "latest_url": "https://micromobility.io/news/lime-bolt-and-voi-win-dusseldorf-contracts"
+      "latest_title": "City Council committee to take up extension for Lyft to operate Divvy bikes, with opposition from scooter company Lime",
+      "latest_title_zh": "市議會委員會考慮延長 Lyft 營運 Divvy 自行車的期限，但受到踏板車公司 Lime 的反對",
+      "latest_date": "2026-12-03",
+      "latest_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnlQb3ExSTRnMGJuamVycWdTVDc2TGZMZU5sUkliX1ZZVEt3QllZN0FWb3VDMFN4ajh4VThXOXpUY0dBcHphY3BZTkFnenlWXzRwN3d6Rnl5dENadlBSYURwMk5QN0lSaEhvNEJDczNjVVFKVi1PQi1MaHUzSW55cWhWbHAtZUstU1o4NVJQSUl5SGxSQUdublJzWHVmblAtQi1EZmw4RkpSREJJME9lUnlSYlVMOVpVdmtmMFNfUTkxNEZJYUIxU1FzTTdFZ9IB0wFBVV95cUxOYUk4NEhtX1Zqak1yRms2QXg0dVd6ZHpKYWFpYkZ1OEF2OFhpNE1LOW95YVRzcEg1U3ZxMlNseXdVYUQ4LUNuM0JSWUc0cUNzRktXYlR5aU1tbmdvSk9aRFhFVTZGOWFKd3hMbElEN3pYNUFJT2RzZkxMRnJvQ3lLdTBpWE1tMkFIYTVxbXdrTVg2TmI2ZTdkcFp4a1oxVEpNVEp4QXJtamNKS2FCZ1BnU0RYVURCcVktNHlDR1JUMnZYRDQzdFV5SmNWZXNIVS1MV1lB?oc=5"
     },
     {
       "id": "bolt",
@@ -249,15 +227,14 @@
       "hq": "愛沙尼亞",
       "url": "https://bolt.eu/",
       "color": "#34d186",
-      "count_7d": 5,
-      "count_prev_7d": 1,
+      "count_7d": 6,
+      "count_prev_7d": 0,
       "count_30d": 6,
-      "momentum": 4,
-      "top_event_type": "contract",
+      "momentum": 6,
+      "top_event_type": "other",
       "event_counts": {
-        "other": 2,
-        "contract": 3,
-        "safety": 1
+        "other": 3,
+        "contract": 3
       },
       "latest_title": "Bolt buys Bird and Spin scooter operations in select North American cities",
       "latest_title_zh": "Bolt 收購了 Bird 和 Spin 部分北美城市的滑板車業務",
@@ -272,19 +249,66 @@
       "hq": "美國",
       "url": "https://www.bird.co/",
       "color": "#26ccf0",
-      "count_7d": 4,
+      "count_7d": 6,
       "count_prev_7d": 0,
-      "count_30d": 4,
-      "momentum": 4,
+      "count_30d": 6,
+      "momentum": 6,
       "top_event_type": "other",
       "event_counts": {
-        "other": 2,
-        "contract": 2
+        "other": 3,
+        "contract": 3
       },
       "latest_title": "Bolt buys Bird and Spin scooter operations in select North American cities",
       "latest_title_zh": "Bolt 收購了 Bird 和 Spin 部分北美城市的滑板車業務",
       "latest_date": "2026-12-03",
       "latest_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVowbFNVVWRoLWtTSzNEWXg3YkFZMURNTlRNeTJhc0dFdU5SRElsOExHWXFyOWJSWllmT1ZfTG45ZzRuX2xiT21tSy0wVEZpZ09hSFdGdGlyYURjbkFKVzNhSkdmTndqbWpZdlhDNFJrNzV6aTZkM05qTzdHbWhyQ1NUY3UzRXRLMDU1MUhIcTFKRWwxS2l2V0V0aw?oc=5"
+    },
+    {
+      "id": "voi",
+      "name": "Voi",
+      "name_zh": "Voi",
+      "segment": "共享營運商",
+      "hq": "瑞典",
+      "url": "https://www.voi.com/",
+      "color": "#f26961",
+      "count_7d": 5,
+      "count_prev_7d": 1,
+      "count_30d": 6,
+      "momentum": 4,
+      "top_event_type": "other",
+      "event_counts": {
+        "contract": 2,
+        "other": 3,
+        "safety": 1
+      },
+      "latest_title": "Lime, Bolt and Voi Win Düsseldorf Contracts",
+      "latest_title_zh": "Lime、Bolt 和 Voi 贏得杜塞爾多夫合約",
+      "latest_date": "2026-12-01",
+      "latest_url": "https://micromobility.io/news/lime-bolt-and-voi-win-dusseldorf-contracts"
+    },
+    {
+      "id": "yadea",
+      "name": "Yadea",
+      "name_zh": "Yadea 雅迪",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.yadea.com/",
+      "color": "#0050a0",
+      "count_7d": 4,
+      "count_prev_7d": 0,
+      "count_30d": 7,
+      "momentum": 4,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 4,
+        "safety": 1,
+        "product": 1,
+        "finance": 1
+      },
+      "latest_title": "YADEA and Viettel Store open their first electric motorbike store.",
+      "latest_title_zh": "YADEA 和 Viettel Store 開設了第一家電動摩托車商店。",
+      "latest_date": "2026-12-03",
+      "latest_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFBWajFzZndlSUZ1eE9QVzFuNXMtUnNvcXRsQzQyYXhKUVBNNmQ0YXVTQnI2LWItalJleHFKNER1X0lmUHNrRjNQRlZ3S2lHRU1WeThNNkl1QU9tWEVNeTlxMjJCWWxjcGlRXzlsZ2tNY2dxTUJMTGV4Y08zQWF5YThKUm9VSnJoc3l1dXJrVk1vNUEx?oc=5"
     },
     {
       "id": "gogoro",
@@ -294,18 +318,40 @@
       "hq": "台灣",
       "url": "https://www.gogoro.com/",
       "color": "#00a7b5",
-      "count_7d": 3,
-      "count_prev_7d": 1,
+      "count_7d": 4,
+      "count_prev_7d": 0,
       "count_30d": 4,
-      "momentum": 2,
+      "momentum": 4,
       "top_event_type": "other",
       "event_counts": {
         "other": 4
       },
-      "latest_title": "產品重整見效、營運體質轉強，Gogoro 獲利動能再提升",
-      "latest_title_zh": "產品重整見效、營運體質轉強，Gogoro 獲利動能再提升",
-      "latest_date": "2026-12-01",
-      "latest_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IZUxBVWpMaURCcUJob1hiTnRWcnU4aDNKUFFVTjZDMlM5R3gtb0VTQjh2b1RfVDdXeHJ0bEV6VGdMQmMzc2IxWtIBTEFVX3lxTFBlWHNtVzRkcmJIaVZlakowNkdzRml3NExhSjJzYkJLSGJ5TERKYVc2U2lvZTIweXpPOWJlb1JRTEtZRmtMM2VfSzVKbXc?oc=5"
+      "latest_title": "Taiwan motorcycle sales cool in November as Gogoro gains ground",
+      "latest_title_zh": "Gogoro 崛起，11 月台灣機車銷售降溫",
+      "latest_date": "2026-12-03",
+      "latest_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ0RVbEpVSFFGZmVycUx0VmQ0VE5nWlBZUU9tV2Z5RWVwRVY5LVdOZlI5aFY2TmVnQi05Z0xSSGd0SjRWRFVVVDNrOHdlWjhkNXE4VWtqTVJUNW15RGVieHhQQ29iZmZJZXZhQW1lbXozeDlWRmFmUVRKdW53N2dzV3lGSGx5ZlFKcVIzdGlHYUtFdUNSRGRjSldFajZwNjVHOVE4b01VVGloWkNFYUp3?oc=5"
+    },
+    {
+      "id": "segway",
+      "name": "Segway-Ninebot",
+      "name_zh": "Segway-Ninebot 九號",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.segway.com/",
+      "color": "#e2231a",
+      "count_7d": 2,
+      "count_prev_7d": 2,
+      "count_30d": 6,
+      "momentum": 0,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 5,
+        "product": 1
+      },
+      "latest_title": "Haverford police reports: $10K in fraud at Lawrence Hill; Segway stolen; $1,000 theft from home",
+      "latest_title_zh": "哈佛德警方報告：勞倫斯山 (Lawrence Hill) 詐騙金額達 1 萬美元；賽格威被盜；家中被盜 1,000 美元",
+      "latest_date": "2026-12-03",
+      "latest_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTjBvOTRnZTdxaUhPcmQ3YWgwWGRxTGpFZG5zM0xWcjhldFBYUGgtVHVHcXVOV2xHRHhvOGlZSFZyVnBpcGhrS0dkVkFFUVBEYTNZMUdLRzktaTJXcnVHN05QZy1oRGZhVzZhLVdxTk92dmhIdXJKRkdUaEVNLUs0QVl0MDFjQnVTR3NIZ255c3RzTFdxQ1RoNE84Q0E1NWFNOEM3V0ttR1RHUFlSMG53X0stbFBxeGRGVjJtMzhBcmh2bHF4Nm1B?oc=5"
     },
     {
       "id": "vanmoof",
@@ -343,36 +389,14 @@
       "momentum": -10,
       "top_event_type": "data",
       "event_counts": {
+        "other": 4,
         "data": 5,
-        "other": 5,
-        "contract": 2
+        "contract": 3
       },
-      "latest_title": "Announcing Micromobility Europe 2027 - Returning to Berlin 🎉",
-      "latest_title_zh": "宣布 2027 年歐洲微型交通大會 - 重返柏林 🎉",
-      "latest_date": "2026-11-27",
-      "latest_url": "https://micromobility.io/news/announcing-micromobility-europe-2027-returning-to-berlin"
-    },
-    {
-      "id": "segway",
-      "name": "Segway-Ninebot",
-      "name_zh": "Segway-Ninebot 九號",
-      "segment": "整車製造",
-      "hq": "中國",
-      "url": "https://www.segway.com/",
-      "color": "#e2231a",
-      "count_7d": 1,
-      "count_prev_7d": 3,
-      "count_30d": 6,
-      "momentum": -2,
-      "top_event_type": "other",
-      "event_counts": {
-        "other": 5,
-        "product": 1
-      },
-      "latest_title": "Segway’s parent company designed a TRON Light Cycle with a roof and a recliner",
-      "latest_title_zh": "Segway 的母公司設計了一款帶有車頂和躺椅的 TRON 輕型自行車",
-      "latest_date": "2026-11-28",
-      "latest_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJrTHc2T2lHeGJWYlVQNVF3RXpndG9zSVljTXB5QUZjQmZ4QnFFY3RGRE9ITVRCZndZc21WbzRua0ppVGI2WDJWcXAwNWRaT2dTMGV3X2FJcFBDNU5LZXp3ZnlPaVVOWVYyd1d2b1RlRkxvRG1fc3JST3lqTmUwMVF1Zm4wcFY5aWZuc1VxX1ZObDVEVlIyb2xtdmU5aDE0VmczMFhRY0w1VFhZcEhoU19pUUhVX1hu0gG-AUFVX3lxTE9uR3ZaX3hTM0tSOHA5VDFtbnhBNFFQZjFrZjJPaGpiNFEydHJzVXotcEVoNnE3bDZuVW1RQ2hWQmpPcG4tWTRTNUdPaURxM2NxZGVaWXZ5eFQ5RHF2SDZZUXp5bUw0MGN5aDZ0cHdxdVpjYmV2emtIQ2Itd3ZuSFhBNGRfRE1iYmFybVg2SFFMdUJiUVV2a2RsNXFnVnpSaHVRY0hhS3BvNkVtYzl3V1BtbU05azlnSHBlNGpvaEE?oc=5"
+      "latest_title": "City Council committee to take up extension for Lyft to operate Divvy bikes, with opposition from scooter company Lime",
+      "latest_title_zh": "市議會委員會考慮延長 Lyft 營運 Divvy 自行車的期限，但受到踏板車公司 Lime 的反對",
+      "latest_date": "2026-12-03",
+      "latest_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnlQb3ExSTRnMGJuamVycWdTVDc2TGZMZU5sUkliX1ZZVEt3QllZN0FWb3VDMFN4ajh4VThXOXpUY0dBcHphY3BZTkFnenlWXzRwN3d6Rnl5dENadlBSYURwMk5QN0lSaEhvNEJDczNjVVFKVi1PQi1MaHUzSW55cWhWbHAtZUstU1o4NVJQSUl5SGxSQUdublJzWHVmblAtQi1EZmw4RkpSREJJME9lUnlSYlVMOVpVdmtmMFNfUTkxNEZJYUIxU1FzTTdFZ9IB0wFBVV95cUxOYUk4NEhtX1Zqak1yRms2QXg0dVd6ZHpKYWFpYkZ1OEF2OFhpNE1LOW95YVRzcEg1U3ZxMlNseXdVYUQ4LUNuM0JSWUc0cUNzRktXYlR5aU1tbmdvSk9aRFhFVTZGOWFKd3hMbElEN3pYNUFJT2RzZkxMRnJvQ3lLdTBpWE1tMkFIYTVxbXdrTVg2TmI2ZTdkcFp4a1oxVEpNVEp4QXJtamNKS2FCZ1BnU0RYVURCcVktNHlDR1JUMnZYRDQzdFV5SmNWZXNIVS1MV1lB?oc=5"
     },
     {
       "id": "also",
@@ -382,44 +406,20 @@
       "hq": "美國",
       "url": "https://ridealso.com/",
       "color": "#111827",
-      "count_7d": 1,
+      "count_7d": 0,
       "count_prev_7d": 1,
-      "count_30d": 4,
-      "momentum": 0,
-      "top_event_type": "other",
+      "count_30d": 7,
+      "momentum": -1,
+      "top_event_type": "product",
       "event_counts": {
         "expansion": 2,
-        "product": 2,
-        "other": 3
+        "product": 4,
+        "other": 1
       },
       "latest_title": "Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more",
       "latest_title_zh": "Wheel-E Podcast：Juiced Scrambler Mini，還暫停電輔車 (e-Bike)等等",
       "latest_date": "2026-11-27",
       "latest_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVRhNjhjQ2hjUFBYUXN2TFZyb01aaWtsSzQ1TE9OdlVZb2RvMnh5WjVpREs1R3lmbVZZeXpLT1ZyWWFHRkEzS0E4RUg0UFNrTUh2WGhhR0t6UGdxck0wUkhfSmJIdE81R1MyTHRpWkh2X2FyQ01KQkxsRE9yUDNjVDJkazZZR09KZHBhUjNSdzZjWkR6ODlzYmVn?oc=5"
-    },
-    {
-      "id": "dott",
-      "name": "Dott / Tier",
-      "name_zh": "Dott／Tier",
-      "segment": "共享營運商",
-      "hq": "荷蘭／德國",
-      "url": "https://ridedott.com/",
-      "color": "#00a8e8",
-      "count_7d": 1,
-      "count_prev_7d": 2,
-      "count_30d": 4,
-      "momentum": -1,
-      "top_event_type": "data",
-      "event_counts": {
-        "data": 1,
-        "other": 1,
-        "safety": 1,
-        "expansion": 1
-      },
-      "latest_title": "Announcing Micromobility Europe 2027 - Returning to Berlin 🎉",
-      "latest_title_zh": "宣布 2027 年歐洲微型交通大會 - 重返柏林 🎉",
-      "latest_date": "2026-11-27",
-      "latest_url": "https://micromobility.io/news/announcing-micromobility-europe-2027-returning-to-berlin"
     },
     {
       "id": "niu",
@@ -431,11 +431,11 @@
       "color": "#d7000f",
       "count_7d": 0,
       "count_prev_7d": 0,
-      "count_30d": 10,
+      "count_30d": 7,
       "momentum": 0,
       "top_event_type": "finance",
       "event_counts": {
-        "finance": 8,
+        "finance": 7,
         "other": 2
       },
       "latest_title": "Niu Tech (NIU) Q3 2026 Earnings Call Transcript",
@@ -444,23 +444,26 @@
       "latest_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHM4Sy11MDVFWlFlYm04U0k0ZzJBNlBQTDd6UDlNcmVTdllCZlFmWENIYXRJd3pSek0xWWsyY2FXTUxiX2RDVzM1ejhmZWxWYXYxRGJPYWhfSGZRTjBwS1YxdHZfS2RIcGdjS3RHbTgwSXRObkFFWWx4TE5fT1NRVkFhT1ZCekdDTXdNazlBLW00ZlJSZVNjQmZXYmRvM1E2ZFhGUmNmdw?oc=5"
     },
     {
-      "id": "yadea",
-      "name": "Yadea",
-      "name_zh": "Yadea 雅迪",
-      "segment": "整車製造",
-      "hq": "中國",
-      "url": "https://www.yadea.com/",
-      "color": "#0050a0",
+      "id": "dott",
+      "name": "Dott / Tier",
+      "name_zh": "Dott／Tier",
+      "segment": "共享營運商",
+      "hq": "荷蘭／德國",
+      "url": "https://ridedott.com/",
+      "color": "#00a8e8",
       "count_7d": 0,
-      "count_prev_7d": 0,
-      "count_30d": 0,
-      "momentum": 0,
-      "top_event_type": null,
-      "event_counts": {},
-      "latest_title": "",
-      "latest_title_zh": "",
-      "latest_date": "",
-      "latest_url": ""
+      "count_prev_7d": 2,
+      "count_30d": 2,
+      "momentum": -2,
+      "top_event_type": "data",
+      "event_counts": {
+        "data": 1,
+        "safety": 1
+      },
+      "latest_title": "Announcing Micromobility Europe 2027 - Returning to Berlin 🎉",
+      "latest_title_zh": "宣布 2027 年歐洲微型交通大會 - 重返柏林 🎉",
+      "latest_date": "2026-11-27",
+      "latest_url": "https://micromobility.io/news/announcing-micromobility-europe-2027-returning-to-berlin"
     },
     {
       "id": "cowboy",
@@ -518,7 +521,7 @@
       "fetched": 6,
       "status": "ok",
       "error": null,
-      "kept": 3
+      "kept": 4
     }
   ],
   "brand_sources": [
@@ -527,7 +530,7 @@
       "name": "Lime",
       "fetched": 20,
       "errors": 0,
-      "kept": 13
+      "kept": 11
     },
     {
       "id": "also",
@@ -539,16 +542,16 @@
     {
       "id": "voi",
       "name": "Voi",
-      "fetched": 8,
+      "fetched": 10,
       "errors": 0,
-      "kept": 7
+      "kept": 6
     },
     {
       "id": "dott",
       "name": "Dott / Tier",
       "fetched": 10,
       "errors": 0,
-      "kept": 4
+      "kept": 2
     },
     {
       "id": "bolt",
@@ -560,9 +563,9 @@
     {
       "id": "bird",
       "name": "Bird",
-      "fetched": 9,
+      "fetched": 8,
       "errors": 0,
-      "kept": 4
+      "kept": 6
     },
     {
       "id": "lyft",
@@ -583,7 +586,7 @@
       "name": "NIU",
       "fetched": 10,
       "errors": 0,
-      "kept": 10
+      "kept": 9
     },
     {
       "id": "gogoro",
@@ -595,14 +598,14 @@
     {
       "id": "yadea",
       "name": "Yadea",
-      "fetched": 0,
-      "errors": 1,
-      "kept": 0
+      "fetched": 8,
+      "errors": 0,
+      "kept": 7
     },
     {
       "id": "vanmoof",
       "name": "VanMoof",
-      "fetched": 6,
+      "fetched": 7,
       "errors": 0,
       "kept": 3
     },
@@ -624,6 +627,39 @@
   "excluded_topics_zh": "自動駕駛、Robotaxi、無人車、光達等非微型移動議題",
   "items": [
     {
+      "title": "Bird set for global shutdown on 15 December",
+      "url": "https://zagdaily.com/micromobility/bird-set-for-global-shutdown-on-15-december/",
+      "date": "2026-12-04",
+      "summary": "Shared micromobility operator Bird has told staff that it will cease global operations on 15 December, according to sources inside the company and audio recordings of a meeting between executives and European employees. ",
+      "publisher": "Zag Daily",
+      "source_id": "zagdaily",
+      "source_name": "Zag Daily",
+      "brands": [],
+      "event_type": "expansion",
+      "lang": "en",
+      "title_zh": "Bird 將於 12 月 15 日全球關閉",
+      "summary_zh": "根據公司內部消息人士和高階主管與歐洲員工會議的錄音顯示，共享微行動營運商 Bird 已告訴員工，該公司將於 12 月 15 日停止全球營運。",
+      "is_new": true
+    },
+    {
+      "title": "City Council committee to take up extension for Lyft to operate Divvy bikes, with opposition from scooter company Lime",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnlQb3ExSTRnMGJuamVycWdTVDc2TGZMZU5sUkliX1ZZVEt3QllZN0FWb3VDMFN4ajh4VThXOXpUY0dBcHphY3BZTkFnenlWXzRwN3d6Rnl5dENadlBSYURwMk5QN0lSaEhvNEJDczNjVVFKVi1PQi1MaHUzSW55cWhWbHAtZUstU1o4NVJQSUl5SGxSQUdublJzWHVmblAtQi1EZmw4RkpSREJJME9lUnlSYlVMOVpVdmtmMFNfUTkxNEZJYUIxU1FzTTdFZ9IB0wFBVV95cUxOYUk4NEhtX1Zqak1yRms2QXg0dVd6ZHpKYWFpYkZ1OEF2OFhpNE1LOW95YVRzcEg1U3ZxMlNseXdVYUQ4LUNuM0JSWUc0cUNzRktXYlR5aU1tbmdvSk9aRFhFVTZGOWFKd3hMbElEN3pYNUFJT2RzZkxMRnJvQ3lLdTBpWE1tMkFIYTVxbXdrTVg2TmI2ZTdkcFp4a1oxVEpNVEp4QXJtamNKS2FCZ1BnU0RYVURCcVktNHlDR1JUMnZYRDQzdFV5SmNWZXNIVS1MV1lB?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "ABC7 Chicago",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "lyft"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "市議會委員會考慮延長 Lyft 營運 Divvy 自行車的期限，但受到踏板車公司 Lime 的反對",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
       "title": "Bolt buys Bird and Spin scooter operations in select North American cities",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVowbFNVVWRoLWtTSzNEWXg3YkFZMURNTlRNeTJhc0dFdU5SRElsOExHWXFyOWJSWllmT1ZfTG45ZzRuX2xiT21tSy0wVEZpZ09hSFdGdGlyYURjbkFKVzNhSkdmTndqbWpZdlhDNFJrNzV6aTZkM05qTzdHbWhyQ1NUY3UzRXRLMDU1MUhIcTFKRWwxS2l2V0V0aw?oc=5",
       "date": "2026-12-03",
@@ -639,6 +675,140 @@
       "lang": "en",
       "title_zh": "Bolt 收購了 Bird 和 Spin 部分北美城市的滑板車業務",
       "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "What is LimePrime?",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xc0lBQ3Q4cFlDUUhHZm9nejkwa2ZBYThLbHd5TF9EX0t2SUptUU9IelAyUEtsYmJKeXZYekJSMG56Zkc0V2x3Nm52NmF3cXRTQ0k2TThvTEpKWFVVb2JPQzdaa1ZLM1IzNHFNOFBVUFJpWDZ4bXMwNg?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Li.me",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "什麼是 LimePrime？",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Be 'respectful', Lime bike CEO tells riders",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13NGdkVElqajh6YVpSM1VFazl1LWVqdDNKcDRNNDJ0YmRsNl9YWlRWM0tmelhSdzlkN0JoOWZMNVhNODdhUVdoaXhGZXlBQ0d3ZnZSajlkTFFNalU?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "BBC",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Lime bike首席執行官告訴騎手要“尊重”",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Spin Ends California Service, Leaving Lime as SF’s Only Rental Scooter Operator",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX2kwYldhQTdLVlVtQlZ6cm1wa2xVZm5mS3YzY2Z2LV9CNUdUejdXRzNyWFlEaTViUXVqckRNdDVzSV9fblgwUFJuMWs2Y1pfZ1RTWkxOSzJOYVRYUUF2SFdtbnh1aUZJNmtLZzZ3Mjh6dHdzZ2MzQkkzeXZSUm4wTmVjVU9JWTJ5TlN2d3h2Y0x1MHNLNjRPUTM1S09wa01RRktfV1ZuUzJwRDg?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "SFist",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "expansion",
+      "lang": "en",
+      "title_zh": "Spin 終止加州服務，Lime 成為舊金山唯一的滑板車租賃業者",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Haverford police reports: $10K in fraud at Lawrence Hill; Segway stolen; $1,000 theft from home",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTjBvOTRnZTdxaUhPcmQ3YWgwWGRxTGpFZG5zM0xWcjhldFBYUGgtVHVHcXVOV2xHRHhvOGlZSFZyVnBpcGhrS0dkVkFFUVBEYTNZMUdLRzktaTJXcnVHN05QZy1oRGZhVzZhLVdxTk92dmhIdXJKRkdUaEVNLUs0QVl0MDFjQnVTR3NIZ255c3RzTFdxQ1RoNE84Q0E1NWFNOEM3V0ttR1RHUFlSMG53X0stbFBxeGRGVjJtMzhBcmh2bHF4Nm1B?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Delco Times",
+      "source_id": "brand:segway",
+      "source_name": "Google News",
+      "brands": [
+        "segway"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "哈佛德警方報告：勞倫斯山 (Lawrence Hill) 詐騙金額達 1 萬美元；賽格威被盜；家中被盜 1,000 美元",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Taiwan motorcycle sales cool in November as Gogoro gains ground",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ0RVbEpVSFFGZmVycUx0VmQ0VE5nWlBZUU9tV2Z5RWVwRVY5LVdOZlI5aFY2TmVnQi05Z0xSSGd0SjRWRFVVVDNrOHdlWjhkNXE4VWtqTVJUNW15RGVieHhQQ29iZmZJZXZhQW1lbXozeDlWRmFmUVRKdW53N2dzV3lGSGx5ZlFKcVIzdGlHYUtFdUNSRGRjSldFajZwNjVHOVE4b01VVGloWkNFYUp3?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "digitimes",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Gogoro 崛起，11 月台灣機車銷售降溫",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "2026 年 11 月機車銷量排行｜買氣降溫、月減近16%！SYM 迪爵雙車稱霸、Gogoro 包辦電動車前六名 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNTWVQVHhHUUJ0VWJMZThfLUVOMFBycTNxOTM2eFZEcGFCYzZ5MklUbm5aOE9SU25RR0w5cTJvX1RvZXFrc25TM3BoVmJQTGFJYlRRbHIxZEFNdHBFUU53a01GSGQ1czB0VjVCdzdxQU9KMGZWWEVaaTB3blo2Z0sxN3FvNFZiOHBkXzk5cks4OGtnVmFDUUNMOG8yc2lTcS10RjVjOGI0Zm5FS1RqRU1oY0NWSW1uMUdsSU1rSGlQQzMydnlXakpUNW55T2l2SzJJT3p5cnBMNzUyYi1KaHNKT0FKdWRmeDg0NGtnekNRQmxZVUdkSjJfSEhUZ3FPUGpNSkNFSEVVWVMwOV9jNzd6UkZoNnByVHJYZGd6SEJpQ05nZDZjX25xZWRMenR0clN2THBMaS1Sc21LbzBtMnE1Y2NjVC1YMEF3OWxURWdVOUV0d3hsb2tkcldYX2VmXzBlZUV6bjgxeWR5TThxYVhsU1lNNXJPa1g1cm1hX0xhRTBqc2VsbTVPS3BZeks0U1NITUxyU3MyNHJyT1JfdUJ0RTRlaUZoZmVWak9pakwxRmhpbEVXbFlsSFlVTVFxZmgtbjBQcjRBS1JPMVNKVXdZblZVNllSUnlfZEdNaTN4TURKb2NCcjJTMXpsUmRJbWNZWXVUTFF4N21aNV9rRjNxUFdzSTlxUQ?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Yahoo - 汽機車",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "2026 年 11 月機車銷量排行｜買氣降溫、月減近16%！SYM 迪爵雙車稱霸、Gogoro 包辦電動車前六名 - Yahoo",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "YADEA and Viettel Store open their first electric motorbike store.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFBWajFzZndlSUZ1eE9QVzFuNXMtUnNvcXRsQzQyYXhKUVBNNmQ0YXVTQnI2LWItalJleHFKNER1X0lmUHNrRjNQRlZ3S2lHRU1WeThNNkl1QU9tWEVNeTlxMjJCWWxjcGlRXzlsZ2tNY2dxTUJMTGV4Y08zQWF5YThKUm9VSnJoc3l1dXJrVk1vNUEx?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Vietnam.vn",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "YADEA 和 Viettel Store 開設了第一家電動摩托車商店。",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Europe's Bike Market After the Boom",
+      "url": "https://micromobility.io/news/europe-s-bike-market-after-the-boom",
+      "date": "2026-12-03",
+      "summary": "Europe's bike industry spent three years paying for the pandemic boom. Startups were rescued, a giant was broken up, and shops learned to live on repairs and leasing. At the end of 2026, sales are finally moving again.",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "繁榮之後的歐洲自行車市場",
+      "summary_zh": "歐洲的自行車產業花了三年時間為新冠疫情的繁榮付出代價。新創企業被拯救，巨頭被拆散，商店學會靠維修和租賃生存。2026年底，銷量終於再次回升。",
       "is_new": true
     },
     {
@@ -654,7 +824,7 @@
       "lang": "en",
       "title_zh": "Archer 完成對波音 Wisk、Insitu 和 SkyGrid 的收購",
       "summary_zh": "Archer Aviation 已完成對波音三項業務的收購，並增加了一項國防業務，隨著其擴大航空航太產品組合，年收入超過 2 億美元。郵局Archer完成收購",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Exclusive: Bolt moves in as Bird pulls scooters from dozens of cities",
@@ -671,6 +841,24 @@
       "event_type": "other",
       "lang": "en",
       "title_zh": "獨家：博爾特進駐，伯德從數十個城市撤回踏板車",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Estonia's Bolt buys Bird and Spin scooter markets to vault into North America",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFlKbDREb2tDV3pWUlZINDE5VXZYSTZ5VDFxc28wb0FTVkwzOXNyblA3b2I3ZVZGcU01WEF4MjROV0pockZibXUxbmU3cHNuSnYwNFBDRVNZZGpWb0V3Zkxja2xpa0gxcjliaUcwWWluS25nOC1vRnA5VWlVVzRMUGNNMzZ5dnVVWkxmTkJoVk91Z0E?oc=5",
+      "date": "2026-12-02",
+      "summary": "",
+      "publisher": "Dealroom",
+      "source_id": "brand:bolt",
+      "source_name": "Google News",
+      "brands": [
+        "bolt",
+        "bird"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "愛沙尼亞 Bolt 收購 Bird 和 Spin 滑板車市場進軍北美",
       "summary_zh": "",
       "is_new": true
     },
@@ -690,22 +878,39 @@
       "lang": "en",
       "title_zh": "隨著踏板車公司退出數十個市場，博爾特可能會接管伯德許可",
       "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Bird pulls scooters from dozens of US and European cities as Bolt moves in on its permits",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwMjN0V2xzaUo0bF9obEM3dlQybGJKUC1nX3NYZTd3T3hlNG1GLTQxY0FFZm9YZzIwVVI2WXlwLTB3Q0R0cGRkeWdtWEJsTGFYRF9rQzl4UkR3Vm5VY2VWNTF0Sk9SQVB4VmRESUctUVFVeFY2LWpUeQ?oc=5",
+      "date": "2026-12-02",
+      "summary": "",
+      "publisher": "Next Unicorn Ventures",
+      "source_id": "brand:bird",
+      "source_name": "Google News",
+      "brands": [
+        "bird"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "隨著博爾特獲得許可證，伯德從美國和歐洲的數十個城市撤回踏板車",
+      "summary_zh": "",
       "is_new": true
     },
     {
-      "title": "DUI crash with Lime Scooter sends woman to the hospital",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXZqck9hQWtKZE1HRnFiQ3d2MmpyRDhXZ2ZhcWIyM0ZKb0g3Q2hPWWFVWXdtOE53b0lvOXNHeGFmRlIwQmxRMHJ2anREYmc2MkR2MU1wOFhXMUxKV0lnUDRjOU9zcWV0eWJMVFhjaEo1eXM5SktBSElaQzZwWThjcm4yd3J5SGhEQWhJ?oc=5",
+      "title": "Yadea’s CEO Delivered 15 Orders. The Bigger Story Is What the Video Could Not Control",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ1hvdTJORFBCT2c3Tm95aXliV2o1eWdzMzBaUjVwRkJBTGdBYnUzMnFPY0xLZ1lQMmcwVFRhel9GMUlBX2tZZTlCcHJqeGFrMHZnejBua1A3dHpaUW51U3pxVDE2VmNCU1ZxSFBIT01Kek9KbHJNUWg4VlRVbkxtQmZkT2Q2V0lubEsxVTY2R0Z2dkZ4bjAzMDJTb2lha3lqMnMtdEN3S0hjZEUyeDVR?oc=5",
       "date": "2026-12-02",
       "summary": "",
-      "publisher": "KRMG",
-      "source_id": "brand:lime",
+      "publisher": "Vocal",
+      "source_id": "brand:yadea",
       "source_name": "Google News",
       "brands": [
-        "lime"
+        "yadea"
       ],
-      "event_type": "safety",
+      "event_type": "other",
       "lang": "en",
-      "title_zh": "Lime Scooter 酒後駕車事故導致女子被送往醫院",
+      "title_zh": "雅迪CEO交付15單更大的故事是視訊無法控制的",
       "summary_zh": "",
       "is_new": true
     },
@@ -724,7 +929,7 @@
       "lang": "en",
       "title_zh": "博爾特收購北美鳥類和旋轉市場",
       "summary_zh": "Bolt 已同意收購北美選定的 Bird 和 Spin 市場及其騎手應用程式和技術，但須經市政府批准。",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "America Is Close to Its First Federal Battery Rule for E-Bikes and E-Scooters",
@@ -739,7 +944,7 @@
       "lang": "en",
       "title_zh": "美國即將推出第一個針對電輔車 (e-Bike)和電動滑板車的聯邦電池規則",
       "summary_zh": "美國消費品安全委員會提出了第一個針對電輔車 (e-Bike)、電動滑板車和類似產品中鋰離子電池的強制性聯邦安全標準。它需要什麼，它是如何到達這裡的，我們需要什麼？",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Bolt agrees to buy selected Bird and Spin operations in North America",
@@ -754,7 +959,7 @@
       "lang": "en",
       "title_zh": "博爾特同意購買 Bird 和 Spin 在北美的部分業務",
       "summary_zh": "愛沙尼亞旅遊公司 Bolt 已同意收購共享滑板車營運商 Bird 和 Spin 的部分北美業務。博爾特同意購買北美選定的 Bird and Spin 業務的消息出現在",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Lime, Bolt and Voi Win Düsseldorf Contracts",
@@ -793,23 +998,6 @@
       "is_new": false
     },
     {
-      "title": "產品重整見效、營運體質轉強，Gogoro 獲利動能再提升",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IZUxBVWpMaURCcUJob1hiTnRWcnU4aDNKUFFVTjZDMlM5R3gtb0VTQjh2b1RfVDdXeHJ0bEV6VGdMQmMzc2IxWtIBTEFVX3lxTFBlWHNtVzRkcmJIaVZlakowNkdzRml3NExhSjJzYkJLSGJ5TERKYVc2U2lvZTIweXpPOWJlb1JRTEtZRmtMM2VfSzVKbXc?oc=5",
-      "date": "2026-12-01",
-      "summary": "",
-      "publisher": "三立新聞",
-      "source_id": "brand:gogoro",
-      "source_name": "Google News",
-      "brands": [
-        "gogoro"
-      ],
-      "event_type": "other",
-      "lang": "zh-TW",
-      "title_zh": "產品重整見效、營運體質轉強，Gogoro 獲利動能再提升",
-      "summary_zh": "",
-      "is_new": true
-    },
-    {
       "title": "討論牆 | Gogoro 與 Uber Eats 跨界合作推動綠色外送，外送夥伴購車再享 94 折！",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YZ2EtYVRZTEZma3BON2hxVElHYkJsYXBIbkd3RGVGcXR6REVndXM1Mk5QSy1SYUVjUC0zb0MtS1lCT1JGcV9DV2dUSnVFTFNtQjg0SWw3a1BXdHFNOVVYQ2pIeThvUHVaVG5MbmpJdEQ3RGFOdXdGWA?oc=5",
       "date": "2026-12-01",
@@ -823,6 +1011,23 @@
       "event_type": "other",
       "lang": "zh-TW",
       "title_zh": "討論牆 | Gogoro 與 Uber Eats 跨界合作推動綠色外送，外送夥伴購車再享 94 折！",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Hong Kong Stocks in Focus | Yadea Holdings (01585) rises over 4% in early trading; 3C certification accelerates industry consolidation, while new electric motorcycle models are expected to fill short-term supply gaps",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkpYVXAxMTVyVjBUZm9Fd1g0QWVMUC1KWHprd000cURWSUFxMHdmNUZ5ZmNIWUdtWDNFZlJFZFBaNnc1cXYwVkgtbFpFdWlCZU0xZlgyZFF1bWxVQTVudldOZjA2UlNLMnNDSXc0cDlrb2dGMm9ocTB0SUpCOTl0b2ZGbWRJbzdXa0VUTEhFRmdwcGp6VmZuWVQzZ3k3UHc3azc4?oc=5",
+      "date": "2026-12-01",
+      "summary": "",
+      "publisher": "Moomoo",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "焦點港股 |雅迪控股(01585)早盤升逾4%；3C 認證加速產業整合，電動摩托車新車型有望填補短期供應缺口",
       "summary_zh": "",
       "is_new": true
     },
@@ -856,7 +1061,7 @@
       "lang": "en",
       "title_zh": "米蘭計劃在下一次共享通知中投放 18,000 輛共享單車",
       "summary_zh": "米蘭已經批准了下一個共享通知的指導方針：24,000 輛共享車輛，包括 18,000 輛自行車和 6,000 輛電動滑板車，以及新的停車和性能規則。",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "More cyclists could make UK roads safer, review finds",
@@ -871,7 +1076,7 @@
       "lang": "en",
       "title_zh": "深度評測發現更多騎自行車的人可以使英國道路更安全",
       "summary_zh": "根據微型交通運輸業者 Lime 和折疊自行車製造商 Brompton 委託對英國自行車安全研究進行的深度評測，更多人騎自行車可以減少個人騎士面臨的風險。後莫",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Milwaukee Lime Scooter crash; man pleads guilty, sentenced to probation",
@@ -891,6 +1096,40 @@
       "is_new": false
     },
     {
+      "title": "Gogoro 2 Rumbler 打造新街頭風格",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRZjA4c2NJU1ZNcEJ1cHRHTEVkc190WHVwV3RROGFsa3NBckNFSGZXMXZHTFEwQVFXNVRjLTBDZWs5RDBuamVR0gFLQVVfeXFMTXdFb293dzRQU2g2RXgzZDFETmwzanF5c2tfNkZpb21fSFlhSXl2YU1mWE1YVy15LUdGRGY1UllRT3FWcy1sRUxSNkhv?oc=5",
+      "date": "2026-11-30",
+      "summary": "",
+      "publisher": "三立新聞",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "Gogoro 2 Rumbler 打造新街頭風格",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHNFE0ajdkVHFNTU9SalNYU3dTaGhpYnRGcldCMk44MEVhaDJVVWNJMk9MR2NOOVNwNzZiWm5lbWRuMmpJWkdoWE14YUJqUEZzdEZDU0xvNUZhUW9hbGI2YmZhUXc2clBnUFo3UW9Yc1NUU1RYYWc?oc=5",
+      "date": "2026-11-30",
+      "summary": "",
+      "publisher": "Motorcycles Data",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "2026年荷蘭摩托車市場：Yamaha、雅迪和CF Moto引領成長，電動車銷量飆漲29.8%",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
       "title": "From Smarter Fleets to Adaptive Networks: How AI Could Transform Micromobility, Anders Ivarsson, CTO, Voi Technology",
       "url": "https://micromobility.io/news/from-smarter-fleets-to-adaptive-networks-how-ai-could-transform-micromobility-anders-ivarsson-cto-voi-technology",
       "date": "2026-11-30",
@@ -905,23 +1144,6 @@
       "lang": "en",
       "title_zh": "從智慧車隊到自適應網路：人工智慧如何改變微型交通，Anders Ivarsson，Voi Technology 首席技術官",
       "summary_zh": "Voi 技術長 Anders Ivarsson 探討了人工智慧如何重塑微型交通，從預測性維護和智慧車隊再平衡到騎士行為分析。他展望機器人技術、自動駕駛技術",
-      "is_new": false
-    },
-    {
-      "title": "Gogoro Inc.的普通股股東可獲得的稀釋淨收入 – BOATS:GGR",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXpTQVBNSUlrVlFJc1kwYV95TkttMnVRUDZMcEZ1V3RJb1ozeV85cGZ1UExTSXdmQVNkLWp0RGxjdW5RcWxlUGREelJMX1puRk53V1RKUmUtR2FkZVVkemVoOU1JejdGaHVHcDIzSnNwRGpTMVA3WFFCMzFSazh3NGZYOTBmWWw4Nzd3LU9ibDdtNzFHbjA4?oc=5",
-      "date": "2026-11-29",
-      "summary": "",
-      "publisher": "TradingView",
-      "source_id": "brand:gogoro",
-      "source_name": "Google News",
-      "brands": [
-        "gogoro"
-      ],
-      "event_type": "other",
-      "lang": "zh-TW",
-      "title_zh": "Gogoro Inc.的普通股股東可獲得的稀釋淨收入 – BOATS:GGR",
-      "summary_zh": "",
       "is_new": false
     },
     {
@@ -1077,57 +1299,6 @@
       "is_new": false
     },
     {
-      "title": "Lime scooter riders traveled more than 17,000 miles day of Brewers parade",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa2VMMUlGS1NBVmpoejFCQzhqb2poOUlSdGZKSm9paV9ySnA0dkc0TnJLeG14OGkzSFVIQVlhZWRtWUtMNTBrUkJ0ZmRsUTBLakw1SE0wdVlFc3JiTjJqblpwS0lJRzRFMVh0Ym5sSWI2ZHY1dVdVZmxxdDdIbWhyVDd3YTNYcHMtNGRCamZzeFFHeGNkQy1rUjRvUUNLSDA4R0ctZUVWenc1WkNmY29nOWtSZlZ1ZmRhRXhMbHZhSDBUOHB5c3lDT01pblVWSnkwYlRXbVRKYlo?oc=5",
-      "date": "2026-11-26",
-      "summary": "",
-      "publisher": "Milwaukee Journal Sentinel",
-      "source_id": "brand:lime",
-      "source_name": "Google News",
-      "brands": [
-        "lime"
-      ],
-      "event_type": "data",
-      "lang": "en",
-      "title_zh": "釀酒人遊行當天，Lime 滑板車騎士行駛了 17,000 多英里",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Mamdani Freezes E-Bike Rates for Citi Bike Members at $3.65/Ride",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnRwVkFoMjF4S014V2ZhaVVjcDFSWGU4RTBvT2F5U3p6VjNxWjNpQlJMMExzNWM0LWQ4RHNyb053NFM3bFFoWWxxQXJNRmp4dlBTejJ1TUhySk5PWG8ybWx5bjB6TndTRG9wTFdvN2dXSFBFNjVPZWhXUWxNeXhnVDl6WExKckUteVdmMzNVRVVWTzQxZWZXenE3VVBjcER6d0JiZTFn?oc=5",
-      "date": "2026-11-26",
-      "summary": "",
-      "publisher": "OurTownNY",
-      "source_id": "brand:lyft",
-      "source_name": "Google News",
-      "brands": [
-        "lyft"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "Mamdani 將 Citi Bike 會員的電輔車 (e-Bike)價格凍結為 3.65 美元/次",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Gogoro 年度最狂電車盛事 「快閃太空城 百 GO 夜行」9/12 席捲桃園！",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ya3VPbXE3UVUyU0g0RjJQQVd6MWZiNjBWTjAyRTRoU2ZINW1wc3JQRnM3VFhld09RcVp4MHpUN2V1Z0p3YUU1VEkzTklXUktpMTNN?oc=5",
-      "date": "2026-11-26",
-      "summary": "",
-      "publisher": "SUPERMOTO8",
-      "source_id": "brand:gogoro",
-      "source_name": "Google News",
-      "brands": [
-        "gogoro"
-      ],
-      "event_type": "other",
-      "lang": "zh-TW",
-      "title_zh": "Gogoro 年度最狂電車盛事 「快閃太空城 百 GO 夜行」9/12 席捲桃園！",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
       "title": "London Surpasses Its 1.6m Cycling Target Four Years Early",
       "url": "https://micromobility.io/news/london-surpasses-its-1-6m-cycling-target-four-years-early",
       "date": "2026-11-26",
@@ -1158,36 +1329,19 @@
       "is_new": false
     },
     {
-      "title": "Delivery robot bullies past Lime scooter in Dallas",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GZmhueDZMLXBhMERKa0tQX2RSSVhva09NNF9tQnZyZmtrUG5rZ1J3QlUzbms1N0JfZUQwTEdSdGFmUjdSWUhVT0hpSGhaUEJnQVd2ekZB?oc=5",
+      "title": "Mamdani Freezes E-Bike Rates for Citi Bike Members at $3.65/Ride",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnRwVkFoMjF4S014V2ZhaVVjcDFSWGU4RTBvT2F5U3p6VjNxWjNpQlJMMExzNWM0LWQ4RHNyb053NFM3bFFoWWxxQXJNRmp4dlBTejJ1TUhySk5PWG8ybWx5bjB6TndTRG9wTFdvN2dXSFBFNjVPZWhXUWxNeXhnVDl6WExKckUteVdmMzNVRVVWTzQxZWZXenE3VVBjcER6d0JiZTFn?oc=5",
       "date": "2026-11-25",
       "summary": "",
-      "publisher": "ABC7 Chicago",
-      "source_id": "brand:lime",
+      "publisher": "OurTownNY",
+      "source_id": "brand:lyft",
       "source_name": "Google News",
       "brands": [
-        "lime"
+        "lyft"
       ],
       "event_type": "other",
       "lang": "en",
-      "title_zh": "達拉斯送貨機器人欺負 Lime 摩托車",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Dott turns to Revolut to attract new shared-bike riders",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU25HSWxrRWVyb3dPV2RFX2NCYUVja1c2UkFXUk1POF9sWlFIOUMyQmMtaEVaMGt2amtpdndZcUljWDBVbVFaYks3dkE2Y25UanhkOVZCMmdtUlpqUTc4dk4wZURfX3ByM1pSUWhBRldOMnZ5ejd6ZGxUekxOTWhFdWxlYktNVzViU1FwM211QlcyRlB2NVE?oc=5",
-      "date": "2026-11-25",
-      "summary": "",
-      "publisher": "Zag Daily",
-      "source_id": "brand:dott",
-      "source_name": "Google News",
-      "brands": [
-        "dott"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "Dott 轉向 Revolut 來吸引新的共享單車騎手",
+      "title_zh": "Mamdani 將 Citi Bike 會員的電輔車 (e-Bike)價格凍結為 3.65 美元/次",
       "summary_zh": "",
       "is_new": false
     },
@@ -1209,23 +1363,6 @@
       "is_new": false
     },
     {
-      "title": "From Growth to Trust: How Bolt Sees the Next Phase of Micromobility, Dmitri Pivovarov, VP of Rentals, Bolt",
-      "url": "https://micromobility.io/news/from-growth-to-trust-how-bolt-sees-the-next-phase-of-micromobility-dmitri-pivovarov-vp-of-rentals-bolt",
-      "date": "2026-11-25",
-      "summary": "In this keynote, Dmitri Pivovarov, VP of Rentals at Bolt, examines how cities can regulate shared micromobility without limiting competition. Drawing on Bolt’s experience and a Deloitte study of European cities, he discu",
-      "publisher": "Micromobility Industries",
-      "source_id": "micromobility_io_news",
-      "source_name": "Micromobility Industries Newsroom",
-      "brands": [
-        "bolt"
-      ],
-      "event_type": "safety",
-      "lang": "en",
-      "title_zh": "從成長到信任：Bolt 如何看待微出行的下一階段，Dmitri Pivovarov，Bolt 租賃副總裁",
-      "summary_zh": "在本次主題演講中，Bolt 租賃副總裁 Dmitri Pivovarov 探討了城市如何在不限制競爭的情況下規範共享微型交通。借鑒博爾特的經驗和德勤對歐洲城市的研究，他提出",
-      "is_new": false
-    },
-    {
       "title": "Voi, Dott and Ryde: Helsinki's Proposed Evening Speed Limit Would Punish Responsible Users without Making Streets Safer - Future Transport-News",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm5IM2h0azRmRllLOVB2XzRpeUZna21ja0lRTWJGRE1Jb3Z1cHoxaFBXSUdQQ0tIc0RZOWdJTnN3WFljRmktbW9JT3djamZPYWpvMVJ2WTloaVZxUjd2aC16RkRhcHpUemFmRjRMTUl5d196YXFibGN6eEFZT05NR2NoMGg1TWhyeGhlSXJqMFBLRS02Z0JzNHU0ZkdjenlNUHA0eU1wY3VhR2FpdVc4NnpUSHZzdkFqTU5LUHBnalh5NmFiSjFtLVZURDI5OHp6WExoVWE4U0xNQmFKaXJuWGpGLTU?oc=5",
       "date": "2026-11-24",
@@ -1244,21 +1381,38 @@
       "is_new": false
     },
     {
-      "title": "Mamdani's $3.65 Citi Bike cap is smart deal for Lyft, not socialism, writes Sheel Mohnot",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWktQOGpKNmdiYmozS3p0YlluNl9Yakp4N0NYd0hGalVPaVZIZDVpY2xRaGVTbTIwNlRkdHkxR1o1WUJVRmVEZ2paUUYwblBFZ3k5SnVvQ2xjX3ZxYnh0VVdGaUFkQ2oxTjlsMHUwNG85bWh4azJwWlZ6WUYxd18tcGh6TENnWVcxWmlCZzZSbzktczdZOWJEWE9mMjQtWHg3ZmFlSlliLXdweXg4ZnNv?oc=5",
+      "title": "Mayor Zohran Mamdani Forced Lyft to the Negotiating Table—And Citi Bike Riders Won",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16Z0o4NDA1eWNQOXdXYXVWRThxajhtbzhYeE5HMktfcmwzNU81UXJMQk5aOFNCbTlYUW5JYU94ZzFWbXIwb21RQ2V5ZDVDSEJCc1RVNHplOTlDS3pDNnk0?oc=5",
       "date": "2026-11-24",
       "summary": "",
-      "publisher": "Dealroom",
+      "publisher": "Hell Gate",
       "source_id": "brand:lyft",
       "source_name": "Google News",
       "brands": [
         "lyft"
       ],
-      "event_type": "other",
+      "event_type": "contract",
       "lang": "en",
-      "title_zh": "Sheel Mohnot 寫道，Mamdani 的 3.65 美元 Citi Bike 上限對 Lyft 來說是明智的交易，而不是社會主義",
+      "title_zh": "市長 Zohran Mamdani 迫使 Lyft 坐上談判桌，花旗自行車騎士獲勝",
       "summary_zh": "",
       "is_new": true
+    },
+    {
+      "title": "New York City caps prices on Citi Bike rides",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWxtLUg4ZTF2NXoxYzJxQnZ3aUZXeW9rYzRFYnFRejlvUUtxYnNNNkliS1kzbGZNTW16cTNHcnVna2QwcE1rQ2hRdU52SUJpMGUzQmtaX1U2RFBSTF9uSWtJWWZvRHI3em96THprTUZrSVRwM2xOQ29qZXVTVW1XU19mX3ZOa0FOY2pUQlNEZW9aZnVzQ2xPbVdyMFNoYzhwd0luVmN3NHnSAa4BQVVfeXFMUGZOVUFDeUoydWlEY29iU21ZMEFVaWZUeEx2VkR5QWtLcjNfeDR5YmZKbFRpOUI5eGxzeHh5ejc1cTRBMC0xMU5hY3lNeDdlTEpNaDBkWW9IY0dxZ0VpQ3JuWW53M0J6X05MdVRKejZzVEdjNnp2cDVtUTNNOVlEbjJwWG5oVmpTRktEbC1kQXVpMlRabzRNSE1JNDQ4cWstSHVWdUM2ZldoMkhKTHhB?oc=5",
+      "date": "2026-11-24",
+      "summary": "",
+      "publisher": "upi",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "紐約市限制 Citi Bike 騎行價格",
+      "summary_zh": "",
+      "is_new": false
     },
     {
       "title": "Mayor Mamdani and Lyft Cap Citi Bike Member E-Bike Fares at $3.65 and Freeze Prices Through 2029",
@@ -1278,23 +1432,6 @@
       "is_new": false
     },
     {
-      "title": "Citi Bike fares capped at $3.65 under agreement backed by Majority Leader Shaun Abreu, CC ’14",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV09aaHFHSlVRbWtFeGxnemdEZ1RZeDEtT1FqYUhsWm5va3kwaEFMWlZaX2VPZk43eDZHenJVUWFFVUV2cE8zVHdISkJuT2pDdlpROTFfbTRub3ItbHF0bGJiNWVkSWpvSjNBbU11MWV3TDBSSk5ZUi1xNXFmc0lta0pFWlZTU1pOcWdGSExFYjRwSmE5eTNBMktnOUlaR2NXTzZFMlFiLVNRdkJNNnVVS3p6Q19UOEh2T2JTQ3M5Ui1nXy1kaGpyRUh4TXFCM0x4ZkdtN3BSNm9UdXZyY1E?oc=5",
-      "date": "2026-11-23",
-      "summary": "",
-      "publisher": "Columbia Daily Spectator",
-      "source_id": "brand:lyft",
-      "source_name": "Google News",
-      "brands": [
-        "lyft"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "根據多數黨領袖 Shaun Abreu, CC '14 支持的協議，Citi Bike 票價上限為 3.65 美元",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
       "title": "Mamdani Won’t Guarantee More Citi Bike Service As Lyft Commits to Fare Cap",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFdvZ0VBdlp1V2FucXNJUTdoWjFUS3Ntc2lsbFVHUzNHMHJwUmtwNC1KQm1Ya2xLUE40TjhfZFpYN0xfNEh6S1ZaQlNYd0hpWGpZNm53YTVYUHE1T08tNjZSWGJPdk02QWI4azlyUlRISHIyVEFxdEtSY2lKc25zY0k2TEtheUdiSFRiTDNldUZDc2REeWdObVAzNkNxVUphUGkyRHR2S1FRQlEtRW9GelFuSkg?oc=5",
       "date": "2026-11-23",
@@ -1308,23 +1445,6 @@
       "event_type": "contract",
       "lang": "en",
       "title_zh": "Lyft 承諾遵守票價上限，Mamdani 不會保證提供更多 Citi Bike 服務",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "New York City caps prices on Citi Bike rides",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWxtLUg4ZTF2NXoxYzJxQnZ3aUZXeW9rYzRFYnFRejlvUUtxYnNNNkliS1kzbGZNTW16cTNHcnVna2QwcE1rQ2hRdU52SUJpMGUzQmtaX1U2RFBSTF9uSWtJWWZvRHI3em96THprTUZrSVRwM2xOQ29qZXVTVW1XU19mX3ZOa0FOY2pUQlNEZW9aZnVzQ2xPbVdyMFNoYzhwd0luVmN3NHnSAa4BQVVfeXFMUGZOVUFDeUoydWlEY29iU21ZMEFVaWZUeEx2VkR5QWtLcjNfeDR5YmZKbFRpOUI5eGxzeHh5ejc1cTRBMC0xMU5hY3lNeDdlTEpNaDBkWW9IY0dxZ0VpQ3JuWW53M0J6X05MdVRKejZzVEdjNnp2cDVtUTNNOVlEbjJwWG5oVmpTRktEbC1kQXVpMlRabzRNSE1JNDQ4cWstSHVWdUM2ZldoMkhKTHhB?oc=5",
-      "date": "2026-11-23",
-      "summary": "",
-      "publisher": "upi",
-      "source_id": "brand:lyft",
-      "source_name": "Google News",
-      "brands": [
-        "lyft"
-      ],
-      "event_type": "data",
-      "lang": "en",
-      "title_zh": "紐約市限制 Citi Bike 騎行價格",
       "summary_zh": "",
       "is_new": false
     },
@@ -1394,6 +1514,23 @@
       "lang": "en",
       "title_zh": "Mamdani 與 Lyft 簽署新協議後，紐約 Citi Bike 會員騎行費用上限為 3.65 美元",
       "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "I tested the Apollo Dash vs. the Segway E3 Go, and this is the scooter I’d pick for my commute",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTlaTXF3bEhadGhOMVZiXzlRT1VBeUdKUTNuZFFDRmIyeHAwZExSeGotVTg0NGh5dEh4RVdWd2RyQkUzY1pmMUgwX3loYmlsS2xyejVYeXNlOThaM3RtS25NbDFKVk5JVGJRam03NDNLLVZkTTZQekVZSlFRamdVMFlwU2RLLWtNcjh5MVN6cDlDMWhTT1RzTWlYVm5qaHEyYnc?oc=5",
+      "date": "2026-11-22",
+      "summary": "",
+      "publisher": "Yahoo Autos",
+      "source_id": "brand:segway",
+      "source_name": "Google News",
+      "brands": [
+        "segway"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "我測試了 Apollo Dash 與 Segway E3 Go，這是我通勤時選擇的踏板車",
+      "summary_zh": "",
       "is_new": true
     },
     {
@@ -1462,7 +1599,7 @@
       "lang": "en",
       "title_zh": "Anker S5000 5kWh 電站回到 2,375 美元獨家低點（折扣 1,225 美元），Segway Max G3 Plus 電動滑板車新低 1,000 美元，更多",
       "summary_zh": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The road to carbon-free: Inside Lime's 2026 Sustainability Report",
@@ -1480,91 +1617,6 @@
       "title_zh": "通往無碳之路：Lime 2026 年永續發展報告內幕",
       "summary_zh": "",
       "is_new": false
-    },
-    {
-      "title": "Lime catches fines from Seattle for improperly parked scooters, bikes",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByWUw3ZHFkMDhpMlRYdE1YSFhTRm9EaU03clJNWUJVM1V6dkp2czJYN0laS1pocFpfdTFYTlBvaXVJejFrLTJhdE00eXhuU09rTXRVYkI3MmszczlQRkxYdUhtT2tQYnFwZ1hoeA?oc=5",
-      "date": "2026-11-19",
-      "summary": "",
-      "publisher": "FOX 13 Seattle",
-      "source_id": "brand:lime",
-      "source_name": "Google News",
-      "brands": [
-        "lime"
-      ],
-      "event_type": "safety",
-      "lang": "en",
-      "title_zh": "西雅圖因滑板車和自行車停車不當而被罰款",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Oxford riders still pay more than Londoners despite Voi price cuts",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWRSVTA4SEN0a0lPU05qUzVHRVpQb3VIc2VodjFPcWNWVl92eWl3VWloUW5xaDVneUItWDJWajkxNkxFNEoyY1FNc2NKMFc3TVYwYTZla21fMHY3MjJfTnZRQ0tnOWI2UlpGTTlnSW5WYmZ6bU12OXZiQzV2UWdsSTcxZzdndWtuU0Y2NUxEci1SYjBJ?oc=5",
-      "date": "2026-11-19",
-      "summary": "",
-      "publisher": "Oxford Mail",
-      "source_id": "brand:voi",
-      "source_name": "Google News",
-      "brands": [
-        "voi"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "尽管 Voi 降价，牛津乘客支付的费用仍然高于伦敦乘客",
-      "summary_zh": "",
-      "is_new": true
-    },
-    {
-      "title": "E-scooter firm TIER buys Nextbike in bid to expand offerings",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmwtY0szODdmVTVTVUpIazAzYkU0TGF1WDZCNXBCT3FLbHBMNnFoRmNzOW91UENiaXpoODZsWW4yTFk0bGRlOVNoVXdLZHdtak1qaDBnNGc2c0xORGR5c1FGU2tueXRMa3djamdKQmUtaDFjdkNBU0FfMU5iLV96UmdKbncxcWtkSm1nYVZmYmcwU2xhM3RaVV9FYlNZa3N1dUUxLXhoVjNkeHZwUlpvcktsTE85RDlHSmVWS3pFZHLSAbsBQVVfeXFMUEdfS1F0RTF2eTAxMWh5aWtWTFN0RUhuSkc4LXIzLUVyMzZzeFV5ODhZYTMxaXJjSFJqM1p4VTc2SmI4bnJNNWR0MURtMm5vM2xjdmRJSlBZTF94aDhaWm03QnhiWTZZb1czM0tRZ2N2TlV3aVVUZUNiLWl2SlhIUkNfUG04V1doWG83Wi1qUjRfaDM4NVQ3TDllVnhhb1N5eEUxRDNBQmFmNVZUMnZ6RWpCZE44WEstZE5yWQ?oc=5",
-      "date": "2026-11-19",
-      "summary": "",
-      "publisher": "ET Auto",
-      "source_id": "brand:dott",
-      "source_name": "Google News",
-      "brands": [
-        "dott"
-      ],
-      "event_type": "expansion",
-      "lang": "en",
-      "title_zh": "電動滑板車公司 TIER 收購 Nextbike 以擴大產品範圍",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "BMW dreamed up the roofed scooter, now Segway wants a piece",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uTFVlNTIwekFRTlBmemtNTC00RlYwMDhDMG5fcmFSOHZqM0J6dUI2UzBjMDRIYkZ0X3o1YlppbVRsVElITFlLVndkamdidzdVRVUyVVU3LU1oN1Bkd2E0ZjB3WHJlY3ZxVlRjMG5NUWtuUQ?oc=5",
-      "date": "2026-11-19",
-      "summary": "",
-      "publisher": "New Atlas",
-      "source_id": "brand:segway",
-      "source_name": "Google News",
-      "brands": [
-        "segway"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "BMW夢想推出有頂踏板車，現在賽格威想要一塊",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Segway's Best Black Friday & Cyber Monday e-Bike Deals: Save Up to $1,300",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjV2Mm5lWndCT2l0anViM0ZxVHVBQzd1OGx1SWNsbHFsSHFPNXlZakpORFVQRzZOTkNxWlhhOU5wM0pHMzVjMnZkVGdTWno3bWtiM0p6RXhFMnF5dDhsc3dWLV9adWdVYlNrdWpuTE5JYU1JMkN2R3RrQmRTSVVwbGZ0NFBBTm9fcVhPMlZ0T243Q0E4Y0FJSUx0SHJJZ0tZOWlZUFV5Q1drN0dBSndlMUdsanVBcWNlX05PWWI5T2RNSklo?oc=5",
-      "date": "2026-11-19",
-      "summary": "",
-      "publisher": "PR Newswire",
-      "source_id": "brand:segway",
-      "source_name": "Google News",
-      "brands": [
-        "segway"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "Segway 最佳黑色星期五和网络星期一电动自行车优惠：最高节省 1,300 美元",
-      "summary_zh": "",
-      "is_new": true
     },
     {
       "title": "Rivian’s ALSO pauses high-tech e-bike deliveries over ‘software issues’ that we saw coming",
@@ -1599,6 +1651,57 @@
       "title_zh": "Rivian 分拆公司也暫停 TM-B 電輔車 (e-Bike)出貨以解決充電問題",
       "summary_zh": "",
       "is_new": false
+    },
+    {
+      "title": "Rivian spin-off Also Halts TM-B Deliveries Again as Charging Software Glitches Bite",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwUEtyclJsa0FFWWRXaURDMlNFUjdnLTRaQlZDMVJ2OURHc19hWDhFbFhZSmJwanIwWWZmUGNBOGZiMWNpeDNxcXp5NDNPSXRiQVhCemFrVEp2Wnd4YjdpVDUtNjk2Y1JoZmFfMldlRUhmVkNOaHc?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "BigGo Finance",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "由於充電軟體故障，Rivian 衍生產品也再次停止 TM-B 交付",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Rivian spinoff Also pauses e-bike deliveries over battery and software issues",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa091VG54anhhZGF4Z292b3c5Vko4M0tZeFBJaUwzakYyQXJXSVQ0LUlqSnBaSllDbU1VampTRTU3dy1ickZyR19KZ0hiaS0yMF93OUphUW0xV0hYNkhEWUdQcUwydjFveFJ2VVljeWZLTDFiTzdaTlREcWdPeWlLaEliNzk?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "Mezha.net",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "Rivian 分拆公司也因電池和軟體問題暫停電輔車 (e-Bike)交付",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "BON BAO AND YADEA BRING CHINESE STREET FOOD AND ELECTRIC MOPEDS TO LONDON’S SOUTH BANK THIS DECEMBER!",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQlV2YndKeWhiX2FHLTFpbFNpX2wxVlAwYXp3bjRBSkxTd3VRaktFcnZhYWl1ZmEzcFktUnFVRkpMZ3I1akRrcDZEMkljRVAxcE1IQ3NGVWFMZTBzVThQMl80dFREdF9nRjY4Uk5hdlo0d0lJc0NBMVRfR0ZncjVCSi1YTHBzbTMzOWtrdXNSRFBDenlVay1nT3ZJUjNsQzZxcXYyOE9Mc0JmTmJwS2RlTktXQ1FnZkpTeFczbEp0TXFxUTBIbkxZ?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "Verge Magazine",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "safety",
+      "lang": "en",
+      "title_zh": "Bon BAO 和雅迪今年 12 月将中国街头美食和电动助力车带到伦敦南岸！",
+      "summary_zh": "",
+      "is_new": true
     },
     {
       "title": "Lime to Participate in Upcoming Investor Conferences | Tue, 11/17/2026 - 08:00",
@@ -1652,6 +1755,23 @@
       "is_new": false
     },
     {
+      "title": "YADEA Unveils New GT80 Electric Motorcycle",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92cE10bWtlX2VBNC02YjFKTEpJYzczTmE1Um9vVlcwMmY4cjc0ckN2QVZNenNtY19kU0hFUUFhTTE4UHg2Z29zZlJJUVIzUXlHdWJ1eW14U1hSZkJyZEtkUFNfLW5NWjFzbGNyMjQ0RHBIMmE3?oc=5",
+      "date": "2026-11-17",
+      "summary": "",
+      "publisher": "MEXICONOW",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "雅迪推出新款GT80电动摩托车",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
       "title": "Niu Technologies Q3 Earnings Call Highlights",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmxjZmxTSEdybkZOREFPajY1MzkwblpnTGlhbWQtN24yYnJBLTc0VGxFSWpid2lsY1pSWjVvanYyQUlvSVhNd1hWRVdUdXpfMXlCYUE4QVpEQ0ZoQl9KZ0F6YTI0RHc5UmtPSHZicEtZMlNUUTh2N2VDNWZsTjJpdHNIaEUtelFxejNYUGg0OFJMZ2dQdUZTMjlyQnRqZ0dNSGlNZHctNkU?oc=5",
       "date": "2026-11-16",
@@ -1665,23 +1785,6 @@
       "event_type": "finance",
       "lang": "en",
       "title_zh": "小牛科技第三季度财报电话会议亮点",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Niu Technologies Provides Earnings Guidance for the Fourth Quarter of 2026",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTlVc0x6UnBFc2t6cEFrVkF6bEs3NEVSbUJVNjNZcHAwRHZmUTl0dVBwWXE2V0JtWFlqR3lpSmpTb1l0ZDlmX0otTVd0Z21Pam5weEs4VkNTZUE3RldINXpUZEhnbkc4U1JaUW5qYm1GQkxaTko3b1doSFRjMFBZb2dWeWthQWNjNlFQMnBLUk9lM2RxTDBweEdKWjh3SGFxTDUweUp3cGpRUFQ4bGpQdldqczhTTVdyUi1qRS14RzgwMGJvaXc?oc=5",
-      "date": "2026-11-16",
-      "summary": "",
-      "publisher": "www.marketscreener.com",
-      "source_id": "brand:niu",
-      "source_name": "Google News",
-      "brands": [
-        "niu"
-      ],
-      "event_type": "finance",
-      "lang": "en",
-      "title_zh": "小牛科技提供2026年第四季度盈利指引",
       "summary_zh": "",
       "is_new": false
     },
@@ -1717,7 +1820,7 @@
       "lang": "en",
       "title_zh": "小牛科技公佈第三季營收 17 億元人民幣",
       "summary_zh": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Niu Technologies Q3 2026 Earnings Call Is Live",
@@ -1734,7 +1837,7 @@
       "lang": "en",
       "title_zh": "小牛科技 2026 年第三季財報電話會議正在進行中",
       "summary_zh": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Niu Technologies Reports Third Quarter 2026 Financial Results with Revenues Up 1.2% Year Over Year and Net Loss of RMB 34.0 Million",
@@ -1750,6 +1853,40 @@
       "event_type": "finance",
       "lang": "en",
       "title_zh": "小牛科技公佈2026年第三季財務業績，營收年增1.2%，淨虧損3,400萬元",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian's spinoff thinks America's $51,000 average car price creates an opening for e-bikes",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTm9mdGI0OHgxU3J6YW5BNENVVGhMMnBtN05YNm1zTDdRd211OUc2QjBMSWlyTFdoM19idVN4SkRHbXlDRWZKam5hczl3WDFrV1hTY1o3eVM5TUJ2SGlJUXRuY2FLN3pCM2dGcUFCUEdQOUV5dWc?oc=5",
+      "date": "2026-11-14",
+      "summary": "",
+      "publisher": "Business Insider",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Rivian 的子公司認為美國 51,000 美元的平均汽車價格為電輔車 (e-Bike)創造了機會",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Why is Yadea stock sliding today? By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON05NODdyeDJMZC1jVWFZZHJzREZGdVpvM1lhdTZlalRqZmowY0F6VE13VjA0ZnhOaGRYbTZZNGRhS09ETFNuR01Pa3pKTFFyUnRxc1k4RjlWRDNSc0pOZmJQZ3ZSVkdhekllUmwyU2ltMk54aHJYV1VDbFk1RldCbHlQNWxZVFBsMDlUZ0ZWeDNVc29ZM2NWXw?oc=5",
+      "date": "2026-11-12",
+      "summary": "",
+      "publisher": "Investing.com UK",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "為什麼雅迪股價今天下跌？由 Investing.com 提供",
       "summary_zh": "",
       "is_new": true
     },
@@ -1820,148 +1957,62 @@
       "title_zh": "小牛電動滑板車在歐洲熱銷它的新旗艦希望保持這種狀態",
       "summary_zh": "",
       "is_new": false
-    },
-    {
-      "title": "Lime Announces Third Quarter 2026 Financial Results",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wVmgwZDdwbC12cjAtaUEtQzJvZ0dkaHd1WVpzUjlTTUNabVZMTnJqakswRWNVVmtYMGFsUUZtTENIbkl0aVhrdTIxakd6Zw?oc=5",
-      "date": "2026-11-03",
-      "summary": "",
-      "publisher": "Li.me",
-      "source_id": "brand:lime",
-      "source_name": "Google News",
-      "brands": [
-        "lime"
-      ],
-      "event_type": "finance",
-      "lang": "en",
-      "title_zh": "Lime 公佈 2026 年第三季財務業績",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Neutron Holdings, Inc. (Nasdaq: LIME) Q3 2026 Earnings Call Prepared Remarks",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiZjBzWEVLc0NxQlQ5YTFGYmRWS3hIYVlEYk93bVNySmdUbE5yc2xPbkx6aDlDVFl6RFpjelB6ZEtaMElQSFNfZGtzRE00TmVlcUJJSmx3WVZ0NjJ0MWZLV1o5UXhXMW5sNDRSMDVSMUkxWG1rQXVPMzRoam1pZw?oc=5",
-      "date": "2026-11-03",
-      "summary": "",
-      "publisher": "Li.me",
-      "source_id": "brand:lime",
-      "source_name": "Google News",
-      "brands": [
-        "lime"
-      ],
-      "event_type": "finance",
-      "lang": "en",
-      "title_zh": "Neutron Holdings, Inc.（納斯達克股票代碼：LIME）2026 年第三季財報電話會議準備發言",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Rivian spinoff Also wants to reinvent the wheel — but first, it has to ship",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1lmbWF0QW1VMUFwTVRTZXA3ZjFEQjg4SldiR0lGOGpOOUxyejNOWUNIM05Qc1VPRU9pOEhOMy0ydTJRVnI4SEJtVHMzWnA5UWtQZHhQcUtybldnUTQ1b3hFWmVhdU1MZENZRlI1eHBzM29lYzNqUUtzNHhtaC1veFBMNHM3VkFYbUNTVnRqQ0VNRURoeUpZUjFRTllZY1NUTzR3d3poWGJpcXZJ?oc=5",
-      "date": "2026-11-03",
-      "summary": "",
-      "publisher": "The Verge",
-      "source_id": "brand:also",
-      "source_name": "Google News",
-      "brands": [
-        "also"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "Rivian 衍生品也想重新發明輪子——但首先，它必須發貨",
-      "summary_zh": "",
-      "is_new": false
-    },
-    {
-      "title": "Exclusive: Rivian spinout Also was working on an e-moto project in Kenya — until it walked away",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xCeWJuME0xNnVjOG5UWjc2dDRMY055MTJIVnN6eEp2WWdyMHhLSmFSMnl0Q1FCdmVwTXdCVlJUUUM4aC1zZ254d0pLVDM0TTBsLTV6cnZBbE5NM1NkYUZjQjViRWhVZ3NDdGdXVWg4VUxfQ0U4Z1Z2dTJJMDFSelpoWnlaaUFmd2RZMk9zZDhwMGowb2xQcUNiRWZZcEoz?oc=5",
-      "date": "2026-11-03",
-      "summary": "",
-      "publisher": "TechCrunch",
-      "source_id": "brand:also",
-      "source_name": "Google News",
-      "brands": [
-        "also"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "獨家：Rivian 衍生公司也曾在肯亞從事電動摩托車項目 - 直到它離開",
-      "summary_zh": "",
-      "is_new": true
-    },
-    {
-      "title": "Rivian spinoff Also starts shipping e-bikes as production ramps up",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHRwSXowRmRwcjdPdV9SNDhoUzdFNnNFRVFRb0JVQW9TUHhORTlzRmdJd0hJTHNfMUF1ZHllckk5dHlqS2x2REhJQ2FweXlOaXlkeGVnYVlhVEpFN2IxclVJVmJRZEE5OGxoV2Y2cUVIYTRVZzAxTXhlaWpHbmxjM3BGQkE?oc=5",
-      "date": "2026-11-03",
-      "summary": "",
-      "publisher": "Mezha.net",
-      "source_id": "brand:also",
-      "source_name": "Google News",
-      "brands": [
-        "also"
-      ],
-      "event_type": "other",
-      "lang": "en",
-      "title_zh": "隨著產量的增加，Rivian 分拆公司也開始運輸電輔車 (e-Bike)",
-      "summary_zh": "",
-      "is_new": true
     }
   ],
   "_prev_urls": [
     "https://micromobility.io/news/a-glimpse-into-micromobility-in-minneapolis",
-    "https://micromobility.io/news/a-thousand-small-things-how-fredrik-hjelm-built-voi",
+    "https://micromobility.io/news/america-is-close-to-its-first-federal-battery-rule-for-e-bikes-and-e-scooters",
     "https://micromobility.io/news/announcing-micromobility-europe-2027-returning-to-berlin",
+    "https://micromobility.io/news/bolt-to-acquire-bird-and-spin-markets-in-north-america",
     "https://micromobility.io/news/designing-bikes-people-love-to-ride-the-vanmoof-approach-marjolein-deun-micromobility-europe-2026",
-    "https://micromobility.io/news/dott-partners-with-revolut-to-offer-free-monthly-rides-in-11-european-countries",
     "https://micromobility.io/news/from-growth-to-trust-how-bolt-sees-the-next-phase-of-micromobility-dmitri-pivovarov-vp-of-rentals-bolt",
     "https://micromobility.io/news/from-smarter-fleets-to-adaptive-networks-how-ai-could-transform-micromobility-anders-ivarsson-cto-voi-technology",
     "https://micromobility.io/news/how-parking-and-charging-infrastructure-is-changing-cities-marcus-adolfsson-ceo-at-standab",
     "https://micromobility.io/news/lime-bolt-and-voi-win-dusseldorf-contracts",
     "https://micromobility.io/news/london-surpasses-its-1-6m-cycling-target-four-years-early",
+    "https://micromobility.io/news/milan-plans-18k-shared-bikes-under-its-next-sharing-notice",
     "https://micromobility.io/news/new-york-and-lyft-reset-citi-bike-s-prices-ahead-of-2029",
     "https://micromobility.io/news/right-sizing-urban-deliveries-how-minimal-wants-to-rethink-city-logistics-patrick-bion-co-founder-ceo-minimal",
-    "https://micromobility.io/news/san-francisco-what-a-homecoming",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWGo3angxdV9vNGg5S3BYZXI0Z2c5a2hIaVVCc29sY1UwdGpCZFQtXzBvVzZzUk0zTDBkX0NNNVlIMXpwYVI2V0ZKQmtOQVVzRDFEeGNoX2FEdzRIVjQ3NnltQzVUSGJscVZ0eWIxdTN1RnI2aVpLc3pseHc3T0x6VGJINXJscDFzNm0yazB6NHNpX1VzdEJodGVIMjlnMDBZeGdsdjFpaHFXV18yOHNsQ2xfeG5UMUMxOHNhZFMwR2VIYUR2cGpMSERvV05kOFptOEt5dFdUamQ1M01lYTBwamtoejM0dzgxNGdrRngySU43TUxmQUdFSjN3?oc=5",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa2VMMUlGS1NBVmpoejFCQzhqb2poOUlSdGZKSm9paV9ySnA0dkc0TnJLeG14OGkzSFVIQVlhZWRtWUtMNTBrUkJ0ZmRsUTBLakw1SE0wdVlFc3JiTjJqblpwS0lJRzRFMVh0Ym5sSWI2ZHY1dVdVZmxxdDdIbWhyVDd3YTNYcHMtNGRCamZzeFFHeGNkQy1rUjRvUUNLSDA4R0ctZUVWenc1WkNmY29nOWtSZlZ1ZmRhRXhMbHZhSDBUOHB5c3lDT01pblVWSnkwYlRXbVRKYlo?oc=5",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmgxN3hpYnpmR2w5cGVTNi1WLUZqRVAxdzZfdU9RUmw3TzJWMVlQRllGT05ObnhpMS15LVdXcG5QTno5RzdONk81UDhrZjV2SEdJanQ1RlR4UDJvTWZfU29Mc2RsYjZFODlfS1NrVXNXdm9nYTFkZDk3WHRjeVFhanljOFczZ2JzRDhYWmVtODByM3o0M0dxSll0SWg0c1QxVExaSFAzblJOVXZac29tWm1WLUg1SWlzWE1Bdk5RQ1NZNjRudjlYMUZwNGlzdHBYYXRSeFNVM0VlUQ?oc=5",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV09aaHFHSlVRbWtFeGxnemdEZ1RZeDEtT1FqYUhsWm5va3kwaEFMWlZaX2VPZk43eDZHenJVUWFFVUV2cE8zVHdISkJuT2pDdlpROTFfbTRub3ItbHF0bGJiNWVkSWpvSjNBbU11MWV3TDBSSk5ZUi1xNXFmc0lta0pFWlZTU1pOcWdGSExFYjRwSmE5eTNBMktnOUlaR2NXTzZFMlFiLVNRdkJNNnVVS3p6Q19UOEh2T2JTQ3M5Ui1nXy1kaGpyRUh4TXFCM0x4ZkdtN3BSNm9UdXZyY1E?oc=5",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm5IM2h0azRmRllLOVB2XzRpeUZna21ja0lRTWJGRE1Jb3Z1cHoxaFBXSUdQQ0tIc0RZOWdJTnN3WFljRmktbW9JT3djamZPYWpvMVJ2WTloaVZxUjd2aC16RkRhcHpUemFmRjRMTUl5d196YXFibGN6eEFZT05NR2NoMGg1TWhyeGhlSXJqMFBLRS02Z0JzNHU0ZkdjenlNUHA0eU1wY3VhR2FpdVc4NnpUSHZzdkFqTU5LUHBnalh5NmFiSjFtLVZURDI5OHp6WExoVWE4U0xNQmFKaXJuWGpGLTU?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaGlvVTJVSTg0QlBmekNDRjBFejJTUm9rMUtFR2MwU3h3UXFmSUtTNTMxTWVhTGlvbzRvUTlIWUpHSG9JNjVNRnFLYmFUNmVjeVNuQUZHOG1PdGhadmo2ZzhrR0dFYlltM3FlV3dBTS15SVpKb09DV3N3eUIxa2plQVhqTlJXQTFQSHU2RFBwc1ZhWkcyQWRzLWJMWGphTmF4SUpGTUp5dFF4WEthY1ozOWhUZThqM0F0RXp3OVNQUGZrYUt2WG55LUlNNTBZalQtLUotUENBeVg1akFrdGVkUWI3elY?oc=5",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IZUxBVWpMaURCcUJob1hiTnRWcnU4aDNKUFFVTjZDMlM5R3gtb0VTQjh2b1RfVDdXeHJ0bEV6VGdMQmMzc2IxWtIBTEFVX3lxTFBlWHNtVzRkcmJIaVZlakowNkdzRml3NExhSjJzYkJLSGJ5TERKYVc2U2lvZTIweXpPOWJlb1JRTEtZRmtMM2VfSzVKbXc?oc=5",
     "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pSXY0RW5Nd2NJTnhkRGppZ0hWaXhzdTZTNlVmZDhtZHZUYTVtODQ2ZDdSY2RHcm9DNkFpclZvWkI5ZXQ4VDZ6eg?oc=5",
-    "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBNFJqTVZORUUtUUJxUmJzN2gzYm55M0NDQzdwb3ZHQWg3X3BWRk9KVDMzSEQ4OXY3WUwxMUtXTnlkbVRQYjhOatIBTEFVX3lxTE5xUjVHdjNlRmRwM204SW9YV0Q4YjQxSy1nWWdJbW9mdDZuNDdoWXo4WFlVclBBWndhaGc3VWFRNTdXSGxicE00SG0telo?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wVmgwZDdwbC12cjAtaUEtQzJvZ0dkaHd1WVpzUjlTTUNabVZMTnJqakswRWNVVmtYMGFsUUZtTENIbkl0aVhrdTIxakd6Zw?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ya3VPbXE3UVUyU0g0RjJQQVd6MWZiNjBWTjAyRTRoU2ZINW1wc3JQRnM3VFhld09RcVp4MHpUN2V1Z0p3YUU1VEkzTklXUktpMTNN?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDenF2bUVCbDBuaTBDVVpKcWg2OVV0dUhmYlJGX2NUNUNyZEVjcEVVWS1VNUhGTXlsTWVieXd1bDE4cjl0RC11VjhmTlpVUGlYUWxj?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GZmhueDZMLXBhMERKa0tQX2RSSVhva09NNF9tQnZyZmtrUG5rZ1J3QlUzbms1N0JfZUQwTEdSdGFmUjdSWUhVT0hpSGhaUEJnQVd2ekZB?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16Z0o4NDA1eWNQOXdXYXVWRThxajhtbzhYeE5HMktfcmwzNU81UXJMQk5aOFNCbTlYUW5JYU94ZzFWbXIwb21RQ2V5ZDVDSEJCc1RVNHplOTlDS3pDNnk0?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFByWUw3ZHFkMDhpMlRYdE1YSFhTRm9EaU03clJNWUJVM1V6dkp2czJYN0laS1pocFpfdTFYTlBvaXVJejFrLTJhdE00eXhuU09rTXRVYkI3MmszczlQRkxYdUhtT2tQYnFwZ1hoeA?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUXVJSjl3Mm5YWjNTdGdLZ3VmOE91TjBVMUlKQXFTZVNrQTBzU04tbnBZajJhWkF1cHdhSkRYTmNSNjBPd2xNNjRQS2R2WXhZcTc5c2NxX1BsZ3V2Rkg2eGhBekNtbGYzcldmMjZBVlRLQQ?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9uTFVlNTIwekFRTlBmemtNTC00RlYwMDhDMG5fcmFSOHZqM0J6dUI2UzBjMDRIYkZ0X3o1YlppbVRsVElITFlLVndkamdidzdVRVUyVVU3LU1oN1Bkd2E0ZjB3WHJlY3ZxVlRjMG5NUWtuUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE92cE10bWtlX2VBNC02YjFKTEpJYzczTmE1Um9vVlcwMmY4cjc0ckN2QVZNenNtY19kU0hFUUFhTTE4UHg2Z29zZlJJUVIzUXlHdWJ1eW14U1hSZkJyZEtkUFNfLW5NWjFzbGNyMjQ0RHBIMmE3?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTm9mdGI0OHgxU3J6YW5BNENVVGhMMnBtN05YNm1zTDdRd211OUc2QjBMSWlyTFdoM19idVN4SkRHbXlDRWZKam5hczl3WDFrV1hTY1o3eVM5TUJ2SGlJUXRuY2FLN3pCM2dGcUFCUEdQOUV5dWc?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHNFE0ajdkVHFNTU9SalNYU3dTaGhpYnRGcldCMk44MEVhaDJVVWNJMk9MR2NOOVNwNzZiWm5lbWRuMmpJWkdoWE14YUJqUEZzdEZDU0xvNUZhUW9hbGI2YmZhUXc2clBnUFo3UW9Yc1NUU1RYYWc?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE43OWFZNGE0Z2FzT2dSM3dZcGttaEdET1o2NUFYcG9kbUh5R09WOHRORE96TlFnUDg1bnlMSXhKUmtvN19jR0ZCV2ZidHUxOVQ1WmdJOVdXT3dPQmJZbXE4NFU3N0dsOEV0OE1ueWcxejVaYmdXMlpZNg?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vM1p2UlVjMkNmMURZOFhJRjgyVnp5TnFkNGZxRkdjbGZzNEViVDJlcWZKU2lxOTM0TWZLN1JsaGZIMDZPVHlLRFU1eXdMY3dLaVAxcVVXTW84bzVzS3JCcld0YUZTRXFDckVjaDhJMmxiRXY1MEsxbw?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdnhsT2lwUVBlR3k4c3NtaTZFYVUtZ0JtQ1JEVWtUUENMYXZIMnNNTml0cG81aS1oNG40bW9xajZqeVRXcUhrZ3NBeDNSX0pZZmQ2Ulk4ZjZUOEZscnJmUXRPTl9XT2ZJb2tzNlUyY29Kc0hzV2xjaU93?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YZ2EtYVRZTEZma3BON2hxVElHYkJsYXBIbkd3RGVGcXR6REVndXM1Mk5QSy1SYUVjUC0zb0MtS1lCT1JGcV9DV2dUSnVFTFNtQjg0SWw3a1BXdHFNOVVYQ2pIeThvUHVaVG5MbmpJdEQ3RGFOdXdGWA?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeklPaHIyRFZwdGlyVllhU2QyQVdMUm90QlBOaWI2bGZHR3BKUmMydkhnUU5BWnFYU0plYlhlNmk5MnpNVm5kNUw0cU1EZlNTcFZkbFNSUkZYRnUwSGVnaEFwWDNjUk55a1c5cXFzb3lQMUJEM0xDN2lReFMtcDg?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MNEQ4R0RHalZvVjdwTEtEN2g1Q0dMcS1Fek9CRHJBdUh3Z2FqYUh0N1ZodlBNTFZIYmFVOHpvbkxZaEQ3NEF6MXIwN2UxSlZtamdvSkFvRHF2cElIN1dIM3l6NFM3bXZRUWZuSlFza2I0TE1BVFNoWkY4X1I?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiZjBzWEVLc0NxQlQ5YTFGYmRWS3hIYVlEYk93bVNySmdUbE5yc2xPbkx6aDlDVFl6RFpjelB6ZEtaMElQSFNfZGtzRE00TmVlcUJJSmx3WVZ0NjJ0MWZLV1o5UXhXMW5sNDRSMDVSMUkxWG1rQXVPMzRoam1pZw?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYzBiTm53UnZyUHlXVmxEMHJDcTNsNGZMUmZac1RCTVpMTU4zOEpIWFdxU042M0lXVTN3MFNsS0R3SnAyRXZuV0tjRU51RjBZa0FHMDBLMmFoMUhkank2bEZpOGVsMVJyek4xODlEYV9Bd1lmSzVIenlHWm5TeERXQzd3?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxONjRiUF92RmZRVVRwNGJ5NDNUX1k3LW81UW1nVWVXLXVhdjkyN3U0REt5UHVpUlFacHF5Z0d5Sk9NWW9mb05QZVdlRXk3cC1BM0NrY05sbkxXNk0zWFVOMEZUNFRMQ09PdjdVdVM1RjFWVTBVVlpKeGd1OWdCbEJrcWo4TQ?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3RyaFNDczZna0VaQkhJT2l0NWtmbXFLZVVibVJuU2dad0tWb1hyUDQzTzFnemxWdlVqX1lrYTJ2ei02WXFYQV9nU2JjZWZyT0JQbXFraTQtN0NnQk5JaV9ybE1JVDFRWjFGaG9nZ0VleTNsd19MVU5YTG03TU1kNVZxYw?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHRwSXowRmRwcjdPdV9SNDhoUzdFNnNFRVFRb0JVQW9TUHhORTlzRmdJd0hJTHNfMUF1ZHllckk5dHlqS2x2REhJQ2FweXlOaXlkeGVnYVlhVEpFN2IxclVJVmJRZEE5OGxoV2Y2cUVIYTRVZzAxTXhlaWpHbmxjM3BGQkE?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcks0cVhGSU5XTk9MY0FsLUhadW56MHFKMFpsQ1hZUlZSN2x6eEhlTzIzUnRmMDFuM0xXQ090UFJZYUhPMnljOTdvaGdSUlBRaGF3SHV6dnRQcVRqQzA0eWxPOXo4WGpaTklxRDJuU1J4Y3lHUkoyblJyR0tYSFp1U1FrdmhZVllL?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXZqck9hQWtKZE1HRnFiQ3d2MmpyRDhXZ2ZhcWIyM0ZKb0g3Q2hPWWFVWXdtOE53b0lvOXNHeGFmRlIwQmxRMHJ2anREYmc2MkR2MU1wOFhXMUxKV0lnUDRjOU9zcWV0eWJMVFhjaEo1eXM5SktBSElaQzZwWThjcm4yd3J5SGhEQWhJ?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM3V1V1JQV2V3bGJIejhKRHptVlZOMDF2aXR6RUhGLWdnX0dmS3l2Z0NBMEZwcDduVllxUW5mY0l5OFBYUE5iWFN0Tlpua0YtV1BISlpYcFU1aExXVTNyWExPOEtVcnlFcjNFT09XQjhDOUZpTkZPUFZKQkNra0tWcnN3d2VJU2pIT3U4eXhB?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1h3SGdnRUJwMFF4cVJMcVlVYVVNZjhYV3F2Rm5oSWZHS21Lc21ZcXJSVHRJTHZmLWdEUHVreTJzOHQzZ25tUW1HV21mYWI5WjdZUWhHbjU5c2p4Y1kxQ2lFZGxzVUhma21SQnJxdUVWT3NmWHBtOFNqY2EzcWpvYmNOMFFITDRpRGFTTGNyVQ?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVlzMUdzYUV4TDRZZzVKbTVpOUc4a2JoSlllYWlCZnpycm1LbHM5UTJfVWF4NjFibld5UUFtRllvWFVjMHU1Y1RHOXVRMkxHcHJpR19VSFFRc2FJcWhOTVY5SFpDcUVOT0VnVnd3R1c0YzFnY19CRTZUTGVESGZIdEFMMklzdGg4ZlhuX2VERk8?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWJoVWZUaVViTVF0VEtkVV9RVVJ6WlRDeTdkT3dNSGhUOGlidGc4R0puekpXTDF3V0JtVWJzanN5bHc5djhTUWpmLVVKTmRIWUFHZXVIV0Rab3Y4RjlTN2tVWGVyQktyYkNiMEMtc3JSMjY2N0N2Wjc3TENWc09mOGJoanNxMTY4c0hOdm5iTU41ejDSAZgBQVVfeXFMUHlqTkxobXNjQnMwNUIzZGJkUGkxeUJVRmJtUzk4Q0tHeEZIOEU3b3FyMjZmZGJsV2Jtbkd5bC04QlIycHQ0Y1ZkV1pnWGlSdUF6U3o3LUJDX2p4MWpmMTBYM1BqdlZHS0JWS0pEaENPV1NRMWN1dzFaMHdnbGNOd2xXSDlMZnc4dUdzR25uNkExV1hqU3l5Vzc?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWRSVTA4SEN0a0lPU05qUzVHRVpQb3VIc2VodjFPcWNWVl92eWl3VWloUW5xaDVneUItWDJWajkxNkxFNEoyY1FNc2NKMFc3TVYwYTZla21fMHY3MjJfTnZRQ0tnOWI2UlpGTTlnSW5WYmZ6bU12OXZiQzV2UWdsSTcxZzdndWtuU0Y2NUxEci1SYjBJ?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU25HSWxrRWVyb3dPV2RFX2NCYUVja1c2UkFXUk1POF9sWlFIOUMyQmMtaEVaMGt2amtpdndZcUljWDBVbVFaYks3dkE2Y25UanhkOVZCMmdtUlpqUTc4dk4wZURfX3ByM1pSUWhBRldOMnZ5ejd6ZGxUekxOTWhFdWxlYktNVzViU1FwM211QlcyRlB2NVE?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxONlpxdmpldzZtYnlsZjJXX2paXzVQM2dFT0ZJdk1ESDNLd09md3FFcDF2d3ZZZkNPWklneUJ1Q0cwa1JTeGNDSVF4SzU5SF9lazRQUVpaenRLUWpWaFJrWjdsSWl4SDVRYTdyejMtX1lqV1VYdUplNmpuMVdzVm1fRjZ2bExKNlY3aXBXSmdxR3BPUG9SRGc?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHZUSkx1X3R5eTlvQmV6RTZRUzlhWkhFZ3lxdzdIRHM0WkxJX1d1SWZaSzA5bm8zTXlqWGU3Z3lhOHVGQlhTWWdGZm1aNHAzUFRRdE1qS2l5WW45bVZIb0hnRmtIYnhsLTVlRFpwQmVIUTRoUW5WNnhtX25WNjFJUzF3RGVwTEM1cG1LcmVUYUlwdmRILTlJ?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXpTQVBNSUlrVlFJc1kwYV95TkttMnVRUDZMcEZ1V3RJb1ozeV85cGZ1UExTSXdmQVNkLWp0RGxjdW5RcWxlUGREelJMX1puRk53V1RKUmUtR2FkZVVkemVoOU1JejdGaHVHcDIzSnNwRGpTMVA3WFFCMzFSazh3NGZYOTBmWWw4Nzd3LU9ibDdtNzFHbjA4?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxON05NODdyeDJMZC1jVWFZZHJzREZGdVpvM1lhdTZlalRqZmowY0F6VE13VjA0ZnhOaGRYbTZZNGRhS09ETFNuR01Pa3pKTFFyUnRxc1k4RjlWRDNSc0pOZmJQZ3ZSVkdhekllUmwyU2ltMk54aHJYV1VDbFk1RldCbHlQNWxZVFBsMDlUZ0ZWeDNVc29ZM2NWXw?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRENMT3gxUUhidy1DNDhldlBIMzhwN2paSFZDVUFKMXlOTEtwd2g3UjJQWEVEN1R4Q1g3ZEJydlNEb3Z0cDVCUkd4R29IZ205dVc1VkdQYy0yMXhGQjRrbjBHVW9tN1JyWW5vZWZfWWV5eVI5YXF3LWw0LUsycWJJMWdZSjhDMVRuY2hrV1BHeXRuTU9sN3c2Tg?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUpPMGdrd0ZtUnNxNGR3bXJHUW9CZmxsY3ZwcGwxRW1zeWhrbnNOOTBmaUh6YmpwaEdsMGlvZmVRM1N4OXYzUFVNVXNJNnVac2hCYzB1eGNsTDhjVXhlWDVMTGp2ZXdNLTMxX1hLTm9saTV5LWl6MzV0NkNnRnhLQmtQVWpWRzlLb0pDM2Jld2xQY3JmdWpoMA?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVRhNjhjQ2hjUFBYUXN2TFZyb01aaWtsSzQ1TE9OdlVZb2RvMnh5WjVpREs1R3lmbVZZeXpLT1ZyWWFHRkEzS0E4RUg0UFNrTUh2WGhhR0t6UGdxck0wUkhfSmJIdE81R1MyTHRpWkh2X2FyQ01KQkxsRE9yUDNjVDJkazZZR09KZHBhUjNSdzZjWkR6ODlzYmVn?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGVQU0hvdER6VEcybFpTT3NTa2lWRkFJalZBR21taXQ1V0Q1a1ltLXFqV2V0UHJvYzg0THBEUUE4dUZGd25PejNOblQtZ1cwMURtQldFOFhJdVVnczRLc2NHQzZqdXd4TVBTTXV3UFdPTnZ3M0N2aDdhREtWekF0TWU1ZDg1MWhlVHU0Z1daUTFpUnU0YjEyNzJuTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVg2SUxlTEhwaGxhQmJUZF9sQ3QzcFZQN0ZTaVpPXy0wdG40V041QTJ5UWcyekhaQnc1QWZvVm1WRDFJRFdha2VwVThFOFlBczA4cVAwdS1ScjJIRkJfNWNMVXZ2UmFBdWJwcXVCamRSMDhJSjdIeDdMeDJURUxmLUFDejUybUhLbmZ3MGgtRUFtVzJyc1dIbHEtNEhGWF9Da3hJeQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVowbFNVVWRoLWtTSzNEWXg3YkFZMURNTlRNeTJhc0dFdU5SRElsOExHWXFyOWJSWllmT1ZfTG45ZzRuX2xiT21tSy0wVEZpZ09hSFdGdGlyYURjbkFKVzNhSkdmTndqbWpZdlhDNFJrNzV6aTZkM05qTzdHbWhyQ1NUY3UzRXRLMDU1MUhIcTFKRWwxS2l2V0V0aw?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVp4NHA3RGJPNTF6bWdXeGFwWWM5S0pjRVJldFc2aHQxcU9xMWtrd3dsenBCOWdPWUJvX0tDRDFEbU9lVE9lWFluVHdOLTFKaUxnVUNFYjB4UGxGYU5NUVF4SFBJUWhnOWdIQmdpYTJFcG1yRlFaXzV0ZTU3V1RxTVVPcG41dnVFaDZrbTNmbUk0ZFZtYnc1UE1YZ3k?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xCeWJuME0xNnVjOG5UWjc2dDRMY055MTJIVnN6eEp2WWdyMHhLSmFSMnl0Q1FCdmVwTXdCVlJUUUM4aC1zZ254d0pLVDM0TTBsLTV6cnZBbE5NM1NkYUZjQjViRWhVZ3NDdGdXVWg4VUxfQ0U4Z1Z2dTJJMDFSelpoWnlaaUFmd2RZMk9zZDhwMGowb2xQcUNiRWZZcEoz?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnIxdEtHUVo5OU9id2E5ZmJZZU16bUtZTUw5RU4yMVRFRFFydnIybXo3Nl9SdUZDM2Uta2Rmc0h5WnlhYXFsVDRtWjJxYmsyWmFPMThaQnZoalR2MTB3cWJvZXVGR2U2QmM3akFoSHlaaFBTdFdZMjBkY05SZUV0bDUwb0xPQTB5cUkxaDdWcmtMYXdZaWI1Um1yd1ZJYWQwREI0cjlB?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnRwVkFoMjF4S014V2ZhaVVjcDFSWGU4RTBvT2F5U3p6VjNxWjNpQlJMMExzNWM0LWQ4RHNyb053NFM3bFFoWWxxQXJNRmp4dlBTejJ1TUhySk5PWG8ybWx5bjB6TndTRG9wTFdvN2dXSFBFNjVPZWhXUWxNeXhnVDl6WExKckUteVdmMzNVRVVWTzQxZWZXenE3VVBjcER6d0JiZTFn?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1lIV05FcW9sak9fN1NpbmRWbjlBTUdrQjBfYXJsRFlxMDBrS0c3cnFrbW95N25lM004N0xyQl9PSUNlcVptdXpENlRsY3hfSHF0UUowdlVxRDdBa3ROdTUzZFhYMGZwR0NCM013UEF6MUstOTE2dmV5NEpYQjBiaUhRelJkcW9zcFlLWUg5OUkwNzBGRWQxZXhaMmRMLVJtWFBDNHhONA?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHM4Sy11MDVFWlFlYm04U0k0ZzJBNlBQTDd6UDlNcmVTdllCZlFmWENIYXRJd3pSek0xWWsyY2FXTUxiX2RDVzM1ejhmZWxWYXYxRGJPYWhfSGZRTjBwS1YxdHZfS2RIcGdjS3RHbTgwSXRObkFFWWx4TE5fT1NRVkFhT1ZCekdDTXdNazlBLW00ZlJSZVNjQmZXYmRvM1E2ZFhGUmNmdw?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWxtLUg4ZTF2NXoxYzJxQnZ3aUZXeW9rYzRFYnFRejlvUUtxYnNNNkliS1kzbGZNTW16cTNHcnVna2QwcE1rQ2hRdU52SUJpMGUzQmtaX1U2RFBSTF9uSWtJWWZvRHI3em96THprTUZrSVRwM2xOQ29qZXVTVW1XU19mX3ZOa0FOY2pUQlNEZW9aZnVzQ2xPbVdyMFNoYzhwd0luVmN3NHnSAa4BQVVfeXFMUGZOVUFDeUoydWlEY29iU21ZMEFVaWZUeEx2VkR5QWtLcjNfeDR5YmZKbFRpOUI5eGxzeHh5ejc1cTRBMC0xMU5hY3lNeDdlTEpNaDBkWW9IY0dxZ0VpQ3JuWW53M0J6X05MdVRKejZzVEdjNnp2cDVtUTNNOVlEbjJwWG5oVmpTRktEbC1kQXVpMlRabzRNSE1JNDQ4cWstSHVWdUM2ZldoMkhKTHhB?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmxjZmxTSEdybkZOREFPajY1MzkwblpnTGlhbWQtN24yYnJBLTc0VGxFSWpid2lsY1pSWjVvanYyQUlvSVhNd1hWRVdUdXpfMXlCYUE4QVpEQ0ZoQl9KZ0F6YTI0RHc5UmtPSHZicEtZMlNUUTh2N2VDNWZsTjJpdHNIaEUtelFxejNYUGg0OFJMZ2dQdUZTMjlyQnRqZ0dNSGlNZHctNkU?oc=5",
@@ -1969,22 +2020,21 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1lmbWF0QW1VMUFwTVRTZXA3ZjFEQjg4SldiR0lGOGpOOUxyejNOWUNIM05Qc1VPRU9pOEhOMy0ydTJRVnI4SEJtVHMzWnA5UWtQZHhQcUtybldnUTQ1b3hFWmVhdU1MZENZRlI1eHBzM29lYzNqUUtzNHhtaC1veFBMNHM3VkFYbUNTVnRqQ0VNRURoeUpZUjFRTllZY1NUTzR3d3poWGJpcXZJ?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVR4S1JXQ3k1cHktVm54NFFrV3RSMlJZQjNyWWVxNUkwdjdvNHJJUzZieU9VdC1TaHNwek9FakJTcDY0ZGRydlk3RklOYmd4d3B4TWpQMGM0NjI2RTRBVXFhTnNfZTYyd2ZuRElHdDVqY3BGakFhRTRBT0hNblV1WTVmeEt0cTZuVkx4SFE1RGhrOFdSOGtjRlJrWnZuX1JrUlQtcWJpWXpYM2RXSUE?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWktQOGpKNmdiYmozS3p0YlluNl9Yakp4N0NYd0hGalVPaVZIZDVpY2xRaGVTbTIwNlRkdHkxR1o1WUJVRmVEZ2paUUYwblBFZ3k5SnVvQ2xjX3ZxYnh0VVdGaUFkQ2oxTjlsMHUwNG85bWh4azJwWlZ6WUYxd18tcGh6TENnWVcxWmlCZzZSbzktczdZOWJEWE9mMjQtWHg3ZmFlSlliLXdweXg4ZnNv?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR1Fha21OTVdjWXFITERlZWhQZEdmSGZBUnprc1BGb0kxaFliZGNrMmtVTVR3ZXh2ZW4tQllSeHRpMzVYLWc0MDNMWlpYYXgzQnZLaWYtb285RDdHbEo0RTNVdW92bFRtZ2dwRHNIYmU4ZEVGTFYyUy1CdEVnLVdjWGFkX3Z0eGZiNGViWTRsVFFEVk5abElzamxXMTBJbnJEUU9NenVfS2RnQ1IzWDg3dg?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjdaWHI1VkJLdFlmRXpVYnowSWZlbXRNMmRaeS1NbFZoVWZtSnRuMEZHa0xPOC0ydUlBQVNyWFRQQ2QxSEJqQW9ib0dRZkJPSlF0NWVhTE9yeGpLZkU4cE5CZmVVellxV2ZDT3QyOHRVS2o5Y0w5T05Pek1zTzB0azdKOWRjdk1aUnF3THlOeGpZUkF6UzJkZXRYdC14NlpBUG9mRHVIUTFRb3dHXzlfWA?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUo1TmhKenFJVkxocGRoMUJSaHp3Sl9NSkxUcFRRNmlBR1k3azZOOGJjN0tRZk5iSlFvS0NJLU9KeWw5SDBZYmdwVFFRSWx1VjZUT05LcERsdmo2YjZiM1pyUWp6cS14eGFGVkFwMVpULXRxNVVZN1NCa3MtRlJrdllvaHZ1d1Via3RsQXhUVVdUcmpZRHdyVjJZNUx3aE1LUmdndmQ3Y3JZR280TnFhWkZ0OA?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFdvZ0VBdlp1V2FucXNJUTdoWjFUS3Ntc2lsbFVHUzNHMHJwUmtwNC1KQm1Ya2xLUE40TjhfZFpYN0xfNEh6S1ZaQlNYd0hpWGpZNm53YTVYUHE1T08tNjZSWGJPdk02QWI4azlyUlRISHIyVEFxdEtSY2lKc25zY0k2TEtheUdiSFRiTDNldUZDc2REeWdObVAzNkNxVUphUGkyRHR2S1FRQlEtRW9GelFuSkg?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazBwSUZibVRfTERpaXdFY3NaTlVicExXQUw1RzVwUTVvX09lRUtnODRjWGRUMTJzTV9qaTB4enF3MU8zYk1nUWFvU1lyYktuMDZXYnVjVDl2SFRBWDU3S282eTNGbnBfbWFmenVCQW40dURhYnNSU3NySWs4SjdJUXZ4cWE5d24tUWlpVldfQWxqOFliWFNTMnNvV01FZi1sbzBMM3VFcEVzdk54bXdLY0ZxM255dw?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJrTHc2T2lHeGJWYlVQNVF3RXpndG9zSVljTXB5QUZjQmZ4QnFFY3RGRE9ITVRCZndZc21WbzRua0ppVGI2WDJWcXAwNWRaT2dTMGV3X2FJcFBDNU5LZXp3ZnlPaVVOWVYyd1d2b1RlRkxvRG1fc3JST3lqTmUwMVF1Zm4wcFY5aWZuc1VxX1ZObDVEVlIyb2xtdmU5aDE0VmczMFhRY0w1VFhZcEhoU19pUUhVX1hu0gG-AUFVX3lxTE9uR3ZaX3hTM0tSOHA5VDFtbnhBNFFQZjFrZjJPaGpiNFEydHJzVXotcEVoNnE3bDZuVW1RQ2hWQmpPcG4tWTRTNUdPaURxM2NxZGVaWXZ5eFQ5RHF2SDZZUXp5bUw0MGN5aDZ0cHdxdVpjYmV2emtIQ2Itd3ZuSFhBNGRfRE1iYmFybVg2SFFMdUJiUVV2a2RsNXFnVnpSaHVRY0hhS3BvNkVtYzl3V1BtbU05azlnSHBlNGpvaEE?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVZRVkpzcVlMOVJDaTVRSUxxNGtPc3F5YlRPekxmalYyVk5wOFRybHFINy1zVGFKZDlCUTdndEYzbENjSWRUT2dPcEU1VEdsY1Q3SlNSbnh5RjdWdlVBajhWYVF2Rk5FRUk1TW80RFFPOTUtd0pGLUw0TGMtRmdvQ090VHVkT05IVkFoWkx4NFpWN1Y4d3c2cWt1WVFFcGFEOGtJMWxkRHZDYWhxTmFZSGo3ZUk0UlFMa2c?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUt6SFQ4c1YxU2ttYTNDQlpuVGdjaHd0Tkpya01Sd3lEc2xFSi1Bd0JLV0kyal92RlAxR0FKcF9UODhseG45WWE2QWwzVWV5UzR5amt2Ylo0ZF9PRjJ0V1pwQlgxX3RCTWs4UEd6aEZieDZnbWN0dmFhOTdTWVppeGV2S3hZd1FFTVBNUmdYaUZlQ2E2bURoWHpiTjF1bjdlX3h6elJ4NkNGTjN0am51TUh2dDJJdnMzS0hn?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDRWQV90LUM4RnZ5TlJIQXZxZ0ZLV3pPcThrb3Izby1fTkdQaVd6RTNrWWctMVp5bTdmamdyRU9yYXBPTE1UZGZVS2dORnBKMXZlRXZNR3FxVlZ0WUxmTHRINmxDMUpCLUl1SGF4aEJpMG82ZzFfNFhpalhsYnBPbUdJeTZDUnVqZEtCUGF0LURfb1pBcFR1bVJGd252clc3TVRKNzd5czBwaEtob2RhbVQ4bk9GSVNyM24zZDJRTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmwtY0szODdmVTVTVUpIazAzYkU0TGF1WDZCNXBCT3FLbHBMNnFoRmNzOW91UENiaXpoODZsWW4yTFk0bGRlOVNoVXdLZHdtak1qaDBnNGc2c0xORGR5c1FGU2tueXRMa3djamdKQmUtaDFjdkNBU0FfMU5iLV96UmdKbncxcWtkSm1nYVZmYmcwU2xhM3RaVV9FYlNZa3N1dUUxLXhoVjNkeHZwUlpvcktsTE85RDlHSmVWS3pFZHLSAbsBQVVfeXFMUEdfS1F0RTF2eTAxMWh5aWtWTFN0RUhuSkc4LXIzLUVyMzZzeFV5ODhZYTMxaXJjSFJqM1p4VTc2SmI4bnJNNWR0MURtMm5vM2xjdmRJSlBZTF94aDhaWm03QnhiWTZZb1czM0tRZ2N2TlV3aVVUZUNiLWl2SlhIUkNfUG04V1doWG83Wi1qUjRfaDM4NVQ3TDllVnhhb1N5eEUxRDNBQmFmNVZUMnZ6RWpCZE44WEstZE5yWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeEY5NkozTVRtdHQwMENiTXE4YnB3YjVhYU1pb0RBdEVYTGVKVW44bzEyTFp0ckluUTZNLW9vVmZYY0VkU0Rzc3ZEZG43TnY3WHlsZ1JlbTR4R2t2Qkd6Z2ttRVRjNEVKcDFRYVVKWjVPaEtsTHd3Vk5OVmU1RHFPZWh5X2l0ZVRRVlBvXzdWOFJ5a0dMSzdpZkhuQVpLMnRGTDNmaWtYOG9aN3dVVmVCbnhaalhheE1lc3JZN3QzSVdFeU1k?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWW1SWHg5cXZKUmttY3lnT0dDcjBVdTdjUEJJT0VPMFphMHBWWGcwQzhaSHAwNWI5cFkyZFQwNmlsY0p4SmxRb0NLbVc2cE1aLWFEbzRsSnNiM0luZHV4anpXaEhnTHZSNGFCazZVWGJncnI3eXR2VF9teWY3dGZRalV1c2JDelpCRVBDM1NNSlFFTVBBQU96eU04eXItVndLRENhYnRULVdFUXF6YUlLbnpDeFV6NnhUeTVYUU92UkkxX2tYMVE?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjV2Mm5lWndCT2l0anViM0ZxVHVBQzd1OGx1SWNsbHFsSHFPNXlZakpORFVQRzZOTkNxWlhhOU5wM0pHMzVjMnZkVGdTWno3bWtiM0p6RXhFMnF5dDhsc3dWLV9adWdVYlNrdWpuTE5JYU1JMkN2R3RrQmRTSVVwbGZ0NFBBTm9fcVhPMlZ0T243Q0E4Y0FJSUx0SHJJZ0tZOWlZUFV5Q1drN0dBSndlMUdsanVBcWNlX05PWWI5T2RNSklo?oc=5",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTlVc0x6UnBFc2t6cEFrVkF6bEs3NEVSbUJVNjNZcHAwRHZmUTl0dVBwWXE2V0JtWFlqR3lpSmpTb1l0ZDlmX0otTVd0Z21Pam5weEs4VkNTZUE3RldINXpUZEhnbkc4U1JaUW5qYm1GQkxaTko3b1doSFRjMFBZb2dWeWthQWNjNlFQMnBLUk9lM2RxTDBweEdKWjh3SGFxTDUweUp3cGpRUFQ4bGpQdldqczhTTVdyUi1qRS14RzgwMGJvaXc?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQlV2YndKeWhiX2FHLTFpbFNpX2wxVlAwYXp3bjRBSkxTd3VRaktFcnZhYWl1ZmEzcFktUnFVRkpMZ3I1akRrcDZEMkljRVAxcE1IQ3NGVWFMZTBzVThQMl80dFREdF9nRjY4Uk5hdlo0d0lJc0NBMVRfR0ZncjVCSi1YTHBzbTMzOWtrdXNSRFBDenlVay1nT3ZJUjNsQzZxcXYyOE9Mc0JmTmJwS2RlTktXQ1FnZkpTeFczbEp0TXFxUTBIbkxZ?oc=5",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOG8tMjlTVlpfb2JsWFcyS2MyeFc4VjRWLTNlUXVhTFFwNDNFb1cxQV9CSXFPSlA5TXFzdmJjUm9CYWVGaDNYa1pMTWlPM3hCMTAzQVpBcEFpR0xaa3ZVSng4VnlZZVJ4dHR5YzhkampNSG96OXY5c2F2WHZDNzBVUGZZTWNwX1Jwb04zREUtU1EtZkxqZEJlcjJ4OEc5TWpOejJ3TUc4ekRXcUJpSEZnTkxEeXA5YVd0VC11Yk5SRTRfSjdhWHlKZVJDdEhrdw?oc=5",
-    "https://zagdaily.com/featured/campaigners-call-for-mode-shift-to-be-central-to-uk-climate-strategy/",
-    "https://zagdaily.com/micromobility/london-hits-2030-cycling-target-four-years-early/",
-    "https://zagdaily.com/people/the-missing-piece-in-londons-shared-e-bike-revolution-rider-training/"
+    "https://zagdaily.com/featured/bolt-agrees-to-buy-selected-bird-and-spin-operations-in-north-america/",
+    "https://zagdaily.com/micromobility/more-cyclists-could-make-london-roads-safer-review-finds/",
+    "https://zagdaily.com/zag-air/archer-completes-acquisition-of-boeings-wisk-insitu-and-skygrid/"
   ]
 }
