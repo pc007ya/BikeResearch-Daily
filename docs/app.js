@@ -284,7 +284,7 @@ async function switchTopPage(page, { updateHash = true } = {}) {
     const mod = await import("./micromobility_seo_dashboard.js?v=2.8.0");
     await mod.mountMicromobilitySeoDashboard(mmMain);
   } else if (next === "mm-daily" && mmDailyMain) {
-    const mod = await import("./mm_daily_dashboard.js?v=2.8.0");
+    const mod = await import("./mm_daily_dashboard.js?v=2.9.0");
     await mod.mountMmDailyDashboard(mmDailyMain);
   } else if (next === "history" && historyMain) {
     const mod = await import("./history_dashboard.js?v=2.8.0");

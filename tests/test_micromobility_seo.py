@@ -140,6 +140,35 @@ class TestMicromobilitySeo(unittest.TestCase):
                 f"Autonomous topic leaked into mm_daily_intel: {it.get('title')}",
             )
 
+    def test_ces_bicycle_vs_micromobility_classification(self):
+        from pipeline.ces_mobility import classify_ces_entry
+
+        # Bicycle / E-Bike exhibitors
+        self.assertEqual(classify_ces_entry("Velopower, Inc.", "Velotric electric bikes and trikes")[0], "bicycle")
+        self.assertEqual(classify_ces_entry("Envo Drive Systems", "electric bike architecture")[0], "bicycle")
+        self.assertEqual(classify_ces_entry("CYPLORE LIMITED", "ultra-light e-bike conversion systems")[0], "bicycle")
+        self.assertEqual(classify_ces_entry("Ainstec", "real-time cycling data HUD")[0], "bicycle")
+
+        # Micro-mobility exhibitors
+        self.assertEqual(classify_ces_entry("GR1T Motorcycles GmbH", "electric motorcycles for urban riders")[0], "micromobility")
+        self.assertEqual(classify_ces_entry("dashmoto, Inc.", "electric scooter urban mobility")[0], "micromobility")
+        self.assertEqual(classify_ces_entry("Inmotion Technologies Co., Ltd.", "next-gen off-road EV")[0], "micromobility")
+        self.assertEqual(classify_ces_entry("EcoG GmbH", "fast charging infrastructure")[0], "micromobility")
+
+        # Excluded (autonomous / portable power stations)
+        self.assertIsNone(classify_ces_entry("WeRide", "autonomous robotaxi software"))
+        self.assertIsNone(classify_ces_entry("Bluetti Apex 200", "2,560Wh portable power station"))
+
+        # Verify live generated docs/data/ces_mobility.json
+        ces_path = DOCS_DIR / "data" / "ces_mobility.json"
+        self.assertTrue(ces_path.exists())
+        ces = json.loads(ces_path.read_text(encoding="utf-8"))
+        self.assertGreaterEqual(ces["counts"]["bicycle"], 7)
+        self.assertGreaterEqual(ces["counts"]["micromobility"], 16)
+        names = {e["name"] for e in ces["exhibitors"]}
+        for expected in ("Velopower, Inc.", "Envo Drive Systems", "GR1T Motorcycles GmbH", "dashmoto, Inc.", "EcoG GmbH"):
+            self.assertIn(expected, names)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -4367,3 +4367,25 @@ main {
   background: var(--bg-subtle);
 }
 
+.mmd-ces-domain-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 6px;
+}
+
+.mmd-ces-badge-bike {
+  background: rgba(200, 75, 40, 0.12);
+  color: #9a3412;
+  border: 1px solid rgba(200, 75, 40, 0.28);
+  font-weight: 600;
+}
+
+.mmd-ces-badge-mm {
+  background: rgba(14, 116, 144, 0.12);
+  color: #0e7490;
+  border: 1px solid rgba(14, 116, 144, 0.28);
+  font-weight: 600;
+}
+
+

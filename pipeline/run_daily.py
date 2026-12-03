@@ -358,6 +358,13 @@ def run_pipeline(
     except Exception as exc:
         print(f"   ! Warning: Micro-mobility daily intelligence refresh failed (non-fatal): {exc}", file=sys.stderr)
 
+    # Refresh CES 2027 Bicycle vs Micro-mobility exhibitor & news tracker
+    try:
+        from pipeline.ces_mobility import run_ces_mobility
+        run_ces_mobility(docs_dir)
+    except Exception as exc:
+        print(f"   ! Warning: CES mobility refresh failed (non-fatal): {exc}", file=sys.stderr)
+
     # Rebuild permanent index.json & unified history_index.json (Daily JSON, PPTX, Weekly Sales & Daily SEO)
     history_meta = rebuild_history_index(
         docs_dir,

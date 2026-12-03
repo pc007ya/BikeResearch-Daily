@@ -5,6 +5,7 @@
 // CSV export, and autonomous-driving exclusion.
 
 let intelData = null;
+let cesData = null;
 let initialized = false;
 let mountEl = null;
 
@@ -14,6 +15,9 @@ const state = {
   source: "all",      // "all" | "micromobility_io_news" | "zagdaily" | "brand_wire"
   newOnly: false,
   search: "",
+  cesDomain: "all",   // "all" | "bicycle" | "micromobility"
+  cesSubcat: "all",   // "all" | subcategory_id
+  cesSearch: "",
 };
 
 function esc(str) {
@@ -135,6 +139,37 @@ function buildShellHtml() {
         </div>
 
         <div class="table-wrap" data-mmd="feed-table"></div>
+      </div>
+    </section>
+
+    <!-- CES 2027 Official Exhibitor & News Tracker: Bicycle vs Micro-mobility -->
+    <section class="section" id="mmd-ces-anchor">
+      <div class="intel-card">
+        <div class="sales-card-head mmd-feed-head">
+          <div>
+            <div class="section-kicker" style="margin-bottom:2px;">CES 2027 MOBILITY TRACKER · 自行車 vs 微型移動 雙主軸分類</div>
+            <div class="sub-heading">CES 2027 官方展商名錄與新品追蹤（區分 🚲 自行車／電輔車 vs 🛴 微型移動）</div>
+            <div class="sales-card-sub" data-mmd="ces-sub">直接掃描 CES 2027 官方展商名錄（exhibitors.ces.tech）並自動區分自行車與微型移動分類，已排除自動駕駛與一般 3C 攤位</div>
+          </div>
+          <div class="mmd-feed-actions">
+            <a class="btn btn-sm" href="https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false" target="_blank" rel="noopener">CES 官方名錄 ↗</a>
+            <button type="button" class="btn btn-sm" data-mmd="btn-ces-csv">匯出 CES CSV</button>
+          </div>
+        </div>
+
+        <ul class="mmd-summary-list" data-mmd="ces-summary" style="margin-bottom:14px;"></ul>
+
+        <div class="mmd-ces-domain-bar" data-mmd="ces-domain-pills"></div>
+        <div class="mmd-event-pills" data-mmd="ces-subcat-pills"></div>
+
+        <div class="mmd-filter-bar">
+          <input type="search" class="filter-input mmd-search-input" data-mmd="ces-search" placeholder="搜尋 CES 展商名稱、攤位號、產品簡介（如 Velopower、Envo、GR1T、Inmotion、dashmoto、EcoG）..." />
+          <button type="button" class="btn btn-sm" data-mmd="btn-ces-reset">重設 CES 篩選</button>
+        </div>
+
+        <div class="table-wrap" data-mmd="ces-table"></div>
+
+        <div class="mmd-ces-news-wrap" data-mmd="ces-news"></div>
       </div>
     </section>
   `;
@@ -458,6 +493,219 @@ function bindEvents() {
     renderFeed();
   });
   q("btn-export-csv")?.addEventListener("click", exportCsv);
+  q("ces-search")?.addEventListener("input", (e) => {
+    state.cesSearch = e.target.value || "";
+    renderCesTable();
+  });
+  q("btn-ces-reset")?.addEventListener("click", () => {
+    state.cesDomain = "all";
+    state.cesSubcat = "all";
+    state.cesSearch = "";
+    const cs = q("ces-search");
+    if (cs) cs.value = "";
+    renderCesSection();
+  });
+  q("btn-ces-csv")?.addEventListener("click", exportCesCsv);
+}
+
+function getFilteredCesExhibitors() {
+  if (!cesData) return [];
+  const kw = state.cesSearch.trim().toLowerCase();
+  return (cesData.exhibitors || []).filter((e) => {
+    if (state.cesDomain !== "all" && e.domain !== state.cesDomain) return false;
+    if (state.cesSubcat !== "all" && e.subcategory !== state.cesSubcat) return false;
+    if (kw) {
+      const hay = `${e.name || ""} ${e.booth || ""} ${e.domain_zh || ""} ${e.subcategory_zh || ""} ${e.description_zh || ""} ${e.description || ""}`.toLowerCase();
+      if (!hay.includes(kw)) return false;
+    }
+    return true;
+  });
+}
+
+function renderCesSection() {
+  const sumEl = q("ces-summary");
+  const subEl = q("ces-sub");
+  const domEl = q("ces-domain-pills");
+  const scEl = q("ces-subcat-pills");
+  if (!cesData) {
+    if (q("ces-table")) {
+      q("ces-table").innerHTML = `<div style="padding:20px;text-align:center;color:var(--ink-muted);font-size:13px;">尚無 CES 展商資料。</div>`;
+    }
+    return;
+  }
+
+  const c = cesData.counts || {};
+  if (subEl) {
+    subEl.textContent = `${cesData.edition || "CES 2027"} 官方展商名錄掃描 ${(cesData.total_directory_scanned || 0).toLocaleString()} 家 ｜ 篩選 ${c.total || 0} 家（🚲 自行車／電輔車 ${c.bicycle || 0} 家 · 🛴 微型移動 ${c.micromobility || 0} 家）｜ 更新：${cesData.generated_at_cst || cesData.date}`;
+  }
+  if (sumEl) {
+    sumEl.innerHTML = (cesData.summary_lines || []).map((line) => `<li>${esc(line)}</li>`).join("");
+  }
+
+  if (domEl) {
+    domEl.innerHTML = [
+      `<button type="button" class="tool-btn ${state.cesDomain === "all" ? "active" : ""}" data-ces-dom="all">全部 CES 2027 展商（${c.total || 0}）</button>`,
+      `<button type="button" class="tool-btn ${state.cesDomain === "bicycle" ? "active" : ""}" data-ces-dom="bicycle">🚲 自行車／電輔車 Bicycle（${c.bicycle || 0}）</button>`,
+      `<button type="button" class="tool-btn ${state.cesDomain === "micromobility" ? "active" : ""}" data-ces-dom="micromobility">🛴 微型移動 Micro-mobility（${c.micromobility || 0}）</button>`,
+    ].join("");
+    domEl.querySelectorAll("[data-ces-dom]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.cesDomain = btn.dataset.cesDom || "all";
+        state.cesSubcat = "all";
+        renderCesSection();
+      });
+    });
+  }
+
+  if (scEl) {
+    const bySub = c.by_subcategory || {};
+    const visibleSubs = (cesData.subcategories || []).filter(
+      (sc) => state.cesDomain === "all" || sc.domain === state.cesDomain
+    );
+    scEl.innerHTML = [
+      `<button type="button" class="tool-btn ${state.cesSubcat === "all" ? "active" : ""}" data-ces-sub="all">全部細分類</button>`,
+      ...visibleSubs.map(
+        (sc) =>
+          `<button type="button" class="tool-btn ${state.cesSubcat === sc.id ? "active" : ""}" data-ces-sub="${esc(sc.id)}">${sc.icon} ${esc(sc.name_zh)}（${bySub[sc.id] || 0}）</button>`
+      ),
+    ].join("");
+    scEl.querySelectorAll("[data-ces-sub]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.cesSubcat = btn.dataset.cesSub || "all";
+        renderCesSection();
+      });
+    });
+  }
+
+  renderCesTable();
+  renderCesNews();
+}
+
+function renderCesTable() {
+  const tbl = q("ces-table");
+  if (!tbl || !cesData) return;
+  const rows = getFilteredCesExhibitors();
+  if (!rows.length) {
+    tbl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--ink-muted);font-size:13px;">查無符合條件的 CES 2027 展商。</div>`;
+    return;
+  }
+
+  tbl.innerHTML = `
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width:128px;">主分類</th>
+          <th style="width:146px;">細分類別</th>
+          <th style="width:200px;">CES 2027 展商名稱</th>
+          <th style="width:90px;">攤位號</th>
+          <th>官方產品簡介（繁體中文對照原文）</th>
+          <th style="width:76px;">官方頁</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${rows
+          .map((e) => {
+            const isBike = e.domain === "bicycle";
+            const domBadge = isBike
+              ? `<span class="badge mmd-ces-badge-bike">🚲 自行車／電輔車</span>`
+              : `<span class="badge mmd-ces-badge-mm">🛴 微型移動</span>`;
+            const descZh = e.description_zh || e.description || "";
+            const showOrig = e.description && descZh !== e.description;
+            return `
+              <tr>
+                <td>${domBadge}</td>
+                <td><span class="badge badge-neutral" style="border-left:3px solid ${esc(e.subcategory_color || "#0e7490")};">${e.subcategory_icon || ""} ${esc(e.subcategory_zh)}</span></td>
+                <td><strong>${esc(e.name)}</strong></td>
+                <td class="mono">${esc(e.booth || "—")}</td>
+                <td>
+                  <div style="font-size:12.5px;line-height:1.5;">${esc(descZh)}</div>
+                  ${showOrig ? `<div class="takeaway-line" style="font-size:11px;color:var(--ink-muted);margin-top:2px;">${esc(e.description)}</div>` : ""}
+                </td>
+                <td><a class="btn btn-sm" href="${esc(e.url)}" target="_blank" rel="noopener">CES ↗</a></td>
+              </tr>`;
+          })
+          .join("")}
+      </tbody>
+    </table>
+  `;
+}
+
+function renderCesNews() {
+  const wrap = q("ces-news");
+  if (!wrap || !cesData) return;
+  const news = (cesData.news || []).filter(
+    (n) => state.cesDomain === "all" || n.domain === state.cesDomain
+  );
+  if (!news.length) {
+    wrap.innerHTML = "";
+    return;
+  }
+  wrap.innerHTML = `
+    <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border-hairline);">
+      <div class="sub-heading" style="font-size:13.5px;margin-bottom:8px;">CES 自行車／微型移動相關新聞快訊（${news.length} 則）</div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width:94px;">日期</th>
+              <th style="width:128px;">主分類</th>
+              <th>繁體中文標題（對照原文）</th>
+              <th style="width:130px;">來源媒體</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${news
+              .slice(0, 10)
+              .map((n) => {
+                const isBike = n.domain === "bicycle";
+                const domBadge = isBike
+                  ? `<span class="badge mmd-ces-badge-bike">🚲 自行車</span>`
+                  : `<span class="badge mmd-ces-badge-mm">🛴 微型移動</span>`;
+                return `
+                  <tr>
+                    <td class="mono">${esc(n.date || "近期")}</td>
+                    <td>${domBadge}</td>
+                    <td>
+                      <a class="article-title-link" style="margin:0;" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title_zh || n.title)}</a>
+                      ${n.title_zh && n.title_zh !== n.title ? `<div class="takeaway-line" style="font-size:11px;color:var(--ink-muted);">${esc(n.title)}</div>` : ""}
+                    </td>
+                    <td style="font-size:12px;">${esc(n.publisher || "—")}</td>
+                  </tr>`;
+              })
+              .join("")}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+function exportCesCsv() {
+  if (!cesData) return;
+  const rows = getFilteredCesExhibitors();
+  const header = ["主分類", "細分類別", "展商名稱", "攤位號", "中文簡介", "原文簡介", "CES官方連結"];
+  const lines = [
+    header.join(","),
+    ...rows.map((e) =>
+      [
+        e.domain_zh || e.domain || "",
+        e.subcategory_zh || e.subcategory || "",
+        e.name || "",
+        e.booth || "",
+        e.description_zh || "",
+        e.description || "",
+        e.url || "",
+      ]
+        .map((v) => `"${String(v).replaceAll('"', '""')}"`)
+        .join(",")
+    ),
+  ];
+  const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `ces_2027_mobility_${cesData.date || "latest"}.csv`;
+  a.click();
+  URL.revokeObjectURL(a.href);
 }
 
 export async function mountMmDailyDashboard(containerEl) {
@@ -467,9 +715,15 @@ export async function mountMmDailyDashboard(containerEl) {
   mountEl.innerHTML = buildShellHtml();
 
   try {
-    const resp = await fetch(`data/mm_daily_intel.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    intelData = await resp.json();
+    const [intelResp, cesResp] = await Promise.all([
+      fetch(`data/mm_daily_intel.json?t=${Date.now()}`, { cache: "no-store" }),
+      fetch(`data/ces_mobility.json?t=${Date.now()}`, { cache: "no-store" }).catch(() => null),
+    ]);
+    if (!intelResp.ok) throw new Error(`HTTP ${intelResp.status}`);
+    intelData = await intelResp.json();
+    if (cesResp && cesResp.ok) {
+      cesData = await cesResp.json();
+    }
   } catch (err) {
     mountEl.innerHTML = `<div class="section"><div class="intel-card" style="padding:24px;">載入微型移動每日情報失敗：${esc(err.message)}</div></div>`;
     initialized = false;
@@ -481,5 +735,6 @@ export async function mountMmDailyDashboard(containerEl) {
   renderBrandBoard();
   renderEventPills();
   renderFeed();
+  renderCesSection();
   bindEvents();
 }

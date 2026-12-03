@@ -95,6 +95,18 @@ def save_mm_daily_snapshot(docs_dir: Path, payload: dict[str, Any], date_str: st
     return snap_path
 
 
+def save_ces_snapshot(docs_dir: Path, payload: dict[str, Any], date_str: str | None = None) -> Path:
+    """Permanently archive a dated CES Bicycle vs Micro-mobility snapshot under docs/data/archive/ces/."""
+    snap_date = date_str or payload.get("date") or datetime.now(CST).strftime("%Y-%m-%d")
+    if _parse_date(snap_date) is None:
+        snap_date = datetime.now(CST).strftime("%Y-%m-%d")
+    arch_dir = docs_dir / "data" / "archive" / "ces"
+    arch_dir.mkdir(parents=True, exist_ok=True)
+    snap_path = arch_dir / f"{snap_date}.json"
+    snap_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return snap_path
+
+
 def rebuild_history_index(
     docs_dir: Path,
     *,
