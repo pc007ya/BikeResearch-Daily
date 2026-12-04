@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "updated_at_cst": "2026-12-04 19:26 CST",
+  "updated_at_cst": "2026-12-04 21:14 CST",
   "reference_date": "2026-12-04",
   "archive_threshold_days": 60,
   "cutoff_date_60d": "2026-10-05",
@@ -10,7 +10,7 @@
     "daily_over_60d": 0,
     "daily_recent": 11,
     "pptx_total": 11,
-    "sales_total": 1,
+    "sales_total": 2,
     "sales_over_60d": 0,
     "seo_total": 5,
     "seo_over_60d": 0,
@@ -547,6 +547,23 @@
     }
   ],
   "sales": [
+    {
+      "type": "sales",
+      "date": "2026-12-04",
+      "year_month": "2026-12",
+      "age_days": 0,
+      "is_over_60d": false,
+      "file": "data/archive/sales/2026-12-04.json",
+      "last_synced_at_cst": "2026-12-04 21:14 CST",
+      "countries_count": 15,
+      "bulletins_count": 15,
+      "headline_preview": [
+        "Halfords 的電輔車 (e-Bike)成長了 40%，自行車收入達到 2.241 億英鎊",
+        "ZIV 開設付費銷售儀表板，由近 300 家德國自行車商店提供服務",
+        "德國電輔車 (e-Bike)品牌 Kumo Bikes 透過 Bikebrands 進入荷蘭市場"
+      ],
+      "search_text": "2026-12-04 | 2026-12 | 全球主要市場自行車與電輔車銷售統計（2023–2025） | 德國 | DE | 法國 | FR | 英國 | GB | 義大利 | IT | 西班牙 | ES | 荷蘭 | NL | 比利時 | BE | 奧地利 | AT | 瑞士 | CH | 美國 | US | 加拿大 | CA | 中國 | CN | 日本 | JP | 澳洲 | AU | 台灣 | TW | Halfords 的電輔車 (e-Bike)成長了 40%，自行車收入達到 2.241 億英鎊 | Halfords posts 40% e-bike growth as cycling revenue reaches GBP 224.1mln | Bike Europe | ZIV 開設付費銷售儀表板，由近 300 家德國自行車商店提供服務 | ZIV opens paid sell-out dashboard fed by nearly 300 German bike shops | 德國電輔車 (e-Bike)品牌 Kumo Bikes 透過 Bikebrands 進入荷蘭市場 | German e-bike brand Kumo Bikes enters Dutch market via Bikebrands | Drop Mobility 的 Fietsfonds 目標是為 10 萬名重要工作人員提供價值 1,250 歐元的電輔車 (e-Bike) | Drop Mobility's Fietsfonds targets 100,000 essential workers with EUR 1,250 e-bike | 2026 年自行車產業貿易與關稅更新 | 2026 Bike Industry Trade and Tariff Updates | PeopleForBikes | Capital Market Darling to Bankruptcy Restructuring in 4 Years: What Went Wrong With the Bicycle Business? | 36Kr | Amflow 憑藉內部自動輪轂進入城市電輔車 (e-Bike)市場 | Amflow enters urban e-bike market with in-house automatic hub | 德國自行車產業裁員 2025 年營收下降 7% 至 252 億歐元 | German bike industry cuts jobs as 2025 revenue falls 7% to EUR 25.2bn | Leatt 第三季營收成長 43%，創 4 年來新高 | Leatt Q3 revenue increases 43%, highest in 4 years | Bicycle Retailer & Industry News | BRAIN 問答：Trek 的 John Burke 押注於成長 | BRAIN Q&A: Trek's John Burke bets on growth | Bike24 第三季營收首度突破 1 億歐元，成長 30% | Bike24 Q3 revenue passes EUR 100mln for first time, up 30% | 捷安特第三季營業利潤因全價自有品牌銷售而成長 29% | Giant lifts Q3 operating profit 29% on full-price own-brand sales | 巨人集團今年迄今營收成長6% | Giant Group revenue up 6% year-to-date | 本田憑藉 Rotwild 開發的 RN0 進入高端電輔越野車 (e-MTB)市場 | Honda enters premium e-MTB market with Rotwild-developed RN0 | 由於 Marucci 促銷和自行車庫存減少，Fox Factory 銷售額下降 10.1% | Fox Factory sales fall 10.1% on Marucci sale and bike destocking"
+    },
     {
       "type": "sales",
       "date": "2026-11-27",
