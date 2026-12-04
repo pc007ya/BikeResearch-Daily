@@ -1,11 +1,11 @@
 """Parametric Bike Studio — Blender 4.x Import, Cyclorama & Multi-View QA Render Script.
 
-Model      : Crankset length on a road bike (tour-magazin-crankset-length-on-a-road-bike)
-GLB SHA256 : 65b115c18e88e283c58369a36853b07f70ed16d66300dd2204d27c859c8dfe30
-Geometry   : WB=1044.9mm | Reach=395.0mm | Stack=575.0mm | HTA=71.0deg | STA=73.5deg
+Model      : Canyon Adds A More Affordable Avinox-Powered Model To The Spectr (pinkbike-canyon-adds-a-more-affordable-avinox-po)
+GLB SHA256 : 1c5c1dff49a2ac39288239e8e8a49cdcf220b76012ed5c0fda5e7e8b2a69ebca
+Geometry   : WB=1257.0mm | Reach=475.0mm | Stack=632.0mm | HTA=64.5deg | STA=77.5deg
 
 Usage:
-    blender -b --python tour-magazin-crankset-length-on-a-road-bike_blender_rebuild.py -- --glb tour-magazin-crankset-length-on-a-road-bike.glb --out ./renders_tour-magazin-crankset-length-on-a-road-bike
+    blender -b --python pinkbike-canyon-adds-a-more-affordable-avinox-po_blender_rebuild.py -- --glb pinkbike-canyon-adds-a-more-affordable-avinox-po.glb --out ./renders_pinkbike-canyon-adds-a-more-affordable-avinox-po
 """
 
 import argparse, hashlib, json, sys
@@ -13,14 +13,14 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-EXPECTED_SHA256 = "65b115c18e88e283c58369a36853b07f70ed16d66300dd2204d27c859c8dfe30"
+EXPECTED_SHA256 = "1c5c1dff49a2ac39288239e8e8a49cdcf220b76012ed5c0fda5e7e8b2a69ebca"
 
 
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
     p = argparse.ArgumentParser()
-    p.add_argument("--glb", default="tour-magazin-crankset-length-on-a-road-bike.glb")
-    p.add_argument("--out", default="./renders_tour-magazin-crankset-length-on-a-road-bike")
+    p.add_argument("--glb", default="pinkbike-canyon-adds-a-more-affordable-avinox-po.glb")
+    p.add_argument("--out", default="./renders_pinkbike-canyon-adds-a-more-affordable-avinox-po")
     p.add_argument("--samples", type=int, default=32)
     return p.parse_args(argv)
 
@@ -108,8 +108,8 @@ def main():
         scene.render.filepath = str(out_dir / f"{name}.png")
         bpy.ops.render.render(write_still=True)
 
-    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "tour-magazin-crankset-length-on-a-road-bike_studio.blend"))
-    print(json.dumps({"status": "ok", "model": "tour-magazin-crankset-length-on-a-road-bike", "sha256": actual_sha}))
+    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "pinkbike-canyon-adds-a-more-affordable-avinox-po_studio.blend"))
+    print(json.dumps({"status": "ok", "model": "pinkbike-canyon-adds-a-more-affordable-avinox-po", "sha256": actual_sha}))
 
 
 if __name__ == "__main__":

@@ -1,38 +1,21 @@
 {
   "schema": "BIKE-PARAMETRIC-RE-v2.3",
-  "generated_at": "2026-12-03T21:59:03.570481+00:00",
-  "bike_slug": "tour-magazin-cyclocross-and-gravel-bikes",
-  "brand": "Cyclocross",
-  "model_name": "Cyclocross and gravel bikes",
+  "generated_at": "2026-12-04T11:25:44.181473+00:00",
+  "bike_slug": "road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas",
+  "brand": "Cervelo",
+  "model_name": "Lauf radical new BC–R road bike is “8% faster than the Cervélo S",
   "frame_arch": "aero_gravel_road",
   "frame_arch_zh": "下移後上叉空力礫石／公路車架",
   "suspension_type": "hardtail_rigid",
   "suspension_type_zh": "硬尾／硬叉（無後避震）",
   "modeled_size": "L",
-  "source_url": "https://www.tour-magazin.de/en/buying-advice/counsellor/cyclocross-and-gravel-bikes-new-wine-in-old-bottles/",
-  "glb_file": "models/tour-magazin-cyclocross-and-gravel-bikes.glb",
-  "preview_image": "models/tour-magazin-cyclocross-and-gravel-bikes_preview.png",
-  "photo_calibration": {
-    "calibrated_photo": "models/tour-magazin-cyclocross-and-gravel-bikes_ref_calibrated.jpg",
-    "overlay_qa_image": "models/tour-magazin-cyclocross-and-gravel-bikes_overlay_qa.png",
-    "source_photo_url": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796129713/tour/gettyimages-2304612532-wp_ebd04d7eaf0690c87b87ce2002eaa21b.jpg",
-    "wheel_score": 531.7,
-    "edge_support": 0.92,
-    "radial_align": 0.82,
-    "frame_edge_overlap": 0.308,
-    "flipped_horizontal": false,
-    "plane_world_bounds": {
-      "width_m": 2.5,
-      "height_m": 1.55,
-      "center_x": 0.0,
-      "center_y": 0.655
-    },
-    "detected_wb_ratio": 2.91,
-    "target_wb_ratio": 2.71
-  },
-  "glb_sha256": "8aa88bfa280944c5279f2cef7482fa3d59b2db3e2c7f16b1f65517199757d595",
+  "source_url": "https://road.cc/tech-news/laufs-radical-new-bc-r-road-bike-is-8-faster-than-the-cervelo-s5-with-clearance-for-40mm-tyres",
+  "glb_file": "models/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas.glb",
+  "preview_image": "models/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_preview.png",
+  "photo_calibration": null,
+  "glb_sha256": "8c7e91ba977b872fb5bf39d46a610faf64bdc0617ba0a11167f6f8e809aa6720",
   "glb_bytes": 282684,
-  "blender_script": "models/tour-magazin-cyclocross-and-gravel-bikes_blender_rebuild.py",
+  "blender_script": "models/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_blender_rebuild.py",
   "object_count": 32,
   "total_vertices": 9100,
   "total_faces": 17468,
@@ -49,15 +32,13 @@
     "fork_offset_mm": 48.0,
     "travel_front_mm": 0.0,
     "travel_rear_mm": 0.0,
-    "wheel_front_in": 32.0,
-    "wheel_rear_in": 32.0,
+    "wheel_front_in": 28.0,
+    "wheel_rear_in": 28.0,
     "tire_width_mm": 48.0,
     "rotor_front_mm": 160.0,
     "rotor_rear_mm": 160.0
   },
-  "measured_fields": [
-    "wheel_size"
-  ],
+  "measured_fields": [],
   "inferred_fields": [
     "head_angle_deg",
     "seat_angle_deg",
@@ -71,48 +52,49 @@
     "fork_offset_mm",
     "travel_front_mm",
     "travel_rear_mm",
+    "wheel_size",
     "tire_width_mm",
     "rotors_mm"
   ],
   "anchors_3d_gltf": {
     "rear_axle": [
       -0.5225,
-      0.385,
+      0.353,
       0.0
     ],
     "front_axle": [
       0.5225,
-      0.385,
+      0.353,
       0.0
     ],
     "bb": [
       -0.0965,
-      0.313,
+      0.281,
       0.0
     ],
     "headtube_top": [
       0.2985,
-      0.888,
+      0.856,
       0.0
     ],
     "headtube_bottom": [
       0.3457,
-      0.7509,
+      0.7189,
       0.0
     ],
     "seattube_top": [
       -0.2385,
-      0.7924,
+      0.7604,
       0.0
     ],
     "saddle_center": [
       -0.2762,
-      0.9962,
+      0.9642,
       0.0
     ],
     "bar_center": [
       0.3811,
-      0.9339,
+      0.9019,
       0.0
     ]
   },
@@ -169,15 +151,15 @@
     {
       "check": "五通／曲柄離地淨高 (170mm)",
       "target": "> 95.0 mm",
-      "measured": "143.0 mm",
+      "measured": "111.0 mm",
       "delta": "正常",
       "status": "通過"
     }
   ],
   "scope_qualifications": [
     "車架拓撲辨識為「下移後上叉空力礫石／公路車架」，後避震機構採用「硬尾／硬叉（無後避震）」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
-    "標記為「實測／官方數據」(1 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(14 項) 依車型級距推估。",
-    "已產生實車照片與 3D 模型之雙輪軸心疊圖，僅供輪廓檢視。",
+    "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
+    "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
     "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
   ],
   "object_inventory": [
@@ -186,13 +168,13 @@
       "vertices": 1008,
       "faces": 2016,
       "bounds_min_m": [
-        0.1375,
+        0.1695,
         0.0,
         -0.0227
       ],
       "bounds_max_m": [
-        0.9075,
-        0.77,
+        0.8755,
+        0.706,
         0.0227
       ]
     },
@@ -201,13 +183,13 @@
       "vertices": 624,
       "faces": 1248,
       "bounds_min_m": [
-        0.1741,
+        0.2061,
         0.0366,
         -0.0149
       ],
       "bounds_max_m": [
-        0.8709,
-        0.7334,
+        0.8389,
+        0.6694,
         0.0149
       ]
     },
@@ -217,12 +199,12 @@
       "faces": 344,
       "bounds_min_m": [
         0.4955,
-        0.358,
+        0.326,
         -0.053
       ],
       "bounds_max_m": [
         0.5494,
-        0.412,
+        0.38,
         0.053
       ]
     },
@@ -231,13 +213,13 @@
       "vertices": 240,
       "faces": 240,
       "bounds_min_m": [
-        0.201,
+        0.233,
         0.0635,
         -0.03
       ],
       "bounds_max_m": [
-        0.8439,
-        0.7065,
+        0.8119,
+        0.6425,
         0.03
       ]
     },
@@ -247,12 +229,12 @@
       "faces": 720,
       "bounds_min_m": [
         0.4425,
-        0.305,
+        0.273,
         -0.0438
       ],
       "bounds_max_m": [
         0.6025,
-        0.465,
+        0.433,
         -0.0402
       ]
     },
@@ -261,13 +243,13 @@
       "vertices": 1008,
       "faces": 2016,
       "bounds_min_m": [
-        -0.9075,
+        -0.8755,
         0.0,
         -0.0227
       ],
       "bounds_max_m": [
-        -0.1375,
-        0.77,
+        -0.1695,
+        0.706,
         0.0227
       ]
     },
@@ -276,13 +258,13 @@
       "vertices": 624,
       "faces": 1248,
       "bounds_min_m": [
-        -0.8709,
+        -0.8389,
         0.0366,
         -0.0149
       ],
       "bounds_max_m": [
-        -0.1741,
-        0.7334,
+        -0.2061,
+        0.6694,
         0.0149
       ]
     },
@@ -292,12 +274,12 @@
       "faces": 344,
       "bounds_min_m": [
         -0.5495,
-        0.358,
+        0.326,
         -0.0753
       ],
       "bounds_max_m": [
         -0.4955,
-        0.412,
+        0.38,
         0.0753
       ]
     },
@@ -306,13 +288,13 @@
       "vertices": 240,
       "faces": 240,
       "bounds_min_m": [
-        -0.844,
+        -0.812,
         0.0635,
         -0.0422
       ],
       "bounds_max_m": [
-        -0.2009,
-        0.7065,
+        -0.2329,
+        0.6425,
         0.0422
       ]
     },
@@ -322,12 +304,12 @@
       "faces": 720,
       "bounds_min_m": [
         -0.6025,
-        0.305,
+        0.273,
         -0.0614
       ],
       "bounds_max_m": [
         -0.4425,
-        0.465,
+        0.433,
         -0.0578
       ]
     },
@@ -337,12 +319,12 @@
       "faces": 336,
       "bounds_min_m": [
         0.2778,
-        0.7428,
+        0.7108,
         -0.0248
       ],
       "bounds_max_m": [
         0.3692,
-        0.8951,
+        0.8631,
         0.0248
       ]
     },
@@ -352,12 +334,12 @@
       "faces": 264,
       "bounds_min_m": [
         0.2739,
-        0.7316,
+        0.6996,
         -0.0255
       ],
       "bounds_max_m": [
         0.3727,
-        0.9048,
+        0.8728,
         0.0255
       ]
     },
@@ -367,12 +349,12 @@
       "faces": 396,
       "bounds_min_m": [
         -0.1023,
-        0.3082,
+        0.2762,
         -0.0228
       ],
       "bounds_max_m": [
         0.3608,
-        0.788,
+        0.756,
         0.0228
       ]
     },
@@ -382,12 +364,12 @@
       "faces": 360,
       "bounds_min_m": [
         -0.2277,
-        0.7299,
+        0.6979,
         -0.02
       ],
       "bounds_max_m": [
         0.3106,
-        0.8886,
+        0.8566,
         0.02
       ]
     },
@@ -397,12 +379,12 @@
       "faces": 280,
       "bounds_min_m": [
         -0.2548,
-        0.3192,
+        0.2872,
         -0.018
       ],
       "bounds_max_m": [
         -0.0774,
-        0.7974,
+        0.7654,
         0.018
       ]
     },
@@ -412,12 +394,12 @@
       "faces": 448,
       "bounds_min_m": [
         -0.5246,
-        0.2992,
+        0.2672,
         -0.0807
       ],
       "bounds_max_m": [
         -0.1039,
-        0.3948,
+        0.3628,
         0.0807
       ]
     },
@@ -427,12 +409,12 @@
       "faces": 280,
       "bounds_min_m": [
         -0.5281,
-        0.388,
+        0.356,
         -0.0797
       ],
       "bounds_max_m": [
         -0.199,
-        0.6572,
+        0.6252,
         0.0797
       ]
     },
@@ -442,12 +424,12 @@
       "faces": 120,
       "bounds_min_m": [
         -0.263,
-        0.7785,
+        0.7465,
         -0.022
       ],
       "bounds_max_m": [
         -0.2151,
-        0.8102,
+        0.7782,
         0.022
       ]
     },
@@ -457,12 +439,12 @@
       "faces": 96,
       "bounds_min_m": [
         -0.1225,
-        0.287,
+        0.255,
         -0.035
       ],
       "bounds_max_m": [
         -0.0705,
-        0.339,
+        0.307,
         0.035
       ]
     },
@@ -472,12 +454,12 @@
       "faces": 996,
       "bounds_min_m": [
         0.3242,
-        0.3778,
+        0.3458,
         -0.06
       ],
       "bounds_max_m": [
         0.5333,
-        0.7566,
+        0.7246,
         0.06
       ]
     },
@@ -487,12 +469,12 @@
       "faces": 24,
       "bounds_min_m": [
         -0.4787,
-        0.4013,
+        0.3693,
         -0.0775
       ],
       "bounds_max_m": [
         0.5063,
-        0.4601,
+        0.4281,
         -0.029
       ]
     },
@@ -502,12 +484,12 @@
       "faces": 280,
       "bounds_min_m": [
         -0.3052,
-        0.2417,
+        0.2097,
         -0.184
       ],
       "bounds_max_m": [
         0.1123,
-        0.3843,
+        0.3523,
         0.184
       ]
     },
@@ -517,12 +499,12 @@
       "faces": 336,
       "bounds_min_m": [
         -0.1845,
-        0.225,
+        0.193,
         0.0445
       ],
       "bounds_max_m": [
         -0.0085,
-        0.401,
+        0.369,
         0.0495
       ]
     },
@@ -532,12 +514,12 @@
       "faces": 2400,
       "bounds_min_m": [
         -0.6065,
-        0.3015,
+        0.2695,
         0.0344
       ],
       "bounds_max_m": [
         -0.4385,
-        0.4685,
+        0.4365,
         0.0726
       ]
     },
@@ -547,12 +529,12 @@
       "faces": 188,
       "bounds_min_m": [
         -0.5605,
-        0.247,
+        0.215,
         0.0729
       ],
       "bounds_max_m": [
         -0.4925,
-        0.3469,
+        0.3149,
         0.0862
       ]
     },
@@ -562,12 +544,12 @@
       "faces": 96,
       "bounds_min_m": [
         -0.5407,
-        0.224,
+        0.192,
         0.0438
       ],
       "bounds_max_m": [
         -0.0961,
-        0.4416,
+        0.4096,
         0.0727
       ]
     },
@@ -577,12 +559,12 @@
       "faces": 272,
       "bounds_min_m": [
         0.2651,
-        0.8865,
+        0.8545,
         -0.018
       ],
       "bounds_max_m": [
         0.383,
-        0.9518,
+        0.9198,
         0.018
       ]
     },
@@ -592,12 +574,12 @@
       "faces": 308,
       "bounds_min_m": [
         0.3341,
-        0.805,
+        0.773,
         -0.2659
       ],
       "bounds_max_m": [
         0.4829,
-        0.9519,
+        0.9199,
         0.2657
       ]
     },
@@ -607,12 +589,12 @@
       "faces": 288,
       "bounds_min_m": [
         0.4401,
-        0.8504,
+        0.8184,
         -0.2345
       ],
       "bounds_max_m": [
         0.5051,
-        0.9867,
+        0.9547,
         0.2345
       ]
     },
@@ -622,12 +604,12 @@
       "faces": 128,
       "bounds_min_m": [
         -0.3016,
-        0.7741,
+        0.7421,
         -0.011
       ],
       "bounds_max_m": [
         -0.2208,
-        0.9642,
+        0.9322,
         0.011
       ]
     },
@@ -637,12 +619,12 @@
       "faces": 96,
       "bounds_min_m": [
         -0.3719,
-        0.9687,
+        0.9367,
         -0.0255
       ],
       "bounds_max_m": [
         -0.1876,
-        0.9936,
+        0.9616,
         0.0255
       ]
     },
@@ -652,12 +634,12 @@
       "faces": 340,
       "bounds_min_m": [
         -0.4024,
-        0.9802,
+        0.9482,
         -0.0673
       ],
       "bounds_max_m": [
         -0.1408,
-        1.0162,
+        0.9842,
         0.0673
       ]
     }

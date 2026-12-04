@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "title": "每週五 SEO 熱門搜尋調研報告（2026-12-04）",
+  "date": "2026-12-04",
+  "weekday_zh": "週五",
+  "generated_at_utc": "2026-12-04T11:26:41+00:00",
+  "generated_at_cst": "2026-12-04 19:26 CST",
+  "schedule_note": "每週五 08:30 CST 自動產出並永久封存",
+  "executive_summary": [
+    "自行車 SEO 走勢：90 組市場×車種中 64 組看漲、16 組降溫，未來 7 日整體預估 +10.1%（30日 +10.7%）。",
+    "微型移動 SEO 走勢：90 組市場×類別中 65 組看漲、10 組降溫，未來 7 日整體預估 +9.8%（30日 +11.7%）。",
+    "本週自行車最看漲題材：日本「零配件」（未來 7 日 +40.9%，熱搜詞：自転車 パーツ 名称）。",
+    "本週微型移動最看漲題材：日本「電動滑板車」（未來 7 日 +40.7%，熱搜詞：電動キックボード 免許）。",
+    "品牌與展會焦點：微型移動近 7 日以 Lime（10 則）聲量居冠；CES 2027 已分類收錄自行車 9 家、微型移動 18 家。"
+  ],
+  "cycling_seo": {
+    "date": "2026-12-04",
+    "window_7d": "2026-11-28 ～ 2026-12-04",
+    "window_30d": "2026-11-05 ～ 2026-12-04",
+    "total_pairs": 90,
+    "rising_count": 64,
+    "flat_count": 10,
+    "cooling_count": 16,
+    "global_forecast_7d_pct": 10.1,
+    "global_forecast_30d_pct": 10.7,
+    "global_band_pct": 13.5,
+    "top_surgers": [
+      {
+        "country_zh": "日本",
+        "country_iso2": "JP",
+        "region": "apac",
+        "category_short": "零配件",
+        "score_7d": 63.2,
+        "score_30d": 55.4,
+        "momentum_7v30_pct": 181.8,
+        "forecast_7d_pct": 40.9,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "自転車 パーツ 名称",
+        "top_keyword_zh": "自転車 パーツ 名称"
+      },
+      {
+        "country_zh": "澳洲",
+        "country_iso2": "AU",
+        "region": "apac",
+        "category_short": "零配件",
+        "score_7d": 73.3,
+        "score_30d": 55.8,
+        "momentum_7v30_pct": 104.6,
+        "forecast_7d_pct": 40.8,
+        "forecast_30d_pct": 52.7,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "bike parts australia",
+        "top_keyword_zh": "澳洲自行車零件"
+      },
+      {
+        "country_zh": "台灣",
+        "country_iso2": "TW",
+        "region": "apac",
+        "category_short": "自行車賽事",
+        "score_7d": 29.7,
+        "score_30d": 25.4,
+        "momentum_7v30_pct": 138.1,
+        "forecast_7d_pct": 40.4,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "中",
+        "top_keyword": "自行車賽事 2026",
+        "top_keyword_zh": "自行車賽事 2026"
+      },
+      {
+        "country_zh": "台灣",
+        "country_iso2": "TW",
+        "region": "apac",
+        "category_short": "公路車",
+        "score_7d": 31.9,
+        "score_30d": 27.3,
+        "momentum_7v30_pct": 92.1,
+        "forecast_7d_pct": 37.1,
+        "forecast_30d_pct": 47.1,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "中",
+        "top_keyword": "公路車 入門",
+        "top_keyword_zh": "公路車 入門"
+      },
+      {
+        "country_zh": "加拿大",
+        "country_iso2": "CA",
+        "region": "americas",
+        "category_short": "零配件",
+        "score_7d": 68.1,
+        "score_30d": 61.7,
+        "momentum_7v30_pct": 71.1,
+        "forecast_7d_pct": 35.4,
+        "forecast_30d_pct": 40.8,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "bike parts canada",
+        "top_keyword_zh": "加拿大自行車零件"
+      },
+      {
+        "country_zh": "美國",
+        "country_iso2": "US",
+        "region": "americas",
+        "category_short": "零配件",
+        "score_7d": 68.9,
+        "score_30d": 61.7,
+        "momentum_7v30_pct": 72.6,
+        "forecast_7d_pct": 34.9,
+        "forecast_30d_pct": 40.8,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "bike parts diagram",
+        "top_keyword_zh": "自行車零件圖"
+      },
+      {
+        "country_zh": "台灣",
+        "country_iso2": "TW",
+        "region": "apac",
+        "category_short": "活動／展會",
+        "score_7d": 28.7,
+        "score_30d": 25.0,
+        "momentum_7v30_pct": 90.5,
+        "forecast_7d_pct": 34.0,
+        "forecast_30d_pct": 44.7,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "觀察",
+        "top_keyword": "自行車活動",
+        "top_keyword_zh": "自行車活動"
+      },
+      {
+        "country_zh": "法國",
+        "country_iso2": "FR",
+        "region": "europe",
+        "category_short": "零配件",
+        "score_7d": 56.6,
+        "score_30d": 50.2,
+        "momentum_7v30_pct": 62.0,
+        "forecast_7d_pct": 33.9,
+        "forecast_30d_pct": 37.5,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "pièces vélo vintage occasion",
+        "top_keyword_zh": "二手老式自行車零件"
+      }
+    ],
+    "top_cooling": [
+      {
+        "country_zh": "法國",
+        "country_iso2": "FR",
+        "region": "europe",
+        "category_short": "活動／展會",
+        "score_7d": 28.8,
+        "score_30d": 32.2,
+        "momentum_7v30_pct": -64.3,
+        "forecast_7d_pct": -27.7,
+        "forecast_30d_pct": -34.1,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "觀察",
+        "top_keyword": "salon du vélo 2026",
+        "top_keyword_zh": "2026 年自行車展"
+      },
+      {
+        "country_zh": "日本",
+        "country_iso2": "JP",
+        "region": "apac",
+        "category_short": "自行車賽事",
+        "score_7d": 39.7,
+        "score_30d": 43.5,
+        "momentum_7v30_pct": -32.9,
+        "forecast_7d_pct": -20.6,
+        "forecast_30d_pct": -21.6,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "高",
+        "top_keyword": "自転車レース 福岡",
+        "top_keyword_zh": "自転車レース 福岡"
+      },
+      {
+        "country_zh": "荷蘭",
+        "country_iso2": "NL",
+        "region": "europe",
+        "category_short": "貨物車",
+        "score_7d": 37.3,
+        "score_30d": 46.0,
+        "momentum_7v30_pct": -71.8,
+        "forecast_7d_pct": -20.5,
+        "forecast_30d_pct": -31.3,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "中",
+        "top_keyword": "bakfiets huren",
+        "top_keyword_zh": "租一輛貨運自行車"
+      },
+      {
+        "country_zh": "美國",
+        "country_iso2": "US",
+        "region": "americas",
+        "category_short": "通勤車",
+        "score_7d": 34.7,
+        "score_30d": 35.1,
+        "momentum_7v30_pct": -75.0,
+        "forecast_7d_pct": -19.8,
+        "forecast_30d_pct": -31.6,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "中",
+        "top_keyword": "commuter bike helmet",
+        "top_keyword_zh": "通勤自行車頭盔"
+      },
+      {
+        "country_zh": "英國",
+        "country_iso2": "GB",
+        "region": "europe",
+        "category_short": "通勤車",
+        "score_7d": 34.7,
+        "score_30d": 34.9,
+        "momentum_7v30_pct": -75.0,
+        "forecast_7d_pct": -19.0,
+        "forecast_30d_pct": -31.1,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "中",
+        "top_keyword": "commuter bike helmet",
+        "top_keyword_zh": "通勤自行車頭盔"
+      }
+    ],
+    "regional_leaders": [
+      {
+        "region_zh": "歐洲",
+        "country_zh": "法國",
+        "country_iso2": "FR",
+        "region": "europe",
+        "category_short": "自行車賽事",
+        "score_7d": 100.0,
+        "score_30d": 56.8,
+        "momentum_7v30_pct": 31.9,
+        "forecast_7d_pct": 12.9,
+        "forecast_30d_pct": 16.4,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "course cycliste aujourd'hui",
+        "top_keyword_zh": "今天的自行車比賽"
+      },
+      {
+        "region_zh": "美洲",
+        "country_zh": "美國",
+        "country_iso2": "US",
+        "region": "americas",
+        "category_short": "登山車",
+        "score_7d": 90.3,
+        "score_30d": 59.8,
+        "momentum_7v30_pct": 45.5,
+        "forecast_7d_pct": 15.9,
+        "forecast_30d_pct": 21.7,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "mountain bike trails near me",
+        "top_keyword_zh": "我附近的登山車 (MTB)道"
+      },
+      {
+        "region_zh": "亞太",
+        "country_zh": "澳洲",
+        "country_iso2": "AU",
+        "region": "apac",
+        "category_short": "自行車賽事",
+        "score_7d": 97.9,
+        "score_30d": 58.4,
+        "momentum_7v30_pct": 43.5,
+        "forecast_7d_pct": 17.4,
+        "forecast_30d_pct": 22.2,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "cycling race suit",
+        "top_keyword_zh": "自行車比賽服"
+      }
+    ],
+    "new_keywords": [
+      {
+        "country_zh": "法國",
+        "category_short": "自行車賽事",
+        "query": "course cycliste aujourd'hui équipe 21",
+        "query_zh": "今天的自行車比賽第 21 隊",
+        "score_7d": 100.0
+      },
+      {
+        "country_zh": "美國",
+        "category_short": "登山車",
+        "query": "mountain bike trails texas",
+        "query_zh": "德州登山車 (MTB)道",
+        "score_7d": 90.3
+      },
+      {
+        "country_zh": "美國",
+        "category_short": "登山車",
+        "query": "mountain bike trails florida",
+        "query_zh": "佛羅裡達州登山車 (MTB)道",
+        "score_7d": 90.3
+      },
+      {
+        "country_zh": "美國",
+        "category_short": "電動車",
+        "query": "e-bike for kids",
+        "query_zh": "兒童電輔車 (e-Bike)",
+        "score_7d": 86.1
+      },
+      {
+        "country_zh": "英國",
+        "category_short": "登山車",
+        "query": "mountain bike trails texas",
+        "query_zh": "德州登山車 (MTB)道",
+        "score_7d": 85.1
+      },
+      {
+        "country_zh": "英國",
+        "category_short": "登山車",
+        "query": "mountain bike trails florida",
+        "query_zh": "佛羅裡達州登山車 (MTB)道",
+        "score_7d": 85.1
+      },
+      {
+        "country_zh": "加拿大",
+        "category_short": "登山車",
+        "query": "mountain bike trails texas",
+        "query_zh": "德州登山車 (MTB)道",
+        "score_7d": 84.4
+      },
+      {
+        "country_zh": "加拿大",
+        "category_short": "登山車",
+        "query": "mountain bike trails florida",
+        "query_zh": "佛羅裡達州登山車 (MTB)道",
+        "score_7d": 84.4
+      },
+      {
+        "country_zh": "美國",
+        "category_short": "自行車賽事",
+        "query": "cycling race nyc",
+        "query_zh": "紐約自行車賽",
+        "score_7d": 82.3
+      },
+      {
+        "country_zh": "澳洲",
+        "category_short": "登山車",
+        "query": "mountain bike accessories",
+        "query_zh": "登山車 (MTB)配件",
+        "score_7d": 81.4
+      },
+      {
+        "country_zh": "澳洲",
+        "category_short": "登山車",
+        "query": "mountain bike trails texas",
+        "query_zh": "德州登山車 (MTB)道",
+        "score_7d": 81.4
+      },
+      {
+        "country_zh": "澳洲",
+        "category_short": "自行車",
+        "query": "bicycle network",
+        "query_zh": "自行車網路",
+        "score_7d": 60.3
+      }
+    ]
+  },
+  "micromobility_seo": {
+    "date": "2026-12-04",
+    "window_7d": "2026-11-28 ～ 2026-12-04",
+    "window_30d": "2026-11-05 ～ 2026-12-04",
+    "total_pairs": 90,
+    "rising_count": 65,
+    "flat_count": 15,
+    "cooling_count": 10,
+    "global_forecast_7d_pct": 9.8,
+    "global_forecast_30d_pct": 11.7,
+    "global_band_pct": 12.9,
+    "top_surgers": [
+      {
+        "country_zh": "日本",
+        "country_iso2": "JP",
+        "region": "apac",
+        "category_short": "電動滑板車",
+        "score_7d": 55.5,
+        "score_30d": 33.6,
+        "momentum_7v30_pct": 180.0,
+        "forecast_7d_pct": 40.7,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "中",
+        "top_keyword": "電動キックボード 免許",
+        "top_keyword_zh": "電動キックボード 免許"
+      },
+      {
+        "country_zh": "日本",
+        "country_iso2": "JP",
+        "region": "apac",
+        "category_short": "微型移動",
+        "score_7d": 47.0,
+        "score_30d": 32.4,
+        "momentum_7v30_pct": 151.6,
+        "forecast_7d_pct": 36.8,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "中",
+        "top_keyword": "マイクロモビリティ 2人乗り",
+        "top_keyword_zh": "微型移動2座"
+      },
+      {
+        "country_zh": "英國",
+        "country_iso2": "GB",
+        "region": "europe",
+        "category_short": "電動滑板車",
+        "score_7d": 100.0,
+        "score_30d": 52.8,
+        "momentum_7v30_pct": 180.0,
+        "forecast_7d_pct": 35.9,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "electric scooter price",
+        "top_keyword_zh": "電動滑板車價格"
+      },
+      {
+        "country_zh": "澳洲",
+        "country_iso2": "AU",
+        "region": "apac",
+        "category_short": "電動滑板車",
+        "score_7d": 98.4,
+        "score_30d": 52.8,
+        "momentum_7v30_pct": 180.0,
+        "forecast_7d_pct": 35.9,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "electric scooter for kids",
+        "top_keyword_zh": "兒童電動滑板車"
+      },
+      {
+        "country_zh": "台灣",
+        "country_iso2": "TW",
+        "region": "apac",
+        "category_short": "電動滑板車",
+        "score_7d": 41.7,
+        "score_30d": 31.5,
+        "momentum_7v30_pct": 109.5,
+        "forecast_7d_pct": 35.9,
+        "forecast_30d_pct": 50.7,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "中",
+        "top_keyword": "電動滑板車 推薦",
+        "top_keyword_zh": "電動滑板車 推薦"
+      },
+      {
+        "country_zh": "美國",
+        "country_iso2": "US",
+        "region": "americas",
+        "category_short": "電動滑板車",
+        "score_7d": 96.7,
+        "score_30d": 52.8,
+        "momentum_7v30_pct": 180.0,
+        "forecast_7d_pct": 35.7,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "electric scooter for adults",
+        "top_keyword_zh": "成人電動滑板車"
+      },
+      {
+        "country_zh": "荷蘭",
+        "country_iso2": "NL",
+        "region": "europe",
+        "category_short": "法規與安全",
+        "score_7d": 42.5,
+        "score_30d": 38.6,
+        "momentum_7v30_pct": 53.1,
+        "forecast_7d_pct": 33.7,
+        "forecast_30d_pct": 35.2,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "中",
+        "top_keyword": "elektrische step regels nederland",
+        "top_keyword_zh": "荷蘭的電動滑板車規則"
+      },
+      {
+        "country_zh": "加拿大",
+        "country_iso2": "CA",
+        "region": "americas",
+        "category_short": "電動滑板車",
+        "score_7d": 81.3,
+        "score_30d": 52.8,
+        "momentum_7v30_pct": 140.0,
+        "forecast_7d_pct": 33.6,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "electric scooter for kids",
+        "top_keyword_zh": "兒童電動滑板車"
+      }
+    ],
+    "top_cooling": [
+      {
+        "country_zh": "荷蘭",
+        "country_iso2": "NL",
+        "region": "europe",
+        "category_short": "最後一哩載貨",
+        "score_7d": 34.0,
+        "score_30d": 34.8,
+        "momentum_7v30_pct": -75.0,
+        "forecast_7d_pct": -19.4,
+        "forecast_30d_pct": -31.4,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "中",
+        "top_keyword": "elektrische bakfiets tweedehands",
+        "top_keyword_zh": "二手電動貨運自行車"
+      },
+      {
+        "country_zh": "法國",
+        "country_iso2": "FR",
+        "region": "europe",
+        "category_short": "共享運具",
+        "score_7d": 24.3,
+        "score_30d": 24.7,
+        "momentum_7v30_pct": -57.1,
+        "forecast_7d_pct": -18.7,
+        "forecast_30d_pct": -26.4,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "觀察",
+        "top_keyword": "trottinette libre-service lyon",
+        "top_keyword_zh": "里昂自助滑板車"
+      },
+      {
+        "country_zh": "法國",
+        "country_iso2": "FR",
+        "region": "europe",
+        "category_short": "電動滑板",
+        "score_7d": 30.0,
+        "score_30d": 30.6,
+        "momentum_7v30_pct": 0.0,
+        "forecast_7d_pct": -14.1,
+        "forecast_30d_pct": -9.2,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "觀察",
+        "top_keyword": "skateboard électrique tout-terrain",
+        "top_keyword_zh": "越野電動滑板"
+      },
+      {
+        "country_zh": "荷蘭",
+        "country_iso2": "NL",
+        "region": "europe",
+        "category_short": "獨輪車/PEV",
+        "score_7d": 26.5,
+        "score_30d": 28.2,
+        "momentum_7v30_pct": -33.0,
+        "forecast_7d_pct": -14.1,
+        "forecast_30d_pct": -17.4,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "觀察",
+        "top_keyword": "elektrische eenwieler wetgeving",
+        "top_keyword_zh": "電動獨輪車立法"
+      },
+      {
+        "country_zh": "台灣",
+        "country_iso2": "TW",
+        "region": "apac",
+        "category_short": "換電與電池",
+        "score_7d": 24.4,
+        "score_30d": 24.2,
+        "momentum_7v30_pct": -14.3,
+        "forecast_7d_pct": -10.8,
+        "forecast_30d_pct": -10.6,
+        "trend_signal": "明顯回落",
+        "confidence_zh": "觀察",
+        "top_keyword": "電動車 換電池",
+        "top_keyword_zh": "電動車 換電池"
+      }
+    ],
+    "regional_leaders": [
+      {
+        "region_zh": "歐洲",
+        "country_zh": "英國",
+        "country_iso2": "GB",
+        "region": "europe",
+        "category_short": "電動滑板車",
+        "score_7d": 100.0,
+        "score_30d": 52.8,
+        "momentum_7v30_pct": 180.0,
+        "forecast_7d_pct": 35.9,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "electric scooter price",
+        "top_keyword_zh": "電動滑板車價格"
+      },
+      {
+        "region_zh": "美洲",
+        "country_zh": "美國",
+        "country_iso2": "US",
+        "region": "americas",
+        "category_short": "電動滑板車",
+        "score_7d": 96.7,
+        "score_30d": 52.8,
+        "momentum_7v30_pct": 180.0,
+        "forecast_7d_pct": 35.7,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "electric scooter for adults",
+        "top_keyword_zh": "成人電動滑板車"
+      },
+      {
+        "region_zh": "亞太",
+        "country_zh": "澳洲",
+        "country_iso2": "AU",
+        "region": "apac",
+        "category_short": "電動滑板車",
+        "score_7d": 98.4,
+        "score_30d": 52.8,
+        "momentum_7v30_pct": 180.0,
+        "forecast_7d_pct": 35.9,
+        "forecast_30d_pct": 55.0,
+        "trend_signal": "強勢看漲",
+        "confidence_zh": "高",
+        "top_keyword": "electric scooter for kids",
+        "top_keyword_zh": "兒童電動滑板車"
+      }
+    ],
+    "new_keywords": [
+      {
+        "country_zh": "美國",
+        "category_short": "電動滑板車",
+        "query": "electric scooter for kids",
+        "query_zh": "兒童電動滑板車",
+        "score_7d": 96.7
+      },
+      {
+        "country_zh": "美國",
+        "category_short": "電動滑板車",
+        "query": "electric scooter texas",
+        "query_zh": "electric scooter texas",
+        "score_7d": 96.7
+      },
+      {
+        "country_zh": "美國",
+        "category_short": "電動滑板車",
+        "query": "electric scooter california",
+        "query_zh": "electric scooter california",
+        "score_7d": 96.7
+      },
+      {
+        "country_zh": "美國",
+        "category_short": "電動滑板",
+        "query": "electric skateboard nyc",
+        "query_zh": "電動滑板紐約",
+        "score_7d": 93.6
+      },
+      {
+        "country_zh": "加拿大",
+        "category_short": "電動滑板",
+        "query": "electric skateboard motor",
+        "query_zh": "電動滑板電機",
+        "score_7d": 90.3
+      },
+      {
+        "country_zh": "加拿大",
+        "category_short": "電動滑板車",
+        "query": "electric scooter for kids",
+        "query_zh": "兒童電動滑板車",
+        "score_7d": 81.3
+      },
+      {
+        "country_zh": "法國",
+        "category_short": "電動滑板車",
+        "query": "trottinette électrique xiaomi",
+        "query_zh": "小米電動滑板車",
+        "score_7d": 72.0
+      },
+      {
+        "country_zh": "荷蘭",
+        "category_short": "都會電輔車",
+        "query": "elektrische stadsfiets elops 900 e laag frame donkerblauw",
+        "query_zh": "elektrische stadsfiets elops 900 e laag frame donkerblauw",
+        "score_7d": 70.0
+      },
+      {
+        "country_zh": "日本",
+        "category_short": "電動滑板",
+        "query": "電動スケートボード 一輪",
+        "query_zh": "電動スケートボード 一輪",
+        "score_7d": 61.2
+      },
+      {
+        "country_zh": "日本",
+        "category_short": "電動滑板車",
+        "query": "電動キックボード 19 800円",
+        "query_zh": "電動キックボード 19 800円",
+        "score_7d": 55.5
+      },
+      {
+        "country_zh": "澳洲",
+        "category_short": "獨輪車/PEV",
+        "query": "electric unicycle melbourne",
+        "query_zh": "electric unicycle melbourne",
+        "score_7d": 51.2
+      },
+      {
+        "country_zh": "德國",
+        "category_short": "換電與電池",
+        "query": "e-scooter akku 36v 10ah",
+        "query_zh": "e-scooter akku 36v 10ah",
+        "score_7d": 50.3
+      }
+    ]
+  },
+  "brand_intel": {
+    "top_brands": [
+      {
+        "name_zh": "Lime",
+        "count_7d": 10,
+        "count_30d": 14,
+        "latest_title": "Traffic Safety Committee advances Divvy/Lyft contract extension, despite Lime's acidic opposition",
+        "latest_title_zh": "Traffic Safety Committee advances Divvy/Lyft contract extension, despite Lime's acidic opposition"
+      },
+      {
+        "name_zh": "Bolt",
+        "count_7d": 6,
+        "count_30d": 6,
+        "latest_title": "Estonia's Bolt buys Bird and Spin scooter markets to vault into North America",
+        "latest_title_zh": "愛沙尼亞 Bolt 收購 Bird 和 Spin 滑板車市場進軍北美"
+      },
+      {
+        "name_zh": "Bird",
+        "count_7d": 6,
+        "count_30d": 6,
+        "latest_title": "Estonia's Bolt buys Bird and Spin scooter markets to vault into North America",
+        "latest_title_zh": "愛沙尼亞 Bolt 收購 Bird 和 Spin 滑板車市場進軍北美"
+      },
+      {
+        "name_zh": "Lyft／Citi Bike",
+        "count_7d": 5,
+        "count_30d": 12,
+        "latest_title": "Traffic Safety Committee advances Divvy/Lyft contract extension, despite Lime's acidic opposition",
+        "latest_title_zh": "Traffic Safety Committee advances Divvy/Lyft contract extension, despite Lime's acidic opposition"
+      },
+      {
+        "name_zh": "Voi",
+        "count_7d": 5,
+        "count_30d": 6,
+        "latest_title": "Lime, Bolt and Voi Win Düsseldorf Contracts",
+        "latest_title_zh": "Lime、Bolt 和 Voi 贏得杜塞爾多夫合約"
+      },
+      {
+        "name_zh": "Gogoro 睿能",
+        "count_7d": 5,
+        "count_30d": 5,
+        "latest_title": "《台中通》會員突破200萬 Gogoro、iPhone等你抽 | 青年日報",
+        "latest_title_zh": "《台中通》會員突破200萬 Gogoro、iPhone等你抽 | 青年日報"
+      },
+      {
+        "name_zh": "Yadea 雅迪",
+        "count_7d": 4,
+        "count_30d": 7,
+        "latest_title": "YADEA and Viettel Store open their first electric motorbike store.",
+        "latest_title_zh": "YADEA 和 Viettel Store 開設了第一家電動摩托車商店。"
+      },
+      {
+        "name_zh": "Segway-Ninebot 九號",
+        "count_7d": 2,
+        "count_30d": 4,
+        "latest_title": "Haverford police reports: $10K in fraud at Lawrence Hill; Segway stolen; $1,000 theft from home",
+        "latest_title_zh": "哈佛德警方報告：勞倫斯山 (Lawrence Hill) 詐騙金額達 1 萬美元；賽格威被盜；家中被盜 1,000 美元"
+      }
+    ]
+  },
+  "ces_summary": {
+    "edition": "CES 2027",
+    "total": 27,
+    "bicycle": 9,
+    "micromobility": 18
+  },
+  "bicycle_cluster_highlights": [
+    {
+      "date": "2026-11-17",
+      "title": "EUROBIKE CEO Philipp Ferger on 2027: Meeting Offices, AI Matchmaking and a Push to Win Back the Industry",
+      "title_zh": "EUROBIKE 執行長 Philipp Ferger 談 2027 年：會議辦公室、人工智慧匹配以及推動產業贏回",
+      "url": "https://www.bicyclecluster.com/news/3459"
+    },
+    {
+      "date": "2026-10-26",
+      "title": "Taichung Bike Week 2027 Announces Exhibitor Registration Dates",
+      "title_zh": "2027 台中自行車週公佈參展商報名日期",
+      "url": "https://www.bicyclecluster.com/news/3456"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "從「被看見」到「看見市場」：Bicycle Cluster 推出產業需求數據分析儀表板",
+      "title_zh": "從「被看見」到「看見市場」：Bicycle Cluster 推出產業需求數據分析儀表板",
+      "url": "https://www.bicyclecluster.com/news/3455"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Beyond the Show Floor: What Was the Market Searching for at Taichung Bike Week 2026?",
+      "title_zh": "展場之外：2026 台中自行車週市場在找什麼？",
+      "url": "https://www.bicyclecluster.com/news/3454"
+    },
+    {
+      "date": "2026-09-17",
+      "title": "ZIV Presents European Bike Show at Taichung Bike Week",
+      "title_zh": "ZIV 攜歐洲自行車展亮相台中自行車週",
+      "url": "https://www.bicyclecluster.com/news/3453"
+    },
+    {
+      "date": "2026-09-11",
+      "title": "六月法蘭克福、九月科隆：2027歐洲自行車B2B展進入雙節點時代",
+      "title_zh": "六月法蘭克福、九月科隆：2027歐洲自行車B2B展進入雙節點時代",
+      "url": "https://www.bicyclecluster.com/news/3452"
+    }
+  ],
+  "recommendations": [
+    "自行車 SEO 內容與商品頁優先佈局 日本「零配件」，切入在地長尾詞「自転車 パーツ 名称」（自転車 パーツ 名称），搶占未來 7 日 +40.9% 流量波段。",
+    "微型移動產品與通路關注 日本「電動滑板車」，針對熱搜詞「電動キックボード 免許」（電動キックボード 免許）強化法規合規、續航與安全規格說明。",
+    "庫存與廣告預算控管：法國「活動／展會」預估未來 7 日回落 -27.7%，建議降低泛字投放改以高轉換型號詞防守。",
+    "B2B 供應鏈與展會籌備：結合 CES 2027 輕量化電輔轉換套件（CYPLORE、Kamingo）與 Bicycle Cluster 近期追蹤的 EUROBIKE／Taichung Bike Week 2027 雙節點檔期，提前規劃 Q1–Q2 新品樣機與歐洲合規認證。"
+  ],
+  "markdown_file": "data/weekly_seo_report.md",
+  "archive_markdown_file": "data/archive/weekly_reports/2026-12-04.md",
+  "markdown": "# 每週五 SEO 熱門搜尋調研報告（2026-12-04）\n\n- 報告產出時間：2026-12-04 19:26 CST\n- 自行車 SEO 區間：2026-11-28 ～ 2026-12-04（7日）／ 2026-11-05 ～ 2026-12-04（30日）\n- 微型移動 SEO 區間：2026-11-28 ～ 2026-12-04（7日）／ 2026-11-05 ～ 2026-12-04（30日）\n- 資料來源：Google Autocomplete、Google News、Wikimedia 多語系查詢統計、八大微型移動媒體社群、14 大品牌情報、CES 2027 官方展商名錄與 Bicycle Cluster 公開產業新聞（註：bicyclecluster.com/analytics 需登入帳號，本報告僅整合其公開新聞與全站自有 SEO 數據）\n\n## 執行摘要\n\n- 自行車 SEO 走勢：90 組市場×車種中 64 組看漲、16 組降溫，未來 7 日整體預估 +10.1%（30日 +10.7%）。\n- 微型移動 SEO 走勢：90 組市場×類別中 65 組看漲、10 組降溫，未來 7 日整體預估 +9.8%（30日 +11.7%）。\n- 本週自行車最看漲題材：日本「零配件」（未來 7 日 +40.9%，熱搜詞：自転車 パーツ 名称）。\n- 本週微型移動最看漲題材：日本「電動滑板車」（未來 7 日 +40.7%，熱搜詞：電動キックボード 免許）。\n- 品牌與展會焦點：微型移動近 7 日以 Lime（10 則）聲量居冠；CES 2027 已分類收錄自行車 9 家、微型移動 18 家。\n\n## 一、全球自行車 SEO 熱門搜尋與流量預測\n\n本週涵蓋 90 組市場×車種，其中 **64 組看漲、10 組持平、16 組降溫**；全球預估未來 7 日流量變動 **+10.1%**、未來 30 日 **+10.7%**（區間 ±13.5%）。\n\n### 未來 7 日看漲 Top 8 題材與核心長尾詞\n\n| 市場 | 車種 | 7日熱度 | 7日 vs 30日 | 未來7日預測 | 訊號 | 核心熱搜長尾詞（原文 → 繁中） |\n|---|---|---:|---:|---:|---|---|\n| 日本 | 零配件 | 63.2 | +181.8% | +40.9% | 強勢看漲 | 自転車 パーツ 名称 |\n| 澳洲 | 零配件 | 73.3 | +104.6% | +40.8% | 強勢看漲 | bike parts australia → 澳洲自行車零件 |\n| 台灣 | 自行車賽事 | 29.7 | +138.1% | +40.4% | 強勢看漲 | 自行車賽事 2026 |\n| 台灣 | 公路車 | 31.9 | +92.1% | +37.1% | 強勢看漲 | 公路車 入門 |\n| 加拿大 | 零配件 | 68.1 | +71.1% | +35.4% | 強勢看漲 | bike parts canada → 加拿大自行車零件 |\n| 美國 | 零配件 | 68.9 | +72.6% | +34.9% | 強勢看漲 | bike parts diagram → 自行車零件圖 |\n| 台灣 | 活動／展會 | 28.7 | +90.5% | +34.0% | 強勢看漲 | 自行車活動 |\n| 法國 | 零配件 | 56.6 | +62.0% | +33.9% | 強勢看漲 | pièces vélo vintage occasion → 二手老式自行車零件 |\n\n### 降溫與觀望提醒（Bottom 5）\n\n- 法國・活動／展會：7日熱度 28.8，未來 7 日預估 -27.7%（明顯回落）\n- 日本・自行車賽事：7日熱度 39.7，未來 7 日預估 -20.6%（明顯回落）\n- 荷蘭・貨物車：7日熱度 37.3，未來 7 日預估 -20.5%（明顯回落）\n- 美國・通勤車：7日熱度 34.7，未來 7 日預估 -19.8%（明顯回落）\n- 英國・通勤車：7日熱度 34.7，未來 7 日預估 -19.0%（明顯回落）\n\n## 二、全球微型移動（Micro-mobility）SEO 熱門搜尋與流量預測\n\n本週涵蓋 90 組市場×類別，其中 **65 組看漲、15 組持平、10 組降溫**；全球預估未來 7 日流量變動 **+9.8%**、未來 30 日 **+11.7%**（區間 ±12.9%）。\n\n### 未來 7 日看漲 Top 8 題材與核心長尾詞\n\n| 市場 | 類別 | 7日熱度 | 7日 vs 30日 | 未來7日預測 | 訊號 | 核心熱搜長尾詞（原文 → 繁中） |\n|---|---|---:|---:|---:|---|---|\n| 日本 | 電動滑板車 | 55.5 | +180.0% | +40.7% | 強勢看漲 | 電動キックボード 免許 |\n| 日本 | 微型移動 | 47.0 | +151.6% | +36.8% | 強勢看漲 | マイクロモビリティ 2人乗り → 微型移動2座 |\n| 英國 | 電動滑板車 | 100.0 | +180.0% | +35.9% | 強勢看漲 | electric scooter price → 電動滑板車價格 |\n| 澳洲 | 電動滑板車 | 98.4 | +180.0% | +35.9% | 強勢看漲 | electric scooter for kids → 兒童電動滑板車 |\n| 台灣 | 電動滑板車 | 41.7 | +109.5% | +35.9% | 強勢看漲 | 電動滑板車 推薦 |\n| 美國 | 電動滑板車 | 96.7 | +180.0% | +35.7% | 強勢看漲 | electric scooter for adults → 成人電動滑板車 |\n| 荷蘭 | 法規與安全 | 42.5 | +53.1% | +33.7% | 強勢看漲 | elektrische step regels nederland → 荷蘭的電動滑板車規則 |\n| 加拿大 | 電動滑板車 | 81.3 | +140.0% | +33.6% | 強勢看漲 | electric scooter for kids → 兒童電動滑板車 |\n\n## 三、品牌動向 × CES 2027 × Bicycle Cluster 交叉觀察\n\n### 微型移動大品牌近 7 日聲量排行\n\n- **Lime**：近 7 日 10 則（30日 14 則），最新動態「Traffic Safety Committee advances Divvy/Lyft contract extension, despite Lime's acidic opposition」\n- **Bolt**：近 7 日 6 則（30日 6 則），最新動態「愛沙尼亞 Bolt 收購 Bird 和 Spin 滑板車市場進軍北美」\n- **Bird**：近 7 日 6 則（30日 6 則），最新動態「愛沙尼亞 Bolt 收購 Bird 和 Spin 滑板車市場進軍北美」\n- **Lyft／Citi Bike**：近 7 日 5 則（30日 12 則），最新動態「Traffic Safety Committee advances Divvy/Lyft contract extension, despite Lime's acidic opposition」\n- **Voi**：近 7 日 5 則（30日 6 則），最新動態「Lime、Bolt 和 Voi 贏得杜塞爾多夫合約」\n- **Gogoro 睿能**：近 7 日 5 則（30日 5 則），最新動態「《台中通》會員突破200萬 Gogoro、iPhone等你抽 | 青年日報」\n\n### CES 2027 展商結構對照（共 27 家）\n\n- 自行車／電輔車（Bicycle）：9 家（電助力自行車整車、超輕電輔轉換套件、騎乘 HUD 與生物力學）\n- 微型移動（Micro-mobility）：18 家（電摩與越野電車、電動滑板車、個人代步與充電安全）\n\n### Bicycle Cluster B2B 供應鏈與展會動態\n\n- [2026-11-17] [EUROBIKE 執行長 Philipp Ferger 談 2027 年：會議辦公室、人工智慧匹配以及推動產業贏回](https://www.bicyclecluster.com/news/3459)\n- [2026-10-26] [2027 台中自行車週公佈參展商報名日期](https://www.bicyclecluster.com/news/3456)\n- [2026-10-01] [從「被看見」到「看見市場」：Bicycle Cluster 推出產業需求數據分析儀表板](https://www.bicyclecluster.com/news/3455)\n- [2026-09-23] [展場之外：2026 台中自行車週市場在找什麼？](https://www.bicyclecluster.com/news/3454)\n- [2026-09-17] [ZIV 攜歐洲自行車展亮相台中自行車週](https://www.bicyclecluster.com/news/3453)\n- [2026-09-11] [六月法蘭克福、九月科隆：2027歐洲自行車B2B展進入雙節點時代](https://www.bicyclecluster.com/news/3452)\n\n## 四、本週策略與內容／選品建議\n\n1. 自行車 SEO 內容與商品頁優先佈局 日本「零配件」，切入在地長尾詞「自転車 パーツ 名称」（自転車 パーツ 名称），搶占未來 7 日 +40.9% 流量波段。\n2. 微型移動產品與通路關注 日本「電動滑板車」，針對熱搜詞「電動キックボード 免許」（電動キックボード 免許）強化法規合規、續航與安全規格說明。\n3. 庫存與廣告預算控管：法國「活動／展會」預估未來 7 日回落 -27.7%，建議降低泛字投放改以高轉換型號詞防守。\n4. B2B 供應鏈與展會籌備：結合 CES 2027 輕量化電輔轉換套件（CYPLORE、Kamingo）與 Bicycle Cluster 近期追蹤的 EUROBIKE／Taichung Bike Week 2027 雙節點檔期，提前規劃 Q1–Q2 新品樣機與歐洲合規認證。\n"
+}

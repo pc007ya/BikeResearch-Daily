@@ -2,18 +2,18 @@
   "schema_version": 1,
   "edition": "CES 2027",
   "date": "2026-12-04",
-  "generated_at_utc": "2026-12-03T21:59:30+00:00",
-  "generated_at_cst": "2026-12-04 05:59 CST",
+  "generated_at_utc": "2026-12-04T11:26:38+00:00",
+  "generated_at_cst": "2026-12-04 19:26 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.57,
+  "elapsed_sec": 2.45,
   "total_directory_scanned": 3968,
   "counts": {
     "total": 27,
     "bicycle": 9,
     "micromobility": 18,
-    "news_total": 6,
+    "news_total": 7,
     "by_subcategory": {
       "ebike_complete": 5,
       "bike_drive_kit": 2,
@@ -525,6 +525,17 @@
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
       "title_zh": "Xcanbot 剛在 IFA 2026 無障礙領域獲勝，攜全 Mate 系列智慧移動機器人亮相 CES 2027"
+    },
+    {
+      "title": "Bluetti Apex 200 2,560Wh power station exclusive $1,044 in Early Black Friday deals, Velotric e-bikes up to $760 off, Segway, more",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEFkdVRmOFdoeFpwcGZDdU83b0o0UTRSUHhmSDc5X0JTdDdlV0tLa1lEdkx5ZjloZ1FleVpHWHdOeUZlMVRMQlJfOHlBelFmUndaNW5uVFpqSmtNbnV0MDFfMkNYbUV5am9CYmVoU2FBb3p2T2pldDNYdFI0VWRsRlFaRzVBOE9OUEJETlFlN2hzUUF4SjdScmpETWJCUXdVWUhIVlJMeVRSQVhkZVlveQ?oc=5",
+      "date": "2026-11-06",
+      "publisher": "Electrek",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Bluetti Apex 200 2,560Wh 發電站在黑色星期五早期優惠中獨家優惠 1,044 美元，Velotric 電輔車 (e-Bike)最高優惠 760 美元，Segway 等"
     },
     {
       "title": "Score up to $1,100 early Black Friday savings on three Segway EVs: Myon smart e-bike hits $1,600 ($400 off), more from $650",

@@ -1,11 +1,11 @@
 """Parametric Bike Studio — Blender 4.x Import, Cyclorama & Multi-View QA Render Script.
 
-Model      : Cyclocross and gravel bikes (tour-magazin-cyclocross-and-gravel-bikes)
-GLB SHA256 : 8aa88bfa280944c5279f2cef7482fa3d59b2db3e2c7f16b1f65517199757d595
+Model      : Great value for money on a road bike for 1,299 euros (tour-magazin-great-value-for-money-on-a-road-bik)
+GLB SHA256 : dbc6d379a616ac09bfbf8166a43668ad00f84c84ab47e9428b32693903b713da
 Geometry   : WB=1044.9mm | Reach=395.0mm | Stack=575.0mm | HTA=71.0deg | STA=73.5deg
 
 Usage:
-    blender -b --python tour-magazin-cyclocross-and-gravel-bikes_blender_rebuild.py -- --glb tour-magazin-cyclocross-and-gravel-bikes.glb --out ./renders_tour-magazin-cyclocross-and-gravel-bikes
+    blender -b --python tour-magazin-great-value-for-money-on-a-road-bik_blender_rebuild.py -- --glb tour-magazin-great-value-for-money-on-a-road-bik.glb --out ./renders_tour-magazin-great-value-for-money-on-a-road-bik
 """
 
 import argparse, hashlib, json, sys
@@ -13,14 +13,14 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-EXPECTED_SHA256 = "8aa88bfa280944c5279f2cef7482fa3d59b2db3e2c7f16b1f65517199757d595"
+EXPECTED_SHA256 = "dbc6d379a616ac09bfbf8166a43668ad00f84c84ab47e9428b32693903b713da"
 
 
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
     p = argparse.ArgumentParser()
-    p.add_argument("--glb", default="tour-magazin-cyclocross-and-gravel-bikes.glb")
-    p.add_argument("--out", default="./renders_tour-magazin-cyclocross-and-gravel-bikes")
+    p.add_argument("--glb", default="tour-magazin-great-value-for-money-on-a-road-bik.glb")
+    p.add_argument("--out", default="./renders_tour-magazin-great-value-for-money-on-a-road-bik")
     p.add_argument("--samples", type=int, default=32)
     return p.parse_args(argv)
 
@@ -108,8 +108,8 @@ def main():
         scene.render.filepath = str(out_dir / f"{name}.png")
         bpy.ops.render.render(write_still=True)
 
-    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "tour-magazin-cyclocross-and-gravel-bikes_studio.blend"))
-    print(json.dumps({"status": "ok", "model": "tour-magazin-cyclocross-and-gravel-bikes", "sha256": actual_sha}))
+    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "tour-magazin-great-value-for-money-on-a-road-bik_studio.blend"))
+    print(json.dumps({"status": "ok", "model": "tour-magazin-great-value-for-money-on-a-road-bik", "sha256": actual_sha}))
 
 
 if __name__ == "__main__":
