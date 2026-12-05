@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-04",
-  "generated_at_utc": "2026-12-04T11:26:38+00:00",
-  "generated_at_cst": "2026-12-04 19:26 CST",
+  "date": "2026-12-05",
+  "generated_at_utc": "2026-12-05T04:04:02+00:00",
+  "generated_at_cst": "2026-12-05 12:04 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 2.45,
-  "total_directory_scanned": 3968,
+  "elapsed_sec": 2.94,
+  "total_directory_scanned": 3988,
   "counts": {
     "total": 27,
     "bicycle": 9,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 3,968 家展商，篩選出 27 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 3,988 家展商，篩選出 27 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 9 家：涵蓋電助力自行車整車（5 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Velopower, Inc.、CYPLORE LIMIT。",
     "微型移動（Micro-mobility）共 18 家：涵蓋電摩與越野電車（6 家）、電動滑板車（5 家）、個人代步（2 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
