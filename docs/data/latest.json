@@ -1,18 +1,18 @@
 {
   "schema_version": "1.3",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "permanent_archive": true,
   "archive_threshold_days": 60,
   "retention_days": 7,
   "article_window_days": 7,
-  "window_start_cst": "2026-11-29",
-  "window_end_cst": "2026-12-05",
-  "compared_with_date": "2026-12-04",
-  "new_articles_count": 37,
-  "new_bikes_count": 0,
-  "generated_at_utc": "2026-12-05T04:02:02.357932+00:00",
-  "generated_at_cst": "2026-12-05 12:02 CST",
-  "pptx_file": "data/archive/2026-12-05_briefing.pptx",
+  "window_start_cst": "2026-11-30",
+  "window_end_cst": "2026-12-06",
+  "compared_with_date": "2026-12-05",
+  "new_articles_count": 23,
+  "new_bikes_count": 2,
+  "generated_at_utc": "2026-12-06T03:40:07.546910+00:00",
+  "generated_at_cst": "2026-12-06 11:40 CST",
+  "pptx_file": "data/archive/2026-12-06_briefing.pptx",
   "sources": [
     {
       "id": "bikerumor",
@@ -24,7 +24,7 @@
       "error": null,
       "item_count": 10,
       "raw_item_count": 10,
-      "elapsed_sec": 0.12
+      "elapsed_sec": 0.17
     },
     {
       "id": "pinkbike",
@@ -34,9 +34,9 @@
       "lang": "en",
       "status": "ok",
       "error": null,
-      "item_count": 19,
+      "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 0.16
+      "elapsed_sec": 0.11
     },
     {
       "id": "cyclingnews",
@@ -48,7 +48,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 0.81
+      "elapsed_sec": 0.13
     },
     {
       "id": "emtb_news",
@@ -60,7 +60,7 @@
       "error": "403 Client Error: Forbidden for url: https://www.emtb-news.de/news/feed/",
       "item_count": 0,
       "raw_item_count": 0,
-      "elapsed_sec": 0.09
+      "elapsed_sec": 0.08
     },
     {
       "id": "ebike_mtb",
@@ -72,7 +72,7 @@
       "error": null,
       "item_count": 2,
       "raw_item_count": 15,
-      "elapsed_sec": 1.69
+      "elapsed_sec": 1.88
     },
     {
       "id": "road_cc",
@@ -84,7 +84,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 1.18
+      "elapsed_sec": 1.13
     },
     {
       "id": "biketo",
@@ -96,7 +96,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 2.35
+      "elapsed_sec": 5.79
     },
     {
       "id": "tour_magazin",
@@ -108,7 +108,7 @@
       "error": null,
       "item_count": 20,
       "raw_item_count": 20,
-      "elapsed_sec": 0.83
+      "elapsed_sec": 0.39
     },
     {
       "id": "flow_mtb",
@@ -120,7 +120,7 @@
       "error": null,
       "item_count": 2,
       "raw_item_count": 20,
-      "elapsed_sec": 12.37
+      "elapsed_sec": 14.03
     },
     {
       "id": "bicycle_cluster",
@@ -132,83 +132,51 @@
       "error": null,
       "item_count": 1,
       "raw_item_count": 12,
-      "elapsed_sec": 7.08
+      "elapsed_sec": 6.94
     }
   ],
   "summary": {
     "conclusions": [
       {
         "tag": "整車與 3D 逆向工程",
-        "title": "本期辨識 8 款重點整車，全部完成參數表格化與參數化 3D 逆向建模",
-        "detail": "涵蓋車款：Canyon Adds A More Affordable Avinox-Powered Model To The Spectr、Great value for money on a road bike for 1,299 euros、Lauf BC-R Aero Road Bike Takes Aim at the World Fastest、Lauf radical new BC–R road bike is “8% faster than the Cervélo S、3T Racemax+ WPNT Rival 1×13 XPLR Discus 40|30。每款均已輸出真實比例 GLB 3D 模型、幾何驗證清單（區分實測與推估參數）及 Blender 4.x 棚拍重建腳本。"
+        "title": "本期辨識 9 款重點整車，全部完成參數表格化與參數化 3D 逆向建模",
+        "detail": "涵蓋車款：Help choosing a Canyon gravel bike、Road bike headlights put to the test、Canyon Adds A More Affordable Avinox-Powered Model To The Spectr、Great value for money on a road bike for 1,299 euros、Lauf BC-R Aero Road Bike Takes Aim at the World Fastest。每款均已輸出真實比例 GLB 3D 模型、幾何驗證清單（區分實測與推估參數）及 Blender 4.x 棚拍重建腳本。"
       },
       {
         "tag": "品牌焦點動向",
-        "title": "今日高聲量品牌：Focus、Canyon、Continental、Trek、Avinox / DJI、Shimano",
+        "title": "今日高聲量品牌：Canyon、Trek、Focus、Avinox / DJI、Shimano、SRAM",
         "detail": "跨 10 大媒體共追蹤 25 個活躍品牌，涵蓋電輔系統升級、碳纖礫石越野與公路競賽車、長行程 e-MTB 評測與車隊合作動態。"
       },
       {
         "tag": "賽事與產業活動",
-        "title": "共收錄 13 項賽事與展會動態",
-        "detail": "焦點活動：環法自由車賽 (Tour de France)、環澳自由車賽 (Tour Down Under)、五大古典賽 (Monuments)、NICA 青少年山地車聯盟賽事。包含職業公路賽陣容公布、CX 公路越野世界盃戰報以及歐洲自行車展會進度。"
+        "title": "共收錄 12 項賽事與展會動態",
+        "detail": "焦點活動：環法自由車賽 (Tour de France)、環澳自由車賽 (Tour Down Under)、環義自由車賽 (Giro d'Italia)、NICA 青少年山地車聯盟賽事。包含職業公路賽陣容公布、CX 公路越野世界盃戰報以及歐洲自行車展會進度。"
       },
       {
-        "tag": "評測與新品總覽",
-        "title": "今日共彙整 114 則情報（評測 8 則、新品動態 25 則）",
-        "detail": "各站抓取健康度：9/10 站成功連線並完成結構化索引。"
+        "tag": "品質與召回警示",
+        "title": "偵測到 1 則產品停售／召回公告",
+        "detail": "RockShox确认欧洲召回2027款ZEB前叉，并宣布免费维修（來源：美騎網 Biketo）"
       }
     ],
     "top_brands": [
       {
-        "name": "Focus",
+        "name": "Canyon",
         "type": "整車品牌",
-        "mentions": 4,
+        "mentions": 5,
         "signals": [
+          "影音/社群",
           "新品/動態",
           "產業資訊",
           "賽事/車隊"
         ],
         "articles": [
           {
-            "title": "'I sometimes felt there was a lack of listening' – David Gaudu says Groupama-FDJ United team didn't understand 'severe fatigue' which held him back in 2026",
-            "title_zh": "“我有時覺得缺乏傾聽”——David Gaudu 表示 Groupama-FDJ United 團隊不理解“嚴重疲勞”，而正是這種疲勞阻礙了他在 2026 年的表現",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
-            "source": "Cyclingnews",
-            "signal": "賽事/車隊"
-          },
-          {
-            "title": "'I'm confident it will give us more options to challenge them' – Kasper Asgreen hopes strength in depth at NSN can challenge Van der Poel and Pogačar in the Classics",
-            "title_zh": "「我相信這會給我們更多的選擇來挑戰他們」——卡斯帕·阿斯格林希望 NSN 的深度實力能夠在經典賽中挑戰范德普爾和波加查",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
-            "source": "Cyclingnews",
-            "signal": "賽事/車隊"
-          },
-          {
-            "title": "No Tour Down Under defense for two-time winner Noemi Rüegg, who renews with EF Education with a new focus",
-            "title_zh": "兩屆冠軍 Noemi Rüegg 沒有參加巡迴賽的防守，她與 EF Education 續約並有了新的重點",
-            "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/no-tour-down-under-defense-for-two-time-winner-noemi-ruegg-who-renews-with-ef-education-with-a-new-focus/",
-            "source": "Cyclingnews",
-            "signal": "新品/動態"
-          },
-          {
-            "title": "Bosch Riding Modes Explained: How Software Shapes the Way You Ride",
-            "title_zh": "博世騎乘模式解釋：軟體如何塑造您的騎乘方式",
-            "url": "https://ebike-mtb.com/en/bosch-riding-modes/",
-            "source": "E-MOUNTAINBIKE",
+            "title": "Help choosing a Canyon gravel bike: Canyon Grizl vs. Canyon Grail",
+            "title_zh": "幫助選擇 Canyon 礫石越野車 (Gravel)：Canyon Grizl 與 Canyon Grail",
+            "url": "https://www.tour-magazin.de/en/road-bikes/gravel-bike/help-choosing-a-canyon-gravel-bike-canyon-grizl-vs-canyon-grail/",
+            "source": "TOUR Magazin",
             "signal": "產業資訊"
-          }
-        ]
-      },
-      {
-        "name": "Canyon",
-        "type": "整車品牌",
-        "mentions": 4,
-        "signals": [
-          "影音/社群",
-          "新品/動態",
-          "賽事/車隊"
-        ],
-        "articles": [
+          },
           {
             "title": "Bolt tackles drunk e-bike riding; UK and NYC bills propose bans on illegal bikes; Canyon embraces Avinox; new front-wheel e-bike kit + more",
             "title_zh": "博爾特解決醉酒騎電輔車 (e-Bike)問題；英國和紐約法案提議禁止非法自行車；Canyon 擁抱 Avinox；全新前輪電輔車 (e-Bike)套件及更多",
@@ -229,58 +197,27 @@
             "url": "https://www.pinkbike.com/news/video-bringhurst-shaw-ostgaard-soriano-and-schafer-ride-the-new-canyon-spectral-on-in-bc-in-you-should-go.html",
             "source": "Pinkbike",
             "signal": "影音/社群"
-          },
-          {
-            "title": "Trek is the most popular road bike brand and Canyon is the new number one for gravel, according to Strava",
-            "title_zh": "根據 Strava 的數據，Trek 是最受歡迎的公路車品牌，Canyon 是碎石路自行車品牌中的新第一",
-            "url": "https://road.cc/tech-news/trek-is-the-most-popular-road-bike-brand-and-canyon-is-the-new-number-one-for-gravel-according-to-strava",
-            "source": "road.cc",
-            "signal": "新品/動態"
-          }
-        ]
-      },
-      {
-        "name": "Continental",
-        "type": "輪胎",
-        "mentions": 3,
-        "signals": [
-          "產業資訊",
-          "賽事/車隊"
-        ],
-        "articles": [
-          {
-            "title": "'Doping has not disappeared from the peloton' - MPCC counter Tadej Pogačar's claims",
-            "title_zh": "MPCC反駁塔德傑·波加查的說法：“興奮劑並沒有從主車中消失”",
-            "url": "https://www.cyclingnews.com/pro-cycling/doping/doping-has-not-disappeared-from-the-peloton-mpcc-counter-tadej-pogacars-claims/",
-            "source": "Cyclingnews",
-            "signal": "產業資訊"
-          },
-          {
-            "title": "'Excited to find my feet again' – Down but far from out as 2025 Australian champion Lucinda Stewart sweeps up Tour of Bright women's criterium",
-            "title_zh": "「很高興能再次站穩腳跟」——2025 年澳大利亞冠軍露辛達·斯圖爾特 (Lucinda Stewart) 橫掃環光明女子繞圈賽，心情低落，但遠未出局",
-            "url": "https://www.cyclingnews.com/pro-cycling/racing/excited-to-find-my-feet-again-down-but-far-from-out-as-2025-australian-champion-lucinda-stewart-sweeps-up-tour-of-bright-womens-criterium/",
-            "source": "Cyclingnews",
-            "signal": "賽事/車隊"
-          },
-          {
-            "title": "From the massive remake of Philly Classic to a 'Kate Courtney effect' - Five indicators that US road racing is mounting a healthy resurgence",
-            "title_zh": "從費城經典賽的大規模翻拍到「凱特·考特尼效應」——美國公路賽車正在健康復甦的五個指標",
-            "url": "https://www.cyclingnews.com/pro-cycling/racing/from-the-massive-remake-of-philly-classic-to-a-kate-courtney-effect-five-indicators-that-us-road-racing-is-mounting-a-healthy-resurgence/",
-            "source": "Cyclingnews",
-            "signal": "賽事/車隊"
           }
         ]
       },
       {
         "name": "Trek",
         "type": "整車品牌",
-        "mentions": 3,
+        "mentions": 4,
         "signals": [
           "新品/動態",
           "產品評測",
+          "產業資訊",
           "賽事/車隊"
         ],
         "articles": [
+          {
+            "title": "老车照样夺冠！Trek Boone五代元老再助尼斯赢下公路越野世界杯",
+            "title_zh": "老車照樣奪冠！Trek Boone五代元老再助尼斯赢下公路越野世界杯",
+            "url": "https://www.biketo.com/news/57246.html",
+            "source": "美騎網 Biketo",
+            "signal": "產業資訊"
+          },
           {
             "title": "Peaty’s Holeshot Mini Stokes Electric Inflator War with Bigger, Serviceable Battery: Review",
             "title_zh": "Peaty 的 Holeshot Mini 以更大、更耐用的電池引發電動充氣機戰爭：回顧",
@@ -301,6 +238,45 @@
             "url": "https://road.cc/tech-news/trek-is-the-most-popular-road-bike-brand-and-canyon-is-the-new-number-one-for-gravel-according-to-strava",
             "source": "road.cc",
             "signal": "新品/動態"
+          }
+        ]
+      },
+      {
+        "name": "Focus",
+        "type": "整車品牌",
+        "mentions": 4,
+        "signals": [
+          "產業資訊",
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "'I’m not sure if there might be opportunities elsewhere' - Sepp Kuss opens the door to Visma-Lease a Bike departure in 2028",
+            "title_zh": "「我不確定其他地方是否還有機會」——Sepp Kuss 為 Visma-Lease a Bike 於 2028 年出發打開了大門",
+            "url": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
+          },
+          {
+            "title": "'I sometimes felt there was a lack of listening' – David Gaudu says Groupama-FDJ United team didn't understand 'severe fatigue' which held him back in 2026",
+            "title_zh": "“我有時覺得缺乏傾聽”——David Gaudu 表示 Groupama-FDJ United 團隊不理解“嚴重疲勞”，而正是這種疲勞阻礙了他在 2026 年的表現",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
+          },
+          {
+            "title": "'I'm confident it will give us more options to challenge them' – Kasper Asgreen hopes strength in depth at NSN can challenge Van der Poel and Pogačar in the Classics",
+            "title_zh": "「我相信這會給我們更多的選擇來挑戰他們」——卡斯帕·阿斯格林希望 NSN 的深度實力能夠在經典賽中挑戰范德普爾和波加查",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
+          },
+          {
+            "title": "Bosch Riding Modes Explained: How Software Shapes the Way You Ride",
+            "title_zh": "博世騎乘模式解釋：軟體如何塑造您的騎乘方式",
+            "url": "https://ebike-mtb.com/en/bosch-riding-modes/",
+            "source": "E-MOUNTAINBIKE",
+            "signal": "產業資訊"
           }
         ]
       },
@@ -453,27 +429,27 @@
         ]
       },
       {
-        "name": "Muc-Off",
-        "type": "保養清潔",
+        "name": "Continental",
+        "type": "輪胎",
         "mentions": 2,
         "signals": [
-          "影音/社群",
-          "產品評測"
+          "產業資訊",
+          "賽事/車隊"
         ],
         "articles": [
           {
-            "title": "Peaty’s Holeshot Mini Stokes Electric Inflator War with Bigger, Serviceable Battery: Review",
-            "title_zh": "Peaty 的 Holeshot Mini 以更大、更耐用的電池引發電動充氣機戰爭：回顧",
-            "url": "https://bikerumor.com/peatys-holeshot-mini-stokes-electric-inflator-war-with-bigger-serviceable-battery-review/",
-            "source": "Bikerumor",
-            "signal": "產品評測"
+            "title": "'Doping has not disappeared from the peloton' - MPCC counter Tadej Pogačar's claims",
+            "title_zh": "MPCC反駁塔德傑·波加查的說法：“興奮劑並沒有從主車中消失”",
+            "url": "https://www.cyclingnews.com/pro-cycling/doping/doping-has-not-disappeared-from-the-peloton-mpcc-counter-tadej-pogacars-claims/",
+            "source": "Cyclingnews",
+            "signal": "產業資訊"
           },
           {
-            "title": "Video: Dirt Merchant Laps with the Commencal / Muc-Off Team as Dharco Launches 2027 Collection",
-            "title_zh": "影片：Dirt Merchant 與 Commencal / Muc-Off 團隊一起繞圈，Dharco 推出 2027 年系列",
-            "url": "https://www.pinkbike.com/news/video-dirt-merchant-laps-with-the-commencal--muc-off-team-as-dharco-announces-2027-collection.html",
-            "source": "Pinkbike",
-            "signal": "影音/社群"
+            "title": "'Excited to find my feet again' – Down but far from out as 2025 Australian champion Lucinda Stewart sweeps up Tour of Bright women's criterium",
+            "title_zh": "「很高興能再次站穩腳跟」——2025 年澳大利亞冠軍露辛達·斯圖爾特 (Lucinda Stewart) 橫掃環光明女子繞圈賽，心情低落，但遠未出局",
+            "url": "https://www.cyclingnews.com/pro-cycling/racing/excited-to-find-my-feet-again-down-but-far-from-out-as-2025-australian-champion-lucinda-stewart-sweeps-up-tour-of-bright-womens-criterium/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
           }
         ]
       },
@@ -577,31 +553,6 @@
         ]
       },
       {
-        "name": "Commencal",
-        "type": "整車品牌",
-        "mentions": 2,
-        "signals": [
-          "影音/社群",
-          "新品/動態"
-        ],
-        "articles": [
-          {
-            "title": "Video Roundup: A Bunch of the Best New MTB Edits from Gee Atherton, Brandon Semenuk, and More",
-            "title_zh": "影片綜述：來自 Gee Atherton、Brandon Semenuk 等人的一系列最佳新 MTB 剪輯",
-            "url": "https://bikerumor.com/video-roundup-a-bunch-of-the-best-new-mtb-edits-from-gee-atherton-brandon-semenuk-and-more/",
-            "source": "Bikerumor",
-            "signal": "新品/動態"
-          },
-          {
-            "title": "Video: Dirt Merchant Laps with the Commencal / Muc-Off Team as Dharco Launches 2027 Collection",
-            "title_zh": "影片：Dirt Merchant 與 Commencal / Muc-Off 團隊一起繞圈，Dharco 推出 2027 年系列",
-            "url": "https://www.pinkbike.com/news/video-dirt-merchant-laps-with-the-commencal--muc-off-team-as-dharco-announces-2027-collection.html",
-            "source": "Pinkbike",
-            "signal": "影音/社群"
-          }
-        ]
-      },
-      {
         "name": "Ridley",
         "type": "整車品牌",
         "mentions": 1,
@@ -615,6 +566,74 @@
             "url": "https://www.biketo.com/news/57239.html",
             "source": "美騎網 Biketo",
             "signal": "賽事/車隊"
+          }
+        ]
+      },
+      {
+        "name": "UAE Team Emirates",
+        "type": "職業車隊",
+        "mentions": 1,
+        "signals": [
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
+            "title_zh": "毛羅·賈內蒂證實塔德·波加查的賽季首秀“應該是阿聯酋巡迴賽”",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
+          }
+        ]
+      },
+      {
+        "name": "Visma-Lease a Bike",
+        "type": "職業車隊",
+        "mentions": 1,
+        "signals": [
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "'I’m not sure if there might be opportunities elsewhere' - Sepp Kuss opens the door to Visma-Lease a Bike departure in 2028",
+            "title_zh": "「我不確定其他地方是否還有機會」——Sepp Kuss 為 Visma-Lease a Bike 於 2028 年出發打開了大門",
+            "url": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
+          }
+        ]
+      },
+      {
+        "name": "Red Bull-Bora",
+        "type": "職業車隊",
+        "mentions": 1,
+        "signals": [
+          "賽事/車隊"
+        ],
+        "articles": [
+          {
+            "title": "'I’m not sure if there might be opportunities elsewhere' - Sepp Kuss opens the door to Visma-Lease a Bike departure in 2028",
+            "title_zh": "「我不確定其他地方是否還有機會」——Sepp Kuss 為 Visma-Lease a Bike 於 2028 年出發打開了大門",
+            "url": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+            "source": "Cyclingnews",
+            "signal": "賽事/車隊"
+          }
+        ]
+      },
+      {
+        "name": "Van Rysel",
+        "type": "整車品牌",
+        "mentions": 1,
+        "signals": [
+          "產品評測"
+        ],
+        "articles": [
+          {
+            "title": "Softshell jackets for road cyclists put to the test: a comparison of twelve winter jackets",
+            "title_zh": "公路車手用軟殼外套經過考驗：十二種冬季外套的比較",
+            "url": "https://www.tour-magazin.de/en/buying-advice/clothing/jacket/softshell-jackets-for-road-cyclists-put-to-the-test-a-comparison-of-twelve-winter-jackets/",
+            "source": "TOUR Magazin",
+            "signal": "產品評測"
           }
         ]
       },
@@ -653,18 +672,18 @@
         ]
       },
       {
-        "name": "Van Rysel",
-        "type": "整車品牌",
+        "name": "Muc-Off",
+        "type": "保養清潔",
         "mentions": 1,
         "signals": [
           "產品評測"
         ],
         "articles": [
           {
-            "title": "Van Rysel RCR winter jacket review: Best value for money at 99.99 euros",
-            "title_zh": "Van Rysel RCR 冬季外套評測：99.99 歐元性價比最高",
-            "url": "https://www.tour-magazin.de/en/buying-advice/clothing/jacket/van-rysel-rcr-winter-jacket-review-best-value-for-money-at-99-99-euros/",
-            "source": "TOUR Magazin",
+            "title": "Peaty’s Holeshot Mini Stokes Electric Inflator War with Bigger, Serviceable Battery: Review",
+            "title_zh": "Peaty 的 Holeshot Mini 以更大、更耐用的電池引發電動充氣機戰爭：回顧",
+            "url": "https://bikerumor.com/peatys-holeshot-mini-stokes-electric-inflator-war-with-bigger-serviceable-battery-review/",
+            "source": "Bikerumor",
             "signal": "產品評測"
           }
         ]
@@ -736,47 +755,13 @@
             "signal": "影音/社群"
           }
         ]
-      },
-      {
-        "name": "Cube",
-        "type": "整車品牌",
-        "mentions": 1,
-        "signals": [
-          "產品評測"
-        ],
-        "articles": [
-          {
-            "title": "Great value for money on a road bike for 1,299 euros: the Cube Attain HPA SLX put to the test",
-            "title_zh": "1,299 歐元的公路車物超所值：經過考驗的 Cube Attain HPA SLX",
-            "url": "https://www.tour-magazin.de/en/road-bikes/marathon-bike-endurance-road-bike/great-value-for-money-on-a-road-bike-for-1-299-euros-the-cube-attain-hpa-slx-put-to-the-test/",
-            "source": "TOUR Magazin",
-            "signal": "產品評測"
-          }
-        ]
-      },
-      {
-        "name": "POC",
-        "type": "人身部品",
-        "mentions": 1,
-        "signals": [
-          "產品評測"
-        ],
-        "articles": [
-          {
-            "title": "POC Ultra Top Tube Bag 0.7L review – lightweight and stylish but an imperfect design",
-            "title_zh": "POC Ultra Top Tube Bag 0.7L評測－輕巧時尚但設計不完美",
-            "url": "https://road.cc/review_v2/poc-ultra-top-tube-bag-0-7l-review-lightweight-and-stylish-but-imperfect",
-            "source": "road.cc",
-            "signal": "產品評測"
-          }
-        ]
       }
     ],
     "events": [
       {
         "name": "環法自由車賽 (Tour de France)",
         "kind": "公路大環賽",
-        "mentions": 15,
+        "mentions": 17,
         "sources": [
           "Cyclingnews",
           "TOUR Magazin",
@@ -785,21 +770,21 @@
         ],
         "headlines": [
           {
+            "title": "2028环法前四站路线揭晓：砾石路回归",
+            "title_zh": "2028环法前四站路线揭晓：砾石路回归",
+            "url": "https://www.biketo.com/racing/57249.html",
+            "source": "美騎網 Biketo"
+          },
+          {
             "title": "还得自己爱自己 环法增设“最佳法国车手奖”",
             "title_zh": "還得自己愛自己 環法增設“最佳法國車手獎”",
             "url": "https://www.biketo.com/racing/57243.html",
             "source": "美騎網 Biketo"
           },
           {
-            "title": "波加查、埃弗内普尔等数十车手因环法兰德斯闯道口被罚1400欧元",
-            "title_zh": "波加查、埃弗內普爾等數十車手因環法蘭德斯闖道口被罰1400歐元",
-            "url": "https://www.biketo.com/racing/57227.html",
-            "source": "美騎網 Biketo"
-          },
-          {
-            "title": "How one fan built the ‘Cycling Iceberg’ – an archive of the sport’s most obscure moments",
-            "title_zh": "一位車迷如何建造「自行車冰山」——記錄這項運動最晦澀時刻的檔案",
-            "url": "https://www.cyclingnews.com/pro-cycling/racing/how-one-fan-built-the-cycling-iceberg-an-archive-of-the-sports-most-obscure-moments/",
+            "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
+            "title_zh": "毛羅·賈內蒂證實塔德·波加查的賽季首秀“應該是阿聯酋巡迴賽”",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
             "source": "Cyclingnews"
           }
         ]
@@ -807,56 +792,55 @@
       {
         "name": "環澳自由車賽 (Tour Down Under)",
         "kind": "UCI WorldTour",
-        "mentions": 8,
+        "mentions": 10,
         "sources": [
           "Cyclingnews"
         ],
         "headlines": [
           {
-            "title": "Gil Gelders breaks contract at Soudal-Quickstep with 'other opportunities'",
-            "title_zh": "吉爾·格爾德斯 (Gil Gelders) 與 Soudal-Quickstep 解除合約並獲得“其他機會”",
-            "url": "https://www.cyclingnews.com/pro-cycling/transfers/gil-gelders-breaks-contract-at-soudal-quickstep-with-other-opportunities/",
+            "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
+            "title_zh": "毛羅·賈內蒂證實塔德·波加查的賽季首秀“應該是阿聯酋巡迴賽”",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
             "source": "Cyclingnews"
           },
           {
-            "title": "'I had earned the sunset that day' – Reigning US junior men's cyclo-cross champion lands podium for EuroCrossAcademy at VAMberg",
-            "title_zh": "「那天的日落是我贏得的」——美國青年男子公路越野衛冕冠軍登上範貝格 EuroCrossAcademy 的頒獎台",
-            "url": "https://www.cyclingnews.com/blogs/severin-mccarter/i-had-earned-the-sunset-that-day-reigning-us-junior-mens-cyclo-cross-champion-lands-podium-for-eurocrossacademy-at-vamberg/",
+            "title": "Esports World Championships: Pawel Ścierski claims the elite men’s title for Poland",
+            "title_zh": "電競世界錦標賽：Pawel Ścierski 為波蘭奪得男子精英冠軍",
+            "url": "https://www.cyclingnews.com/races/uci-esports-world-championships-2025/elite-men/results/",
             "source": "Cyclingnews"
           },
           {
-            "title": "Chilean race ends in chaos as traffic jam stops the breakaway and finish line is laid with seconds to spare",
-            "title_zh": "智利比賽在混亂中結束，交通擁堵導致比賽停止，終點線僅剩幾秒",
-            "url": "https://www.cyclingnews.com/pro-cycling/racing/chilean-race-ends-in-chaos-as-traffic-jam-stops-the-breakaway-and-finish-line-is-laid-with-seconds-to-spare/",
+            "title": "Esports World Championships: Mary Kate McCarthy takes third straight elite women's title in dominant performance in Copenhagen",
+            "title_zh": "電子競技世界錦標賽：瑪麗·凱特·麥卡錫在哥本哈根憑藉出色表現連續第三次奪得精英女子冠軍",
+            "url": "https://www.cyclingnews.com/races/uci-esports-world-championships-2025/women/results/",
             "source": "Cyclingnews"
           }
         ]
       },
       {
-        "name": "五大古典賽 (Monuments)",
-        "kind": "公路古典賽",
-        "mentions": 5,
+        "name": "環義自由車賽 (Giro d'Italia)",
+        "kind": "公路大環賽",
+        "mentions": 4,
         "sources": [
-          "Cyclingnews",
-          "TOUR Magazin"
+          "Cyclingnews"
         ],
         "headlines": [
+          {
+            "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
+            "title_zh": "毛羅·賈內蒂證實塔德·波加查的賽季首秀“應該是阿聯酋巡迴賽”",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "'I’m not sure if there might be opportunities elsewhere' - Sepp Kuss opens the door to Visma-Lease a Bike departure in 2028",
+            "title_zh": "「我不確定其他地方是否還有機會」——Sepp Kuss 為 Visma-Lease a Bike 於 2028 年出發打開了大門",
+            "url": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+            "source": "Cyclingnews"
+          },
           {
             "title": "'I sometimes felt there was a lack of listening' – David Gaudu says Groupama-FDJ United team didn't understand 'severe fatigue' which held him back in 2026",
             "title_zh": "“我有時覺得缺乏傾聽”——David Gaudu 表示 Groupama-FDJ United 團隊不理解“嚴重疲勞”，而正是這種疲勞阻礙了他在 2026 年的表現",
             "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
-            "source": "Cyclingnews"
-          },
-          {
-            "title": "'I'm confident it will give us more options to challenge them' – Kasper Asgreen hopes strength in depth at NSN can challenge Van der Poel and Pogačar in the Classics",
-            "title_zh": "「我相信這會給我們更多的選擇來挑戰他們」——卡斯帕·阿斯格林希望 NSN 的深度實力能夠在經典賽中挑戰范德普爾和波加查",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
-            "source": "Cyclingnews"
-          },
-          {
-            "title": "No Tour Down Under defense for two-time winner Noemi Rüegg, who renews with EF Education with a new focus",
-            "title_zh": "兩屆冠軍 Noemi Rüegg 沒有參加巡迴賽的防守，她與 EF Education 續約並有了新的重點",
-            "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/no-tour-down-under-defense-for-two-time-winner-noemi-ruegg-who-renews-with-ef-education-with-a-new-focus/",
             "source": "Cyclingnews"
           }
         ]
@@ -864,7 +848,7 @@
       {
         "name": "NICA 青少年山地車聯盟賽事",
         "kind": "青少年賽事",
-        "mentions": 4,
+        "mentions": 3,
         "sources": [
           "Cyclingnews",
           "E-MOUNTAINBIKE"
@@ -877,15 +861,15 @@
             "source": "Cyclingnews"
           },
           {
-            "title": "Tour of the Alps celebrates 50th edition with challenging mountainous route",
-            "title_zh": "阿爾卑斯山之旅以富有挑戰性的山路慶祝第 50 屆",
-            "url": "https://www.cyclingnews.com/races/tour-of-the-alps-2027/map/",
-            "source": "Cyclingnews"
-          },
-          {
             "title": "Buy Now or Wait? – How Innovation Is Hurting Riders and the Bike Industry",
             "title_zh": "立即購買還是等待？– 創新如何傷害騎士和自行車產業",
             "url": "https://ebike-mtb.com/en/bike-industry-innovation-trap/",
+            "source": "E-MOUNTAINBIKE"
+          },
+          {
+            "title": "Bosch Riding Modes Explained: How Software Shapes the Way You Ride",
+            "title_zh": "博世騎乘模式解釋：軟體如何塑造您的騎乘方式",
+            "url": "https://ebike-mtb.com/en/bosch-riding-modes/",
             "source": "E-MOUNTAINBIKE"
           }
         ]
@@ -920,31 +904,64 @@
         ]
       },
       {
-        "name": "歐洲自行車展 (European Bike Show / Eurobike)",
-        "kind": "產業展會",
-        "mentions": 2,
+        "name": "三大環賽 (Grand Tours)",
+        "kind": "公路大環賽",
+        "mentions": 3,
         "sources": [
-          "Bicycle Cluster",
-          "E-MOUNTAINBIKE"
+          "Cyclingnews"
         ],
         "headlines": [
           {
-            "title": "Buy Now or Wait? – How Innovation Is Hurting Riders and the Bike Industry",
-            "title_zh": "立即購買還是等待？– 創新如何傷害騎士和自行車產業",
-            "url": "https://ebike-mtb.com/en/bike-industry-innovation-trap/",
-            "source": "E-MOUNTAINBIKE"
+            "title": "'I’m not sure if there might be opportunities elsewhere' - Sepp Kuss opens the door to Visma-Lease a Bike departure in 2028",
+            "title_zh": "「我不確定其他地方是否還有機會」——Sepp Kuss 為 Visma-Lease a Bike 於 2028 年出發打開了大門",
+            "url": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+            "source": "Cyclingnews"
           },
           {
-            "title": "EUROBIKE CEO Philipp Ferger on 2027: Meeting Offices, AI Matchmaking and a Push to Win Back the Industry",
-            "title_zh": "EUROBIKE 執行長 Philipp Ferger 談 2027 年：會議辦公室、人工智慧匹配以及推動產業贏回",
-            "url": "https://www.bicyclecluster.com/news/3459",
-            "source": "Bicycle Cluster"
+            "title": "'The only solution is a collective solution' - David Lappartient says UCI is willing to work on reform with Collective Cycling Group",
+            "title_zh": "「唯一的解決方案是集體解決方案」- David Lappartient 表示 UCI 願意與集體自行車集團合作進行改革",
+            "url": "https://www.cyclingnews.com/pro-cycling/the-only-solution-is-a-collective-solution-david-lappartient-says-uci-is-willing-to-work-on-reform-with-collective-cycling-group/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "'I'm confident it will give us more options to challenge them' – Kasper Asgreen hopes strength in depth at NSN can challenge Van der Poel and Pogačar in the Classics",
+            "title_zh": "「我相信這會給我們更多的選擇來挑戰他們」——卡斯帕·阿斯格林希望 NSN 的深度實力能夠在經典賽中挑戰范德普爾和波加查",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
+            "source": "Cyclingnews"
           }
         ]
       },
       {
-        "name": "環義自由車賽 (Giro d'Italia)",
+        "name": "環西自由車賽 (La Vuelta)",
         "kind": "公路大環賽",
+        "mentions": 3,
+        "sources": [
+          "Cyclingnews"
+        ],
+        "headlines": [
+          {
+            "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
+            "title_zh": "毛羅·賈內蒂證實塔德·波加查的賽季首秀“應該是阿聯酋巡迴賽”",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "'I’m not sure if there might be opportunities elsewhere' - Sepp Kuss opens the door to Visma-Lease a Bike departure in 2028",
+            "title_zh": "「我不確定其他地方是否還有機會」——Sepp Kuss 為 Visma-Lease a Bike 於 2028 年出發打開了大門",
+            "url": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+            "source": "Cyclingnews"
+          },
+          {
+            "title": "'I sometimes felt there was a lack of listening' – David Gaudu says Groupama-FDJ United team didn't understand 'severe fatigue' which held him back in 2026",
+            "title_zh": "“我有時覺得缺乏傾聽”——David Gaudu 表示 Groupama-FDJ United 團隊不理解“嚴重疲勞”，而正是這種疲勞阻礙了他在 2026 年的表現",
+            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
+            "source": "Cyclingnews"
+          }
+        ]
+      },
+      {
+        "name": "五大古典賽 (Monuments)",
+        "kind": "公路古典賽",
         "mentions": 2,
         "sources": [
           "Cyclingnews"
@@ -965,40 +982,25 @@
         ]
       },
       {
-        "name": "環西自由車賽 (La Vuelta)",
-        "kind": "公路大環賽",
+        "name": "歐洲自行車展 (European Bike Show / Eurobike)",
+        "kind": "產業展會",
         "mentions": 2,
         "sources": [
-          "Cyclingnews"
+          "Bicycle Cluster",
+          "E-MOUNTAINBIKE"
         ],
         "headlines": [
           {
-            "title": "'I sometimes felt there was a lack of listening' – David Gaudu says Groupama-FDJ United team didn't understand 'severe fatigue' which held him back in 2026",
-            "title_zh": "“我有時覺得缺乏傾聽”——David Gaudu 表示 Groupama-FDJ United 團隊不理解“嚴重疲勞”，而正是這種疲勞阻礙了他在 2026 年的表現",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
-            "source": "Cyclingnews"
+            "title": "Buy Now or Wait? – How Innovation Is Hurting Riders and the Bike Industry",
+            "title_zh": "立即購買還是等待？– 創新如何傷害騎士和自行車產業",
+            "url": "https://ebike-mtb.com/en/bike-industry-innovation-trap/",
+            "source": "E-MOUNTAINBIKE"
           },
           {
-            "title": "Tadej Pogačar nominated for BBC World Sports Star of the Year – and you can vote for him",
-            "title_zh": "塔德吉·波加查 (Tadej Pogačar) 被提名為 BBC 年度世界體育明星 - 您可以投票給他",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-nominated-for-bbc-world-sports-star-of-the-year-and-you-can-vote-for-him/",
-            "source": "Cyclingnews"
-          }
-        ]
-      },
-      {
-        "name": "Pinkbike Field Test 年度實測企劃",
-        "kind": "媒體年度評測",
-        "mentions": 1,
-        "sources": [
-          "Pinkbike"
-        ],
-        "headlines": [
-          {
-            "title": "Top MTB Destinations & Post-Ride Snack Attacks",
-            "title_zh": "頂級登山車 (MTB)目的地和騎行後小吃",
-            "url": "https://www.pinkbike.com/news/top-mtb-destinations-and-post-ride-snack-attacks.html",
-            "source": "Pinkbike"
+            "title": "EUROBIKE CEO Philipp Ferger on 2027: Meeting Offices, AI Matchmaking and a Push to Win Back the Industry",
+            "title_zh": "EUROBIKE 執行長 Philipp Ferger 談 2027 年：會議辦公室、人工智慧匹配以及推動產業贏回",
+            "url": "https://www.bicyclecluster.com/news/3459",
+            "source": "Bicycle Cluster"
           }
         ]
       },
@@ -1031,22 +1033,6 @@
             "title_zh": "CX Pro 自行車檢查：同樣的舊 Trek Boone 再次贏得 Thibau Nys 越野世界杯",
             "url": "https://bikerumor.com/cx-pro-bike-check-same-old-trek-boone-for-another-thibau-nys-cyclocross-world-cup-win/",
             "source": "Bikerumor"
-          }
-        ]
-      },
-      {
-        "name": "三大環賽 (Grand Tours)",
-        "kind": "公路大環賽",
-        "mentions": 1,
-        "sources": [
-          "Cyclingnews"
-        ],
-        "headlines": [
-          {
-            "title": "'I'm confident it will give us more options to challenge them' – Kasper Asgreen hopes strength in depth at NSN can challenge Van der Poel and Pogačar in the Classics",
-            "title_zh": "「我相信這會給我們更多的選擇來挑戰他們」——卡斯帕·阿斯格林希望 NSN 的深度實力能夠在經典賽中挑戰范德普爾和波加查",
-            "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
-            "source": "Cyclingnews"
           }
         ]
       },
@@ -1103,7 +1089,7 @@
         "en": "Fork",
         "ebike_only": false,
         "sample_count": 0,
-        "eligible_count": 8,
+        "eligible_count": 9,
         "brands": []
       },
       {
@@ -1113,7 +1099,7 @@
         "en": "Drivetrain",
         "ebike_only": false,
         "sample_count": 4,
-        "eligible_count": 8,
+        "eligible_count": 9,
         "brands": [
           {
             "brand": "SRAM",
@@ -1158,7 +1144,7 @@
         "en": "Tires",
         "ebike_only": false,
         "sample_count": 1,
-        "eligible_count": 8,
+        "eligible_count": 9,
         "brands": [
           {
             "brand": "Vittoria",
@@ -1181,7 +1167,7 @@
         "en": "Wheels",
         "ebike_only": false,
         "sample_count": 1,
-        "eligible_count": 8,
+        "eligible_count": 9,
         "brands": [
           {
             "brand": "Newmen",
@@ -1204,7 +1190,7 @@
         "en": "Brakes",
         "ebike_only": false,
         "sample_count": 1,
-        "eligible_count": 8,
+        "eligible_count": 9,
         "brands": [
           {
             "brand": "Shimano",
@@ -1222,24 +1208,503 @@
       }
     ],
     "counts": {
-      "total_articles": 114,
-      "complete_bikes": 8,
+      "total_articles": 115,
+      "complete_bikes": 9,
       "brands_tracked": 25,
-      "events_tracked": 13,
+      "events_tracked": 12,
       "reviews": 8,
-      "launches": 25,
-      "recalls": 0,
+      "launches": 23,
+      "recalls": 1,
       "by_bucket": {
-        "gear_tech": 55,
-        "race_event": 40,
+        "race_event": 36,
+        "gear_tech": 59,
         "component_edrive": 11,
-        "complete_bike": 8
+        "complete_bike": 9
       },
-      "new_articles": 37,
-      "new_bikes": 0
+      "new_articles": 23,
+      "new_bikes": 2
     }
   },
   "complete_bikes": [
+    {
+      "slug": "tour-magazin-help-choosing-a-canyon-gravel-bike",
+      "brand": "Canyon",
+      "model_name": "Help choosing a Canyon gravel bike",
+      "title": "Help choosing a Canyon gravel bike: Canyon Grizl vs. Canyon Grail",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "url": "https://www.tour-magazin.de/en/road-bikes/gravel-bike/help-choosing-a-canyon-gravel-bike-canyon-grizl-vs-canyon-grail/",
+      "published_at": "2026-12-05T05:55:00+00:00",
+      "category_key": "gravel",
+      "category_zh": "礫石競速／全地形公路車 (Gravel / All-Road)",
+      "frame_arch": "aero_gravel_road",
+      "suspension_type": "hardtail_rigid",
+      "has_belt_drive": false,
+      "has_fenders": false,
+      "has_rear_rack": false,
+      "has_front_rack": false,
+      "has_headlight": false,
+      "two_tone_lower": false,
+      "secondary_rgb": [
+        0.14,
+        0.14,
+        0.15
+      ],
+      "is_ebike": false,
+      "full_suspension": false,
+      "handlebar_type": "drop",
+      "kashima_gold": false,
+      "accent_rgb": [
+        0.596,
+        0.682,
+        0.227
+      ],
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796450114/tour/gpt-image-2-5-sunburst-1795702775835_4ac773d10ff2f651719dd9c614d1d13e.jpg",
+      "gallery": [
+        {
+          "url": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796450114/tour/gpt-image-2-5-sunburst-1795702775835_4ac773d10ff2f651719dd9c614d1d13e.jpg",
+          "alt": "Help choosing a Canyon gravel bike: Canyon Grizl vs. Canyon Grail"
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_712,w_1068/q_auto:eco/tour/gpt-image-2-5-sunburst-1795702775835_4ac773d10ff2f651719dd9c614d1d13e/canyon-grizl-vs-canyon-grail-this-is-the-gravel-bike-you-should-buy-",
+          "alt": "Canyon Grizl vs. Canyon Grail: This is the gravel bike you should buy."
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/gpt-image-2-5-sunburst-1795702775835_4ac773d10ff2f651719dd9c614d1d13e/canyon-grizl-vs-canyon-grail-this-is-the-gravel-bike-you-should-buy-",
+          "alt": "Canyon Grizl vs. Canyon Grail: This is the gravel bike you should buy."
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/bike/pendel-ausruestung-4a0a7928_1beeae6231e9706d5e291cec36f33a4f/the-canyon-grizl-offers-a-range-of-luggage-options-and-is-ideal-for-bikepacking-or-commuting-",
+          "alt": "The Canyon Grizl offers a range of luggage options and is ideal for bikepacking or commuting."
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/Canyon-Grail-SLX-2026_by-Fuchs_z7yqze/the-canyon-grail-is-a-pure-bred-race-gravel-bike-with-aerodynamic-lines-and-a-competitive-edge-",
+          "alt": "The Canyon Grail is a pure-bred race gravel bike with aerodynamic lines and a competitive edge."
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/canyon-grail-slx-2026-by-fuchs-12_a22dad11feb7cfd318ce7b1adf5b595b/an-aerodynamic-cockpit-and-designed-for-light-luggage-the-canyon-grail-is-all-about-speed-",
+          "alt": "An aerodynamic cockpit and designed for light luggage: the Canyon Grail is all about speed."
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/033913_a2685e412e887b19256300a40dace14e/when-it-comes-to-tyre-clearance-the-canyon-grail-has-now-overtaken-the-grizl-nevertheless-the-grizl-remains-our-recommendation-for-off-road-riding-",
+          "alt": "When it comes to tyre clearance, the Canyon Grail has now overtaken the Grizl. Nevertheless, the Grizl remains our recommendation for off-road riding."
+        },
+        {
+          "url": "https://media.delius-klasing.de/dpr_auto,fl_progressive,f_jpg,c_fill,g_face:center,h_675,w_1200/q_auto:eco/Canyon-Grail-SLX-2026_by-Fuchs_z7yqze",
+          "alt": "Canyon Grail Gen 3: Das neue Race-Gravelbike"
+        }
+      ],
+      "specs": {
+        "weight": "From 7.98 kg according to Canyon; BIKE test bike CF SLX 7 Di2: 9.5 kg with 57 mm tyres / Conceptually heavier and designed for a higher payload",
+        "frame_material": "碳纖維 (Carbon)",
+        "wheel_size": "700c"
+      },
+      "components": {},
+      "geometry_resolved": {
+        "head_angle_deg": 71.0,
+        "seat_angle_deg": 73.5,
+        "reach_mm": 395.0,
+        "stack_mm": 575.0,
+        "wheelbase_mm": 1044.9,
+        "chainstay_mm": 432.0,
+        "bb_drop_mm": 72.0,
+        "head_tube_mm": 145.0,
+        "seat_tube_mm": 500.0,
+        "fork_offset_mm": 48.0,
+        "travel_front_mm": 0.0,
+        "travel_rear_mm": 0.0,
+        "wheel_front_in": 28.0,
+        "wheel_rear_in": 28.0,
+        "tire_width_mm": 48.0,
+        "rotor_front_mm": 160.0,
+        "rotor_rear_mm": 160.0
+      },
+      "geometry_provenance": {
+        "head_angle_deg": "inferred_category",
+        "seat_angle_deg": "inferred_category",
+        "reach_mm": "inferred_category",
+        "stack_mm": "inferred_category",
+        "wheelbase_mm": "inferred_category",
+        "chainstay_mm": "inferred_category",
+        "bb_drop_mm": "inferred_category",
+        "head_tube_mm": "inferred_category",
+        "seat_tube_mm": "inferred_category",
+        "fork_offset_mm": "inferred_category",
+        "travel_front_mm": "inferred_category",
+        "travel_rear_mm": "inferred_category",
+        "wheel_size": "inferred_category",
+        "tire_width_mm": "inferred_category",
+        "rotors_mm": "inferred_category"
+      },
+      "geometry_table": {},
+      "measured_ratio": 0.0,
+      "default_size": "L",
+      "title_zh": "幫助選擇 Canyon 礫石越野車 (Gravel)：Canyon Grizl 與 Canyon Grail",
+      "model_3d": {
+        "glb_file": "models/archive/644fa52f81c69655fc4e12c7a90a22fa96da66379bd907f381bb1f12360ac90d/tour-magazin-help-choosing-a-canyon-gravel-bike.glb",
+        "preview_image": "models/archive/644fa52f81c69655fc4e12c7a90a22fa96da66379bd907f381bb1f12360ac90d/tour-magazin-help-choosing-a-canyon-gravel-bike_preview.png",
+        "photo_calibration": null,
+        "glb_sha256": "366a16a90bc8858d1af8bb97dfea17717cea4fd1767336daead601e8bf122d3a",
+        "glb_bytes": 282684,
+        "manifest_file": "models/archive/644fa52f81c69655fc4e12c7a90a22fa96da66379bd907f381bb1f12360ac90d/tour-magazin-help-choosing-a-canyon-gravel-bike_qa_manifest.json",
+        "blender_script": "models/archive/644fa52f81c69655fc4e12c7a90a22fa96da66379bd907f381bb1f12360ac90d/tour-magazin-help-choosing-a-canyon-gravel-bike_blender_rebuild.py",
+        "frame_arch": "aero_gravel_road",
+        "frame_arch_zh": "下移後上叉空力礫石／公路車架",
+        "suspension_type": "hardtail_rigid",
+        "suspension_type_zh": "硬尾／硬叉（無後避震）",
+        "object_count": 32,
+        "total_vertices": 9100,
+        "total_faces": 17468,
+        "anchors_3d": {
+          "rear_axle": [
+            -0.5225,
+            0.353,
+            0.0
+          ],
+          "front_axle": [
+            0.5225,
+            0.353,
+            0.0
+          ],
+          "bb": [
+            -0.0965,
+            0.281,
+            0.0
+          ],
+          "headtube_top": [
+            0.2985,
+            0.856,
+            0.0
+          ],
+          "headtube_bottom": [
+            0.3457,
+            0.7189,
+            0.0
+          ],
+          "seattube_top": [
+            -0.2385,
+            0.7604,
+            0.0
+          ],
+          "saddle_center": [
+            -0.2762,
+            0.9642,
+            0.0
+          ],
+          "bar_center": [
+            0.3811,
+            0.9019,
+            0.0
+          ]
+        },
+        "qa_checks": [
+          {
+            "check": "輪胎接地平面驗證 (Y_min)",
+            "target": "0.00 mm",
+            "measured": "0.00 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "前後軸距公差 (Wheelbase)",
+            "target": "1044.9 mm",
+            "measured": "1044.9 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架前伸量座標 (Reach)",
+            "target": "395.0 mm",
+            "measured": "395.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架堆疊高度座標 (Stack)",
+            "target": "575.0 mm",
+            "measured": "575.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "頭管角度與前叉同軸 (HTA)",
+            "target": "71.00°",
+            "measured": "71.00°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "立管角度 (STA)",
+            "target": "73.50°",
+            "measured": "73.50°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "後下叉有效長度 (Chainstay)",
+            "target": "432.0 mm",
+            "measured": "432.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "五通／曲柄離地淨高 (170mm)",
+            "target": "> 95.0 mm",
+            "measured": "111.0 mm",
+            "delta": "正常",
+            "status": "通過"
+          }
+        ],
+        "qa_pass_count": 8,
+        "qa_total_count": 8,
+        "scope_qualifications": [
+          "車架拓撲辨識為「下移後上叉空力礫石／公路車架」，後避震機構採用「硬尾／硬叉（無後避震）」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
+          "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
+          "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
+          "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
+        ]
+      },
+      "is_new": true
+    },
+    {
+      "slug": "tour-magazin-road-bike-headlights-put-to-the-tes",
+      "brand": "Road",
+      "model_name": "Road bike headlights put to the test",
+      "title": "Road bike headlights put to the test: the three best battery-powered lights",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "url": "https://www.tour-magazin.de/en/buying-advice/electronics/lamps/road-bike-headlights-put-to-the-test-the-three-best-battery-powered-lights/",
+      "published_at": "2026-12-05T05:00:00+00:00",
+      "category_key": "gravel",
+      "category_zh": "礫石競速／全地形公路車 (Gravel / All-Road)",
+      "frame_arch": "aero_gravel_road",
+      "suspension_type": "hardtail_rigid",
+      "has_belt_drive": false,
+      "has_fenders": false,
+      "has_rear_rack": false,
+      "has_front_rack": false,
+      "has_headlight": true,
+      "two_tone_lower": false,
+      "secondary_rgb": [
+        0.14,
+        0.14,
+        0.15
+      ],
+      "is_ebike": false,
+      "full_suspension": false,
+      "handlebar_type": "drop",
+      "kashima_gold": false,
+      "accent_rgb": [
+        0.553,
+        0.449,
+        0.325
+      ],
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796446864/tour/mg-25-06-lupine-7526-wp_8d42b2808dbcbabb6bfff0e66c708435.jpg",
+      "gallery": [
+        {
+          "url": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796446864/tour/mg-25-06-lupine-7526-wp_8d42b2808dbcbabb6bfff0e66c708435.jpg",
+          "alt": "Road bike headlights put to the test: the three best battery-powered lights"
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_712,w_1068/q_auto:eco/tour/mg-25-06-lupine-7526-wp_8d42b2808dbcbabb6bfff0e66c708435/lupine-sl-grano-f",
+          "alt": "Lupine SL Grano F"
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/mg-25-06-lupine-7526-wp_8d42b2808dbcbabb6bfff0e66c708435/lupine-sl-grano-f",
+          "alt": "Lupine SL Grano F"
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/lupine-sl-grano-f-silver-edition_16954c1463d3fd2ed60b156b9435a142/lupine-sl-grano-silver-edition",
+          "alt": "Lupine SL Grano Silver Edition"
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/lupine-sl-grano-f-silver-edition_1df2f1231139a7267956ae7c70af7d03/lupine-sl-grano-silver-edition",
+          "alt": "Lupine SL Grano Silver Edition"
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/busch-mueller-ixon-rock_eaca3956aabd0f8a420ee291713d9c36/busch-mueller-ixon-rock",
+          "alt": "Busch & Müller Ixon Rock"
+        },
+        {
+          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/leuchtprofil-busch-mueller-ixon-rock_f4a6629101308d5a6827c67e40e44cc8/busch-mueller-ixon-rock",
+          "alt": "Busch & Müller Ixon Rock"
+        },
+        {
+          "url": "https://media.delius-klasing.de/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_533,w_800/q_auto:eco//tour/tour-placeholder_qgfhoq.jpg",
+          "alt": ""
+        }
+      ],
+      "specs": {
+        "frame_material": "鋁合金 (Alloy)",
+        "wheel_size": "700c"
+      },
+      "components": {},
+      "geometry_resolved": {
+        "head_angle_deg": 71.0,
+        "seat_angle_deg": 73.5,
+        "reach_mm": 395.0,
+        "stack_mm": 575.0,
+        "wheelbase_mm": 1044.9,
+        "chainstay_mm": 432.0,
+        "bb_drop_mm": 72.0,
+        "head_tube_mm": 145.0,
+        "seat_tube_mm": 500.0,
+        "fork_offset_mm": 48.0,
+        "travel_front_mm": 0.0,
+        "travel_rear_mm": 0.0,
+        "wheel_front_in": 28.0,
+        "wheel_rear_in": 28.0,
+        "tire_width_mm": 48.0,
+        "rotor_front_mm": 160.0,
+        "rotor_rear_mm": 160.0
+      },
+      "geometry_provenance": {
+        "head_angle_deg": "inferred_category",
+        "seat_angle_deg": "inferred_category",
+        "reach_mm": "inferred_category",
+        "stack_mm": "inferred_category",
+        "wheelbase_mm": "inferred_category",
+        "chainstay_mm": "inferred_category",
+        "bb_drop_mm": "inferred_category",
+        "head_tube_mm": "inferred_category",
+        "seat_tube_mm": "inferred_category",
+        "fork_offset_mm": "inferred_category",
+        "travel_front_mm": "inferred_category",
+        "travel_rear_mm": "inferred_category",
+        "wheel_size": "inferred_category",
+        "tire_width_mm": "inferred_category",
+        "rotors_mm": "inferred_category"
+      },
+      "geometry_table": {},
+      "measured_ratio": 0.0,
+      "default_size": "L",
+      "title_zh": "公路車車頭燈經受考驗：三種最好的電池供電燈",
+      "model_3d": {
+        "glb_file": "models/archive/b93c053ec4472f773531f5967d8924a1a12b12191754dc244698a4cbf69a7a37/tour-magazin-road-bike-headlights-put-to-the-tes.glb",
+        "preview_image": "models/archive/b93c053ec4472f773531f5967d8924a1a12b12191754dc244698a4cbf69a7a37/tour-magazin-road-bike-headlights-put-to-the-tes_preview.png",
+        "photo_calibration": null,
+        "glb_sha256": "78f366a96168dbfdcb6ed4bb4c5c789dc832ad69a810f5281bab82c23cf6d573",
+        "glb_bytes": 286972,
+        "manifest_file": "models/archive/b93c053ec4472f773531f5967d8924a1a12b12191754dc244698a4cbf69a7a37/tour-magazin-road-bike-headlights-put-to-the-tes_qa_manifest.json",
+        "blender_script": "models/archive/b93c053ec4472f773531f5967d8924a1a12b12191754dc244698a4cbf69a7a37/tour-magazin-road-bike-headlights-put-to-the-tes_blender_rebuild.py",
+        "frame_arch": "aero_gravel_road",
+        "frame_arch_zh": "下移後上叉空力礫石／公路車架",
+        "suspension_type": "hardtail_rigid",
+        "suspension_type_zh": "硬尾／硬叉（無後避震）",
+        "object_count": 34,
+        "total_vertices": 9184,
+        "total_faces": 17628,
+        "anchors_3d": {
+          "rear_axle": [
+            -0.5225,
+            0.353,
+            0.0
+          ],
+          "front_axle": [
+            0.5225,
+            0.353,
+            0.0
+          ],
+          "bb": [
+            -0.0965,
+            0.281,
+            0.0
+          ],
+          "headtube_top": [
+            0.2985,
+            0.856,
+            0.0
+          ],
+          "headtube_bottom": [
+            0.3457,
+            0.7189,
+            0.0
+          ],
+          "seattube_top": [
+            -0.2385,
+            0.7604,
+            0.0
+          ],
+          "saddle_center": [
+            -0.2762,
+            0.9642,
+            0.0
+          ],
+          "bar_center": [
+            0.3811,
+            0.9019,
+            0.0
+          ]
+        },
+        "qa_checks": [
+          {
+            "check": "輪胎接地平面驗證 (Y_min)",
+            "target": "0.00 mm",
+            "measured": "0.00 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "前後軸距公差 (Wheelbase)",
+            "target": "1044.9 mm",
+            "measured": "1044.9 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架前伸量座標 (Reach)",
+            "target": "395.0 mm",
+            "measured": "395.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "車架堆疊高度座標 (Stack)",
+            "target": "575.0 mm",
+            "measured": "575.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "頭管角度與前叉同軸 (HTA)",
+            "target": "71.00°",
+            "measured": "71.00°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "立管角度 (STA)",
+            "target": "73.50°",
+            "measured": "73.50°",
+            "delta": "0.00°",
+            "status": "通過"
+          },
+          {
+            "check": "後下叉有效長度 (Chainstay)",
+            "target": "432.0 mm",
+            "measured": "432.0 mm",
+            "delta": "0.00 mm",
+            "status": "通過"
+          },
+          {
+            "check": "五通／曲柄離地淨高 (170mm)",
+            "target": "> 95.0 mm",
+            "measured": "111.0 mm",
+            "delta": "正常",
+            "status": "通過"
+          }
+        ],
+        "qa_pass_count": 8,
+        "qa_total_count": 8,
+        "scope_qualifications": [
+          "車架拓撲辨識為「下移後上叉空力礫石／公路車架」，後避震機構採用「硬尾／硬叉（無後避震）」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
+          "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
+          "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
+          "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
+        ]
+      },
+      "is_new": true
+    },
     {
       "slug": "pinkbike-canyon-adds-a-more-affordable-avinox-po",
       "brand": "Canyon",
@@ -1326,13 +1791,13 @@
       "default_size": "L",
       "title_zh": "Canyon 為 Spectral:ON 產品陣容添加了更實惠的 Avinox 動力型號",
       "model_3d": {
-        "glb_file": "models/archive/d699b6c68af023d0f375d03f522383d343073e9ebac213b3e068c7a57c9f60b8/pinkbike-canyon-adds-a-more-affordable-avinox-po.glb",
-        "preview_image": "models/archive/d699b6c68af023d0f375d03f522383d343073e9ebac213b3e068c7a57c9f60b8/pinkbike-canyon-adds-a-more-affordable-avinox-po_preview.png",
+        "glb_file": "models/archive/1ebec6699387a1bde868496439a7578b076c3b135cc8c4aacdb040e7688d0145/pinkbike-canyon-adds-a-more-affordable-avinox-po.glb",
+        "preview_image": "models/archive/1ebec6699387a1bde868496439a7578b076c3b135cc8c4aacdb040e7688d0145/pinkbike-canyon-adds-a-more-affordable-avinox-po_preview.png",
         "photo_calibration": null,
         "glb_sha256": "1c5c1dff49a2ac39288239e8e8a49cdcf220b76012ed5c0fda5e7e8b2a69ebca",
         "glb_bytes": 344124,
-        "manifest_file": "models/archive/d699b6c68af023d0f375d03f522383d343073e9ebac213b3e068c7a57c9f60b8/pinkbike-canyon-adds-a-more-affordable-avinox-po_qa_manifest.json",
-        "blender_script": "models/archive/d699b6c68af023d0f375d03f522383d343073e9ebac213b3e068c7a57c9f60b8/pinkbike-canyon-adds-a-more-affordable-avinox-po_blender_rebuild.py",
+        "manifest_file": "models/archive/1ebec6699387a1bde868496439a7578b076c3b135cc8c4aacdb040e7688d0145/pinkbike-canyon-adds-a-more-affordable-avinox-po_qa_manifest.json",
+        "blender_script": "models/archive/1ebec6699387a1bde868496439a7578b076c3b135cc8c4aacdb040e7688d0145/pinkbike-canyon-adds-a-more-affordable-avinox-po_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_horizontal_toptube",
@@ -1583,11 +2048,11 @@
       "default_size": "L",
       "title_zh": "1,299 歐元的公路車物超所值：經過考驗的 Cube Attain HPA SLX",
       "model_3d": {
-        "glb_file": "models/archive/2a6d85eb079d185466159ea3fe1d9fc7911a5e2f68321bff44b48960c4c8d60b/tour-magazin-great-value-for-money-on-a-road-bik.glb",
-        "preview_image": "models/archive/2a6d85eb079d185466159ea3fe1d9fc7911a5e2f68321bff44b48960c4c8d60b/tour-magazin-great-value-for-money-on-a-road-bik_preview.png",
+        "glb_file": "models/archive/7febec13c227e5498f486061ee48f838f9eba5a58ed6c0c14c3d4beefbcc2afa/tour-magazin-great-value-for-money-on-a-road-bik.glb",
+        "preview_image": "models/archive/7febec13c227e5498f486061ee48f838f9eba5a58ed6c0c14c3d4beefbcc2afa/tour-magazin-great-value-for-money-on-a-road-bik_preview.png",
         "photo_calibration": {
-          "calibrated_photo": "models/archive/2a6d85eb079d185466159ea3fe1d9fc7911a5e2f68321bff44b48960c4c8d60b/tour-magazin-great-value-for-money-on-a-road-bik_ref_calibrated.jpg",
-          "overlay_qa_image": "models/archive/2a6d85eb079d185466159ea3fe1d9fc7911a5e2f68321bff44b48960c4c8d60b/tour-magazin-great-value-for-money-on-a-road-bik_overlay_qa.png",
+          "calibrated_photo": "models/archive/7febec13c227e5498f486061ee48f838f9eba5a58ed6c0c14c3d4beefbcc2afa/tour-magazin-great-value-for-money-on-a-road-bik_ref_calibrated.jpg",
+          "overlay_qa_image": "models/archive/7febec13c227e5498f486061ee48f838f9eba5a58ed6c0c14c3d4beefbcc2afa/tour-magazin-great-value-for-money-on-a-road-bik_overlay_qa.png",
           "source_photo_url": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796364064/tour/041551_8323b6fcf769a1d364b627cc4165ecab.jpg",
           "wheel_score": 583.5,
           "edge_support": 0.85,
@@ -1605,8 +2070,8 @@
         },
         "glb_sha256": "dbc6d379a616ac09bfbf8166a43668ad00f84c84ab47e9428b32693903b713da",
         "glb_bytes": 282684,
-        "manifest_file": "models/archive/2a6d85eb079d185466159ea3fe1d9fc7911a5e2f68321bff44b48960c4c8d60b/tour-magazin-great-value-for-money-on-a-road-bik_qa_manifest.json",
-        "blender_script": "models/archive/2a6d85eb079d185466159ea3fe1d9fc7911a5e2f68321bff44b48960c4c8d60b/tour-magazin-great-value-for-money-on-a-road-bik_blender_rebuild.py",
+        "manifest_file": "models/archive/7febec13c227e5498f486061ee48f838f9eba5a58ed6c0c14c3d4beefbcc2afa/tour-magazin-great-value-for-money-on-a-road-bik_qa_manifest.json",
+        "blender_script": "models/archive/7febec13c227e5498f486061ee48f838f9eba5a58ed6c0c14c3d4beefbcc2afa/tour-magazin-great-value-for-money-on-a-road-bik_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -1845,13 +2310,13 @@
       "default_size": "L",
       "title_zh": "Lauf BC-R 氣動公路車瞄準世界最快",
       "model_3d": {
-        "glb_file": "models/archive/23d00d6546745fd7f7a75c49976a4e22cc57d32fb5c983e4ec0d24dca71f4c24/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-.glb",
-        "preview_image": "models/archive/23d00d6546745fd7f7a75c49976a4e22cc57d32fb5c983e4ec0d24dca71f4c24/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-_preview.png",
+        "glb_file": "models/archive/d1875d0f425e601c2e85d093558f07206056ee7c34e74abeb5394608aa06d02f/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-.glb",
+        "preview_image": "models/archive/d1875d0f425e601c2e85d093558f07206056ee7c34e74abeb5394608aa06d02f/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-_preview.png",
         "photo_calibration": null,
         "glb_sha256": "2786057a9c7f54730cdbf866e29fcd7e631a59233ecbce3f530215ff9fa4eab0",
         "glb_bytes": 335448,
-        "manifest_file": "models/archive/23d00d6546745fd7f7a75c49976a4e22cc57d32fb5c983e4ec0d24dca71f4c24/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-_qa_manifest.json",
-        "blender_script": "models/archive/23d00d6546745fd7f7a75c49976a4e22cc57d32fb5c983e4ec0d24dca71f4c24/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-_blender_rebuild.py",
+        "manifest_file": "models/archive/d1875d0f425e601c2e85d093558f07206056ee7c34e74abeb5394608aa06d02f/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-_qa_manifest.json",
+        "blender_script": "models/archive/d1875d0f425e601c2e85d093558f07206056ee7c34e74abeb5394608aa06d02f/bikerumor-lauf-bc-r-aero-road-bike-takes-aim-at-_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_horizontal_toptube",
@@ -2097,13 +2562,13 @@
       "default_size": "L",
       "title_zh": "Lauf 的全新 BC–R 公路車「比 Cervélo S5 快 8%」——間隙為 40 毫米輪胎",
       "model_3d": {
-        "glb_file": "models/archive/76c7b9e658600f0071476f5aa086313739278fa02fdec269708a56b8bf5d6f75/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas.glb",
-        "preview_image": "models/archive/76c7b9e658600f0071476f5aa086313739278fa02fdec269708a56b8bf5d6f75/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_preview.png",
+        "glb_file": "models/archive/7018ee0f741e4a3bbfae1e554b3f4c9a79172b832c1fd6d6169c7dc9f2806091/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas.glb",
+        "preview_image": "models/archive/7018ee0f741e4a3bbfae1e554b3f4c9a79172b832c1fd6d6169c7dc9f2806091/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_preview.png",
         "photo_calibration": null,
         "glb_sha256": "2237254151a57a0f8d7a95e124ce93c688efdd46ce13fa93bd948a0075b910d9",
         "glb_bytes": 287896,
-        "manifest_file": "models/archive/76c7b9e658600f0071476f5aa086313739278fa02fdec269708a56b8bf5d6f75/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_qa_manifest.json",
-        "blender_script": "models/archive/76c7b9e658600f0071476f5aa086313739278fa02fdec269708a56b8bf5d6f75/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_blender_rebuild.py",
+        "manifest_file": "models/archive/7018ee0f741e4a3bbfae1e554b3f4c9a79172b832c1fd6d6169c7dc9f2806091/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_qa_manifest.json",
+        "blender_script": "models/archive/7018ee0f741e4a3bbfae1e554b3f4c9a79172b832c1fd6d6169c7dc9f2806091/road-cc-lauf-radical-new-bc-r-road-bike-is-8-fas_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -2350,13 +2815,13 @@
       "default_size": "L",
       "title_zh": "3T Racemax+ WPNT Rival 1×13 XPLR Discus 40|30 – 礫石越野車 (Gravel)性能與公路車熟悉度的結合",
       "model_3d": {
-        "glb_file": "models/archive/09b4ee555948e8c35f69f2c55bea86f3e50133b93250f5c1a9d31bbfa91b24bf/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4.glb",
-        "preview_image": "models/archive/09b4ee555948e8c35f69f2c55bea86f3e50133b93250f5c1a9d31bbfa91b24bf/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4_preview.png",
+        "glb_file": "models/archive/1bbc9bff7c01998385b18249281f51355deefbec61aa9d6b4075fd592b1f0690/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4.glb",
+        "preview_image": "models/archive/1bbc9bff7c01998385b18249281f51355deefbec61aa9d6b4075fd592b1f0690/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4_preview.png",
         "photo_calibration": null,
         "glb_sha256": "3eca2cdd5b219ba3447467291b54efe46409a46f00e2abc50f8968e47f59e0c9",
         "glb_bytes": 282688,
-        "manifest_file": "models/archive/09b4ee555948e8c35f69f2c55bea86f3e50133b93250f5c1a9d31bbfa91b24bf/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4_qa_manifest.json",
-        "blender_script": "models/archive/09b4ee555948e8c35f69f2c55bea86f3e50133b93250f5c1a9d31bbfa91b24bf/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4_blender_rebuild.py",
+        "manifest_file": "models/archive/1bbc9bff7c01998385b18249281f51355deefbec61aa9d6b4075fd592b1f0690/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4_qa_manifest.json",
+        "blender_script": "models/archive/1bbc9bff7c01998385b18249281f51355deefbec61aa9d6b4075fd592b1f0690/road-cc-3t-racemax-wpnt-rival-1-13-xplr-discus-4_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -2560,13 +3025,13 @@
       "default_size": "L",
       "title_zh": "建造而非購買：兩名 17 歲的賽車手設計並粘合了自己的耐力自行車",
       "model_3d": {
-        "glb_file": "models/archive/b193cd44f619df664e654cec8e97fdaf0abf8d19fb8c91cfcf3e412b3aea1807/pinkbike-built-not-bought.glb",
-        "preview_image": "models/archive/b193cd44f619df664e654cec8e97fdaf0abf8d19fb8c91cfcf3e412b3aea1807/pinkbike-built-not-bought_preview.png",
+        "glb_file": "models/archive/26d69165a5ef4878bbc599df36bfc3e21ecb510e364fd41a9573a3e6086a561a/pinkbike-built-not-bought.glb",
+        "preview_image": "models/archive/26d69165a5ef4878bbc599df36bfc3e21ecb510e364fd41a9573a3e6086a561a/pinkbike-built-not-bought_preview.png",
         "photo_calibration": null,
         "glb_sha256": "e994fcfb47c2967e8bbaf54196ff2fe18e0ca2ed04d63ad55339afaaef3a1e25",
         "glb_bytes": 335440,
-        "manifest_file": "models/archive/b193cd44f619df664e654cec8e97fdaf0abf8d19fb8c91cfcf3e412b3aea1807/pinkbike-built-not-bought_qa_manifest.json",
-        "blender_script": "models/archive/b193cd44f619df664e654cec8e97fdaf0abf8d19fb8c91cfcf3e412b3aea1807/pinkbike-built-not-bought_blender_rebuild.py",
+        "manifest_file": "models/archive/26d69165a5ef4878bbc599df36bfc3e21ecb510e364fd41a9573a3e6086a561a/pinkbike-built-not-bought_qa_manifest.json",
+        "blender_script": "models/archive/26d69165a5ef4878bbc599df36bfc3e21ecb510e364fd41a9573a3e6086a561a/pinkbike-built-not-bought_blender_rebuild.py",
         "frame_arch": "low_slung_emtb",
         "frame_arch_zh": "低重心斜上管越野／SUV 車架",
         "suspension_type": "horst_horizontal_toptube",
@@ -2678,245 +3143,6 @@
         "qa_total_count": 8,
         "scope_qualifications": [
           "車架拓撲辨識為「低重心斜上管越野／SUV 車架」，後避震機構採用「上管水平連桿＋直推 Yoke 四連桿」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
-          "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
-          "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
-          "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
-        ]
-      },
-      "is_new": false
-    },
-    {
-      "slug": "tour-magazin-titanium-bikes-for-bikepacking",
-      "brand": "Titanium",
-      "model_name": "Titanium bikes for bikepacking",
-      "title": "Titanium bikes for bikepacking: 8bar titanium MTBs with road bike DNA & two designs",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "url": "https://www.tour-magazin.de/en/road-bikes/gravel-bike/titanium-bikes-for-bikepacking-8bar-titanium-mtbs-with-road-bike-dna-and-two-designs/",
-      "published_at": "2026-12-03T06:00:00+00:00",
-      "category_key": "gravel",
-      "category_zh": "礫石競速／全地形公路車 (Gravel / All-Road)",
-      "frame_arch": "aero_gravel_road",
-      "suspension_type": "hardtail_rigid",
-      "has_belt_drive": false,
-      "has_fenders": false,
-      "has_rear_rack": false,
-      "has_front_rack": false,
-      "has_headlight": false,
-      "two_tone_lower": false,
-      "secondary_rgb": [
-        0.14,
-        0.14,
-        0.15
-      ],
-      "is_ebike": false,
-      "full_suspension": false,
-      "handlebar_type": "drop",
-      "kashima_gold": false,
-      "accent_rgb": [
-        0.561,
-        0.58,
-        0.561
-      ],
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796277660/tour/8bar-tflsberg-titan-v1-bikepacking-dropbar-mtb-55682158966-o_e4096c2c01a1b594a7c002943fde1c60.jpg",
-      "gallery": [
-        {
-          "url": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796277660/tour/8bar-tflsberg-titan-v1-bikepacking-dropbar-mtb-55682158966-o_e4096c2c01a1b594a7c002943fde1c60.jpg",
-          "alt": "Titanium bikes for bikepacking: 8bar titanium MTBs with road bike DNA & two designs"
-        },
-        {
-          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_712,w_1068/q_auto:eco/tour/8bar-tflsberg-titan-v1-bikepacking-dropbar-mtb-55682158966-o_e4096c2c01a1b594a7c002943fde1c60/titanium-frames-wide-tyres-and-space-for-luggage-with-the-tflsberg-titan-v1-and-the-drachenberg-titan-v1-8bar-presents-two-mountain-bikes-designed-for-bikepacking-and-long-tours-",
-          "alt": "Titanium frames, wide tyres and space for luggage: with the TFLSBERG Titan V1 and the DRACHENBERG Titan V1, 8bar presents two mountain bikes designed for bikepacking and long tours."
-        },
-        {
-          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/8bar-tflsberg-titan-v1-bikepacking-dropbar-mtb-55682158966-o_e4096c2c01a1b594a7c002943fde1c60/titanium-frames-wide-tyres-and-space-for-luggage-with-the-tflsberg-titan-v1-and-the-drachenberg-titan-v1-8bar-presents-two-mountain-bikes-designed-for-bikepacking-and-long-tours-",
-          "alt": "Titanium frames, wide tyres and space for luggage: with the TFLSBERG Titan V1 and the DRACHENBERG Titan V1, 8bar presents two mountain bikes designed for bikepacking and long tours."
-        },
-        {
-          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/8bar-drachenberg-titan-v1-bikepacking-mtb-55682329984-o_fe317b2b63041fa3d6cb4ac035095eb9/whilst-the-tflsberg-features-racing-handlebars-the-drachenberg-comes-with-straight-mtb-handlebars-",
-          "alt": "Whilst the TFLSBERG features racing handlebars, the DRACHENBERG comes with straight MTB handlebars."
-        },
-        {
-          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/8bar-drachenberg-titan-v1-bikepacking-mtb-55682276003-o_2fbea511efca9793c546284e2e2c2b50/when-it-comes-to-equipment-the-8bar-features-a-single-speed-drivetrain-and-a-rigid-fork-with-mounting-points-this-allows-luggage-to-be-carried-at-the-front-of-the-bike-for-example-on-longer-tours-involving-an-overnight-stay-",
-          "alt": "When it comes to equipment, the 8bar features a single-speed drivetrain and a rigid fork with mounting points. This allows luggage to be carried at the front of the bike, for example on longer tours involving an overnight stay."
-        },
-        {
-          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/8bar-drachenberg-titan-v1-bikepacking-mtb-55682276328-o_d780a3422e1df1c3587d11d52b0c0108/the-single-speed-drivetrain-on-the-8bar-titanium-bike-",
-          "alt": "The single-speed drivetrain on the 8bar titanium bike."
-        },
-        {
-          "url": "https://media.delius-klasing.de/images/dpr_auto,fl_progressive,f_auto,c_fill,g_face:auto,h_93,w_120/q_auto:eco/tour/8bar-drachenberg-titan-v1-bikepacking-mtb-55682170081-o_a2e3dbafc5a2b5ddbd5d8cf4668d36a9/the-titanium-frame-on-the-new-bikes-from-8bar-is-certainly-impressive-",
-          "alt": "The titanium frame on the new bikes from 8bar is certainly impressive."
-        },
-        {
-          "url": "https://media.delius-klasing.de/dpr_auto,fl_progressive,f_jpg,c_fill,g_face:center,h_675,w_1200/q_auto:eco/tour/100027346-2000_eb5e9dcd6f9cbd3f26ce5912b51471ea",
-          "alt": "Titan-Gravelbikes: Fünf langlebige Geländerenner im Test"
-        }
-      ],
-      "specs": {
-        "frame_material": "鈦合金 (Titanium)",
-        "wheel_size": "700c"
-      },
-      "components": {},
-      "geometry_resolved": {
-        "head_angle_deg": 71.0,
-        "seat_angle_deg": 73.5,
-        "reach_mm": 395.0,
-        "stack_mm": 575.0,
-        "wheelbase_mm": 1044.9,
-        "chainstay_mm": 432.0,
-        "bb_drop_mm": 72.0,
-        "head_tube_mm": 145.0,
-        "seat_tube_mm": 500.0,
-        "fork_offset_mm": 48.0,
-        "travel_front_mm": 0.0,
-        "travel_rear_mm": 0.0,
-        "wheel_front_in": 28.0,
-        "wheel_rear_in": 28.0,
-        "tire_width_mm": 48.0,
-        "rotor_front_mm": 160.0,
-        "rotor_rear_mm": 160.0
-      },
-      "geometry_provenance": {
-        "head_angle_deg": "inferred_category",
-        "seat_angle_deg": "inferred_category",
-        "reach_mm": "inferred_category",
-        "stack_mm": "inferred_category",
-        "wheelbase_mm": "inferred_category",
-        "chainstay_mm": "inferred_category",
-        "bb_drop_mm": "inferred_category",
-        "head_tube_mm": "inferred_category",
-        "seat_tube_mm": "inferred_category",
-        "fork_offset_mm": "inferred_category",
-        "travel_front_mm": "inferred_category",
-        "travel_rear_mm": "inferred_category",
-        "wheel_size": "inferred_category",
-        "tire_width_mm": "inferred_category",
-        "rotors_mm": "inferred_category"
-      },
-      "geometry_table": {},
-      "measured_ratio": 0.0,
-      "default_size": "L",
-      "title_zh": "用於自行車包裝的鈦自行車：具有公路車 DNA 的 8bar 鈦 MTB 和兩種設計",
-      "model_3d": {
-        "glb_file": "models/archive/0d77da00b26d543e7b2594d0a38ca9450563e639f92664f6988b265b51af54d2/tour-magazin-titanium-bikes-for-bikepacking.glb",
-        "preview_image": "models/archive/0d77da00b26d543e7b2594d0a38ca9450563e639f92664f6988b265b51af54d2/tour-magazin-titanium-bikes-for-bikepacking_preview.png",
-        "photo_calibration": null,
-        "glb_sha256": "0f8b5945d61aea48e0607b4b9f2ed6689bd007e4003fda8965797eb1a1eedae5",
-        "glb_bytes": 282684,
-        "manifest_file": "models/archive/0d77da00b26d543e7b2594d0a38ca9450563e639f92664f6988b265b51af54d2/tour-magazin-titanium-bikes-for-bikepacking_qa_manifest.json",
-        "blender_script": "models/archive/0d77da00b26d543e7b2594d0a38ca9450563e639f92664f6988b265b51af54d2/tour-magazin-titanium-bikes-for-bikepacking_blender_rebuild.py",
-        "frame_arch": "aero_gravel_road",
-        "frame_arch_zh": "下移後上叉空力礫石／公路車架",
-        "suspension_type": "hardtail_rigid",
-        "suspension_type_zh": "硬尾／硬叉（無後避震）",
-        "object_count": 32,
-        "total_vertices": 9100,
-        "total_faces": 17468,
-        "anchors_3d": {
-          "rear_axle": [
-            -0.5225,
-            0.353,
-            0.0
-          ],
-          "front_axle": [
-            0.5225,
-            0.353,
-            0.0
-          ],
-          "bb": [
-            -0.0965,
-            0.281,
-            0.0
-          ],
-          "headtube_top": [
-            0.2985,
-            0.856,
-            0.0
-          ],
-          "headtube_bottom": [
-            0.3457,
-            0.7189,
-            0.0
-          ],
-          "seattube_top": [
-            -0.2385,
-            0.7604,
-            0.0
-          ],
-          "saddle_center": [
-            -0.2762,
-            0.9642,
-            0.0
-          ],
-          "bar_center": [
-            0.3811,
-            0.9019,
-            0.0
-          ]
-        },
-        "qa_checks": [
-          {
-            "check": "輪胎接地平面驗證 (Y_min)",
-            "target": "0.00 mm",
-            "measured": "0.00 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "前後軸距公差 (Wheelbase)",
-            "target": "1044.9 mm",
-            "measured": "1044.9 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "車架前伸量座標 (Reach)",
-            "target": "395.0 mm",
-            "measured": "395.0 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "車架堆疊高度座標 (Stack)",
-            "target": "575.0 mm",
-            "measured": "575.0 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "頭管角度與前叉同軸 (HTA)",
-            "target": "71.00°",
-            "measured": "71.00°",
-            "delta": "0.00°",
-            "status": "通過"
-          },
-          {
-            "check": "立管角度 (STA)",
-            "target": "73.50°",
-            "measured": "73.50°",
-            "delta": "0.00°",
-            "status": "通過"
-          },
-          {
-            "check": "後下叉有效長度 (Chainstay)",
-            "target": "432.0 mm",
-            "measured": "432.0 mm",
-            "delta": "0.00 mm",
-            "status": "通過"
-          },
-          {
-            "check": "五通／曲柄離地淨高 (170mm)",
-            "target": "> 95.0 mm",
-            "measured": "111.0 mm",
-            "delta": "正常",
-            "status": "通過"
-          }
-        ],
-        "qa_pass_count": 8,
-        "qa_total_count": 8,
-        "scope_qualifications": [
-          "車架拓撲辨識為「下移後上叉空力礫石／公路車架」，後避震機構採用「硬尾／硬叉（無後避震）」，前叉內外管嚴格與頭管軸線平行並採同軸肩蓋＋下叉前伸爪座。",
           "標記為「實測／官方數據」(0 項) 的欄位來自原廠或媒體多尺碼幾何表（已支援德文千分位與逗號小數格式）；標記為「級距比例推估」(15 項) 依車型級距推估。",
           "未完成實車照片疊圖；3D 檢核只比對所列輸入，不證明與實車尺寸相符。",
           "管件內部壁厚、培林座與煞車碟盤散熱孔數屬工程視覺與裝配比例重建，不代表原廠結構強度或 FEA 認證。"
@@ -3046,13 +3272,13 @@
       "default_size": "L",
       "title_zh": "根據 Strava 的數據，Trek 是最受歡迎的公路車品牌，Canyon 是碎石路自行車品牌中的新第一",
       "model_3d": {
-        "glb_file": "models/archive/07e343a6e9bead2617c8f22bb0f9fd43e4695b51bf1ff1c5124d2bb654f6e5e4/road-cc-trek-is-the-most-popular-road-bike-brand.glb",
-        "preview_image": "models/archive/07e343a6e9bead2617c8f22bb0f9fd43e4695b51bf1ff1c5124d2bb654f6e5e4/road-cc-trek-is-the-most-popular-road-bike-brand_preview.png",
+        "glb_file": "models/archive/799f278b382a3e902a818df2bece654910b3e5bfd3b2843f4fa3de4753d87cf5/road-cc-trek-is-the-most-popular-road-bike-brand.glb",
+        "preview_image": "models/archive/799f278b382a3e902a818df2bece654910b3e5bfd3b2843f4fa3de4753d87cf5/road-cc-trek-is-the-most-popular-road-bike-brand_preview.png",
         "photo_calibration": null,
         "glb_sha256": "58261c8be07be916fdcb087e1e2242ccdc17239192a969ff3e4b9eb77e27418c",
         "glb_bytes": 287896,
-        "manifest_file": "models/archive/07e343a6e9bead2617c8f22bb0f9fd43e4695b51bf1ff1c5124d2bb654f6e5e4/road-cc-trek-is-the-most-popular-road-bike-brand_qa_manifest.json",
-        "blender_script": "models/archive/07e343a6e9bead2617c8f22bb0f9fd43e4695b51bf1ff1c5124d2bb654f6e5e4/road-cc-trek-is-the-most-popular-road-bike-brand_blender_rebuild.py",
+        "manifest_file": "models/archive/799f278b382a3e902a818df2bece654910b3e5bfd3b2843f4fa3de4753d87cf5/road-cc-trek-is-the-most-popular-road-bike-brand_qa_manifest.json",
+        "blender_script": "models/archive/799f278b382a3e902a818df2bece654910b3e5bfd3b2843f4fa3de4753d87cf5/road-cc-trek-is-the-most-popular-road-bike-brand_blender_rebuild.py",
         "frame_arch": "aero_gravel_road",
         "frame_arch_zh": "下移後上叉空力礫石／公路車架",
         "suspension_type": "hardtail_rigid",
@@ -3178,10 +3404,128 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
+      "title": "2028环法前四站路线揭晓：砾石路回归",
+      "title_zh": "2028环法前四站路线揭晓：砾石路回归",
+      "url": "https://www.biketo.com/racing/57249.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "賽事"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France) 相關車隊、選手與備戰情報（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [
+        {
+          "name": "環法自由車賽 (Tour de France)",
+          "kind": "公路大環賽"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "biketo_01",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
+      "title": "Picnic-PostNL线上拍卖Lapierre战车",
+      "title_zh": "Picnic-PostNL线上拍卖Lapierre战车",
+      "url": "https://www.biketo.com/news/57248.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "資訊"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "biketo_02",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
+      "title": "RockShox确认欧洲召回2027款ZEB前叉，并宣布免费维修",
+      "title_zh": "RockShox确认欧洲召回2027款ZEB前叉，并宣布免费维修",
+      "url": "https://www.biketo.com/news/57247.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "資訊"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【安全/召回】美騎網 Biketo 發布特定批次產品停售/召回更新，建議追蹤受影響序號與 OEM 對應型號。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
+        "signal": "召回警示"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "biketo_03",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
+      "title": "老车照样夺冠！Trek Boone五代元老再助尼斯赢下公路越野世界杯",
+      "title_zh": "老車照樣奪冠！Trek Boone五代元老再助尼斯赢下公路越野世界杯",
+      "url": "https://www.biketo.com/news/57246.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "資訊"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】Trek 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [
+        {
+          "name": "Trek",
+          "type": "整車品牌"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "biketo_04",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
       "title": "摩托避震进军山地车？KYB推出160行程倒冲前叉！F1车手骑瓜车转场？Canyon新款CX赛场曝光！",
       "title_zh": "摩托避震進軍登山車？KYB推出160行程倒衝前叉！F1車手騎瓜車轉場？Canyon新款CX賽場曝光！",
       "url": "https://www.biketo.com/news/57245.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -3198,17 +3542,17 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "biketo_01",
+      "id": "biketo_05",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "塞沙斯亲口确认与对手车队谈判",
       "title_zh": "塞沙斯親口確認與對手車隊談判",
       "url": "https://www.biketo.com/racing/57244.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -3228,14 +3572,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_02",
+      "id": "biketo_06",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "还得自己爱自己 环法增设“最佳法国车手奖”",
       "title_zh": "還得自己愛自己 環法增設“最佳法國車手獎”",
       "url": "https://www.biketo.com/racing/57243.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -3260,14 +3604,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_03",
+      "id": "biketo_07",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "波加查入围BBC年度世界体育之星",
       "title_zh": "波加查入圍BBC年度世界體育之星",
       "url": "https://www.biketo.com/racing/57242.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "賽事"
@@ -3287,14 +3631,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_04",
+      "id": "biketo_08",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "Lauf推出气动公路车 对标Cervélo S5",
       "title_zh": "Lauf推出氣動公路車 對標Cervélo S5",
       "url": "https://www.biketo.com/product/57241.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產品"
@@ -3314,14 +3658,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_05",
+      "id": "biketo_09",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "电助力出口欧洲需要关注哪些法规和标准？",
       "title_zh": "電助力出口歐洲需要關注哪些法規與標準？",
       "url": "https://www.biketo.com/industry/57240.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -3341,14 +3685,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_06",
+      "id": "biketo_10",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "乐高世巡赛战车版：Ridley Noah Fast黄色版贴纸套件登场",
       "title_zh": "樂高世巡賽戰車版：Ridley Noah Fast黃色版貼紙套件登場",
       "url": "https://www.biketo.com/news/57239.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -3378,14 +3722,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_07",
+      "id": "biketo_11",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "耐克再添一支世巡赛车队：Uno-X Mobility 2027年起改穿耐克与Nimbl装备",
       "title_zh": "耐吉再添一支世巡賽車隊：Uno-X Mobility 2027年起改穿耐吉與Nimbl裝備",
       "url": "https://www.biketo.com/news/57238.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -3415,122 +3759,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_08",
+      "id": "biketo_12",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "自行车行业资讯周报| 两项自行车新国标正式实施",
       "title_zh": "自行車產業資訊週報| 兩項自行車新國標正式實施",
       "url": "https://www.biketo.com/industry/57237.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
-      "categories": [
-        "產業"
-      ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "biketo_09",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "美利达确认推出更轻的Reacto Team战车",
-      "title_zh": "美利達確認推出更輕的Reacto Team戰車",
-      "url": "https://www.biketo.com/product/57236.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
-      "categories": [
-        "產品"
-      ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【新品/品牌動態】美騎網 Biketo 公布新產品線、技術合作或品牌回歸消息。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "biketo_10",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "倒反天罡？ENVE跨界冠名印地赛车队",
-      "title_zh": "倒反天罡？ENVE跨界冠名印地賽車隊",
-      "url": "https://www.biketo.com/industry/57235.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
-      "categories": [
-        "產業"
-      ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "biketo_11",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "西班牙冬训圣地路面惊现图钉及涂鸦",
-      "title_zh": "西班牙冬訓聖地路面驚現圖釘及塗鴉",
-      "url": "https://www.biketo.com/racing/57234.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
-      "categories": [
-        "賽事"
-      ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "biketo_12",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "禧玛诺增持KMC，持股比例升至约6%",
-      "title_zh": "禧瑪諾增持KMC，持股比例上升至約6%",
-      "url": "https://www.biketo.com/industry/57233.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -3554,10 +3790,91 @@
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
-      "title": "禧玛诺会长兼CEO岛野容三逝世，享年78岁",
-      "title_zh": "禧瑪諾會長兼CEO島野容三逝世，享年78歲",
-      "url": "https://www.biketo.com/industry/57232.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "title": "美利达确认为车队推出更轻的Reacto Team战车",
+      "title_zh": "美利达确认为车队推出更轻的Reacto Team战车",
+      "url": "https://www.biketo.com/product/57236.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "產品"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【新品/品牌動態】美騎網 Biketo 公布新產品線、技術合作或品牌回歸消息。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "新品/動態"
+      },
+      "bike_slug": null,
+      "is_new": false
+    },
+    {
+      "id": "biketo_14",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
+      "title": "倒反天罡？ENVE跨界冠名印地赛车队",
+      "title_zh": "倒反天罡？ENVE跨界冠名印地賽車隊",
+      "url": "https://www.biketo.com/industry/57235.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "產業"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": false
+    },
+    {
+      "id": "biketo_15",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
+      "title": "西班牙冬训圣地Coll de Rates路面惊现图钉与反骑行涂鸦",
+      "title_zh": "西班牙冬训圣地Coll de Rates路面惊现图钉与反骑行涂鸦",
+      "url": "https://www.biketo.com/racing/57234.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "賽事"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": false
+    },
+    {
+      "id": "biketo_16",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
+      "title": "禧玛诺增持台湾链条大厂KMC，持股比例升至约6%",
+      "title_zh": "禧玛诺增持台湾链条大厂KMC，持股比例升至约6%",
+      "url": "https://www.biketo.com/industry/57233.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "產業"
@@ -3577,14 +3894,41 @@
       "is_new": false
     },
     {
-      "id": "biketo_14",
+      "id": "biketo_17",
+      "source_id": "biketo",
+      "source_name": "美騎網 Biketo",
+      "source_lang": "zh-CN",
+      "title": "禧玛诺会长兼CEO岛野容三逝世，享年78岁",
+      "title_zh": "禧瑪諾會長兼CEO島野容三逝世，享年78歲",
+      "url": "https://www.biketo.com/industry/57232.html",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
+      "author": "美騎網 Biketo",
+      "categories": [
+        "產業"
+      ],
+      "summary_raw": "",
+      "summary_zh": "",
+      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": false
+    },
+    {
+      "id": "biketo_18",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "Tomac Bikes 宣告回归：曾被视为 Gravel 先行者",
       "title_zh": "Tomac Bikes 宣告回歸：曾被視為 Gravel 先行者",
       "url": "https://www.biketo.com/news/57231.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -3609,14 +3953,14 @@
       "is_new": false
     },
     {
-      "id": "biketo_15",
+      "id": "biketo_19",
       "source_id": "biketo",
       "source_name": "美騎網 Biketo",
       "source_lang": "zh-CN",
       "title": "别急着换码表：Garmin为旧款Edge免费升级多个明星功能",
       "title_zh": "別急著換碼表：Garmin為舊款Edge免費升級多個明星功能",
       "url": "https://www.biketo.com/news/57230.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
+      "published_at": "2026-12-06T03:40:16.838577+00:00",
       "author": "美騎網 Biketo",
       "categories": [
         "資訊"
@@ -3636,54 +3980,45 @@
       "is_new": false
     },
     {
-      "id": "biketo_16",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "影石Ace Pro 3为骑行用户带来不止骑行的多重体验？广世科技同步赋能骑行渠道",
-      "title_zh": "影石Ace Pro 3為騎乘用戶帶來不只騎乘的多重體驗？廣世科技同步賦能騎乘通路",
-      "url": "https://www.biketo.com/product/57228.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
+      "id": "cyclingnews_00",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
+      "title_zh": "毛羅·賈內蒂證實塔德·波加查的賽季首秀“應該是阿聯酋巡迴賽”",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
+      "published_at": "2026-12-05T18:04:23+00:00",
+      "author": "Lyne Lamoureux",
       "categories": [
-        "產品"
+        "Teams & Riders",
+        "Pro Cycling"
       ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "產業展會"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "biketo_17",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "波加查、埃弗内普尔等数十车手因环法兰德斯闯道口被罚1400欧元",
-      "title_zh": "波加查、埃弗內普爾等數十車手因環法蘭德斯闖道口被罰1400歐元",
-      "url": "https://www.biketo.com/racing/57227.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
-      "categories": [
-        "賽事"
+      "summary_raw": "If Paul Seixas ‘wants to join us, we would be very happy to welcome him’ says UAE Team Emirates-XRG team manager",
+      "summary_zh": "阿聯酋隊 Emirates-XRG 團隊經理表示，如果 Paul Seixas “想加入我們，我們將非常高興地歡迎他”",
+      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France)、環義自由車賽 (Giro d'Italia) 相關車隊、選手與備戰情報（UAE Team Emirates）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/u9ft65pZ64PHfFDZUrFG95-1920-80.jpg",
+      "brands": [
+        {
+          "name": "UAE Team Emirates",
+          "type": "職業車隊"
+        }
       ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France) 相關車隊、選手與備戰情報（美騎網 Biketo）。",
-      "hero_image": "",
-      "brands": [],
       "events": [
         {
           "name": "環法自由車賽 (Tour de France)",
           "kind": "公路大環賽"
+        },
+        {
+          "name": "環義自由車賽 (Giro d'Italia)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "環西自由車賽 (La Vuelta)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "環澳自由車賽 (Tour Down Under)",
+          "kind": "UCI WorldTour"
         }
       ],
       "classification": {
@@ -3692,52 +4027,127 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "biketo_18",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "倍耐力将于2027年发布32英寸XC山地车轮胎",
-      "title_zh": "倍耐力將於2027年發表32吋XC登山車輪胎",
-      "url": "https://www.biketo.com/industry/57226.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
+      "id": "cyclingnews_01",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Esports World Championships: Pawel Ścierski claims the elite men’s title for Poland",
+      "title_zh": "電競世界錦標賽：Pawel Ścierski 為波蘭奪得男子精英冠軍",
+      "url": "https://www.cyclingnews.com/races/uci-esports-world-championships-2025/elite-men/results/",
+      "published_at": "2026-12-05T17:11:51+00:00",
+      "author": "Lyne Lamoureux",
       "categories": [
-        "產業"
+        "Racing",
+        "Pro Cycling"
       ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【新品/品牌動態】美騎網 Biketo 公布新產品線、技術合作或品牌回歸消息。",
-      "hero_image": "",
+      "summary_raw": "Norway’s Njål Pedersen is second, Belgium’s Lennert Teugels is third as three-time champion Osborne finishes 10th",
+      "summary_zh": "挪威選手 Njål Pedersen 排名第二，比利時選手 Lennert Teugels 排名第三，三屆冠軍 Osborne 排名第十",
+      "takeaway_zh": "【賽事動態】環澳自由車賽 (Tour Down Under) 相關車隊、選手與備戰情報（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/hoEqCBeUhHRE9yCuKT9bdC-1920-80.jpg",
       "brands": [],
-      "events": [],
+      "events": [
+        {
+          "name": "環澳自由車賽 (Tour Down Under)",
+          "kind": "UCI WorldTour"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_00",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "2027 Tour de France: A podium reserved for French riders",
+      "title_zh": "2027 年環法自行車賽：為法國車手保留的頒獎台",
+      "url": "https://www.tour-magazin.de/en/professional-cycling/latest-news/2027-tour-de-france-a-podium-reserved-for-french-riders/",
+      "published_at": "2026-12-05T15:55:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Tour de France",
+        "Tours",
+        "News"
+      ],
+      "summary_raw": "From 2027 onwards, after each stage of the Tour de France and the Tour de France Femmes, there will be an extra person on the podium: the best French rider of the day. The organisers hope this will delight their home crowd.",
+      "summary_zh": "從2027年起，環法自行車賽和環法女子自行車賽每個賽段結束後，頒獎台上都會多一個人：當天最好的法國車手。主辦單位希望這能讓他們的家鄉感到高興",
+      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France) 相關車隊、選手與備戰情報（TOUR Magazin）。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796486114/tour/gettyimages-2299530378_bd8a6d0923534ae4dfe2f85a4e42a199.jpg",
+      "brands": [],
+      "events": [
+        {
+          "name": "環法自由車賽 (Tour de France)",
+          "kind": "公路大環賽"
+        }
+      ],
       "classification": {
         "bucket": "gear_tech",
         "bucket_zh": "裝備與綜合",
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "biketo_19",
-      "source_id": "biketo",
-      "source_name": "美騎網 Biketo",
-      "source_lang": "zh-CN",
-      "title": "2026年最受欢迎自行车品牌花落谁家？Strava年度报告给出答案",
-      "title_zh": "2026年最受歡迎自行車品牌花落誰家？Strava年報給出答案",
-      "url": "https://www.biketo.com/news/57225.html",
-      "published_at": "2026-12-05T04:02:08.750460+00:00",
-      "author": "美騎網 Biketo",
+      "id": "cyclingnews_02",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Esports World Championships: Mary Kate McCarthy takes third straight elite women's title in dominant performance in Copenhagen",
+      "title_zh": "電子競技世界錦標賽：瑪麗·凱特·麥卡錫在哥本哈根憑藉出色表現連續第三次奪得精英女子冠軍",
+      "url": "https://www.cyclingnews.com/races/uci-esports-world-championships-2025/women/results/",
+      "published_at": "2026-12-05T15:13:23+00:00",
+      "author": "Dan Challis",
       "categories": [
-        "資訊"
+        "Women's Cycling",
+        "Pro Cycling",
+        "Racing"
       ],
-      "summary_raw": "",
-      "summary_zh": "",
-      "takeaway_zh": "【產業情報】美騎網 Biketo 相關最新報導（美騎網 Biketo）。",
-      "hero_image": "",
+      "summary_raw": "New Zealander leads from start to finish ahead of Sweden's Mika Soderstrom, with Gabriela Guerra of Brazil in third",
+      "summary_zh": "紐西蘭選手從始至終領先瑞典選手米卡·索德斯特羅姆 (Mika Soderstrom)，巴西選手加布里埃拉·格拉 (Gabriela Guerra) 排名第三",
+      "takeaway_zh": "【賽事動態】環澳自由車賽 (Tour Down Under) 相關車隊、選手與備戰情報（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/awFytCDvd7ckDzt4FB6Ejj-1920-80.jpg",
+      "brands": [],
+      "events": [
+        {
+          "name": "環澳自由車賽 (Tour Down Under)",
+          "kind": "UCI WorldTour"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_01",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "Indoor training experience report: Mixed reactions after the first sessions",
+      "title_zh": "室內訓練體驗報告：第一次訓練後反應不一",
+      "url": "https://www.tour-magazin.de/en/fitness/indoor-training/indoor-training-experience-report-mixed-reactions-after-the-first-sessions/",
+      "published_at": "2026-12-05T13:45:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Indoor training",
+        "Zwift"
+      ],
+      "summary_raw": "Our editor, Lukas Niebuhr, started indoor training this autumn. There are plenty of reasons in favour of it, and these ultimately won him over. However, after his first few sessions, he realises once again why he had initially decided against training on a roller.",
+      "summary_zh": "我們的編輯盧卡斯·尼布爾（Lukas Niebuhr）今年秋天開始室內訓練。有很多理由支持這一點，這些理由最終贏得了他的支持。然而，在最初的幾次治療之後，他再次意識到為什麼他會患上這種疾病。",
+      "takeaway_zh": "【產業情報】TOUR Magazin 相關最新報導（TOUR Magazin）。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796478347/tour/image00001_a2c0a0d1099d28ef73064f449b9ead6a.jpg",
       "brands": [],
       "events": [],
       "classification": {
@@ -3746,7 +4156,408 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "id": "road_cc_00",
+      "source_id": "road_cc",
+      "source_name": "road.cc",
+      "source_lang": "en",
+      "title": "Stan’s Drivetrain Cleaner review – powerful biobased cleaning",
+      "title_zh": "斯坦的傳動系統清潔劑評論——強大的生物基清潔",
+      "url": "https://road.cc/review_v2/stans-drivetrain-cleaner-review-powerful-biobased-cleaning",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "author": "Henry Winchester",
+      "categories": [],
+      "summary_raw": "Fast-acting, powerful, and fuss-free drivetrain cleaner — but they weren't joking when they said to keep it away from rotors",
+      "summary_zh": "快速、強大且無憂的傳動系統清潔劑 - 但當他們說要使其遠離轉子時，他們並不是在開玩笑",
+      "takeaway_zh": "【實測評鑑】road.cc 對 road.cc 產品進行實地測試與優缺點評比。",
+      "hero_image": "",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "component_edrive",
+        "bucket_zh": "零組件與電輔",
+        "signal": "產品評測"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_03",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "'I’m not sure if there might be opportunities elsewhere' - Sepp Kuss opens the door to Visma-Lease a Bike departure in 2028",
+      "title_zh": "「我不確定其他地方是否還有機會」——Sepp Kuss 為 Visma-Lease a Bike 於 2028 年出發打開了大門",
+      "url": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+      "published_at": "2026-12-05T11:58:39+00:00",
+      "author": "Dan Challis",
+      "categories": [
+        "Teams & Riders",
+        "Pro Cycling"
+      ],
+      "summary_raw": "American also reveals earlier discussions with Primoz Roglič about joining Red Bull-BORA-Hansgrohe",
+      "summary_zh": "美國航空也揭露了早期與 Primoz Roglič 關於加入 Red Bull-BORA-Hansgrohe 的討論",
+      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France)、環義自由車賽 (Giro d'Italia) 相關車隊、選手與備戰情報（Visma-Lease a Bike、Focus、Red Bull-Bora）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/ju69f2zeRQ4HgEETECp9Po-1920-80.jpg",
+      "brands": [
+        {
+          "name": "Visma-Lease a Bike",
+          "type": "職業車隊"
+        },
+        {
+          "name": "Focus",
+          "type": "整車品牌"
+        },
+        {
+          "name": "Red Bull-Bora",
+          "type": "職業車隊"
+        }
+      ],
+      "events": [
+        {
+          "name": "環法自由車賽 (Tour de France)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "環義自由車賽 (Giro d'Italia)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "環西自由車賽 (La Vuelta)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "三大環賽 (Grand Tours)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "環澳自由車賽 (Tour Down Under)",
+          "kind": "UCI WorldTour"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_02",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "The “One Night Wild” platform: the Booking.com of forest accommodation",
+      "title_zh": "「狂野一夜」平台：森林住宿Booking.com",
+      "url": "https://www.tour-magazin.de/en/tours/germany/the-one-night-wild-platform-the-booking-com-of-forest-accommodation/",
+      "published_at": "2026-12-05T11:55:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Germany"
+      ],
+      "summary_raw": "It’s not just bikepacking that’s booming – the number of officially authorised campsites is also on the rise. The online platform “One Night Wild” provides an overview of where these so-called “trekking sites” are tucked away in Germany, complete with all the practical informatio",
+      "summary_zh": "蓬勃發展的不僅是自行車出行——官方授權的露營地數量也在增加。線上平台“One Night Wild”概述了這些所謂的“徒步地點”的藏身之處",
+      "takeaway_zh": "【產業情報】TOUR Magazin 相關最新報導（TOUR Magazin）。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796471714/tour/3633699-bikepacking-szene-aufmacher_dd6cf5187b96f86200fffdfb87c3cc5a.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_04",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "'The only solution is a collective solution' - David Lappartient says UCI is willing to work on reform with Collective Cycling Group",
+      "title_zh": "「唯一的解決方案是集體解決方案」- David Lappartient 表示 UCI 願意與集體自行車集團合作進行改革",
+      "url": "https://www.cyclingnews.com/pro-cycling/the-only-solution-is-a-collective-solution-david-lappartient-says-uci-is-willing-to-work-on-reform-with-collective-cycling-group/",
+      "published_at": "2026-12-05T11:00:52+00:00",
+      "author": "Dan Challis",
+      "categories": [
+        "Pro Cycling"
+      ],
+      "summary_raw": "UCI President warns against drastic changes to cycling’s business model",
+      "summary_zh": "UCI主席警告不要對自行車商業模式進行重大改變",
+      "takeaway_zh": "【賽事動態】三大環賽 (Grand Tours)、環澳自由車賽 (Tour Down Under) 相關車隊、選手與備戰情報（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/GMXj97hRNfKZZnphZGJEFj-1920-80.jpg",
+      "brands": [],
+      "events": [
+        {
+          "name": "三大環賽 (Grand Tours)",
+          "kind": "公路大環賽"
+        },
+        {
+          "name": "環澳自由車賽 (Tour Down Under)",
+          "kind": "UCI WorldTour"
+        }
+      ],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_03",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "Cycling at 0 degrees: How to dress properly",
+      "title_zh": "0度騎乘：如何正確著裝",
+      "url": "https://www.tour-magazin.de/en/buying-advice/counsellor/cycling-at-0-degrees-how-to-dress-properly/",
+      "published_at": "2026-12-05T09:55:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Guide"
+      ],
+      "summary_raw": "Bright sunshine, but only zero degrees? With the right clothes, even a winter ride can be a pleasure. From base layers to overshoes, I’ll show you how I dress when it’s cold.",
+      "summary_zh": "陽光明媚，但只有零度？有了合適的衣服，即使是冬天騎行也可以是一種樂趣。從打底層到套鞋，我將向您展示我在寒冷時的穿著。",
+      "takeaway_zh": "【產業情報】TOUR Magazin 相關最新報導（TOUR Magazin）。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796464512/tour/img-0449_740221f9e7996bd4ca4f6dd0d6058ed4.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_04",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "Softshell jackets for road cyclists put to the test: a comparison of twelve winter jackets",
+      "title_zh": "公路車手用軟殼外套經過考驗：十二種冬季外套的比較",
+      "url": "https://www.tour-magazin.de/en/buying-advice/clothing/jacket/softshell-jackets-for-road-cyclists-put-to-the-test-a-comparison-of-twelve-winter-jackets/",
+      "published_at": "2026-12-05T08:55:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Jacket"
+      ],
+      "summary_raw": "Twelve softshell jackets priced between 99.99 and 470 euros in the TOUR test: Castelli and Q36.5 share the top spot, whilst Van Rysel takes the best-value award.",
+      "summary_zh": "在 TOUR 實測，有 12 款售價在 99.99 至 470 歐元之間的軟殼夾克：Castelli 和 Q36.5 並列第一，而 Van Rysel 則獲得了最佳價值獎。",
+      "takeaway_zh": "【實測評鑑】TOUR Magazin 對 Van Rysel 產品進行實地測試與優缺點評比。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796460913/tour/041628_d548d4f7ff4ab9a010551ee330088754.jpg",
+      "brands": [
+        {
+          "name": "Van Rysel",
+          "type": "整車品牌"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產品評測"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "cyclingnews_05",
+      "source_id": "cyclingnews",
+      "source_name": "Cyclingnews",
+      "source_lang": "en",
+      "title": "Tour of Bright: Neve Parslow graduates on Tawonga as Mark O'Brien and Luke Plapp finish together after defending champion's furious chase knocks a few more seconds off the Strava KOM",
+      "title_zh": "光明之旅：內夫·帕斯洛 (Neve Parslow) 在塔翁加 (Tawonga) 畢業，馬克·奧布萊恩 (Mark O’Brien) 和盧克·普拉普 (Luke Plapp) 一起完成比賽，衛冕冠軍的激烈追逐使 Strava KOM 又落後了幾秒",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/tour-of-bright-neve-parslow-graduates-on-tawonga-as-mark-obrien-and-luke-plapp-finish-together-after-defending-champions-furious-chase-knocks-a-few-more-seconds-off-the-strava-kom/",
+      "published_at": "2026-12-05T08:21:46+00:00",
+      "author": "Simone Giuliani",
+      "categories": [
+        "Racing",
+        "Women's Cycling",
+        "Pro Cycling"
+      ],
+      "summary_raw": "Harry Leask also tests time trial theory, coming second to Luke Plapp on stage 2, while Lilyth Jones roars back from forced year-long lay-off",
+      "summary_zh": "哈利·萊斯克（Harry Leask）也測試了計時賽理論，在第二賽段僅次於盧克·普拉普（Luke Plapp），而莉莉絲·瓊斯（Lilyth Jones）則從被迫長達一年的停賽中恢復過來",
+      "takeaway_zh": "【產業情報】Cyclingnews 相關最新報導（Cyclingnews）。",
+      "hero_image": "https://cdn.mos.cms.futurecdn.net/rsp2rbYsYBAAugGkc9JB66-1920-80.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "race_event",
+        "bucket_zh": "賽事與活動",
+        "signal": "賽事/車隊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_00",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "Video: Saturday Sends #81",
+      "title_zh": "影片：週六發送 #81",
+      "url": "https://www.pinkbike.com/news/video-saturday-sends-81.html",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "A fine selection of sends for your Saturday. ( Comments: 4 )",
+      "summary_zh": "為您的週六精心挑選的發送內容。（評論數：4）",
+      "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb30592693/p2pb30592693.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "影音/社群"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_01",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "Video: Mylann Falquet Rallies an Enduro Bike in his First Video Project",
+      "title_zh": "影片：Mylann Falquet 在他的第一個影片專案中駕駛耐力自行車",
+      "url": "https://www.pinkbike.com/news/video-mylann-falquet-rallies-an-enduro-bike-in-his-first-video-project.html",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "World Cup DH racer Mylann Falquet shows off his riding talents. ( Comments: 8 )",
+      "summary_zh": "世界盃下坡賽 (DH)賽車手 Mylann Falquet 展示了他的騎行天賦。（評論數：8）",
+      "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb30593899/p2pb30593899.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "影音/社群"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_02",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "Video: The UCI’s Top Moments From the 2026 World Cup Season",
+      "title_zh": "影片：UCI 2026 年世界盃賽季的精彩時刻",
+      "url": "https://www.pinkbike.com/news/video-the-ucis-top-moments-from-the-2026-world-cup-season.html",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "The UCI has picked its favourite racing moments from this year's World Cup season. ( Comments: 10 )",
+      "summary_zh": "UCI 從今年的世界盃賽季中選出了他們最喜歡的比賽時刻。（評論數：10）",
+      "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb29655158/p2pb29655158.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "影音/社群"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_05",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "Cleat adjustment: How to position your cleats correctly",
+      "title_zh": "鎖片調整：如何正確定位鎖片",
+      "url": "https://www.tour-magazin.de/en/buying-advice/components/clipless-pedals/cleat-adjustment-how-to-position-your-cleats-correctly/",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Clipless pedals"
+      ],
+      "summary_raw": "The position of the cleats affects how your foot sits on the pedal and the forces acting on your knee, ankle and hip. These instructions will help you find a neutral starting position that can relieve pressure on your foot and knee.",
+      "summary_zh": "鎖片的位置會影響您的腳在踏板上的位置以及作用在膝蓋、腳踝和臀部上的力量。這些說明將幫助您找到一個中立的起始位置，可以減輕您的朋友的壓力",
+      "takeaway_zh": "【產業情報】TOUR Magazin 相關最新報導（TOUR Magazin）。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796454059/tour/030429_41430f128c562901c25f9f11cb86b612.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "產業資訊"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_06",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "Help choosing a Canyon gravel bike: Canyon Grizl vs. Canyon Grail",
+      "title_zh": "幫助選擇 Canyon 礫石越野車 (Gravel)：Canyon Grizl 與 Canyon Grail",
+      "url": "https://www.tour-magazin.de/en/road-bikes/gravel-bike/help-choosing-a-canyon-gravel-bike-canyon-grizl-vs-canyon-grail/",
+      "published_at": "2026-12-05T05:55:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Gravel bikes",
+        "Canyon"
+      ],
+      "summary_raw": "There’s no doubt about it: Canyon builds some incredibly attractive gravel bikes. In numerous tests, we’ve seen for ourselves the excellent value for money offered by the Koblenz-based brand. However, with the Grizl and Grail models, Canyon has two fundamentally different gravel ",
+      "summary_zh": "毫無疑問：Canyon 製造了一些非常有吸引力的碎石自行車。在眾多實測，我們親眼目睹了這個科布倫茨品牌的卓越性價比。然而，隨著灰熊隊和",
+      "takeaway_zh": "【整車逆向建模】Canyon — Help choosing a Canyon gravel bike（礫石競速／全地形公路車 (Gravel / All-Road)）。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796450114/tour/gpt-image-2-5-sunburst-1795702775835_4ac773d10ff2f651719dd9c614d1d13e.jpg",
+      "brands": [
+        {
+          "name": "Canyon",
+          "type": "整車品牌"
+        }
+      ],
+      "events": [],
+      "classification": {
+        "bucket": "complete_bike",
+        "bucket_zh": "整車發布/評測",
+        "signal": "產業資訊"
+      },
+      "bike_slug": "tour-magazin-help-choosing-a-canyon-gravel-bike",
+      "is_new": true
+    },
+    {
+      "id": "tour_magazin_07",
+      "source_id": "tour_magazin",
+      "source_name": "TOUR Magazin",
+      "source_lang": "en",
+      "title": "Road bike headlights put to the test: the three best battery-powered lights",
+      "title_zh": "公路車車頭燈經受考驗：三種最好的電池供電燈",
+      "url": "https://www.tour-magazin.de/en/buying-advice/electronics/lamps/road-bike-headlights-put-to-the-test-the-three-best-battery-powered-lights/",
+      "published_at": "2026-12-05T05:00:00+00:00",
+      "author": "TOUR Magazin",
+      "categories": [
+        "Lamps",
+        "Lupine"
+      ],
+      "summary_raw": "TOUR has compared seven rechargeable spotlights for aero cockpits. These three models received the highest marks, with differences in beam pattern, runtime and price.",
+      "summary_zh": "TOUR 比較了七種用於航空駕駛艙的可充電聚光燈。這三種型號獲得了最高分，但在光束圖案、運行時間和價格方面存在差異。",
+      "takeaway_zh": "【整車逆向建模】TOUR Magazin — Road bike headlights put to the test（礫石競速／全地形公路車 (Gravel / All-Road)）。",
+      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796446864/tour/mg-25-06-lupine-7526-wp_8d42b2808dbcbabb6bfff0e66c708435.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "complete_bike",
+        "bucket_zh": "整車發布/評測",
+        "signal": "產品評測"
+      },
+      "bike_slug": "tour-magazin-road-bike-headlights-put-to-the-tes",
+      "is_new": true
     },
     {
       "id": "bikerumor_00",
@@ -3777,10 +4588,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_00",
+      "id": "cyclingnews_06",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -3820,7 +4631,7 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bikerumor_01",
@@ -3851,10 +4662,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_01",
+      "id": "cyclingnews_07",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -3885,10 +4696,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_02",
+      "id": "cyclingnews_08",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -3923,10 +4734,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_00",
+      "id": "road_cc_01",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -3948,37 +4759,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "tour_magazin_00",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Review of the new Peaty’s Holeshot Mini: This cordless air pump can inflate 8 tyres in one go!",
-      "title_zh": "全新Peaty's Holeshot Mini評測：這款無線打氣筒可以一次幫8個輪胎充氣！",
-      "url": "https://www.tour-magazin.de/en/buying-advice/accessories/pumps/review-of-the-new-peaty-s-holeshot-mini-this-cordless-air-pump-can-inflate-8-tyres-in-one-go/",
-      "published_at": "2026-12-04T17:01:00+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "Pumps"
-      ],
-      "summary_raw": "Peaty’s Holeshot Mini promises powerful performance in a compact design: in our test, the €99 cordless pump inflated up to eight tyres on a single charge – and impressed with its replaceable battery and digital pressure gauge.",
-      "summary_zh": "Peaty 的 Holeshot Mini 承諾在緊湊的設計中提供強大的性能：在我們的實測，這款售價 99 歐元的無線打氣筒一次充電可為多達 8 個輪胎充氣 - 其可更換電池和數位壓力給人留下了深刻的印象",
-      "takeaway_zh": "【實測評鑑】TOUR Magazin 對 TOUR Magazin 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796403664/tour/dsc6641_76b90903e59349826b6f9cbe193cf915.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "component_edrive",
-        "bucket_zh": "零組件與電輔",
-        "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_03",
+      "id": "cyclingnews_09",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4009,7 +4793,7 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bikerumor_02",
@@ -4049,10 +4833,10 @@
         "signal": "產品評測"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_01",
+      "id": "road_cc_02",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4079,10 +4863,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_04",
+      "id": "cyclingnews_10",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4112,10 +4896,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_05",
+      "id": "cyclingnews_11",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4162,10 +4946,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "tour_magazin_01",
+      "id": "tour_magazin_08",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -4196,10 +4980,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_02",
+      "id": "road_cc_03",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4230,42 +5014,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "tour_magazin_02",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Van Rysel RCR winter jacket review: Best value for money at 99.99 euros",
-      "title_zh": "Van Rysel RCR 冬季外套評測：99.99 歐元性價比最高",
-      "url": "https://www.tour-magazin.de/en/buying-advice/clothing/jacket/van-rysel-rcr-winter-jacket-review-best-value-for-money-at-99-99-euros/",
-      "published_at": "2026-12-04T14:55:00+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "Jacket"
-      ],
-      "summary_raw": "The Van Rysel RCR winter jacket is the best value for money in the TOUR test. It features practical details and a slim fit, but offers only limited insulation.",
-      "summary_zh": "Van Rysel RCR 冬季外套是 TOUR 實測性價比最高的。它具有實用的細節和修身剪裁，但僅提供有限的隔熱效果。",
-      "takeaway_zh": "【實測評鑑】TOUR Magazin 對 Van Rysel 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796396116/tour/042392_0e8943c465a08888ef203faae41be8c4.jpg",
-      "brands": [
-        {
-          "name": "Van Rysel",
-          "type": "整車品牌"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": true
-    },
-    {
-      "id": "cyclingnews_06",
+      "id": "cyclingnews_12",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4295,10 +5047,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_07",
+      "id": "cyclingnews_13",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4329,10 +5081,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_03",
+      "id": "road_cc_04",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4354,10 +5106,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_04",
+      "id": "road_cc_05",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4379,10 +5131,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "tour_magazin_03",
+      "id": "tour_magazin_09",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -4412,10 +5164,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_08",
+      "id": "cyclingnews_14",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4445,10 +5197,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "road_cc_05",
+      "id": "road_cc_06",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4475,10 +5227,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "tour_magazin_04",
+      "id": "tour_magazin_10",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -4507,10 +5259,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "tour_magazin_05",
+      "id": "tour_magazin_11",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -4534,10 +5286,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "cyclingnews_09",
+      "id": "cyclingnews_15",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4584,34 +5336,7 @@
       "is_new": false
     },
     {
-      "id": "tour_magazin_06",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Clip-in systems and compatibility: Which cleats fit which pedals?",
-      "title_zh": "夾式系統和相容性：哪些鎖片適合哪些踏板？",
-      "url": "https://www.tour-magazin.de/en/buying-advice/components/clipless-pedals/clip-in-systems-and-compatibility-which-cleats-fit-which-pedals/",
-      "published_at": "2026-12-04T11:01:00+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "Clipless pedals"
-      ],
-      "summary_raw": "Clip-in pedals promise a secure grip, efficient power transfer and a controlled riding experience. However, not every cleat is compatible with every pedal. We explain which systems are compatible with one another and what you should bear in mind when buying or changing them.",
-      "summary_zh": "夾式踏板保證了安全的抓地力、高效的動力傳輸和可控的騎乘體驗。然而，並非每個鎖片都與每個踏板相容。我們解釋哪些系統彼此相容以及哪些系統相互相容",
-      "takeaway_zh": "【產業情報】TOUR Magazin 相關最新報導（TOUR Magazin）。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1662977100/tour/Wahoo-powrlink-zero-powermeter-pedale_8c4919f100d733167f7d10182924684b.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_07",
+      "id": "tour_magazin_12",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -4640,7 +5365,7 @@
       "is_new": false
     },
     {
-      "id": "cyclingnews_10",
+      "id": "cyclingnews_16",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4690,7 +5415,7 @@
       "is_new": false
     },
     {
-      "id": "cyclingnews_11",
+      "id": "cyclingnews_17",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -4727,7 +5452,7 @@
       "is_new": false
     },
     {
-      "id": "tour_magazin_08",
+      "id": "tour_magazin_13",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -4754,7 +5479,7 @@
       "is_new": false
     },
     {
-      "id": "tour_magazin_09",
+      "id": "tour_magazin_14",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -4784,7 +5509,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_06",
+      "id": "road_cc_07",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -4814,7 +5539,32 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_00",
+      "id": "pinkbike_03",
+      "source_id": "pinkbike",
+      "source_name": "Pinkbike",
+      "source_lang": "en",
+      "title": "Video: The Making Of Socratis Zotos' Must Watch 'Between Trenches'",
+      "title_zh": "影片：蘇格拉底·佐托斯必看的《戰壕之間》的製作過程",
+      "url": "https://www.pinkbike.com/news/video-the-making-of-between-trenches--full-film.html",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "author": "Pinkbike",
+      "categories": [],
+      "summary_raw": "The hard work, the unexpected discoveries and everything that went into bringing Soc's vision to life. ( Photos: 20, Comments: 10 )",
+      "summary_zh": "辛勤的工作、意想不到的發現以及將蘇格拉底的願景變成現實所付出的一切。（圖：20，評測：10）",
+      "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
+      "hero_image": "https://ep1.pinkbike.org/p2pb30590121/p2pb30590121.jpg",
+      "brands": [],
+      "events": [],
+      "classification": {
+        "bucket": "gear_tech",
+        "bucket_zh": "裝備與綜合",
+        "signal": "影音/社群"
+      },
+      "bike_slug": null,
+      "is_new": true
+    },
+    {
+      "id": "pinkbike_04",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4824,8 +5574,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "The squad got to visit the TRP USA headquarters, rip some loamers, and then Aaron won the race. ( Photos: 4, Comments: 4 )",
-      "summary_zh": "小隊參觀了 TRP USA 總部，撕碎了一些壤土，然後亞倫贏得了比賽。（圖：4，評測：4）",
+      "summary_raw": "The squad got to visit the TRP USA headquarters, rip some loamers, and then Aaron won the race. ( Photos: 4, Comments: 14 )",
+      "summary_zh": "小隊參觀了 TRP USA 總部，撕碎了一些壤土，然後亞倫贏得了比賽。（圖：4，評測：14）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30592101/p2pb30592101.jpg",
       "brands": [
@@ -4841,10 +5591,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_01",
+      "id": "pinkbike_05",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4854,8 +5604,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Sugar, sugar, and more sugar. ( Photos: 3, Comments: 154 )",
-      "summary_zh": "糖，糖，還有更多的糖。（圖：3，評測：154）",
+      "summary_raw": "Sugar, sugar, and more sugar. ( Photos: 3, Comments: 207 )",
+      "summary_zh": "糖，糖，還有更多的糖。（圖：3，評測：207）",
       "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb29448012/p2pb29448012.jpg",
       "brands": [],
@@ -4866,10 +5616,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_02",
+      "id": "pinkbike_06",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4879,8 +5629,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Making a 70 foot front flip look easy. ( Comments: 6 )",
-      "summary_zh": "讓 70 英尺的前空翻看起來很容易。（評論數：6）",
+      "summary_raw": "Making a 70 foot front flip look easy. ( Comments: 8 )",
+      "summary_zh": "讓 70 英尺的前空翻看起來很容易。（評論數：8）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30592085/p2pb30592085.jpg",
       "brands": [],
@@ -4891,10 +5641,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_03",
+      "id": "pinkbike_07",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4904,8 +5654,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "The license plate lets you know it's real. ( Photos: 4, Comments: 55 )",
-      "summary_zh": "車牌讓你知道它是真的。（圖：4，評測：55）",
+      "summary_raw": "The license plate lets you know it's real. ( Photos: 4, Comments: 71 )",
+      "summary_zh": "車牌讓你知道它是真的。（圖：4，評測：71）",
       "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30591231/p2pb30591231.jpg",
       "brands": [],
@@ -4916,10 +5666,10 @@
         "signal": "產業資訊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_04",
+      "id": "pinkbike_08",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4929,8 +5679,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "A $7,499 USD M2S-equipped 155 mm travel eMTB. ( Photos: 4, Comments: 101 )",
-      "summary_zh": "配備 M2S 的 155 毫米行程 eMTB，售價 7,499 美元。（圖：4，評測：101）",
+      "summary_raw": "A $7,499 USD M2S-equipped 155 mm travel eMTB. ( Photos: 4, Comments: 113 )",
+      "summary_zh": "配備 M2S 的 155 毫米行程 eMTB，售價 7,499 美元。（圖：4，評測：113）",
       "takeaway_zh": "【整車逆向建模】Canyon、Avinox / DJI — Canyon Adds A More Affordable Avinox-Powered Model To The Spectr（全避震電輔越野車 (Full-Sus e-MTB)；行程 155 mm/-；定價 $7,499）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30590057/p2pb30590057.jpg",
       "brands": [
@@ -4953,7 +5703,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_05",
+      "id": "pinkbike_09",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4963,8 +5713,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Declining participation and a lack of industry sponsorship were also cited as reasons for putting the event on hold. ( Photos: 3, Comments: 53 )",
-      "summary_zh": "參與人數下降和缺乏行業贊助也被認為是推遲活動的原因。（圖：3，評測：53）",
+      "summary_raw": "Declining participation and a lack of industry sponsorship were also cited as reasons for putting the event on hold. ( Photos: 3, Comments: 65 )",
+      "summary_zh": "參與人數下降和缺乏行業贊助也被認為是推遲活動的原因。（圖：3，評測：65）",
       "takeaway_zh": "【新品/品牌動態】Pinkbike 公布新產品線、技術合作或品牌回歸消息。",
       "hero_image": "https://ep1.pinkbike.org/p2pb25175301/p2pb25175301.jpg",
       "brands": [],
@@ -4975,10 +5725,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_06",
+      "id": "pinkbike_10",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -4988,8 +5738,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Powered by a 650 mAh battery, Peaty's says that their new electric pump can rapidly inflate up to eight mountain bike tires on a single charge. ( Photos: 9, Comments: 108 )",
-      "summary_zh": "Peaty's 表示，他們的新型電動幫浦由 650 mAh 電池供電，一次充電可以快速為多達 8 個登山車 (MTB)輪胎充氣。（圖：9，評測：108）",
+      "summary_raw": "Powered by a 650 mAh battery, Peaty's says that their new electric pump can rapidly inflate up to eight mountain bike tires on a single charge. ( Photos: 9, Comments: 127 )",
+      "summary_zh": "Peaty's 表示，他們的新型電動幫浦由 650 mAh 電池供電，一次充電可以快速為多達 8 個登山車 (MTB)輪胎充氣。（圖：9，評測：127）",
       "takeaway_zh": "【新品/品牌動態】Pinkbike 公布新產品線、技術合作或品牌回歸消息。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30580607/p2pb30580607.jpg",
       "brands": [],
@@ -5000,10 +5750,10 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_07",
+      "id": "pinkbike_11",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -5013,8 +5763,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Wider tires could be a good option on the same rough or loose courses where 32\" wheels have an advantage. ( Photos: 4, Comments: 75 )",
-      "summary_zh": "在同樣崎嶇或鬆散的賽道上，較寬的輪胎可能是一個不錯的選擇，而 32 吋輪圈具有優勢。（圖：4，評測：75）",
+      "summary_raw": "Wider tires could be a good option on the same rough or loose courses where 32\" wheels have an advantage. ( Photos: 4, Comments: 86 )",
+      "summary_zh": "在同樣崎嶇或鬆散的賽道上，較寬的輪胎可能是一個不錯的選擇，其中 32 吋輪圈具有優勢。（圖：4，評測：86）",
       "takeaway_zh": "【產業情報】Vittoria 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30590632/p2pb30590632.jpg",
       "brands": [
@@ -5030,10 +5780,10 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_08",
+      "id": "pinkbike_12",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -5043,8 +5793,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "The best day of the week! ( Comments: 18 )",
-      "summary_zh": "一周中最好的一天！（評論數：18）",
+      "summary_raw": "The best day of the week! ( Comments: 22 )",
+      "summary_zh": "一周中最好的一天！（評論數：22）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30587785/p2pb30587785.jpg",
       "brands": [],
@@ -5055,10 +5805,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_09",
+      "id": "pinkbike_13",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -5068,8 +5818,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Braydon rides Squamish slabs in both directions of course. ( Photos: 12, Comments: 10 )",
-      "summary_zh": "當然，布雷登在兩個方向上都騎著斯闊米甚平板。（圖：12，評測：10）",
+      "summary_raw": "Braydon rides Squamish slabs in both directions of course. ( Photos: 12, Comments: 11 )",
+      "summary_zh": "當然，布雷登在兩個方向上都騎著斯闊米甚平板。（圖：12，評測：11）",
       "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30587283/p2pb30587283.jpg",
       "brands": [
@@ -5085,10 +5835,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_10",
+      "id": "pinkbike_14",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -5119,10 +5869,10 @@
         "signal": "影音/社群"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "pinkbike_11",
+      "id": "pinkbike_15",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -5132,8 +5882,8 @@
       "published_at": "2026-12-04T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "The 2027 season is coming back to the three iconic venues: Verbier (Switzerland), Méribel (France), and Aletsch Arena (Switzerland). ( Photos: 15, Comments: 1 )",
-      "summary_zh": "2027 年賽季將重返三個標誌性場館：韋爾比耶（瑞士）、梅里貝爾（法國）和阿萊奇競技場（瑞士）。（圖：15，評測：1）",
+      "summary_raw": "The 2027 season is coming back to the three iconic venues: Verbier (Switzerland), Méribel (France), and Aletsch Arena (Switzerland). ( Photos: 15, Comments: 3 )",
+      "summary_zh": "2027 年賽季將重返三個標誌性場館：韋爾比耶（瑞士）、梅里貝爾（法國）和阿萊奇競技場（瑞士）。（圖：15，評測：3）",
       "takeaway_zh": "【新品/品牌動態】Pinkbike 公布新產品線、技術合作或品牌回歸消息。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30289907/p2pb30289907.jpg",
       "brands": [],
@@ -5144,7 +5894,7 @@
         "signal": "新品/動態"
       },
       "bike_slug": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "flow_mtb_00",
@@ -5188,7 +5938,7 @@
       "is_new": false
     },
     {
-      "id": "tour_magazin_10",
+      "id": "tour_magazin_15",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -5221,7 +5971,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_07",
+      "id": "road_cc_08",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -5251,7 +6001,7 @@
       "is_new": false
     },
     {
-      "id": "cyclingnews_12",
+      "id": "cyclingnews_18",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -5284,7 +6034,7 @@
       "is_new": false
     },
     {
-      "id": "cyclingnews_13",
+      "id": "cyclingnews_19",
       "source_id": "cyclingnews",
       "source_name": "Cyclingnews",
       "source_lang": "en",
@@ -5308,83 +6058,6 @@
         "bucket": "race_event",
         "bucket_zh": "賽事與活動",
         "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "cyclingnews_14",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Tour Down Under teams for Jayco AlUla and Liv AlUla Jayco include new signings Welsford, Harvey",
-      "title_zh": "Jayco AlUla 和 Liv AlUla 的環澳球隊包括新簽約的 Welsford、Harvey",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/tour-down-under-teams-for-jayco-alula-and-liv-alula-jayco-include-new-signings-welsford-harvey/",
-      "published_at": "2026-12-03T21:56:19+00:00",
-      "author": "Laura Weislo",
-      "categories": [
-        "Women's Cycling",
-        "Racing",
-        "Pro Cycling"
-      ],
-      "summary_raw": "First WorldTour races of the year just weeks away with Australian opener",
-      "summary_zh": "距離今年首場世界巡迴賽澳洲揭幕戰僅剩幾週",
-      "takeaway_zh": "【賽事動態】環澳自由車賽 (Tour Down Under) 相關車隊、選手與備戰情報（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/4nBq4vcHSFbREBkwiKAGSW-1920-80.jpg",
-      "brands": [],
-      "events": [
-        {
-          "name": "環澳自由車賽 (Tour Down Under)",
-          "kind": "UCI WorldTour"
-        }
-      ],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "新品/動態"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "cyclingnews_15",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "No Tour Down Under defense for two-time winner Noemi Rüegg, who renews with EF Education with a new focus",
-      "title_zh": "兩屆冠軍 Noemi Rüegg 沒有參加巡迴賽的防守，她與 EF Education 續約並有了新的重點",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/no-tour-down-under-defense-for-two-time-winner-noemi-ruegg-who-renews-with-ef-education-with-a-new-focus/",
-      "published_at": "2026-12-03T20:56:41+00:00",
-      "author": "Jackie Tyson",
-      "categories": [
-        "Women's Cycling",
-        "Pro Cycling",
-        "Racing"
-      ],
-      "summary_raw": "Young Swiss star maturing quickly but says 'this leader role doesn't really come naturally to me'",
-      "summary_zh": "年輕的瑞士球星成熟得很快，但他表示“這個領袖角色對我來說並不是很自然”",
-      "takeaway_zh": "【賽事戰報】環澳自由車賽 (Tour Down Under)、五大古典賽 (Monuments) 最新賽果與選手焦點更新（來源：Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/oUugEF3dBHNE7XeKiRVuQD-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Focus",
-          "type": "整車品牌"
-        }
-      ],
-      "events": [
-        {
-          "name": "環澳自由車賽 (Tour Down Under)",
-          "kind": "UCI WorldTour"
-        },
-        {
-          "name": "五大古典賽 (Monuments)",
-          "kind": "公路古典賽"
-        }
-      ],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "新品/動態"
       },
       "bike_slug": null,
       "is_new": false
@@ -5476,7 +6149,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_08",
+      "id": "road_cc_09",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -5501,36 +6174,7 @@
       "is_new": false
     },
     {
-      "id": "cyclingnews_16",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "'You get to meet the real humans behind the avatars' - US climber Kristen Kulchinsky makes sixth appearance at UCI Esports World Championships",
-      "title_zh": "「你可以見到化身背後的真實人類」——美國登山者克里斯汀·庫爾欽斯基第六次亮相 UCI 電競世界錦標賽",
-      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/you-get-to-meet-the-real-humans-behind-the-avatars-us-climber-kristen-kulchinsky-makes-sixth-appearance-at-uci-esports-world-championships/",
-      "published_at": "2026-12-03T17:16:02+00:00",
-      "author": "Jackie Tyson",
-      "categories": [
-        "Women's Cycling",
-        "Racing",
-        "Pro Cycling"
-      ],
-      "summary_raw": "New York jewelry designer and goldsmith added sprint training for an edge with 'repeatability' skills in new two-stage race format in Copenhagen",
-      "summary_zh": "紐約珠寶設計師和金匠在哥本哈根新的兩階段比賽形式中增加了衝刺訓練，以提高「可重複性」技能的優勢",
-      "takeaway_zh": "【產業情報】Cyclingnews 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/6s5AAJKULT2nFsNrksMcd9-1920-80.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "road_cc_09",
+      "id": "road_cc_10",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -5555,41 +6199,7 @@
       "is_new": false
     },
     {
-      "id": "cyclingnews_17",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "From the massive remake of Philly Classic to a 'Kate Courtney effect' - Five indicators that US road racing is mounting a healthy resurgence",
-      "title_zh": "從費城經典賽的大規模翻拍到「凱特·考特尼效應」——美國公路賽車正在健康復甦的五個指標",
-      "url": "https://www.cyclingnews.com/pro-cycling/racing/from-the-massive-remake-of-philly-classic-to-a-kate-courtney-effect-five-indicators-that-us-road-racing-is-mounting-a-healthy-resurgence/",
-      "published_at": "2026-12-03T14:10:41+00:00",
-      "author": "Jackie Tyson",
-      "categories": [
-        "Racing",
-        "Women's Cycling",
-        "Pro Cycling"
-      ],
-      "summary_raw": "More UCI events punctuate the domestic calendar for men, triple the number of Continental teams for women and a US rider carrying the rainbow stripes are among the positive storylines for 2027",
-      "summary_zh": "2027 年的正面故事情節包括更多的 UCI 賽事在國內男子賽事中佔據一席之地，女子洲際車隊數量增加三倍，以及一位身披彩虹條紋的美國車手",
-      "takeaway_zh": "【產業情報】Continental 相關最新報導（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/U2xhYXRYyDjureujmHFVr7-1920-80.jpg",
-      "brands": [
-        {
-          "name": "Continental",
-          "type": "輪胎"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_11",
+      "id": "tour_magazin_16",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -5617,7 +6227,7 @@
       "is_new": false
     },
     {
-      "id": "tour_magazin_12",
+      "id": "tour_magazin_17",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -5645,90 +6255,7 @@
       "is_new": false
     },
     {
-      "id": "cyclingnews_18",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Tour of the Alps celebrates 50th edition with challenging mountainous route",
-      "title_zh": "阿爾卑斯山之旅以富有挑戰性的山路慶祝第 50 屆",
-      "url": "https://www.cyclingnews.com/races/tour-of-the-alps-2027/map/",
-      "published_at": "2026-12-03T13:50:40+00:00",
-      "author": "Dani Ostanek",
-      "categories": [
-        "Racing",
-        "Pro Cycling"
-      ],
-      "summary_raw": "Italo-Austrian stage race features 14,000 metres of climbing packed into five stages running from April 19-23",
-      "summary_zh": "義大利-奧地利賽段比賽的特點是 14,000 公尺的攀爬，分為五個賽段，比賽時間為 4 月 19 日至 23 日",
-      "takeaway_zh": "【展會/陣容】NICA 青少年山地車聯盟賽事 最新參展規模、陣容或區域擴張消息。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/YwEGr5bCrbTjBBCZhHCKMo-1920-80.webp",
-      "brands": [
-        {
-          "name": "Classified",
-          "type": "傳動系統"
-        }
-      ],
-      "events": [
-        {
-          "name": "NICA 青少年山地車聯盟賽事",
-          "kind": "青少年賽事"
-        }
-      ],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "cyclingnews_19",
-      "source_id": "cyclingnews",
-      "source_name": "Cyclingnews",
-      "source_lang": "en",
-      "title": "Tadej Pogačar nominated for BBC World Sports Star of the Year – and you can vote for him",
-      "title_zh": "塔德吉·波加查 (Tadej Pogačar) 被提名為 BBC 年度世界體育明星 - 您可以投票給他",
-      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-nominated-for-bbc-world-sports-star-of-the-year-and-you-can-vote-for-him/",
-      "published_at": "2026-12-03T13:49:31+00:00",
-      "author": "Owen Rogers",
-      "categories": [
-        "Teams & Riders",
-        "Pro Cycling"
-      ],
-      "summary_raw": "Voting is open now and closes on December 9",
-      "summary_zh": "投票現已開始，12 月 9 日結束",
-      "takeaway_zh": "【賽事動態】環法自由車賽 (Tour de France)、環西自由車賽 (La Vuelta) 相關車隊、選手與備戰情報（Cyclingnews）。",
-      "hero_image": "https://cdn.mos.cms.futurecdn.net/UB6susdh97ADN7w3nXnYLV-1920-80.jpg",
-      "brands": [],
-      "events": [
-        {
-          "name": "環法自由車賽 (Tour de France)",
-          "kind": "公路大環賽"
-        },
-        {
-          "name": "環西自由車賽 (La Vuelta)",
-          "kind": "公路大環賽"
-        },
-        {
-          "name": "環澳自由車賽 (Tour Down Under)",
-          "kind": "UCI WorldTour"
-        },
-        {
-          "name": "五大古典賽 (Monuments)",
-          "kind": "公路古典賽"
-        }
-      ],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_13",
+      "id": "tour_magazin_18",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -5796,7 +6323,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_10",
+      "id": "road_cc_11",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -5826,7 +6353,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_11",
+      "id": "road_cc_12",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -5851,7 +6378,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_12",
+      "id": "road_cc_13",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -5881,7 +6408,7 @@
       "is_new": false
     },
     {
-      "id": "tour_magazin_14",
+      "id": "tour_magazin_19",
       "source_id": "tour_magazin",
       "source_name": "TOUR Magazin",
       "source_lang": "en",
@@ -5908,7 +6435,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_13",
+      "id": "road_cc_14",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -6010,7 +6537,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_14",
+      "id": "road_cc_15",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -6035,33 +6562,6 @@
         "bucket": "gear_tech",
         "bucket_zh": "裝備與綜合",
         "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_15",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Practical test: MyWhoosh and Zwift – which indoor cycling platform is better?",
-      "title_zh": "實際測試：MyWhoosh 和 Zwift – 哪個室內騎乘平台比較好？",
-      "url": "https://www.tour-magazin.de/en/fitness/indoor-training/practical-test-mywhoosh-and-zwift-which-indoor-cycling-platform-is-better/",
-      "published_at": "2026-12-03T09:55:00+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "Indoor training"
-      ],
-      "summary_raw": "Free versus subscription: I put MyWhoosh and Zwift through their paces on the trainer, focusing mainly on structured workouts. This comparison shows which platform performs best in day-to-day training and where the issues lie.",
-      "summary_zh": "免費與訂閱：我在訓練器上對 MyWhoosh 和 Zwift 進行了測試，主要專注於結構化鍛鍊。此比較顯示了哪個平台在日常訓練中表現最好以及問題出在哪裡",
-      "takeaway_zh": "【實測評鑑】TOUR Magazin 對 TOUR Magazin 產品進行實地測試與優缺點評比。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796291714/tour/zwift-und-mywhoosh_5d09b84c5f92e0aca174db0e00d35530.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產品評測"
       },
       "bike_slug": null,
       "is_new": false
@@ -6098,7 +6598,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_12",
+      "id": "pinkbike_16",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -6108,8 +6608,8 @@
       "published_at": "2026-12-03T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "Yozo joined Shimano in March of 1974. ( Photos: 1, Comments: 74 )",
-      "summary_zh": "Yozo 於 1974 年 3 月加入 Shimano。（圖：1，評測：74）",
+      "summary_raw": "Yozo joined Shimano in March of 1974. ( Photos: 1, Comments: 75 )",
+      "summary_zh": "Yozo 於 1974 年 3 月加入 Shimano。（圖：1，評測：75）",
       "takeaway_zh": "【產業情報】Shimano 相關最新報導（Pinkbike）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30587584/p2pb30587584.jpg",
       "brands": [
@@ -6128,7 +6628,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_13",
+      "id": "pinkbike_17",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -6158,7 +6658,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_14",
+      "id": "pinkbike_18",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -6183,7 +6683,7 @@
       "is_new": false
     },
     {
-      "id": "pinkbike_15",
+      "id": "pinkbike_19",
       "source_id": "pinkbike",
       "source_name": "Pinkbike",
       "source_lang": "en",
@@ -6193,8 +6693,8 @@
       "published_at": "2026-12-03T08:00:00+00:00",
       "author": "Pinkbike",
       "categories": [],
-      "summary_raw": "The two friends put their heads together to build their own bonded aluminum frame, featuring a gearbox drivetrain. ( Photos: 16, Comments: 126 )",
-      "summary_zh": "兩位朋友齊心協力打造了自己的黏合鋁製車架，並配有變速箱傳動系統。（圖：16，評測：126）",
+      "summary_raw": "The two friends put their heads together to build their own bonded aluminum frame, featuring a gearbox drivetrain. ( Photos: 16, Comments: 129 )",
+      "summary_zh": "兩位朋友齊心協力打造了自己的黏合鋁製車架，並配有變速箱傳動系統。（圖：16，評測：129）",
       "takeaway_zh": "【整車逆向建模】Pinkbike — Built Not Bought（全避震林道山地車 (Trail MTB)）。",
       "hero_image": "https://ep1.pinkbike.org/p2pb30584540/p2pb30584540.jpg",
       "brands": [],
@@ -6205,154 +6705,6 @@
         "signal": "賽事/車隊"
       },
       "bike_slug": "pinkbike-built-not-bought",
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_16",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "Top MTB Destinations & Post-Ride Snack Attacks",
-      "title_zh": "頂級登山車 (MTB)目的地和騎行後小吃",
-      "url": "https://www.pinkbike.com/news/top-mtb-destinations-and-post-ride-snack-attacks.html",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "Fingers crossed we can make a Newfoundland Field Test happen. Ideally fueled by lots of lobster rolls. ( Photos: 2, Comments: 45 )",
-      "summary_zh": "祈禱我們能夠進行紐芬蘭現場測試。最好用大量龍蝦卷來補充能量。（圖：2，評測：45）",
-      "takeaway_zh": "【賽事動態】Pinkbike Field Test 年度實測企劃 相關車隊、選手與備戰情報（Pinkbike）。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb28515870/p2pb28515870.jpg",
-      "brands": [],
-      "events": [
-        {
-          "name": "Pinkbike Field Test 年度實測企劃",
-          "kind": "媒體年度評測"
-        }
-      ],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_17",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "Video: Dirt Merchant Laps with the Commencal / Muc-Off Team as Dharco Launches 2027 Collection",
-      "title_zh": "影片：Dirt Merchant 與 Commencal / Muc-Off 團隊一起繞圈，Dharco 推出 2027 年系列",
-      "url": "https://www.pinkbike.com/news/video-dirt-merchant-laps-with-the-commencal--muc-off-team-as-dharco-announces-2027-collection.html",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "Good times, big jumps and a first look at DHaRCO's new 2027 collection. ( Photos: 16, Comments: 9 )",
-      "summary_zh": "美好時光，大躍進，搶先了解 DHaRCO 2027 年全新系列。（圖：16，評測：9）",
-      "takeaway_zh": "【影音精選】Pinkbike 發布騎行紀錄片、改裝測試或車隊賽季回顧。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb30588905/p2pb30588905.jpg",
-      "brands": [
-        {
-          "name": "Commencal",
-          "type": "整車品牌"
-        },
-        {
-          "name": "Muc-Off",
-          "type": "保養清潔"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "影音/社群"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "pinkbike_19",
-      "source_id": "pinkbike",
-      "source_name": "Pinkbike",
-      "source_lang": "en",
-      "title": "30 Maps in 30 Days - Nerding Out Over Trailforks Data for the 30 Day Mapping Challenge",
-      "title_zh": "30 天內 30 幅地圖 - 為 30 天地圖挑戰研究 Trailforks 數據",
-      "url": "https://www.pinkbike.com/news/30-maps-in-30-days-a-month-of-trailforks-data-for-the-30daymapchallenge.html",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "author": "Pinkbike",
-      "categories": [],
-      "summary_raw": "Data meets art meets storytelling as Trailforks founder Trevor May takes part in a 30 day mapping challenge. ( Photos: 27, Comments: 31 )",
-      "summary_zh": "Trailforks 創辦人 Trevor May 參加為期 30 天的繪圖挑戰，數據與藝術相遇，故事敘述相遇。（圖：27，評測：31）",
-      "takeaway_zh": "【產業情報】Pinkbike 相關最新報導（Pinkbike）。",
-      "hero_image": "https://ep1.pinkbike.org/p2pb30582452/p2pb30582452.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "component_edrive",
-        "bucket_zh": "零組件與電輔",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_16",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Titanium bikes for bikepacking: 8bar titanium MTBs with road bike DNA & two designs",
-      "title_zh": "用於自行車包裝的鈦自行車：具有公路車 DNA 的 8bar 鈦 MTB 和兩種設計",
-      "url": "https://www.tour-magazin.de/en/road-bikes/gravel-bike/titanium-bikes-for-bikepacking-8bar-titanium-mtbs-with-road-bike-dna-and-two-designs/",
-      "published_at": "2026-12-03T06:00:00+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "Gravel bikes"
-      ],
-      "summary_raw": "With the 8bar TFLSBERG Titan V1 and the DRACHENBERG Titan V1, there are two titanium mountain bikes to choose from for bikepacking and long tours. Both have space for wide tyres and luggage. The main difference is that the TFLSBERG has drop handlebars, whilst the DRACHENBERG has ",
-      "summary_zh": "8bar TFLSBERG Titan V1 和 DRACHENBERG Titan V1 有兩款鈦登山車可供選擇，適合自行車打包和長途旅行。兩者都有容納寬輪胎和行李的空間。主要區別在於",
-      "takeaway_zh": "【整車逆向建模】TOUR Magazin — Titanium bikes for bikepacking（礫石競速／全地形公路車 (Gravel / All-Road)）。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796277660/tour/8bar-tflsberg-titan-v1-bikepacking-dropbar-mtb-55682158966-o_e4096c2c01a1b594a7c002943fde1c60.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "complete_bike",
-        "bucket_zh": "整車發布/評測",
-        "signal": "產業資訊"
-      },
-      "bike_slug": "tour-magazin-titanium-bikes-for-bikepacking",
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_17",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Collective Cycling Group: Why Pogačar’s team isn’t joining the revolution",
-      "title_zh": "集體自行車團體：為什麼波加查的團隊沒有加入革命",
-      "url": "https://www.tour-magazin.de/en/professional-cycling/latest-news/collective-cycling-group-why-pogacar-s-team-isn-t-joining-the-revolution/",
-      "published_at": "2026-12-03T04:55:00+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "News"
-      ],
-      "summary_raw": "24 teams have joined forces to form the Collective Cycling Group, yet Tadej Pogačar’s team, of all teams, is not among them. The reasons behind this are likely to be relevant for UAE Team Emirates-XRG and the other four missing WorldTeams.",
-      "summary_zh": "24支車隊聯合組成了集體自行車隊，但塔德傑·波加查爾的車隊並不在其中。這背後的原因可能與阿聯酋阿聯酋航空-XRG 隊和其他四支球隊有關",
-      "takeaway_zh": "【產業情報】UAE Team Emirates 相關最新報導（TOUR Magazin）。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796273713/tour/gettyimages-2287845941_2239a8f28ebf5d550bf8d31113ef57ff.jpg",
-      "brands": [
-        {
-          "name": "UAE Team Emirates",
-          "type": "職業車隊"
-        }
-      ],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
-      },
-      "bike_slug": null,
       "is_new": false
     },
     {
@@ -6382,33 +6734,6 @@
         "bucket": "gear_tech",
         "bucket_zh": "裝備與綜合",
         "signal": "產品評測"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_18",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Coll de Rates: Tacks on the pros’ favourite mountain",
-      "title_zh": "Coll de Rates：攀登職業選手最愛的山峰",
-      "url": "https://www.tour-magazin.de/en/professional-cycling/latest-news/coll-de-rates-tacks-on-the-pros-favourite-mountain/",
-      "published_at": "2026-12-02T16:55:00+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "News"
-      ],
-      "summary_raw": "Shortly before most professional teams arrive on the Costa Blanca, thumbtacks and anti-cyclist slogans have once again appeared at Coll de Rates. Behind this act of sabotage lies a dispute between local residents and cycle tourists that has been smouldering for months.",
-      "summary_zh": "在大多數職業車隊抵達科斯塔布蘭卡之前不久，圖釘和反自行車口號再次出現在 Coll de Rates 上。這起破壞行為的背後，隱藏著當地居民與環保組織之間的糾紛。",
-      "takeaway_zh": "【產業情報】TOUR Magazin 相關最新報導（TOUR Magazin）。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796230513/tour/gettyimages-1947465698_0a0dca3862f99010ac8782b301722b03.jpg",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "race_event",
-        "bucket_zh": "賽事與活動",
-        "signal": "賽事/車隊"
       },
       "bike_slug": null,
       "is_new": false
@@ -6454,7 +6779,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_15",
+      "id": "road_cc_16",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -6473,42 +6798,6 @@
       "classification": {
         "bucket": "component_edrive",
         "bucket_zh": "零組件與電輔",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "tour_magazin_19",
-      "source_id": "tour_magazin",
-      "source_name": "TOUR Magazin",
-      "source_lang": "en",
-      "title": "Tour of Flanders – Railway crossing row: Stars including Pogacar are to pay",
-      "title_zh": "環弗蘭德斯 – 鐵路道口行：包括 Pogacar 在內的明星都要付費",
-      "url": "https://www.tour-magazin.de/en/professional-cycling/latest-news/tour-of-flanders-railway-crossing-row-stars-including-pogacar-are-to-pay/",
-      "published_at": "2026-12-02T15:17:50+00:00",
-      "author": "TOUR Magazin",
-      "categories": [
-        "News",
-        "Cycling",
-        "Crime",
-        "Belgium",
-        "Tour of Flanders"
-      ],
-      "summary_raw": "During the Tour of Flanders in Belgium, around 50 professional cyclists ignored a red warning light at a level crossing. The consequences have now been decided.",
-      "summary_zh": "在比利時環弗蘭德斯期間，大約 50 名職業自行車手忽略了平交道的紅色警示燈。現在後果已經決定了。",
-      "takeaway_zh": "【賽事動態】五大古典賽 (Monuments) 相關車隊、選手與備戰情報（TOUR Magazin）。",
-      "hero_image": "https://res.cloudinary.com/delius-klasing-eu/image/upload/v1796216403/tour/dpa/urn:newsml:dpa.com:20090101:261202-935-1781710.jpg",
-      "brands": [],
-      "events": [
-        {
-          "name": "五大古典賽 (Monuments)",
-          "kind": "公路古典賽"
-        }
-      ],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
         "signal": "產業資訊"
       },
       "bike_slug": null,
@@ -6556,7 +6845,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_16",
+      "id": "road_cc_17",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -6581,7 +6870,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_17",
+      "id": "road_cc_18",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -6620,7 +6909,7 @@
       "is_new": false
     },
     {
-      "id": "road_cc_18",
+      "id": "road_cc_19",
       "source_id": "road_cc",
       "source_name": "road.cc",
       "source_lang": "en",
@@ -6632,31 +6921,6 @@
       "categories": [],
       "summary_raw": "The pins were found on the Coll de Rates, the Costa Blanca climb where Tadej Pogačar holds the Strava KOM, allegedly causing multiple punctures amid rising tensions between locals and cyclo-tourists",
       "summary_zh": "這些別針是在科斯塔布蘭卡 (Costa Blanca) 的 Coll de Rates 攀登處發現的，Tadej Pogačar 就是在此處持有 Strava KOM 的，據稱，在當地人與騎自行車的遊客之間的緊張關係日益加劇的情況下，這些別針造成了多處刺穿。",
-      "takeaway_zh": "【產業情報】road.cc 相關最新報導（road.cc）。",
-      "hero_image": "",
-      "brands": [],
-      "events": [],
-      "classification": {
-        "bucket": "gear_tech",
-        "bucket_zh": "裝備與綜合",
-        "signal": "產業資訊"
-      },
-      "bike_slug": null,
-      "is_new": false
-    },
-    {
-      "id": "road_cc_19",
-      "source_id": "road_cc",
-      "source_name": "road.cc",
-      "source_lang": "en",
-      "title": "BBC reports on 93mph ‘e-bike’ without saying it’s illegal; Cyclist left wading ‘nuts-deep’ after heavy flooding; British Cycling want train company’s e-bike ban scrapped; Pogacar and Evenepoel fined for illegal train track crossing + more on the live blog",
-      "title_zh": "BBC 報告了時速 93 英里的“電輔車 (e-Bike)”，但沒有說它是非法的；嚴重洪水過後，騎自行車的人涉水“非常深”；英國自行車協會希望取消火車公司的電輔車 (e-Bike)禁令；Pogacar 和 Evenepoel 因非法穿越鐵軌而被罰款 + 直播博客上有更多內容",
-      "url": "https://road.cc/news/cycling-live-blog-2-december-2026",
-      "published_at": "2026-12-02T10:13:06+00:00",
-      "author": "Callum Devereux",
-      "categories": [],
-      "summary_raw": "A wet, rainy Wednesday might keep him from leaving the house, but Callum can never keep away from the road.cc live blog. He yearns to trawl the internet for things like this...",
-      "summary_zh": "潮濕多雨的星期三可能會讓他不敢出門，但 Callum 永遠遠離不開 road.cc 的即時部落格。他渴望在網路上搜尋這樣的東西......",
       "takeaway_zh": "【產業情報】road.cc 相關最新報導（road.cc）。",
       "hero_image": "",
       "brands": [],
@@ -6727,7 +6991,7 @@
       "summary_raw": "EUROBIKE 2027, EUROBIKE Frankfurt, bicycle trade show 2027, Your Business BASE, EUROBIKE Networking Tool, Philipp Ferger, Fairnamic, bicycle B2B trade show Europe, Taiwan bicycle suppliers, Bicycle Cluster",
       "summary_zh": "EUROBIKE 2027, EUROBIKE 法兰克福, 自行车贸易展 2027, Your Business BASE, EUROBIKE Networking Tool, Philipp Ferger, Fairnamic, 欧洲自行车 B2B 贸易展, 台湾自行车供应商, Bicycle Cluster",
       "takeaway_zh": "【賽事戰報】歐洲自行車展 (European Bike Show / Eurobike) 最新賽果與選手焦點更新（來源：Bicycle Cluster）。",
-      "hero_image": "https://www.bicyclecluster.com/api/resource/GetResource?id=45455&20261205120223",
+      "hero_image": "https://www.bicyclecluster.com/api/resource/GetResource?id=45455&20261206114032",
       "brands": [],
       "events": [
         {

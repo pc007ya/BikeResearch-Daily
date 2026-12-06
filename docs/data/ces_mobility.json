@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-05",
-  "generated_at_utc": "2026-12-05T04:04:02+00:00",
-  "generated_at_cst": "2026-12-05 12:04 CST",
+  "date": "2026-12-06",
+  "generated_at_utc": "2026-12-06T03:42:05+00:00",
+  "generated_at_cst": "2026-12-06 11:42 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 2.94,
-  "total_directory_scanned": 3988,
+  "elapsed_sec": 8.97,
+  "total_directory_scanned": 4057,
   "counts": {
-    "total": 27,
-    "bicycle": 9,
+    "total": 28,
+    "bicycle": 10,
     "micromobility": 18,
-    "news_total": 7,
+    "news_total": 8,
     "by_subcategory": {
-      "ebike_complete": 5,
+      "ebike_complete": 6,
       "bike_drive_kit": 2,
       "bike_tech_gear": 2,
       "emoto_offroad": 6,
@@ -92,8 +92,8 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 3,988 家展商，篩選出 27 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
-    "自行車／電輔車（Bicycle）共 9 家：涵蓋電助力自行車整車（5 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Velopower, Inc.、CYPLORE LIMIT。",
+    "CES 2027 官方展商名錄實測掃描 4,057 家展商，篩選出 28 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "自行車／電輔車（Bicycle）共 10 家：涵蓋電助力自行車整車（6 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、CYPLORE 。",
     "微型移動（Micro-mobility）共 18 家：涵蓋電摩與越野電車（6 家）、電動滑板車（5 家）、個人代步（2 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
   "exhibitors": [
@@ -158,8 +158,23 @@
       "description_zh": "KENE 是一個創新的電動車品牌，重新定義了電動兩輪車。在專有製造和內部研發的支持下，KENE 提供高性能電動摩托車、電輔車 (e-Bike)和智慧城市移動解決方案。我們為現代通勤和越野刺激打造可持續的遊樂設施。歡迎經銷商聯繫"
     },
     {
+      "id": "0013A00001QEELjQAP",
+      "name": "Sharp Audio",
+      "booth": "24148",
+      "hall": "B",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "subcategory_icon": "🚲",
+      "subcategory_color": "#c84b28",
+      "description": "Mizari is a globally recognized importer/exporter distributor and manufacturer of consumer electronics, mobile & gaming accessories, Ebikes, e-scooters, go carts and power. We manage many categories exclusively for brands like Sharp, Memorex, Land Rover, DeLorean, Red Bull Racing to name a few. We develop on-trend, cut",
+      "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001QEELjQAP",
+      "description_zh": "Mizari 是全球公認的消費性電子產品、手機和遊戲配件、電輔車 (e-Bike)、電動滑板車、推車和電源供應器的進口商/出口商分銷商和製造商。我們專門為 Sharp、Memorex、Land Rover、DeLorean、Red Bull Racing 等品牌管理許多類別。我們開發流行趨勢，削減"
+    },
+    {
       "id": "001Pp00002Z7Z8lIAF",
-      "name": "Velopower, Inc.",
+      "name": "Velotric",
       "booth": "53423",
       "hall": "X",
       "domain": "bicycle",
@@ -185,7 +200,7 @@
       "subcategory_color": "#d97706",
       "description": "CYPLORE develops ultra-light e-bike conversion systems for road and gravel bicycles. Weighing just 1.7 kg, its complete system combines a compact 250 W rear-hub motor, a bottle-shaped battery and intelligent assistance in a discreet package for compatible 142 × 12 mm thru-axle bikes. A built-in clutch disengages the mo",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002X1vUuIAJ",
-      "description_zh": "CYPLORE 開發用於公路車和礫石越野車 (Gravel)的超輕型電輔車 (e-Bike)轉換系統。其完整系统仅重 1.7 公斤，将紧凑型 250 W 后轮毂电机、瓶形电池和智能辅助装置集成在一个谨慎的封装中，适用于兼容的 142 × 12 毫米筒轴自行车。內置離合器可分離電機"
+      "description_zh": "CYPLORE 開發用於公路車和礫石越野車 (Gravel)的超輕型電輔車 (e-Bike)轉換系統。其完整系統僅重 1.7 公斤，將緊湊型 250 W 後輪轂馬達、瓶形電池和智慧輔助裝置整合在謹慎的封裝中，適用於相容的 142 × 12 毫米筒軸自行車。內置離合器可分離電機"
     },
     {
       "id": "001Pp00002X3miQIAR",
@@ -547,6 +562,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "黑色星期五提前購買三輛 Segway 電動車可節省高達 1,100 美元：Myon 智慧電輔車 (e-Bike)售價 1,600 美元（優惠 400 美元），650 美元起更多"
+    },
+    {
+      "title": "Stanford Study Finds E-Bikes and E-Scooters Double Child Brain Injury Risk",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lNUR1dDFITjFkWTdKd0tBZDJZMmdFczF6WlNjRGZhaUd6RG1pdFRtMnBibXhtNWttNG91WXhMR3pkQzY4RjU2UHZlTnR0M2RORG5ndQ?oc=5",
+      "date": "2026-11-03",
+      "publisher": "DongA Science",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "史丹佛大學研究發現電輔車 (e-Bike)和電動滑板車使兒童腦損傷風險增加一倍"
     },
     {
       "title": "The Best E-Bike Brands in Canada, and Where to Buy Them",
