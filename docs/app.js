@@ -295,7 +295,7 @@ async function switchTopPage(page, { updateHash = true } = {}) {
     const mod = await import("./seo_dashboard.js?v=2.9.0");
     await mod.mountSeoDashboard(seoMain);
   } else if (next === "demandmap" && demandMain) {
-    const mod = await import("./demand_map_dashboard.js?v=3.0.0");
+    const mod = await import("./demand_map_dashboard.js?v=3.0.1");
     await mod.mountDemandMapDashboard(demandMain);
   } else if (next === "micromobility" && mmMain) {
     const mod = await import("./micromobility_seo_dashboard.js?v=2.8.0");

@@ -4507,7 +4507,7 @@ main {
 
 .dm-two-col {
   display: grid;
-  grid-template-columns: 1.05fr 1fr;
+  grid-template-columns: 1fr 1.15fr;
   gap: 16px;
 }
 
@@ -4556,10 +4556,26 @@ main {
   background: linear-gradient(90deg, #bae6fd 0%, #0e7490 100%);
 }
 
+.dm-heat-table {
+  width: 100%;
+  table-layout: auto;
+}
+
 .dm-heat-table th,
 .dm-heat-table td {
-  font-size: 12px;
-  padding: 7px 8px;
+  font-size: 11.5px;
+  padding: 7px 6px;
+  white-space: nowrap;
+}
+
+.dm-ht-country {
+  min-width: 82px;
+  white-space: nowrap;
+}
+
+.dm-ht-iso {
+  font-size: 10px;
+  color: var(--ink-muted);
 }
 
 .dm-trend-legend {

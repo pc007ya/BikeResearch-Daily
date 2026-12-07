@@ -355,13 +355,24 @@ function renderHeatTable() {
   const cols = dmData.heat_columns || [];
   const countries = dmData.countries || [];
   const shareKey = state.range === "7d" ? "category_shares_7d" : "category_shares_30d";
+  const shortColLabel = (col) => {
+    const map = {
+      ebike: "電輔車",
+      road_gravel: "公路礫石",
+      mtb: "登山車",
+      components: "零配件",
+      escooter: "滑板車",
+      mm_other: "電摩共享",
+    };
+    return map[col.id] || col.label_zh;
+  };
 
   wrap.innerHTML = `
     <table class="data-table dm-heat-table">
       <thead>
         <tr>
-          <th style="width:94px;">國家</th>
-          ${cols.map((c) => `<th class="num-col">${esc(c.label_zh)}</th>`).join("")}
+          <th class="dm-ht-country">國家</th>
+          ${cols.map((c) => `<th class="num-col" title="${esc(c.label_zh)}">${esc(shortColLabel(c))}</th>`).join("")}
         </tr>
       </thead>
       <tbody>
@@ -371,7 +382,7 @@ function renderHeatTable() {
             const isSel = state.countryIso === c.iso2;
             return `
               <tr class="${isSel ? "pivot-selected-row" : ""}" data-ht-iso="${esc(c.iso2)}" style="cursor:pointer;">
-                <td><strong>${esc(c.name_zh)}</strong> <span style="font-size:10.5px;color:var(--ink-muted);">${esc(c.iso2)}</span></td>
+                <td class="dm-ht-country"><strong>${esc(c.name_zh)}</strong> <span class="dm-ht-iso">${esc(c.iso2)}</span></td>
                 ${cols
                   .map((col) => {
                     const pct = Number(shares[col.id] || 0);
