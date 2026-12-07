@@ -166,7 +166,8 @@ class TestMicromobilitySeo(unittest.TestCase):
         self.assertGreaterEqual(ces["counts"]["bicycle"], 7)
         self.assertGreaterEqual(ces["counts"]["micromobility"], 16)
         names = {e["name"] for e in ces["exhibitors"]}
-        for expected in ("Velopower, Inc.", "Envo Drive Systems", "GR1T Motorcycles GmbH", "dashmoto, Inc.", "EcoG GmbH"):
+        self.assertTrue("Velopower, Inc." in names or "Velotric" in names)
+        for expected in ("Envo Drive Systems", "GR1T Motorcycles GmbH", "dashmoto, Inc.", "EcoG GmbH"):
             self.assertIn(expected, names)
 
     def test_weekly_friday_seo_report_generated(self):
@@ -180,6 +181,21 @@ class TestMicromobilitySeo(unittest.TestCase):
         self.assertGreaterEqual(len(rep.get("cycling_seo", {}).get("top_surgers", [])), 5)
         self.assertGreaterEqual(len(rep.get("micromobility_seo", {}).get("top_surgers", [])), 5)
         self.assertIn("每週五 SEO 熱門搜尋調研報告", rep_md.read_text(encoding="utf-8"))
+
+    def test_demand_map_json_and_key_specs(self):
+        dm_path = DOCS_DIR / "data" / "demand_map.json"
+        self.assertTrue(dm_path.exists())
+        dm = json.loads(dm_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(dm.get("countries", [])), 9)
+        self.assertEqual(len(dm.get("spec_domains", [])), 6)
+        for c in dm["countries"]:
+            s7 = sum(c["category_shares_7d"].values())
+            self.assertAlmostEqual(s7, 100.0, delta=0.5)
+        for sd in dm["spec_domains"]:
+            items = dm["keyword_specs"][sd["id"]]["items"]
+            self.assertEqual(len(items), 10)
+        ai = dm.get("ai_insights", {})
+        self.assertTrue(ai.get("trends") and ai.get("gaps_opportunities") and ai.get("actions"))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,2339 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T02:14:08+00:00",
+  "generated_at_cst": "2026-12-07 10:14 CST",
+  "window_7d": "2026-11-30 ～ 2026-12-06",
+  "window_30d": "2026-11-07 ～ 2026-12-06",
+  "date_keys_30d": [
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "kpis": {
+    "total_search_volume_7d": 82315,
+    "total_live_keywords": 1039,
+    "tracked_pairs": 180,
+    "top_category_zh": "自行車賽事",
+    "top_category_share_pct": 7.3,
+    "ces_exhibitors_count": 28
+  },
+  "heat_columns": [
+    {
+      "id": "ebike",
+      "label_zh": "電輔車 E-Bikes",
+      "color": "#0e7490"
+    },
+    {
+      "id": "road_gravel",
+      "label_zh": "公路／礫石",
+      "color": "#2563eb"
+    },
+    {
+      "id": "mtb",
+      "label_zh": "登山車 MTB",
+      "color": "#16a34a"
+    },
+    {
+      "id": "components",
+      "label_zh": "零配件／輪組",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "escooter",
+      "label_zh": "電動滑板車",
+      "color": "#c84b28"
+    },
+    {
+      "id": "mm_other",
+      "label_zh": "電摩／共享／PEV",
+      "color": "#d97706"
+    }
+  ],
+  "countries": [
+    {
+      "iso2": "CA",
+      "iso_num": "124",
+      "name_zh": "加拿大",
+      "name_en": "Canada",
+      "region": "americas",
+      "demand_7d": 1339.7,
+      "demand_30d": 1107.0,
+      "cyc_7d": 680.9,
+      "mm_7d": 658.8,
+      "intensity_7d": 1.0,
+      "intensity_30d": 0.999,
+      "global_share_pct": 13.6,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "cycling race montreal 2026",
+      "category_shares_7d": {
+        "ebike": 22.0,
+        "road_gravel": 11.9,
+        "mtb": 6.6,
+        "components": 17.9,
+        "escooter": 6.4,
+        "mm_other": 35.2
+      },
+      "category_shares_30d": {
+        "ebike": 23.7,
+        "road_gravel": 11.1,
+        "mtb": 5.9,
+        "components": 20.0,
+        "escooter": 4.9,
+        "mm_other": 34.6
+      }
+    },
+    {
+      "iso2": "US",
+      "iso_num": "840",
+      "name_zh": "美國",
+      "name_en": "United States",
+      "region": "americas",
+      "demand_7d": 1333.2,
+      "demand_30d": 1106.8,
+      "cyc_7d": 687.5,
+      "mm_7d": 645.7,
+      "intensity_7d": 0.995,
+      "intensity_30d": 0.999,
+      "global_share_pct": 13.6,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "e-bike stores near me",
+      "category_shares_7d": {
+        "ebike": 22.7,
+        "road_gravel": 12.2,
+        "mtb": 6.2,
+        "components": 17.9,
+        "escooter": 5.7,
+        "mm_other": 35.1
+      },
+      "category_shares_30d": {
+        "ebike": 23.7,
+        "road_gravel": 11.0,
+        "mtb": 5.9,
+        "components": 20.0,
+        "escooter": 4.9,
+        "mm_other": 34.6
+      }
+    },
+    {
+      "iso2": "AU",
+      "iso_num": "036",
+      "name_zh": "澳洲",
+      "name_en": "Australia",
+      "region": "apac",
+      "demand_7d": 1329.8,
+      "demand_30d": 1106.7,
+      "cyc_7d": 669.4,
+      "mm_7d": 660.4,
+      "intensity_7d": 0.993,
+      "intensity_30d": 0.999,
+      "global_share_pct": 13.5,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "cycling race suit",
+      "category_shares_7d": {
+        "ebike": 21.4,
+        "road_gravel": 12.1,
+        "mtb": 6.6,
+        "components": 17.9,
+        "escooter": 6.7,
+        "mm_other": 35.3
+      },
+      "category_shares_30d": {
+        "ebike": 23.7,
+        "road_gravel": 11.1,
+        "mtb": 5.9,
+        "components": 20.0,
+        "escooter": 4.9,
+        "mm_other": 34.5
+      }
+    },
+    {
+      "iso2": "GB",
+      "iso_num": "826",
+      "name_zh": "英國",
+      "name_en": "United Kingdom",
+      "region": "europe",
+      "demand_7d": 1324.1,
+      "demand_30d": 1108.1,
+      "cyc_7d": 671.0,
+      "mm_7d": 653.1,
+      "intensity_7d": 0.988,
+      "intensity_30d": 1.0,
+      "global_share_pct": 13.5,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "cycling race live today",
+      "category_shares_7d": {
+        "ebike": 21.7,
+        "road_gravel": 12.1,
+        "mtb": 6.7,
+        "components": 17.8,
+        "escooter": 6.3,
+        "mm_other": 35.4
+      },
+      "category_shares_30d": {
+        "ebike": 23.7,
+        "road_gravel": 11.1,
+        "mtb": 5.8,
+        "components": 20.0,
+        "escooter": 4.9,
+        "mm_other": 34.5
+      }
+    },
+    {
+      "iso2": "DE",
+      "iso_num": "276",
+      "name_zh": "德國",
+      "name_en": "Germany",
+      "region": "europe",
+      "demand_7d": 1004.6,
+      "demand_30d": 916.8,
+      "cyc_7d": 549.7,
+      "mm_7d": 454.9,
+      "intensity_7d": 0.75,
+      "intensity_30d": 0.827,
+      "global_share_pct": 10.2,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "e-bike testsieger",
+      "category_shares_7d": {
+        "ebike": 24.8,
+        "road_gravel": 13.3,
+        "mtb": 6.8,
+        "components": 19.7,
+        "escooter": 8.2,
+        "mm_other": 27.2
+      },
+      "category_shares_30d": {
+        "ebike": 25.7,
+        "road_gravel": 13.0,
+        "mtb": 6.7,
+        "components": 19.3,
+        "escooter": 6.1,
+        "mm_other": 29.2
+      }
+    },
+    {
+      "iso2": "JP",
+      "iso_num": "392",
+      "name_zh": "日本",
+      "name_en": "Japan",
+      "region": "apac",
+      "demand_7d": 961.1,
+      "demand_30d": 898.6,
+      "cyc_7d": 500.9,
+      "mm_7d": 460.2,
+      "intensity_7d": 0.717,
+      "intensity_30d": 0.811,
+      "global_share_pct": 9.8,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "自転車 パーツ 名称",
+      "category_shares_7d": {
+        "ebike": 22.4,
+        "road_gravel": 10.9,
+        "mtb": 6.6,
+        "components": 20.0,
+        "escooter": 6.9,
+        "mm_other": 33.1
+      },
+      "category_shares_30d": {
+        "ebike": 24.4,
+        "road_gravel": 12.1,
+        "mtb": 6.0,
+        "components": 20.9,
+        "escooter": 4.8,
+        "mm_other": 31.8
+      }
+    },
+    {
+      "iso2": "FR",
+      "iso_num": "250",
+      "name_zh": "法國",
+      "name_en": "France",
+      "region": "europe",
+      "demand_7d": 955.5,
+      "demand_30d": 897.3,
+      "cyc_7d": 501.2,
+      "mm_7d": 454.3,
+      "intensity_7d": 0.713,
+      "intensity_30d": 0.81,
+      "global_share_pct": 9.7,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "course cycliste aujourd'hui",
+      "category_shares_7d": {
+        "ebike": 22.6,
+        "road_gravel": 14.8,
+        "mtb": 6.6,
+        "components": 18.2,
+        "escooter": 6.3,
+        "mm_other": 31.5
+      },
+      "category_shares_30d": {
+        "ebike": 24.8,
+        "road_gravel": 11.6,
+        "mtb": 6.7,
+        "components": 18.7,
+        "escooter": 6.8,
+        "mm_other": 31.3
+      }
+    },
+    {
+      "iso2": "NL",
+      "iso_num": "528",
+      "name_zh": "荷蘭",
+      "name_en": "Netherlands",
+      "region": "europe",
+      "demand_7d": 929.0,
+      "demand_30d": 827.3,
+      "cyc_7d": 501.7,
+      "mm_7d": 427.3,
+      "intensity_7d": 0.693,
+      "intensity_30d": 0.747,
+      "global_share_pct": 9.5,
+      "top_category_id": "ebike",
+      "top_category_zh": "電輔車 E-Bikes",
+      "top_keyword": "elektrische fiets dames",
+      "category_shares_7d": {
+        "ebike": 29.9,
+        "road_gravel": 13.7,
+        "mtb": 4.9,
+        "components": 18.7,
+        "escooter": 5.3,
+        "mm_other": 27.4
+      },
+      "category_shares_30d": {
+        "ebike": 28.1,
+        "road_gravel": 12.5,
+        "mtb": 6.2,
+        "components": 18.4,
+        "escooter": 5.7,
+        "mm_other": 29.1
+      }
+    },
+    {
+      "iso2": "TW",
+      "iso_num": "158",
+      "name_zh": "台灣",
+      "name_en": "Taiwan",
+      "region": "apac",
+      "demand_7d": 652.8,
+      "demand_30d": 608.6,
+      "cyc_7d": 310.0,
+      "mm_7d": 342.8,
+      "intensity_7d": 0.487,
+      "intensity_30d": 0.549,
+      "global_share_pct": 6.6,
+      "top_category_id": "mm_other",
+      "top_category_zh": "電摩／共享／PEV",
+      "top_keyword": "電動自行車 掛牌",
+      "category_shares_7d": {
+        "ebike": 23.2,
+        "road_gravel": 10.6,
+        "mtb": 4.2,
+        "components": 17.8,
+        "escooter": 6.2,
+        "mm_other": 38.1
+      },
+      "category_shares_30d": {
+        "ebike": 23.7,
+        "road_gravel": 10.3,
+        "mtb": 4.4,
+        "components": 18.6,
+        "escooter": 5.3,
+        "mm_other": 37.6
+      }
+    }
+  ],
+  "emerging_trends": [
+    {
+      "query": "自転車 パーツ 名称",
+      "query_zh": "自転車 パーツ 名称",
+      "domain": "bicycle",
+      "country_zh": "日本",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.8
+    },
+    {
+      "query": "自転車 パーツ 専門店",
+      "query_zh": "自転車 パーツ 専門店",
+      "domain": "bicycle",
+      "country_zh": "日本",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.8
+    },
+    {
+      "query": "pièces vélo vintage occasion",
+      "query_zh": "二手老式自行車零件",
+      "domain": "bicycle",
+      "country_zh": "法國",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.7
+    },
+    {
+      "query": "pièces vélo électrique chinois",
+      "query_zh": "中國電輔車 (e-Bike)零件",
+      "domain": "bicycle",
+      "country_zh": "法國",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.7
+    },
+    {
+      "query": "bike parts diagram",
+      "query_zh": "自行車零件圖",
+      "domain": "bicycle",
+      "country_zh": "美國",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.5
+    },
+    {
+      "query": "bike parts portland",
+      "query_zh": "波特蘭自行車零件",
+      "domain": "bicycle",
+      "country_zh": "美國",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.5
+    },
+    {
+      "query": "elektrische step regels nederland",
+      "query_zh": "荷蘭的電動滑板車規則",
+      "domain": "micromobility",
+      "country_zh": "荷蘭",
+      "category_short": "法規與安全",
+      "forecast_7d_pct": 41.4
+    },
+    {
+      "query": "elektrische step regels duitsland",
+      "query_zh": "德國電動滑板車規則",
+      "domain": "micromobility",
+      "country_zh": "荷蘭",
+      "category_short": "法規與安全",
+      "forecast_7d_pct": 41.4
+    },
+    {
+      "query": "bike parts australia",
+      "query_zh": "澳洲自行車零件",
+      "domain": "bicycle",
+      "country_zh": "澳洲",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.3
+    },
+    {
+      "query": "bike parts online",
+      "query_zh": "bike parts online",
+      "domain": "bicycle",
+      "country_zh": "澳洲",
+      "category_short": "零配件",
+      "forecast_7d_pct": 41.3
+    }
+  ],
+  "category_heat_donut": [
+    {
+      "id": "bicycle:race",
+      "domain": "bicycle",
+      "name_zh": "自行車賽事",
+      "icon": "🏆",
+      "color": "#b42318",
+      "score_7d": 714.7,
+      "score_30d": 513.7,
+      "share_7d_pct": 7.3,
+      "share_30d_pct": 6.0,
+      "daily_30d": [
+        33.7,
+        39.8,
+        43.3,
+        32.9,
+        30.1,
+        42.9,
+        47.2,
+        28.6,
+        44.8,
+        45.1,
+        36.6,
+        39.6,
+        41.6,
+        29.8,
+        33.4,
+        37.0,
+        43.1,
+        41.9,
+        34.1,
+        39.3,
+        55.9,
+        45.6,
+        41.9,
+        50.0,
+        48.4,
+        53.6,
+        58.7,
+        64.8,
+        31.1,
+        4.8
+      ]
+    },
+    {
+      "id": "bicycle:ebike",
+      "domain": "bicycle",
+      "name_zh": "電動車",
+      "icon": "⚡",
+      "color": "#c84b28",
+      "score_7d": 668.8,
+      "score_30d": 525.3,
+      "share_7d_pct": 6.8,
+      "share_30d_pct": 6.1,
+      "daily_30d": [
+        33.1,
+        47.3,
+        43.9,
+        39.8,
+        57.1,
+        49.3,
+        42.0,
+        45.4,
+        39.1,
+        44.8,
+        41.0,
+        50.1,
+        36.9,
+        35.4,
+        40.8,
+        36.1,
+        37.9,
+        54.2,
+        36.4,
+        54.6,
+        52.1,
+        42.3,
+        41.7,
+        66.1,
+        54.4,
+        62.7,
+        51.9,
+        55.4,
+        28.8,
+        1.7
+      ]
+    },
+    {
+      "id": "micromobility:escooter",
+      "domain": "micromobility",
+      "name_zh": "電動滑板車",
+      "icon": "⚡",
+      "color": "#c84b28",
+      "score_7d": 634.0,
+      "score_30d": 455.1,
+      "share_7d_pct": 6.4,
+      "share_30d_pct": 5.3,
+      "daily_30d": [
+        33.1,
+        26.1,
+        15.7,
+        20.8,
+        26.9,
+        28.0,
+        22.9,
+        31.6,
+        23.4,
+        20.7,
+        20.6,
+        32.7,
+        31.2,
+        44.4,
+        27.1,
+        23.2,
+        39.3,
+        23.6,
+        32.2,
+        26.9,
+        50.4,
+        48.2,
+        30.3,
+        43.1,
+        43.6,
+        65.2,
+        35.0,
+        49.4,
+        23.8,
+        4.8
+      ]
+    },
+    {
+      "id": "bicycle:parts",
+      "domain": "bicycle",
+      "name_zh": "零配件",
+      "icon": "⚙️",
+      "color": "#4c6a5a",
+      "score_7d": 616.0,
+      "score_30d": 502.5,
+      "share_7d_pct": 6.3,
+      "share_30d_pct": 5.9,
+      "daily_30d": [
+        11.6,
+        10.2,
+        16.8,
+        13.7,
+        10.1,
+        8.9,
+        9.2,
+        8.2,
+        4.2,
+        13.4,
+        24.7,
+        23.3,
+        15.2,
+        14.4,
+        11.4,
+        4.9,
+        15.7,
+        9.1,
+        4.6,
+        15.1,
+        19.8,
+        10.0,
+        5.2,
+        12.9,
+        13.6,
+        25.3,
+        68.2,
+        75.7,
+        50.1,
+        0.7
+      ]
+    },
+    {
+      "id": "bicycle:mtb",
+      "domain": "bicycle",
+      "name_zh": "登山車",
+      "icon": "🏔️",
+      "color": "#1d634f",
+      "score_7d": 615.7,
+      "score_30d": 512.7,
+      "share_7d_pct": 6.3,
+      "share_30d_pct": 6.0,
+      "daily_30d": [
+        38.9,
+        37.4,
+        44.8,
+        37.9,
+        39.3,
+        43.1,
+        43.6,
+        36.8,
+        36.0,
+        33.4,
+        54.9,
+        40.8,
+        37.9,
+        50.0,
+        43.8,
+        32.9,
+        46.9,
+        39.4,
+        47.9,
+        38.6,
+        42.9,
+        34.6,
+        42.6,
+        54.4,
+        52.7,
+        57.6,
+        62.0,
+        45.1,
+        42.1,
+        1.2
+      ]
+    },
+    {
+      "id": "micromobility:eskate",
+      "domain": "micromobility",
+      "name_zh": "電動滑板",
+      "icon": "🛹",
+      "color": "#4c6a5a",
+      "score_7d": 589.2,
+      "score_30d": 423.5,
+      "share_7d_pct": 6.0,
+      "share_30d_pct": 4.9,
+      "daily_30d": [
+        37.3,
+        32.2,
+        32.1,
+        33.8,
+        26.3,
+        32.6,
+        29.1,
+        33.1,
+        30.9,
+        45.1,
+        36.6,
+        37.3,
+        32.8,
+        19.9,
+        34.2,
+        46.9,
+        45.6,
+        29.7,
+        30.6,
+        25.8,
+        28.7,
+        38.3,
+        30.1,
+        55.2,
+        37.3,
+        31.6,
+        40.4,
+        53.0,
+        25.4,
+        1.9
+      ]
+    },
+    {
+      "id": "bicycle:bicycle",
+      "domain": "bicycle",
+      "name_zh": "自行車",
+      "icon": "🚲",
+      "color": "#171715",
+      "score_7d": 533.0,
+      "score_30d": 532.4,
+      "share_7d_pct": 5.4,
+      "share_30d_pct": 6.2,
+      "daily_30d": [
+        51.2,
+        44.8,
+        63.4,
+        56.1,
+        52.3,
+        47.9,
+        63.2,
+        38.7,
+        56.6,
+        56.7,
+        54.9,
+        60.0,
+        50.2,
+        60.4,
+        44.2,
+        38.4,
+        55.0,
+        38.4,
+        35.2,
+        40.9,
+        37.9,
+        35.2,
+        39.8,
+        51.2,
+        39.7,
+        54.3,
+        58.8,
+        53.6,
+        42.0,
+        2.6
+      ]
+    },
+    {
+      "id": "bicycle:road",
+      "domain": "bicycle",
+      "name_zh": "公路車",
+      "icon": "🚴",
+      "color": "#2b5b84",
+      "score_7d": 505.8,
+      "score_30d": 474.5,
+      "share_7d_pct": 5.1,
+      "share_30d_pct": 5.5,
+      "daily_30d": [
+        43.6,
+        31.0,
+        51.3,
+        59.2,
+        50.7,
+        45.0,
+        43.8,
+        27.4,
+        46.8,
+        37.7,
+        64.9,
+        52.1,
+        54.0,
+        40.9,
+        53.9,
+        38.1,
+        46.7,
+        41.0,
+        31.4,
+        25.3,
+        44.6,
+        27.0,
+        37.0,
+        53.3,
+        54.1,
+        46.3,
+        61.0,
+        52.1,
+        39.0,
+        4.6
+      ]
+    },
+    {
+      "id": "micromobility:ebike_mm",
+      "domain": "micromobility",
+      "name_zh": "都會電輔車",
+      "icon": "🚲",
+      "color": "#1d634f",
+      "score_7d": 498.9,
+      "score_30d": 466.6,
+      "share_7d_pct": 5.1,
+      "share_30d_pct": 5.4,
+      "daily_30d": [
+        42.2,
+        51.8,
+        56.9,
+        49.3,
+        57.3,
+        49.9,
+        50.6,
+        51.3,
+        44.9,
+        55.4,
+        58.8,
+        55.1,
+        45.4,
+        37.7,
+        39.3,
+        32.3,
+        40.0,
+        46.1,
+        31.0,
+        43.7,
+        46.1,
+        35.2,
+        40.1,
+        54.6,
+        32.3,
+        62.3,
+        50.3,
+        50.1,
+        28.2,
+        5.6
+      ]
+    },
+    {
+      "id": "micromobility:shared_mm",
+      "domain": "micromobility",
+      "name_zh": "共享運具",
+      "icon": "📱",
+      "color": "#b87a1e",
+      "score_7d": 493.9,
+      "score_30d": 406.6,
+      "share_7d_pct": 5.0,
+      "share_30d_pct": 4.7,
+      "daily_30d": [
+        31.0,
+        35.4,
+        32.1,
+        24.8,
+        36.4,
+        36.4,
+        32.9,
+        26.3,
+        19.4,
+        40.3,
+        30.9,
+        30.1,
+        32.0,
+        27.3,
+        25.2,
+        28.8,
+        25.8,
+        27.8,
+        24.0,
+        45.6,
+        24.3,
+        35.8,
+        21.9,
+        30.2,
+        33.1,
+        68.6,
+        39.3,
+        41.7,
+        12.0,
+        0.4
+      ]
+    },
+    {
+      "id": "micromobility:emoped",
+      "domain": "micromobility",
+      "name_zh": "輕型電摩",
+      "icon": "🛵",
+      "color": "#2b5b84",
+      "score_7d": 492.5,
+      "score_30d": 452.8,
+      "share_7d_pct": 5.0,
+      "share_30d_pct": 5.3,
+      "daily_30d": [
+        45.2,
+        44.2,
+        39.2,
+        43.0,
+        36.0,
+        50.8,
+        70.8,
+        51.3,
+        37.3,
+        54.9,
+        41.7,
+        46.8,
+        42.0,
+        48.9,
+        50.6,
+        29.1,
+        37.8,
+        41.0,
+        37.1,
+        37.9,
+        36.7,
+        35.7,
+        38.8,
+        52.6,
+        58.7,
+        44.8,
+        34.2,
+        39.7,
+        17.7,
+        4.1
+      ]
+    },
+    {
+      "id": "micromobility:battery_swap",
+      "domain": "micromobility",
+      "name_zh": "換電與電池",
+      "icon": "🔋",
+      "color": "#b42318",
+      "score_7d": 454.8,
+      "score_30d": 424.1,
+      "share_7d_pct": 4.6,
+      "share_30d_pct": 4.9,
+      "daily_30d": [
+        40.3,
+        48.3,
+        44.6,
+        54.3,
+        46.4,
+        60.0,
+        66.9,
+        33.7,
+        37.2,
+        45.1,
+        44.2,
+        47.2,
+        56.6,
+        42.7,
+        46.3,
+        35.0,
+        39.9,
+        58.3,
+        49.4,
+        35.2,
+        59.7,
+        39.1,
+        44.7,
+        59.1,
+        53.0,
+        61.1,
+        54.2,
+        55.8,
+        24.2,
+        4.1
+      ]
+    },
+    {
+      "id": "micromobility:mm_policy",
+      "domain": "micromobility",
+      "name_zh": "法規與安全",
+      "icon": "⚖️",
+      "color": "#56544d",
+      "score_7d": 453.1,
+      "score_30d": 405.5,
+      "share_7d_pct": 4.6,
+      "share_30d_pct": 4.7,
+      "daily_30d": [
+        28.1,
+        31.3,
+        36.6,
+        60.4,
+        46.4,
+        38.7,
+        38.4,
+        32.4,
+        26.9,
+        41.7,
+        47.3,
+        44.1,
+        55.0,
+        39.4,
+        30.8,
+        31.7,
+        35.8,
+        40.3,
+        34.9,
+        41.6,
+        34.9,
+        28.0,
+        31.0,
+        31.9,
+        47.0,
+        43.0,
+        43.3,
+        51.1,
+        19.1,
+        5.8
+      ]
+    },
+    {
+      "id": "micromobility:micromobility",
+      "domain": "micromobility",
+      "name_zh": "微型移動",
+      "icon": "🛴",
+      "color": "#0e7490",
+      "score_7d": 433.5,
+      "score_30d": 382.8,
+      "share_7d_pct": 4.4,
+      "share_30d_pct": 4.5,
+      "daily_30d": [
+        19.4,
+        18.1,
+        39.6,
+        44.1,
+        44.4,
+        49.0,
+        21.1,
+        23.2,
+        18.2,
+        52.3,
+        29.3,
+        43.9,
+        42.1,
+        44.1,
+        22.7,
+        16.0,
+        53.9,
+        33.2,
+        33.4,
+        26.4,
+        28.9,
+        49.9,
+        16.7,
+        45.0,
+        56.1,
+        47.9,
+        48.3,
+        49.8,
+        18.3,
+        5.7
+      ]
+    },
+    {
+      "id": "bicycle:city",
+      "domain": "bicycle",
+      "name_zh": "城市車",
+      "icon": "🏙️",
+      "color": "#b87a1e",
+      "score_7d": 390.2,
+      "score_30d": 377.7,
+      "share_7d_pct": 4.0,
+      "share_30d_pct": 4.4,
+      "daily_30d": [
+        33.1,
+        25.0,
+        39.6,
+        40.0,
+        32.7,
+        55.6,
+        50.0,
+        31.4,
+        36.0,
+        41.6,
+        61.8,
+        30.2,
+        42.4,
+        31.8,
+        34.4,
+        29.8,
+        33.6,
+        38.2,
+        37.3,
+        29.2,
+        35.2,
+        30.7,
+        36.0,
+        36.4,
+        38.6,
+        33.1,
+        33.6,
+        39.6,
+        38.9,
+        1.3
+      ]
+    },
+    {
+      "id": "bicycle:cargo",
+      "domain": "bicycle",
+      "name_zh": "貨物車",
+      "icon": "📦",
+      "color": "#8c5a3c",
+      "score_7d": 371.1,
+      "score_30d": 392.3,
+      "share_7d_pct": 3.8,
+      "share_30d_pct": 4.6,
+      "daily_30d": [
+        35.1,
+        24.1,
+        42.9,
+        38.6,
+        37.8,
+        60.3,
+        38.4,
+        28.1,
+        41.2,
+        49.2,
+        36.7,
+        53.6,
+        47.3,
+        38.4,
+        25.6,
+        27.7,
+        37.3,
+        28.3,
+        49.3,
+        53.2,
+        39.1,
+        35.3,
+        39.8,
+        33.9,
+        52.4,
+        48.6,
+        32.2,
+        38.3,
+        39.8,
+        0.0
+      ]
+    },
+    {
+      "id": "micromobility:euc_pev",
+      "domain": "micromobility",
+      "name_zh": "獨輪車/PEV",
+      "icon": "🛞",
+      "color": "#6e4b8a",
+      "score_7d": 358.3,
+      "score_30d": 339.9,
+      "share_7d_pct": 3.6,
+      "share_30d_pct": 4.0,
+      "daily_30d": [
+        46.0,
+        23.2,
+        38.0,
+        44.2,
+        30.9,
+        27.8,
+        29.9,
+        24.8,
+        30.1,
+        29.4,
+        36.0,
+        37.0,
+        27.2,
+        24.3,
+        26.7,
+        26.3,
+        23.0,
+        43.8,
+        30.2,
+        31.9,
+        24.1,
+        33.8,
+        28.0,
+        41.2,
+        35.9,
+        32.6,
+        35.8,
+        42.0,
+        22.9,
+        0.0
+      ]
+    },
+    {
+      "id": "micromobility:ecargo_mm",
+      "domain": "micromobility",
+      "name_zh": "最後一哩載貨",
+      "icon": "📦",
+      "color": "#8c5a3c",
+      "score_7d": 349.3,
+      "score_30d": 341.0,
+      "share_7d_pct": 3.6,
+      "share_30d_pct": 4.0,
+      "daily_30d": [
+        35.1,
+        17.0,
+        39.2,
+        37.0,
+        34.1,
+        41.9,
+        40.8,
+        23.2,
+        39.8,
+        59.8,
+        36.2,
+        50.2,
+        35.7,
+        33.9,
+        27.1,
+        23.6,
+        30.2,
+        31.7,
+        28.7,
+        27.0,
+        44.6,
+        33.9,
+        38.7,
+        29.7,
+        47.2,
+        40.6,
+        45.1,
+        43.0,
+        39.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bicycle:events",
+      "domain": "bicycle",
+      "name_zh": "活動／展會",
+      "icon": "🎪",
+      "color": "#0e7490",
+      "score_7d": 335.8,
+      "score_30d": 334.7,
+      "share_7d_pct": 3.4,
+      "share_30d_pct": 3.9,
+      "daily_30d": [
+        24.6,
+        40.4,
+        12.1,
+        32.4,
+        23.0,
+        47.9,
+        50.6,
+        12.4,
+        29.3,
+        39.1,
+        23.3,
+        13.8,
+        35.6,
+        28.1,
+        26.0,
+        25.0,
+        24.9,
+        14.0,
+        19.6,
+        37.8,
+        33.6,
+        20.9,
+        19.7,
+        34.8,
+        22.3,
+        14.8,
+        20.0,
+        40.0,
+        41.6,
+        1.6
+      ]
+    },
+    {
+      "id": "bicycle:commuter",
+      "domain": "bicycle",
+      "name_zh": "通勤車",
+      "icon": "💼",
+      "color": "#6e4b8a",
+      "score_7d": 321.2,
+      "score_30d": 313.5,
+      "share_7d_pct": 3.3,
+      "share_30d_pct": 3.7,
+      "daily_30d": [
+        15.2,
+        28.8,
+        27.1,
+        22.3,
+        17.8,
+        32.3,
+        26.7,
+        14.8,
+        20.0,
+        29.1,
+        19.2,
+        36.4,
+        39.4,
+        28.0,
+        22.8,
+        26.1,
+        23.2,
+        23.0,
+        22.6,
+        19.0,
+        34.8,
+        12.6,
+        26.4,
+        36.8,
+        33.9,
+        41.0,
+        53.9,
+        25.6,
+        10.3,
+        1.3
+      ]
+    }
+  ],
+  "search_trend_series": [
+    {
+      "id": "bicycle:race",
+      "domain": "bicycle",
+      "name_zh": "🏆 自行車賽事",
+      "color": "#b42318",
+      "daily_30d": [
+        33.7,
+        39.8,
+        43.3,
+        32.9,
+        30.1,
+        42.9,
+        47.2,
+        28.6,
+        44.8,
+        45.1,
+        36.6,
+        39.6,
+        41.6,
+        29.8,
+        33.4,
+        37.0,
+        43.1,
+        41.9,
+        34.1,
+        39.3,
+        55.9,
+        45.6,
+        41.9,
+        50.0,
+        48.4,
+        53.6,
+        58.7,
+        64.8,
+        31.1,
+        4.8
+      ]
+    },
+    {
+      "id": "bicycle:ebike",
+      "domain": "bicycle",
+      "name_zh": "⚡ 電動車",
+      "color": "#c84b28",
+      "daily_30d": [
+        33.1,
+        47.3,
+        43.9,
+        39.8,
+        57.1,
+        49.3,
+        42.0,
+        45.4,
+        39.1,
+        44.8,
+        41.0,
+        50.1,
+        36.9,
+        35.4,
+        40.8,
+        36.1,
+        37.9,
+        54.2,
+        36.4,
+        54.6,
+        52.1,
+        42.3,
+        41.7,
+        66.1,
+        54.4,
+        62.7,
+        51.9,
+        55.4,
+        28.8,
+        1.7
+      ]
+    },
+    {
+      "id": "bicycle:parts",
+      "domain": "bicycle",
+      "name_zh": "⚙️ 零配件",
+      "color": "#4c6a5a",
+      "daily_30d": [
+        11.6,
+        10.2,
+        16.8,
+        13.7,
+        10.1,
+        8.9,
+        9.2,
+        8.2,
+        4.2,
+        13.4,
+        24.7,
+        23.3,
+        15.2,
+        14.4,
+        11.4,
+        4.9,
+        15.7,
+        9.1,
+        4.6,
+        15.1,
+        19.8,
+        10.0,
+        5.2,
+        12.9,
+        13.6,
+        25.3,
+        68.2,
+        75.7,
+        50.1,
+        0.7
+      ]
+    },
+    {
+      "id": "micromobility:escooter",
+      "domain": "micromobility",
+      "name_zh": "⚡ 電動滑板車",
+      "color": "#c84b28",
+      "daily_30d": [
+        33.1,
+        26.1,
+        15.7,
+        20.8,
+        26.9,
+        28.0,
+        22.9,
+        31.6,
+        23.4,
+        20.7,
+        20.6,
+        32.7,
+        31.2,
+        44.4,
+        27.1,
+        23.2,
+        39.3,
+        23.6,
+        32.2,
+        26.9,
+        50.4,
+        48.2,
+        30.3,
+        43.1,
+        43.6,
+        65.2,
+        35.0,
+        49.4,
+        23.8,
+        4.8
+      ]
+    },
+    {
+      "id": "micromobility:eskate",
+      "domain": "micromobility",
+      "name_zh": "🛹 電動滑板",
+      "color": "#4c6a5a",
+      "daily_30d": [
+        37.3,
+        32.2,
+        32.1,
+        33.8,
+        26.3,
+        32.6,
+        29.1,
+        33.1,
+        30.9,
+        45.1,
+        36.6,
+        37.3,
+        32.8,
+        19.9,
+        34.2,
+        46.9,
+        45.6,
+        29.7,
+        30.6,
+        25.8,
+        28.7,
+        38.3,
+        30.1,
+        55.2,
+        37.3,
+        31.6,
+        40.4,
+        53.0,
+        25.4,
+        1.9
+      ]
+    },
+    {
+      "id": "micromobility:ebike_mm",
+      "domain": "micromobility",
+      "name_zh": "🚲 都會電輔車",
+      "color": "#1d634f",
+      "daily_30d": [
+        42.2,
+        51.8,
+        56.9,
+        49.3,
+        57.3,
+        49.9,
+        50.6,
+        51.3,
+        44.9,
+        55.4,
+        58.8,
+        55.1,
+        45.4,
+        37.7,
+        39.3,
+        32.3,
+        40.0,
+        46.1,
+        31.0,
+        43.7,
+        46.1,
+        35.2,
+        40.1,
+        54.6,
+        32.3,
+        62.3,
+        50.3,
+        50.1,
+        28.2,
+        5.6
+      ]
+    }
+  ],
+  "spec_domains": [
+    {
+      "id": "motors",
+      "name_zh": "馬達與電驅系統 (Motors)"
+    },
+    {
+      "id": "battery",
+      "name_zh": "電池與充電規格 (Battery & Charging)"
+    },
+    {
+      "id": "wheels",
+      "name_zh": "輪組與輪胎 (Wheel Parts & Tires)"
+    },
+    {
+      "id": "frames",
+      "name_zh": "車架與材質 (Frames & Materials)"
+    },
+    {
+      "id": "drivetrain",
+      "name_zh": "傳動與煞車系統 (Drivetrain & Brake)"
+    },
+    {
+      "id": "micromobility_spec",
+      "name_zh": "微型移動關鍵規格 (Micro-mobility)"
+    }
+  ],
+  "keyword_specs": {
+    "motors": {
+      "id": "motors",
+      "name_zh": "馬達與電驅系統 (Motors)",
+      "probe_count": 24,
+      "items": [
+        {
+          "spec": "conversion kit",
+          "spec_zh": "電輔轉換套件",
+          "score": 34.9,
+          "mentions": 15,
+          "sample_queries": [
+            "hub motor ebike conversion kit",
+            "e-bike conversion kit 電輔車 (e-Bike)轉換套件",
+            "electric skateboard conversion kit 電動滑板轉換套件"
+          ],
+          "rank": 1,
+          "bar_pct": 100.0
+        },
+        {
+          "spec": "hub 250W",
+          "spec_zh": "輪轂 250W (歐規)",
+          "score": 33.0,
+          "mentions": 10,
+          "sample_queries": [
+            "hub motor ebike conversion kit",
+            "hub motor ebike kit",
+            "hub motor ebike conversion"
+          ],
+          "rank": 2,
+          "bar_pct": 94.6
+        },
+        {
+          "spec": "mid drive",
+          "spec_zh": "中置馬達 (Mid Drive)",
+          "score": 28.0,
+          "mentions": 8,
+          "sample_queries": [
+            "mid drive ebike motor kit",
+            "mid drive ebike motor 3000w",
+            "mid drive ebike motor 2000w"
+          ],
+          "rank": 3,
+          "bar_pct": 80.2
+        },
+        {
+          "spec": "36V / 48V",
+          "spec_zh": "36V／48V 電壓平台",
+          "score": 22.2,
+          "mentions": 10,
+          "sample_queries": [
+            "e scooter battery 48v 電動滑板車電池48v",
+            "e-scooter akku 36v 電動滑板車電池36v",
+            "e-scooter akku 48v 電動滑板車電池48v"
+          ],
+          "rank": 4,
+          "bar_pct": 63.6
+        },
+        {
+          "spec": "DJI Avinox",
+          "spec_zh": "DJI Avinox 輕量高扭",
+          "score": 7.5,
+          "mentions": 5,
+          "sample_queries": [
+            "Bolt tackles drunk e-bike riding; UK and NYC bills propose bans ",
+            "Canyon Adds A More Affordable Avinox-Powered Model To The Spectr",
+            "Lauf’s radical new BC–R road bike is “8% faster than the Cervélo"
+          ],
+          "rank": 5,
+          "bar_pct": 21.5
+        },
+        {
+          "spec": "Bafang",
+          "spec_zh": "Bafang 八方馬達",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "mid drive ebike motor bafang"
+          ],
+          "rank": 6,
+          "bar_pct": 10.0
+        },
+        {
+          "spec": "torque sensor",
+          "spec_zh": "扭力感測器 (Torque Sensor)",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "mid drive ebike motor with torque sensor"
+          ],
+          "rank": 7,
+          "bar_pct": 10.0
+        },
+        {
+          "spec": "500W / 750W",
+          "spec_zh": "北美 500W–750W 高功率",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "mid drive ebike motor 1000w"
+          ],
+          "rank": 8,
+          "bar_pct": 10.0
+        },
+        {
+          "spec": "Bosch CX / SX",
+          "spec_zh": "Bosch 電驅系統",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "Bosch Riding Modes Explained: How Software Shapes the Way You Ri"
+          ],
+          "rank": 9,
+          "bar_pct": 4.3
+        },
+        {
+          "spec": "lightweight SL",
+          "spec_zh": "輕量化 SL 電驅",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "POC Ultra Top Tube Bag 0.7L review – lightweight and stylish but"
+          ],
+          "rank": 10,
+          "bar_pct": 4.3
+        }
+      ]
+    },
+    "battery": {
+      "id": "battery",
+      "name_zh": "電池與充電規格 (Battery & Charging)",
+      "probe_count": 24,
+      "items": [
+        {
+          "spec": "48V battery",
+          "spec_zh": "48V 鋰電池組",
+          "score": 50.3,
+          "mentions": 17,
+          "sample_queries": [
+            "ebike battery 48v",
+            "ebike battery 48v 20ah",
+            "ebike battery 48v 15ah"
+          ],
+          "rank": 1,
+          "bar_pct": 100.0
+        },
+        {
+          "spec": "fire safety",
+          "spec_zh": "熱失控／防火安全",
+          "score": 12.9,
+          "mentions": 7,
+          "sample_queries": [
+            "e-scooter battery fire essex 埃塞克斯電動滑板車電池起火",
+            "Roads with more cyclists safer, research shows – but campaigners",
+            "Ainstec Ainstec IRIS Green projects real-time cycling data, navi"
+          ],
+          "rank": 2,
+          "bar_pct": 25.6
+        },
+        {
+          "spec": "battery swap",
+          "spec_zh": "換電站／電池交換",
+          "score": 11.3,
+          "mentions": 9,
+          "sample_queries": [
+            "e-scooter akku tauschen 更換電動滑板車電池",
+            "電動車 換電池 電動車 換電池",
+            "電動車 換電池費用 電動車 換電池費用"
+          ],
+          "rank": 3,
+          "bar_pct": 22.5
+        },
+        {
+          "spec": "36V battery",
+          "spec_zh": "36V 輕量電池",
+          "score": 10.4,
+          "mentions": 4,
+          "sample_queries": [
+            "electric scooter battery 36v",
+            "e-scooter akku 36v 電動滑板車電池36v",
+            "e-scooter akku 36v 10ah 電動滑板車電池36v 10ah"
+          ],
+          "rank": 4,
+          "bar_pct": 20.7
+        },
+        {
+          "spec": "fast charger",
+          "spec_zh": "快充／充電器",
+          "score": 10.0,
+          "mentions": 4,
+          "sample_queries": [
+            "ebike battery charger",
+            "electric scooter battery charger",
+            "EcoG GmbH EcoG is catalyzing the fast charging infrastructure fo"
+          ],
+          "rank": 5,
+          "bar_pct": 19.9
+        },
+        {
+          "spec": "21700 cells",
+          "spec_zh": "21700 電芯",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "Flashpoint Safety Systems Flashpoint Safety Systems develops adv"
+          ],
+          "rank": 6,
+          "bar_pct": 3.0
+        },
+        {
+          "spec": "500Wh–600Wh",
+          "spec_zh": "500–600Wh 通勤容量",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 7,
+          "bar_pct": 6.0
+        },
+        {
+          "spec": "720Wh–800Wh+",
+          "spec_zh": "720–800Wh+ 長續航",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 8,
+          "bar_pct": 6.0
+        },
+        {
+          "spec": "UL 2849 / UL 2272",
+          "spec_zh": "UL 2849／2272 安全認證",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 9,
+          "bar_pct": 6.0
+        },
+        {
+          "spec": "removable battery",
+          "spec_zh": "可拆式電池",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 10,
+          "bar_pct": 6.0
+        }
+      ]
+    },
+    "wheels": {
+      "id": "wheels",
+      "name_zh": "輪組與輪胎 (Wheel Parts & Tires)",
+      "probe_count": 24,
+      "items": [
+        {
+          "spec": "carbon wheelset",
+          "spec_zh": "碳纖維輪組 (Carbon)",
+          "score": 56.0,
+          "mentions": 16,
+          "sample_queries": [
+            "carbon wheelset road bike",
+            "carbon wheelset road bike rim brake",
+            "carbon wheelset road bike disc"
+          ],
+          "rank": 1,
+          "bar_pct": 100.0
+        },
+        {
+          "spec": "tubeless",
+          "spec_zh": "無內胎系統 (Tubeless)",
+          "score": 28.0,
+          "mentions": 8,
+          "sample_queries": [
+            "gravel tyres tubeless",
+            "gravel tubeless tire pressure",
+            "gravel tubeless tire pressure calculator"
+          ],
+          "rank": 2,
+          "bar_pct": 50.0
+        },
+        {
+          "spec": "32mm–45mm wide",
+          "spec_zh": "32–45mm 寬胎趨勢",
+          "score": 8.5,
+          "mentions": 3,
+          "sample_queries": [
+            "32mm gravel tires tubeless",
+            "38mm gravel tires tubeless",
+            "Lauf’s radical new BC–R road bike is “8% faster than the Cervélo"
+          ],
+          "rank": 3,
+          "bar_pct": 15.2
+        },
+        {
+          "spec": "700c",
+          "spec_zh": "700c 公路／礫石輪徑",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "700c gravel tires tubeless"
+          ],
+          "rank": 4,
+          "bar_pct": 6.2
+        },
+        {
+          "spec": "29er / mullet",
+          "spec_zh": "29 吋／前後異徑 Mullet",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "mtb wheelset mullet"
+          ],
+          "rank": 5,
+          "bar_pct": 6.2
+        },
+        {
+          "spec": "aero 50mm+",
+          "spec_zh": "50mm+ 空力板輪",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "Lauf BC-R Aero Road Bike Takes Aim at the World’s Fastest Lauf B"
+          ],
+          "rank": 6,
+          "bar_pct": 2.7
+        },
+        {
+          "spec": "centerlock / hub",
+          "spec_zh": "中鎖花鼓與棘輪",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "CYPLORE LIMITED CYPLORE develops ultra-light e-bike conversion s"
+          ],
+          "rank": 7,
+          "bar_pct": 2.7
+        },
+        {
+          "spec": "fat tire 20x4",
+          "spec_zh": "20×4 胖胎電輔",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 8,
+          "bar_pct": 6.0
+        },
+        {
+          "spec": "puncture resistant",
+          "spec_zh": "防刺通勤胎",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 9,
+          "bar_pct": 6.0
+        },
+        {
+          "spec": "pneumatic 10-inch",
+          "spec_zh": "10 吋充氣滑板車胎",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 10,
+          "bar_pct": 6.0
+        }
+      ]
+    },
+    "frames": {
+      "id": "frames",
+      "name_zh": "車架與材質 (Frames & Materials)",
+      "probe_count": 24,
+      "items": [
+        {
+          "spec": "cargo / longtail",
+          "spec_zh": "載貨長尾車架 (Cargo)",
+          "score": 112.6,
+          "mentions": 62,
+          "sample_queries": [
+            "electric cargo bike uk 英國電動貨運自行車",
+            "electric cargo bike for adults 成人電動貨運自行車",
+            "electric cargo bike australia 澳洲電動貨運自行車"
+          ],
+          "rank": 1,
+          "bar_pct": 100.0
+        },
+        {
+          "spec": "carbon fiber",
+          "spec_zh": "碳纖維車架 (Carbon)",
+          "score": 29.8,
+          "mentions": 9,
+          "sample_queries": [
+            "carbon bike frame repair",
+            "carbon bike frame repair near me",
+            "carbon bike frame painting near me"
+          ],
+          "rank": 2,
+          "bar_pct": 26.5
+        },
+        {
+          "spec": "step-through",
+          "spec_zh": "低跨點車架 (Step-Through)",
+          "score": 29.5,
+          "mentions": 9,
+          "sample_queries": [
+            "step through ebike fat tire",
+            "step through ebike vs step over",
+            "step through ebike rack"
+          ],
+          "rank": 3,
+          "bar_pct": 26.2
+        },
+        {
+          "spec": "full suspension",
+          "spec_zh": "全避震車架 (Full-Sus)",
+          "score": 4.5,
+          "mentions": 3,
+          "sample_queries": [
+            "Canyon Adds A More Affordable Avinox-Powered Model To The Spectr",
+            "Lauf BC-R Aero Road Bike Takes Aim at the World’s Fastest Lauf B",
+            "Built Not Bought: Two 17-Year-Old Racers Designed & Bonded Their"
+          ],
+          "rank": 4,
+          "bar_pct": 4.0
+        },
+        {
+          "spec": "internal routing",
+          "spec_zh": "全內走線整合",
+          "score": 4.5,
+          "mentions": 3,
+          "sample_queries": [
+            "Hangzhou Kumoshi Technology Co., Ltd Hangzhou Kumoshi Technology",
+            "Wuxi Yologo Intelligent Technology Co., Ltd Wuxi Yologo Intellig",
+            "PUMPKIN CO., LTD. Pumpkin Co., Ltd. is a leading provider of ele"
+          ],
+          "rank": 5,
+          "bar_pct": 4.0
+        },
+        {
+          "spec": "aluminum / alloy",
+          "spec_zh": "鋁合金車架 (Alloy)",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "gravel bike frame aluminium"
+          ],
+          "rank": 6,
+          "bar_pct": 3.1
+        },
+        {
+          "spec": "titanium / steel",
+          "spec_zh": "鈦合金／鋼管車架",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "gravel bike frame steel"
+          ],
+          "rank": 7,
+          "bar_pct": 3.1
+        },
+        {
+          "spec": "folding frame",
+          "spec_zh": "摺疊車架 (Folding)",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "A perfect 10 for the Mason Definition Integrale and Flit’s “grou"
+          ],
+          "rank": 8,
+          "bar_pct": 1.3
+        },
+        {
+          "spec": "aero road",
+          "spec_zh": "空力公路車架 (Aero)",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "Lauf BC-R Aero Road Bike Takes Aim at the World’s Fastest Lauf B"
+          ],
+          "rank": 9,
+          "bar_pct": 1.3
+        },
+        {
+          "spec": "hardtail",
+          "spec_zh": "硬尾登山車架 (Hardtail)",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 10,
+          "bar_pct": 6.0
+        }
+      ]
+    },
+    "drivetrain": {
+      "id": "drivetrain",
+      "name_zh": "傳動與煞車系統 (Drivetrain & Brake)",
+      "probe_count": 24,
+      "items": [
+        {
+          "spec": "Di2 / AXS wireless",
+          "spec_zh": "電子無線變速 (Di2 / AXS)",
+          "score": 56.0,
+          "mentions": 16,
+          "sample_queries": [
+            "shimano di2 groupset price",
+            "shimano di2 groupset ultegra",
+            "shimano di2 groupset rim brake"
+          ],
+          "rank": 1,
+          "bar_pct": 100.0
+        },
+        {
+          "spec": "SRAM Transmission",
+          "spec_zh": "SRAM Transmission / Rival",
+          "score": 35.5,
+          "mentions": 13,
+          "sample_queries": [
+            "sram axs drivetrain settings",
+            "sram axs drivetrain setup",
+            "sram axs powertrain power cable"
+          ],
+          "rank": 2,
+          "bar_pct": 63.4
+        },
+        {
+          "spec": "hydraulic disc",
+          "spec_zh": "油壓碟煞 (Hydraulic Disc)",
+          "score": 28.0,
+          "mentions": 8,
+          "sample_queries": [
+            "hydraulic disc brake bike adjustment",
+            "hydraulic disc brake bike maintenance",
+            "hydraulic disc brake kit bike"
+          ],
+          "rank": 3,
+          "bar_pct": 50.0
+        },
+        {
+          "spec": "Shimano 105 / Ultegra",
+          "spec_zh": "Shimano 105／Ultegra",
+          "score": 10.5,
+          "mentions": 3,
+          "sample_queries": [
+            "shimano di2 groupset ultegra",
+            "shimano di2 groupset 105",
+            "shimano di2 groupset xt"
+          ],
+          "rank": 4,
+          "bar_pct": 18.8
+        },
+        {
+          "spec": "belt drive",
+          "spec_zh": "皮帶傳動 (Gates Belt)",
+          "score": 5.6,
+          "mentions": 4,
+          "sample_queries": [
+            "citybike mit riemenantrieb 皮帶傳動城市自行車",
+            "pendlerfahrrad mit riemenantrieb 皮帶傳動通勤自行車",
+            "vélo électrique urbain à courroie x.3 帶皮帶的城市電輔車 (e-Bike) x.3"
+          ],
+          "rank": 5,
+          "bar_pct": 10.0
+        },
+        {
+          "spec": "12-speed",
+          "spec_zh": "12 速傳動系統",
+          "score": 3.5,
+          "mentions": 1,
+          "sample_queries": [
+            "shimano di2 groupset 12 speed"
+          ],
+          "rank": 6,
+          "bar_pct": 6.2
+        },
+        {
+          "spec": "power meter",
+          "spec_zh": "功率計曲柄／踏板",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "Win! Six incredible prizes up for grabs including a 4iiii PRECIS"
+          ],
+          "rank": 7,
+          "bar_pct": 2.7
+        },
+        {
+          "spec": "1x drivetrain",
+          "spec_zh": "單盤傳動 (1x)",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 8,
+          "bar_pct": 6.0
+        },
+        {
+          "spec": "4-piston brake",
+          "spec_zh": "四活塞高制動卡鉗",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 9,
+          "bar_pct": 6.0
+        },
+        {
+          "spec": "internal gear hub",
+          "spec_zh": "內變速花鼓 (IGH / Enviolo)",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 10,
+          "bar_pct": 6.0
+        }
+      ]
+    },
+    "micromobility_spec": {
+      "id": "micromobility_spec",
+      "name_zh": "微型移動關鍵規格 (Micro-mobility)",
+      "probe_count": 20,
+      "items": [
+        {
+          "spec": "adult commuter",
+          "spec_zh": "成人通勤級 (Adult)",
+          "score": 138.6,
+          "mentions": 80,
+          "sample_queries": [
+            "woon-werk fiets niet elektrisch 通勤自行車非電動",
+            "woon-werk fiets 30 km 通勤自行車30公里",
+            "woon-werk fiets 20 km 通勤自行車20公里"
+          ],
+          "rank": 1,
+          "bar_pct": 100.0
+        },
+        {
+          "spec": "moped style",
+          "spec_zh": "輕型電摩外型 (Moped)",
+          "score": 69.2,
+          "mentions": 24,
+          "sample_queries": [
+            "electric moped for adults 成人電動輔助車",
+            "electric moped uk 英國電動輔助車",
+            "electric moped scooter 電動輕型機車"
+          ],
+          "rank": 2,
+          "bar_pct": 49.9
+        },
+        {
+          "spec": "street legal / ABE",
+          "spec_zh": "合法上路／掛牌認證",
+          "score": 68.2,
+          "mentions": 30,
+          "sample_queries": [
+            "street legal electric scooter for adults",
+            "street legal electric scooter uk",
+            "street legal electric scooter canada"
+          ],
+          "rank": 3,
+          "bar_pct": 49.2
+        },
+        {
+          "spec": "off-road / hyper",
+          "spec_zh": "越野／高速性能款",
+          "score": 37.7,
+          "mentions": 22,
+          "sample_queries": [
+            "electric scooter dual motor off road",
+            "vtt electrique 電輔越野車 (e-MTB)",
+            "vtt electrique decathlon 迪卡儂電輔越野車 (e-MTB)"
+          ],
+          "rank": 4,
+          "bar_pct": 27.2
+        },
+        {
+          "spec": "shared fleet IoT",
+          "spec_zh": "共享車隊／IoT 鎖具",
+          "score": 28.3,
+          "mentions": 18,
+          "sample_queries": [
+            "マイクロモビリティ シェアサービス 微出行共享服務",
+            "micro mobilité partagée 共享微移動",
+            "共享電動車 高雄 共享電動車 高雄"
+          ],
+          "rank": 5,
+          "bar_pct": 20.4
+        },
+        {
+          "spec": "dual motor",
+          "spec_zh": "雙馬達高動力 (Dual Motor)",
+          "score": 28.0,
+          "mentions": 8,
+          "sample_queries": [
+            "electric scooter dual motor 5600 watt",
+            "electric scooter dual motor 6000w",
+            "electric scooter dual motor controller"
+          ],
+          "rank": 6,
+          "bar_pct": 20.2
+        },
+        {
+          "spec": "dual suspension",
+          "spec_zh": "前後雙避震",
+          "score": 11.0,
+          "mentions": 6,
+          "sample_queries": [
+            "best electric unicycle with suspension",
+            "摩托避震进军山地车？KYB推出160行程倒冲前叉！F1车手骑瓜车转场？Canyon新款CX赛场曝光！ 摩托避震進軍登山車？KYB",
+            "Canyon Adds A More Affordable Avinox-Powered Model To The Spectr"
+          ],
+          "rank": 7,
+          "bar_pct": 7.9
+        },
+        {
+          "spec": "foldable / portable",
+          "spec_zh": "可摺疊輕量便攜",
+          "score": 3.0,
+          "mentions": 2,
+          "sample_queries": [
+            "A perfect 10 for the Mason Definition Integrale and Flit’s “grou",
+            "POC Ultra Top Tube Bag 0.7L review – lightweight and stylish but"
+          ],
+          "rank": 8,
+          "bar_pct": 2.2
+        },
+        {
+          "spec": "long range 50km+",
+          "spec_zh": "長續航規格 (Range)",
+          "score": 1.5,
+          "mentions": 1,
+          "sample_queries": [
+            "Shenzhen G-Cycle Technology Co., Ltd. Apollo Scooters Booth + Sh"
+          ],
+          "rank": 9,
+          "bar_pct": 1.1
+        },
+        {
+          "spec": "waterproof IPX6",
+          "spec_zh": "IPX5／IPX6 防水等級",
+          "score": 0.0,
+          "mentions": 0,
+          "sample_queries": [],
+          "rank": 10,
+          "bar_pct": 6.0
+        }
+      ]
+    }
+  },
+  "ai_insights": {
+    "period_label": "2026-12 即時洞察",
+    "generated_at_cst": "2026-12-07 10:14 CST",
+    "trends": [
+      "區域需求重心：加拿大（佔全球聲量 13.6%，主力：電摩／共享／PEV）與 美國（13.6%）持續領跑，顯示歐美與亞太對高附加價值電輔車及微型移動需求分化明顯。",
+      "規格導向搜尋升溫：馬達領域以「電輔轉換套件」（提及 15 次）居首，電池領域以「48V 鋰電池組」（提及 17 次）最受關注，顯示買主與消費者正從泛品類轉向具體電壓、扭力與安全認證搜尋。",
+      "品類熱度結構：「自行車賽事」以 7.3% 居全站熱度首位；微型移動領域則聚焦「成人通勤級 (Adult)」，法規合規與雙動力成為搜尋關鍵門檻。"
+    ],
+    "gaps_opportunities": [
+      "結構化規格揭露缺口：大量 OEM／品牌官網僅標示車型名稱，缺少 36V／48V、Wh 容量、Nm 扭力、UL 2849 與相容馬達型號欄位，導致高意圖買主難以透過規格篩選直接命中產品。",
+      "CES 2027 新藍海訊號：本系統已追蹤 CES 2027 共 28 家展商（自行車 10 家、微型移動 18 家），超輕量電輔轉換套件與熱失控安全防護正快速崛起。",
+      "區域差異化選品機會：歐洲市場高度集中於電輔車與合規認證（ABE／250W），北美偏好高功率 500–750W 與胖胎／越野款，亞太則關注輕量通勤、微電車掛牌與換電生態。"
+    ],
+    "actions": [
+      "將產品頁與 B2B 目錄升級為結構化規格表：明確拆出電壓（36V/48V）、容量（Wh）、扭力（Nm）、輪徑（700c/29er/10吋）、材質與認證欄位，提升搜尋引擎與 AI 採購推薦命中率。",
+      "針對本週竄升長尾詞（如 自転車 パーツ 名称, 自転車 パーツ 専門店, pièces vélo vintage occasion）建立專屬比較頁與技術規格說明，搶占高轉換搜尋流量。",
+      "建立替換零組件與相容性矩陣（電池、充電器、中置／輪轂馬達、煞車來令片與防刺胎），滿足歐洲與北美日益增長的售後維修與車隊維運需求。"
+    ]
+  }
+}

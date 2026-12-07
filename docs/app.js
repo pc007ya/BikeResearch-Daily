@@ -166,18 +166,21 @@ async function switchTopPage(page, { updateHash = true } = {}) {
       ? "sales"
       : page === "seo"
         ? "seo"
-        : page === "micromobility"
-          ? "micromobility"
-          : page === "mm-daily"
-            ? "mm-daily"
-            : page === "history"
-              ? "history"
-              : "daily";
+        : page === "demandmap"
+          ? "demandmap"
+          : page === "micromobility"
+            ? "micromobility"
+            : page === "mm-daily"
+              ? "mm-daily"
+              : page === "history"
+                ? "history"
+                : "daily";
   activeTopPage = next;
   document.body.dataset.page = next;
 
   const salesMain = document.getElementById("page-sales");
   const seoMain = document.getElementById("page-seo");
+  const demandMain = document.getElementById("page-demandmap");
   const mmMain = document.getElementById("page-micromobility");
   const mmDailyMain = document.getElementById("page-mm-daily");
   const historyMain = document.getElementById("page-history");
@@ -199,6 +202,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   document.querySelectorAll(".seo-only").forEach((el) => {
     el.classList.toggle("hidden", next !== "seo");
   });
+  document.querySelectorAll(".demandmap-only").forEach((el) => {
+    el.classList.toggle("hidden", next !== "demandmap");
+  });
   document.querySelectorAll(".micromobility-only").forEach((el) => {
     el.classList.toggle("hidden", next !== "micromobility");
   });
@@ -219,13 +225,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "全球自行車銷售樞紐與地圖分析"
         : next === "seo"
           ? "全球自行車 SEO 關鍵字趨勢分析"
-          : next === "micromobility"
-            ? "微型移動（Micro-mobility）SEO 關鍵字趨勢分析"
-            : next === "mm-daily"
-              ? "微型移動每日情報（全球大品牌動向）"
-              : next === "history"
-                ? "全球自行車永久歷史資料庫"
-                : "全球自行車每日中文情報站";
+          : next === "demandmap"
+            ? "DemandMap 全球需求地圖與關鍵字規格分析"
+            : next === "micromobility"
+              ? "微型移動（Micro-mobility）SEO 關鍵字趨勢分析"
+              : next === "mm-daily"
+                ? "微型移動每日情報（全球大品牌動向）"
+                : next === "history"
+                  ? "全球自行車永久歷史資料庫"
+                  : "全球自行車每日中文情報站";
   }
   if (subEl) {
     subEl.textContent =
@@ -233,13 +241,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "歐洲各國・美洲（美加）・亞太區域｜電動車／登山車／公路車／城市車樞紐視覺化"
         : next === "seo"
           ? "每日更新各地區 Google 熱搜長尾詞｜當日分析・流量預測・四象限軌跡動畫"
-          : next === "micromobility"
-            ? "電動滑板車・都會電輔・輕型電摩・共享運具・PEV｜整合八大微型移動媒體與社群熱議"
-            : next === "mm-daily"
-              ? "Lime・Also（Rivian 分拆）・Micromobility.io Newsroom・Zag Daily 與 14 大品牌動向（已排除自動駕駛）"
-              : next === "history"
-                ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
-                : "追蹤品牌、焦點、趨勢及熱門話題（十大媒體・永久封存）";
+          : next === "demandmap"
+            ? "世界需求熱力圖・各國分類熱表・30日走勢・Top 10 Key Spec 規格分析・AI 市場洞察"
+            : next === "micromobility"
+              ? "電動滑板車・都會電輔・輕型電摩・共享運具・PEV｜整合八大微型移動媒體與社群熱議"
+              : next === "mm-daily"
+                ? "Lime・Also（Rivian 分拆）・Micromobility.io Newsroom・Zag Daily 與 14 大品牌動向（已排除自動駕駛）"
+                : next === "history"
+                  ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
+                  : "追蹤品牌、焦點、趨勢及熱門話題（十大媒體・永久封存）";
   }
   if (statusEl) {
     statusEl.textContent =
@@ -247,13 +257,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "模式：全球銷售樞紐與地圖分析（2023–2025）"
         : next === "seo"
           ? "模式：自行車 SEO 關鍵字趨勢（7日／30日＋每週五調研報告）"
-          : next === "micromobility"
-            ? "模式：微型移動 SEO 趨勢與八大媒體社群脈動"
-            : next === "mm-daily"
-              ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌・CES 2027）"
-              : next === "history"
-                ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
-                : "模式：每日產業情報與 3D 逆向實驗室（十大媒體）";
+          : next === "demandmap"
+            ? "模式：DemandMap 需求地圖與 Key Spec 關鍵字規格分析"
+            : next === "micromobility"
+              ? "模式：微型移動 SEO 趨勢與八大媒體社群脈動"
+              : next === "mm-daily"
+                ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌・CES 2027）"
+                : next === "history"
+                  ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
+                  : "模式：每日產業情報與 3D 逆向實驗室（十大媒體）";
   }
 
   if (updateHash) {
@@ -262,13 +274,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
         ? "#sales"
         : next === "seo"
           ? "#seo"
-          : next === "micromobility"
-            ? "#micromobility"
-            : next === "mm-daily"
-              ? "#mm-daily"
-              : next === "history"
-                ? "#history"
-                : "#daily";
+          : next === "demandmap"
+            ? "#demandmap"
+            : next === "micromobility"
+              ? "#micromobility"
+              : next === "mm-daily"
+                ? "#mm-daily"
+                : next === "history"
+                  ? "#history"
+                  : "#daily";
     if (window.location.hash !== targetHash) {
       history.replaceState(null, "", targetHash);
     }
@@ -280,6 +294,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   } else if (next === "seo" && seoMain) {
     const mod = await import("./seo_dashboard.js?v=2.9.0");
     await mod.mountSeoDashboard(seoMain);
+  } else if (next === "demandmap" && demandMain) {
+    const mod = await import("./demand_map_dashboard.js?v=3.0.0");
+    await mod.mountDemandMapDashboard(demandMain);
   } else if (next === "micromobility" && mmMain) {
     const mod = await import("./micromobility_seo_dashboard.js?v=2.8.0");
     await mod.mountMicromobilitySeoDashboard(mmMain);
@@ -307,6 +324,8 @@ async function init() {
       switchTopPage("sales", { updateHash: false });
     } else if (window.location.hash === "#seo") {
       switchTopPage("seo", { updateHash: false });
+    } else if (window.location.hash === "#demandmap") {
+      switchTopPage("demandmap", { updateHash: false });
     } else if (window.location.hash === "#mm-daily") {
       switchTopPage("mm-daily", { updateHash: false });
     } else if (window.location.hash === "#micromobility") {
@@ -322,6 +341,8 @@ async function init() {
     switchTopPage("sales", { updateHash: false });
   } else if (window.location.hash.startsWith("#seo")) {
     switchTopPage("seo", { updateHash: false });
+  } else if (window.location.hash.startsWith("#demandmap")) {
+    switchTopPage("demandmap", { updateHash: false });
   } else if (window.location.hash.startsWith("#mm-daily")) {
     switchTopPage("mm-daily", { updateHash: false });
   } else if (window.location.hash.startsWith("#micromobility")) {

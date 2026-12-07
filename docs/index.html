@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2.8.0" />
+  <link rel="stylesheet" href="styles.css?v=3.0.0" />
   <script type="importmap">
     {
       "imports": {
@@ -22,6 +22,7 @@
   <script>
     if (window.location.hash.startsWith("#sales")) document.body.dataset.page = "sales";
     else if (window.location.hash.startsWith("#seo")) document.body.dataset.page = "seo";
+    else if (window.location.hash.startsWith("#demandmap")) document.body.dataset.page = "demandmap";
     else if (window.location.hash.startsWith("#mm-daily")) document.body.dataset.page = "mm-daily";
     else if (window.location.hash.startsWith("#micromobility")) document.body.dataset.page = "micromobility";
     else if (window.location.hash.startsWith("#history")) document.body.dataset.page = "history";
@@ -40,7 +41,11 @@
           </button>
           <button class="top-page-tab" data-page="seo">
             <span class="tab-dot seo"></span>自行車 SEO 關鍵字趨勢
-            <span class="tab-sub">當日分析・流量預測・四象限</span>
+            <span class="tab-sub">當日分析・流量預測・週五報告</span>
+          </button>
+          <button class="top-page-tab" data-page="demandmap">
+            <span class="tab-dot demandmap"></span>DemandMap 需求地圖
+            <span class="tab-sub">世界熱力圖・Key Spec・AI 洞察</span>
           </button>
           <button class="top-page-tab" data-page="micromobility">
             <span class="tab-dot micromobility"></span>微型移動 SEO 趨勢
@@ -48,7 +53,7 @@
           </button>
           <button class="top-page-tab" data-page="mm-daily">
             <span class="tab-dot mm-daily"></span>微型移動每日情報
-            <span class="tab-sub">Lime・Also・14 大品牌動向</span>
+            <span class="tab-sub">Lime・Also・14 大品牌・CES</span>
           </button>
           <button class="top-page-tab" data-page="history">
             <span class="tab-dot history"></span>歷史資料庫
@@ -96,6 +101,14 @@
           <a href="#seo-overview-anchor">7日 vs 30日總覽</a>
           <a href="#seo-table-anchor">趨勢與預測總表</a>
           <a href="#seo-keywords-anchor">熱搜長尾詞</a>
+        </nav>
+      </div>
+      <div class="masthead-controls demandmap-only hidden" id="demandmap-masthead-controls">
+        <nav class="nav-links" aria-label="DemandMap 導覽">
+          <a href="#dm-map-anchor">Demand Map 與熱表</a>
+          <a href="#dm-trend-anchor">30 日搜尋走勢</a>
+          <a href="#dm-spec-anchor">分類佔比與 Key Spec</a>
+          <a href="#dm-insights-anchor">AI 市場洞察</a>
         </nav>
       </div>
       <div class="masthead-controls micromobility-only hidden" id="micromobility-masthead-controls">
@@ -311,6 +324,8 @@
 
   <main class="container seo-only hidden" id="page-seo" aria-label="全球 SEO 關鍵字趨勢分析"></main>
 
+  <main class="container demandmap-only hidden" id="page-demandmap" aria-label="DemandMap 產業需求地圖與關鍵字規格分析"></main>
+
   <main class="container micromobility-only hidden" id="page-micromobility" aria-label="微型移動 SEO 關鍵字趨勢分析"></main>
 
   <main class="container mm-daily-only hidden" id="page-mm-daily" aria-label="微型移動每日情報"></main>
@@ -421,6 +436,19 @@
         <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
     </div>
+    <div class="container site-footer-inner demandmap-only hidden" id="footer-demandmap">
+      <div class="footer-sources-row">
+        <strong>DemandMap 與 Key Spec 資料來源：</strong>
+        <span>全球 9 大市場 Google Autocomplete 規格探針</span>
+        <span>Wikimedia 多語系即時搜尋量</span>
+        <span>十大媒體每日規格庫與 CES 2027 展商資料</span>
+        <a href="https://www.bicyclecluster.com/news/3455" target="_blank" rel="noopener">介面架構參考：Bicycle Cluster</a>
+      </div>
+      <div>
+        全球自行車與微型移動 DemandMap 需求地圖與 Key Spec 分析 · 每日 07:00 CST 自動更新 ·
+        <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
     <div class="container site-footer-inner history-only hidden" id="footer-history">
       <div class="footer-sources-row">
         <strong>永久歷史資料庫收錄範圍：</strong>
@@ -436,6 +464,6 @@
     </div>
   </footer>
 
-  <script type="module" src="app.js?v=2.9.0"></script>
+  <script type="module" src="app.js?v=3.0.0"></script>
 </body>
 </html>
