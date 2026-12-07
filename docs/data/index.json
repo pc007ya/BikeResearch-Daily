@@ -1,17 +1,31 @@
 {
-  "latest_date": "2026-12-06",
+  "latest_date": "2026-12-07",
   "permanent_archive": true,
   "archive_threshold_days": 60,
-  "cutoff_date_60d": "2026-10-07",
+  "cutoff_date_60d": "2026-10-08",
   "retention_days": 7,
   "article_window_days": 7,
-  "window_start_cst": "2026-11-30",
-  "total_archives": 13,
+  "window_start_cst": "2026-12-01",
+  "total_archives": 14,
   "archives": [
+    {
+      "date": "2026-12-07",
+      "year_month": "2026-12",
+      "age_days": 0,
+      "is_over_60d": false,
+      "generated_at_cst": "2026-12-07 11:57 CST",
+      "total_articles": 113,
+      "complete_bikes": 8,
+      "new_articles": 25,
+      "sources_count": 10,
+      "file": "data/archive/2026-12-07.json",
+      "pptx_file": "data/archive/2026-12-07_briefing.pptx",
+      "has_pptx": true
+    },
     {
       "date": "2026-12-06",
       "year_month": "2026-12",
-      "age_days": 0,
+      "age_days": 1,
       "is_over_60d": false,
       "generated_at_cst": "2026-12-06 11:40 CST",
       "total_articles": 115,
@@ -25,7 +39,7 @@
     {
       "date": "2026-12-05",
       "year_month": "2026-12",
-      "age_days": 1,
+      "age_days": 2,
       "is_over_60d": false,
       "generated_at_cst": "2026-12-05 12:02 CST",
       "total_articles": 114,
@@ -39,7 +53,7 @@
     {
       "date": "2026-12-04",
       "year_month": "2026-12",
-      "age_days": 2,
+      "age_days": 3,
       "is_over_60d": false,
       "generated_at_cst": "2026-12-04 19:24 CST",
       "total_articles": 121,
@@ -53,7 +67,7 @@
     {
       "date": "2026-12-03",
       "year_month": "2026-12",
-      "age_days": 3,
+      "age_days": 4,
       "is_over_60d": false,
       "generated_at_cst": "2026-12-03 01:58 CST",
       "total_articles": 123,
@@ -67,7 +81,7 @@
     {
       "date": "2026-12-01",
       "year_month": "2026-12",
-      "age_days": 5,
+      "age_days": 6,
       "is_over_60d": false,
       "generated_at_cst": "2026-12-01 19:26 CST",
       "total_articles": 122,
@@ -81,7 +95,7 @@
     {
       "date": "2026-11-30",
       "year_month": "2026-11",
-      "age_days": 6,
+      "age_days": 7,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-30 11:53 CST",
       "total_articles": 121,
@@ -95,7 +109,7 @@
     {
       "date": "2026-11-29",
       "year_month": "2026-11",
-      "age_days": 7,
+      "age_days": 8,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-29 11:26 CST",
       "total_articles": 89,
@@ -109,7 +123,7 @@
     {
       "date": "2026-11-28",
       "year_month": "2026-11",
-      "age_days": 8,
+      "age_days": 9,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-28 12:28 CST",
       "total_articles": 90,
@@ -123,7 +137,7 @@
     {
       "date": "2026-11-27",
       "year_month": "2026-11",
-      "age_days": 9,
+      "age_days": 10,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-27 12:43 CST",
       "total_articles": 90,
@@ -137,7 +151,7 @@
     {
       "date": "2026-11-26",
       "year_month": "2026-11",
-      "age_days": 10,
+      "age_days": 11,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-26 12:39 CST",
       "total_articles": 90,
@@ -151,7 +165,7 @@
     {
       "date": "2026-11-25",
       "year_month": "2026-11",
-      "age_days": 11,
+      "age_days": 12,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-25 13:12 CST",
       "total_articles": 96,
@@ -165,7 +179,7 @@
     {
       "date": "2026-11-24",
       "year_month": "2026-11",
-      "age_days": 12,
+      "age_days": 13,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-24 14:41 CST",
       "total_articles": 99,
@@ -179,7 +193,7 @@
     {
       "date": "2026-11-23",
       "year_month": "2026-11",
-      "age_days": 13,
+      "age_days": 14,
       "is_over_60d": false,
       "generated_at_cst": "2026-11-23 15:34 CST",
       "total_articles": 103,

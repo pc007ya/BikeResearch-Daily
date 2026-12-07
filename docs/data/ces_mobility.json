@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-06",
-  "generated_at_utc": "2026-12-06T03:42:05+00:00",
-  "generated_at_cst": "2026-12-06 11:42 CST",
+  "date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T03:59:41+00:00",
+  "generated_at_cst": "2026-12-07 11:59 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 8.97,
+  "elapsed_sec": 4.16,
   "total_directory_scanned": 4057,
   "counts": {
     "total": 28,
     "bicycle": 10,
     "micromobility": 18,
-    "news_total": 8,
+    "news_total": 10,
     "by_subcategory": {
       "ebike_complete": 6,
       "bike_drive_kit": 2,
@@ -542,6 +542,17 @@
       "title_zh": "Xcanbot 剛在 IFA 2026 無障礙領域獲勝，攜全 Mate 系列智慧移動機器人亮相 CES 2027"
     },
     {
+      "title": "Best of CES 2027: LG’s transparent OLED, wallpaper TV, and record-fast gaming monitor",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQVRtRUVaMjJxTmo5LU5wTWxrS3lPSXpaTnAzYmRzQm96S3UxdVBsVk9yTXJ4dkFYaDhIdnV1Slp5b3ZYak1mS1Fzc0pQUnpHNVhrcEs2VC1wVFVQWENuWmhJUXNPV293ekpXOEhjN1FnM0pZZFRxMFRkTFZRZDlyRmZ4WmpCSHp6NDRqU3hjcVNDQVNSMkttSV9qRnliUkc4blZxNjB6cy15Ynh5anBZRVF6aVRnSEYtQUtN?oc=5",
+      "date": "2026-11-09",
+      "publisher": "The Gadgeteer",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "CES 2027 精選：LG 透明 OLED、桌布電視和創紀錄的遊戲顯示器"
+    },
+    {
       "title": "Bluetti Apex 200 2,560Wh power station exclusive $1,044 in Early Black Friday deals, Velotric e-bikes up to $760 off, Segway, more",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEFkdVRmOFdoeFpwcGZDdU83b0o0UTRSUHhmSDc5X0JTdDdlV0tLa1lEdkx5ZjloZ1FleVpHWHdOeUZlMVRMQlJfOHlBelFmUndaNW5uVFpqSmtNbnV0MDFfMkNYbUV5am9CYmVoU2FBb3p2T2pldDNYdFI0VWRsRlFaRzVBOE9OUEJETlFlN2hzUUF4SjdScmpETWJCUXdVWUhIVlJMeVRSQVhkZVlveQ?oc=5",
       "date": "2026-11-06",
@@ -562,6 +573,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "黑色星期五提前購買三輛 Segway 電動車可節省高達 1,100 美元：Myon 智慧電輔車 (e-Bike)售價 1,600 美元（優惠 400 美元），650 美元起更多"
+    },
+    {
+      "title": "SoundHound AI (NASDAQ: SOUN) Targets Production-Scale Rollout As Voice Co-Pilot Reaches 20-Country Electric Motorcycle Market",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeW85MC1aX0FPek9hRkpELTRTZ3pLMlB3Y0M0RlJZRDFTdl8xN0xPcHVOYVR1TXJLYzVWSWZhZlluWnkxWFFFSFZ2bWR6dzNLcl9XU0oxOVRkQm5ueTdPZXA0cW5lRUcya09yRHRscEUtaHBNV3BtaURTWGMtVHFudU5sSE93OGtkd3VkRVdpcndQT0JyWVRnc2RuTVFFeWlMM2NQWklrTHZFU2FsMFhtLVIzbjNQSklScVAtOHNDMEF2SWNablBOT3FWaFRyYzUySVgyN3BKY1RNRWNxVjM2ZUlrRzRhRVotMndodEh3dld3ckticFhjZ3l6dzdBX252?oc=5",
+      "date": "2026-11-05",
+      "publisher": "Foreign Policy Journal",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "emoto_offroad",
+      "subcategory_zh": "電摩與越野電車",
+      "title_zh": "SoundHound AI（納斯達克股票代碼：SOUN）瞄準量產規模推廣，語音副駕駛進入 20 個國家的電動摩托車市場"
     },
     {
       "title": "Stanford Study Finds E-Bikes and E-Scooters Double Child Brain Injury Risk",
