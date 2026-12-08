@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-07",
-  "generated_at_utc": "2026-12-07T03:59:41+00:00",
-  "generated_at_cst": "2026-12-07 11:59 CST",
+  "date": "2026-12-08",
+  "generated_at_utc": "2026-12-08T08:02:45+00:00",
+  "generated_at_cst": "2026-12-08 16:02 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.16,
+  "elapsed_sec": 4.94,
   "total_directory_scanned": 4057,
   "counts": {
     "total": 28,
@@ -520,17 +520,6 @@
   ],
   "news": [
     {
-      "title": "Orbea Launches Rise SL H30 E-Bike",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tNEd1UmgyaDY1amFCcTVqMHlZMkJtWFpUbWM4aHpHRndMYW9FZl9vaTJSMHZ1TkJqR2VkbFNfdDJGYmNFSnNUUnQzc3VFRG4xZE9laDA1bHhqWE1XMGJKX29BQlF0VnVSMkpVLXNkODJJTndiTFFaM29n?oc=5",
-      "date": "2026-11-28",
-      "publisher": "Wisevoter",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Orbea 推出 Rise SL H30 電輔車 (e-Bike)"
-    },
-    {
       "title": "Fresh Off Its IFA 2026 Accessibility Win, Xcanbot Brings Its Full Mate Family of Smart Mobility Robots to CES 2027",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMjIxRGtSOHlRWV9QN2lMdDNuM0o0TVhYN3dOZnhGQ3pYM0ttMDdpQ3pCSGltUElkMEJCbHJ5MkNJeE85WmpmWm0xWUpPWmlUMFAwRzhkS1VDOWNjakQ1ZEtpbkNhdTR2WXVwMjRYWlczcnd2b2ViRTMyeEx1cDhqWWU5Tm1STmxJQ09Ocm9CTUlxeGM1UFBFbWZCVEFQc19YdThfeWZ5WmNRUVVJRDZ3VWotV2JRajJEUDY1dmFTN1dzQnN3S1FhM2phbjN0TXVWdUNlZFpvblM4N043a0x1VEFEcDUxTXM4dV81NXpmcHUxZWc3YXIzdnQ1bnF0cEJUMkE3dW5pQ2FJLU1ac1lUbVBqZ3dSZ9IBmwJBVV95cUxOaEFqZDFmWXpkaXhha054M19lN29oVHFvUFdqUTQ5a0RVNlZybGhSLXQ2cm94V0g3bjR5cVAxMnZLdnNlQ3ZEZWw4RldUVDF5SkFNUzY3TjMxVmNQS000RUN5b0RyNmNEUW9GWndoekFISXdENXIxeEFEYi1SR0xpZ0p3em50al9hVkVtVk9ZN19YakxRT3Z3TDBKV3lDN3hTbG9HWlhWYjduVm9qZ191Xy05R2NKRWFpWFkyd3JnYnFKelJRQ1M0ZmstSks4THNEM05mWThOUjRtQllkbkRiUHV1N3cyd0kzbUNIVERHaTB3R2RGZS16TnlPWlRKQVBVUkF2UHJHYTNJZ3RwcTN3RVlWQ0UwUFNpTnV3?oc=5",
       "date": "2026-11-16",
@@ -617,6 +606,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway 推出 MUXI Pro 貨運電輔車 (e-Bike)"
+    },
+    {
+      "title": "I rode Volkswagen's ‘world’s safest e-bike’ at IFA 2026 — I love the glasses and radar, but the helmet looks a bit silly doesn’t it",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUTRrWFJrNzBiWjMzRmpLdm1KUjQ2eTBOZXlJVFh1U0ZhMjA4eWFjNU5XbEwxQkpvOXVHdVhmQW1ua3prdS1Ua3ZjbVRGejhRQm1kQlVvZnFVV0lPLUVGbXBJd0pLb0VCSXVnTS05TUN6V0syb3UxVjk3VmlONG8xNmFDOEpGaE0xS1BnWkxxX1poc0tldkpFVHpBLUJJNVFaUzliZjgtNWlaSlBkNDRQZUxSbVRfeEswM0s5bHdQU01nTUZnVXpBYUwwdWNUSEJ1TEhTRmtBczVzeWxXSFVrc0p5VHN0QkMzeXNqbENNenJPcDl2ZXJRSnpGRy1kU2M?oc=5",
+      "date": "2026-09-12",
+      "publisher": "TechRadar",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "我在 IFA 2026 上騎著大眾汽車的「世界上最安全的電輔車 (e-Bike)」——我喜歡它的眼鏡和雷達，但頭盔看起來有點傻，不是嗎？"
     },
     {
       "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
