@@ -1,0 +1,2008 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at_utc": "2026-12-09T07:28:35+00:00",
+  "generated_at_cst": "2026-12-09 15:28 CST",
+  "window_days": 45,
+  "summary_lines": [
+    "近 7 日聲量最高品牌：Lime（11 則），最新動態「南倫敦議會因傾倒電輔車 (e-Bike)而向 Lime、Forest 和 Voi 罰款 50 萬英鎊」。",
+    "城市標案／營運許可焦點：「人行道滑板車問題引發市議員推遲 Divvy 合約投票」；「禁止電輔車 (e-Bike)並不能解決任何問題」；「Uber 旗下 Lime 將與 Lyft 競購紐約共享單車合約 - 彭博 (UBER:NYSE)」。",
+    "資本與財報動向：「VanMoof 從 1 月起將 S6 價格提高 200 歐元」；「2026 年擴展共享微交通：現在什麼有效？2026 年歐洲微型交通展覽會」。",
+    "週聲量升溫品牌：Lime（+8）、Lyft／Citi Bike（+9）、Gogoro 睿能（+8）。",
+    "今日新增 7 則、近 45 日共收錄 82 則品牌與產業情報（已排除自動駕駛／Robotaxi 等非微型移動議題）。"
+  ],
+  "brands": [
+    {
+      "id": "lime",
+      "name": "Lime",
+      "name_zh": "Lime",
+      "segment": "共享營運商",
+      "hq": "美國",
+      "url": "https://www.li.me/",
+      "color": "#1fb84a"
+    },
+    {
+      "id": "also",
+      "name": "Also",
+      "name_zh": "Also（Rivian 分拆）",
+      "segment": "電輔車／新創品牌",
+      "hq": "美國",
+      "url": "https://ridealso.com/",
+      "color": "#111827"
+    },
+    {
+      "id": "voi",
+      "name": "Voi",
+      "name_zh": "Voi",
+      "segment": "共享營運商",
+      "hq": "瑞典",
+      "url": "https://www.voi.com/",
+      "color": "#f26961"
+    },
+    {
+      "id": "dott",
+      "name": "Dott / Tier",
+      "name_zh": "Dott／Tier",
+      "segment": "共享營運商",
+      "hq": "荷蘭／德國",
+      "url": "https://ridedott.com/",
+      "color": "#00a8e8"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "name_zh": "Bolt",
+      "segment": "共享營運商",
+      "hq": "愛沙尼亞",
+      "url": "https://bolt.eu/",
+      "color": "#34d186"
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "name_zh": "Bird",
+      "segment": "共享營運商",
+      "hq": "美國",
+      "url": "https://www.bird.co/",
+      "color": "#26ccf0"
+    },
+    {
+      "id": "lyft",
+      "name": "Lyft / Citi Bike",
+      "name_zh": "Lyft／Citi Bike",
+      "segment": "共享單車營運",
+      "hq": "美國",
+      "url": "https://www.lyft.com/bikes",
+      "color": "#ff00bf"
+    },
+    {
+      "id": "segway",
+      "name": "Segway-Ninebot",
+      "name_zh": "Segway-Ninebot 九號",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.segway.com/",
+      "color": "#e2231a"
+    },
+    {
+      "id": "niu",
+      "name": "NIU",
+      "name_zh": "NIU 小牛電動",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.niu.com/",
+      "color": "#d7000f"
+    },
+    {
+      "id": "gogoro",
+      "name": "Gogoro",
+      "name_zh": "Gogoro 睿能",
+      "segment": "電動機車／換電",
+      "hq": "台灣",
+      "url": "https://www.gogoro.com/",
+      "color": "#00a7b5"
+    },
+    {
+      "id": "yadea",
+      "name": "Yadea",
+      "name_zh": "Yadea 雅迪",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.yadea.com/",
+      "color": "#0050a0"
+    },
+    {
+      "id": "vanmoof",
+      "name": "VanMoof",
+      "name_zh": "VanMoof",
+      "segment": "電輔車品牌",
+      "hq": "荷蘭",
+      "url": "https://www.vanmoof.com/",
+      "color": "#3c3c3c"
+    },
+    {
+      "id": "cowboy",
+      "name": "Cowboy",
+      "name_zh": "Cowboy",
+      "segment": "電輔車品牌",
+      "hq": "比利時",
+      "url": "https://cowboy.com/",
+      "color": "#ff5a36"
+    },
+    {
+      "id": "rad",
+      "name": "Rad Power Bikes",
+      "name_zh": "Rad Power Bikes",
+      "segment": "電輔車品牌",
+      "hq": "美國",
+      "url": "https://www.radpowerbikes.com/",
+      "color": "#f05a28"
+    }
+  ],
+  "event_types": [
+    {
+      "id": "contract",
+      "name_zh": "城市標案／營運許可",
+      "icon": "🏙️",
+      "color": "#0e7490"
+    },
+    {
+      "id": "finance",
+      "name_zh": "融資／併購／財報",
+      "icon": "💰",
+      "color": "#a16207"
+    },
+    {
+      "id": "product",
+      "name_zh": "新品發布／技術",
+      "icon": "🚀",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "expansion",
+      "name_zh": "市場擴張／退出",
+      "icon": "🌍",
+      "color": "#15803d"
+    },
+    {
+      "id": "safety",
+      "name_zh": "安全／法規",
+      "icon": "⚖️",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "data",
+      "name_zh": "永續／營運數據",
+      "icon": "📊",
+      "color": "#0369a1"
+    },
+    {
+      "id": "other",
+      "name_zh": "產業綜合",
+      "icon": "📰",
+      "color": "#6b7280"
+    }
+  ],
+  "event_counts": {
+    "contract": 11,
+    "finance": 14,
+    "product": 8,
+    "expansion": 3,
+    "safety": 6,
+    "data": 5,
+    "other": 35
+  },
+  "brand_board": [
+    {
+      "id": "lime",
+      "name": "Lime",
+      "name_zh": "Lime",
+      "segment": "共享營運商",
+      "hq": "美國",
+      "url": "https://www.li.me/",
+      "color": "#1fb84a",
+      "count_7d": 11,
+      "count_prev_7d": 3,
+      "count_30d": 16,
+      "momentum": 8,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 7,
+        "contract": 5,
+        "expansion": 1,
+        "safety": 1,
+        "data": 1,
+        "finance": 1
+      },
+      "latest_title": "South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes",
+      "latest_title_zh": "南倫敦議會因傾倒電輔車 (e-Bike)而向 Lime、Forest 和 Voi 罰款 50 萬英鎊",
+      "latest_date": "2026-12-09",
+      "latest_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdV83LVFxWlJVX05EY1NnanJoOG9aUThfVFBOZnNFMkVWZDF6aFJaanA4RkttbHZtUG9MWUJNeHJhcmp2S29MZEJxZXREQXNmdGdNT3ZRcGNpZkhxbWY4NjFMMDNXUS14X2Q4NEJocWl5VmRVLXExeFctYmt3SGdiV251dm9YLWZWd3JNdFVSYzVid3U3MXc?oc=5"
+    },
+    {
+      "id": "lyft",
+      "name": "Lyft / Citi Bike",
+      "name_zh": "Lyft／Citi Bike",
+      "segment": "共享單車營運",
+      "hq": "美國",
+      "url": "https://www.lyft.com/bikes",
+      "color": "#ff00bf",
+      "count_7d": 10,
+      "count_prev_7d": 1,
+      "count_30d": 12,
+      "momentum": 9,
+      "top_event_type": "contract",
+      "event_counts": {
+        "contract": 7,
+        "other": 4,
+        "safety": 1
+      },
+      "latest_title": "Sidewalk scooter concerns spark aldermen to delay Divvy contract vote",
+      "latest_title_zh": "人行道滑板車問題引發市議員推遲 Divvy 合約投票",
+      "latest_date": "2026-12-09",
+      "latest_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWVkRjJmeHJseDZSUVZpNnNiNE5ISUVFYW5QYmZSUjZNYTZaRjdtSVNGelVqN0l5OFROclgxOUx3OFVZMzFBclluemJfNTRYem9hVFNGQS1CRUlfZGJzNXp0UV84RDgwMzNIbW9JaDZKcllERF9HcDhwMzZ6NlJ1RTNUTnpwQQ?oc=5"
+    },
+    {
+      "id": "gogoro",
+      "name": "Gogoro",
+      "name_zh": "Gogoro 睿能",
+      "segment": "電動機車／換電",
+      "hq": "台灣",
+      "url": "https://www.gogoro.com/",
+      "color": "#00a7b5",
+      "count_7d": 8,
+      "count_prev_7d": 0,
+      "count_30d": 8,
+      "momentum": 8,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 6,
+        "finance": 2
+      },
+      "latest_title": "Gogoro 定速巡航開放舊車升級！支援車款、升級與使用方式一次看",
+      "latest_title_zh": "Gogoro 定速巡航開放舊車升級！支援車款、升級與使用方式一次看",
+      "latest_date": "2026-12-09",
+      "latest_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwYmtFOEZEWlFvalgtTFFmWXQ4alBtWmZhbHY0ZDZxNDFDMlVvNFFneExjSVZ3ZENmVGhRZGtiYWtYY2lWbE9Zdm43SU8?oc=5"
+    },
+    {
+      "id": "voi",
+      "name": "Voi",
+      "name_zh": "Voi",
+      "segment": "共享營運商",
+      "hq": "瑞典",
+      "url": "https://www.voi.com/",
+      "color": "#f26961",
+      "count_7d": 3,
+      "count_prev_7d": 4,
+      "count_30d": 7,
+      "momentum": -1,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 4,
+        "data": 1,
+        "contract": 2
+      },
+      "latest_title": "South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes",
+      "latest_title_zh": "南倫敦議會因傾倒電輔車 (e-Bike)而向 Lime、Forest 和 Voi 罰款 50 萬英鎊",
+      "latest_date": "2026-12-09",
+      "latest_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdV83LVFxWlJVX05EY1NnanJoOG9aUThfVFBOZnNFMkVWZDF6aFJaanA4RkttbHZtUG9MWUJNeHJhcmp2S29MZEJxZXREQXNmdGdNT3ZRcGNpZkhxbWY4NjFMMDNXUS14X2Q4NEJocWl5VmRVLXExeFctYmt3SGdiV251dm9YLWZWd3JNdFVSYzVid3U3MXc?oc=5"
+    },
+    {
+      "id": "yadea",
+      "name": "Yadea",
+      "name_zh": "Yadea 雅迪",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.yadea.com/",
+      "color": "#0050a0",
+      "count_7d": 2,
+      "count_prev_7d": 3,
+      "count_30d": 9,
+      "momentum": -1,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 5,
+        "finance": 2,
+        "safety": 1,
+        "product": 1
+      },
+      "latest_title": "Yadea exhibits products at the",
+      "latest_title_zh": "雅迪攜產品亮相",
+      "latest_date": "2026-12-06",
+      "latest_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xZVBZaDh2TkpsRDdSeTYwLVowRzNIQ0xFQkRPY2RNc1ZLaHB5QVU1U0xyUjVuSThPeU4zVU9PVG9TWUtnSnJORV83c3RMMUhmbmc?oc=5"
+    },
+    {
+      "id": "vanmoof",
+      "name": "VanMoof",
+      "name_zh": "VanMoof",
+      "segment": "電輔車品牌",
+      "hq": "荷蘭",
+      "url": "https://www.vanmoof.com/",
+      "color": "#3c3c3c",
+      "count_7d": 2,
+      "count_prev_7d": 2,
+      "count_30d": 5,
+      "momentum": 0,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 3,
+        "finance": 1,
+        "product": 1
+      },
+      "latest_title": "How VanMoof is reimagining the sound of urban cycling",
+      "latest_title_zh": "VanMoof 如何重新構想城市騎行的聲音",
+      "latest_date": "2026-12-08",
+      "latest_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkFTY05Qb1A2VzVPUmE4YTQzbGpnc0VzWjdvbU1GMHktNng5T1RDNy1JVXJwMDZmVVZhaUdIUXZpMlpNRU1RZzVqdm1yZFV6aEFINkhycVd3YXpqdUhPQ3ZUbDdBLU5acVpnRHBGUWtDYTdpWUhYMTF5UHdLbEhjb0xOaHZBUlY2MHA0U2tvVlhjb0FnOG5ESXRadFJmdFYwSGltMmw5bVBPSzFJRVVzTERWSUlqYXYteTRUSkhn?oc=5"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "name_zh": "Bolt",
+      "segment": "共享營運商",
+      "hq": "愛沙尼亞",
+      "url": "https://bolt.eu/",
+      "color": "#34d186",
+      "count_7d": 2,
+      "count_prev_7d": 2,
+      "count_30d": 4,
+      "momentum": 0,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 2,
+        "contract": 2
+      },
+      "latest_title": "Düsseldorf requires 15% pedelecs in Lime, Bolt and Voi fleets",
+      "latest_title_zh": "杜塞爾多夫要求 Lime、Bolt 和 Voi 車隊中 15% 配備電輔車 (e-Bike)",
+      "latest_date": "2026-12-04",
+      "latest_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUs5aFdoMHpUZUFZa0FNeTNNZTF5ZWRYOWdtODF5U2VQSG9hdmZod21rLUJZbGtGdUVjZ0syUGl1SnF3QW9mSmFxV2lPaVRIOWU2X1NCUzhRYjBLUFE3X2x6Q0dWSEc1ZkFuNVpVSmtJb3ZkRFhaMGhfM1NLY1hScW42ZTdmTDJGWW5uSDJOZl8wTTQ?oc=5"
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "name_zh": "Bird",
+      "segment": "共享營運商",
+      "hq": "美國",
+      "url": "https://www.bird.co/",
+      "color": "#26ccf0",
+      "count_7d": 2,
+      "count_prev_7d": 1,
+      "count_30d": 3,
+      "momentum": 1,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 2,
+        "contract": 1
+      },
+      "latest_title": "Spin, Bird have pulled scooters from Minneapolis, other U.S. cities",
+      "latest_title_zh": "Spin、Bird 已從明尼阿波利斯和美國其他城市撤下滑板車",
+      "latest_date": "2026-12-07",
+      "latest_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcHByQnJmbmw2T0dTVlJzTGt5QmRab2twcGRkX3M3aDhPSHNjTzU1TWdkS1lmLXVubS0wQVZNRzVSRVpmU1JxaWtvSjN6VHBQRmVPVVI2aTJxQ3dMMHltRHd3VEc4WUtPTmE4eW5oV1VsYUpkMzBlNFA5TlltM2o1ZE1Xck9IVHVqajZYcXlHcnlYT0FfakpjS09EcVdwNkx6Z2Y2YnBBMDlUTldWX3FCXzdKaTdOQ0dPNW5kVjR1MUxnWDJaX29MeDdjSQ?oc=5"
+    },
+    {
+      "id": "segway",
+      "name": "Segway-Ninebot",
+      "name_zh": "Segway-Ninebot 九號",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.segway.com/",
+      "color": "#e2231a",
+      "count_7d": 2,
+      "count_prev_7d": 1,
+      "count_30d": 3,
+      "momentum": 1,
+      "top_event_type": "other",
+      "event_counts": {
+        "other": 3
+      },
+      "latest_title": "EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more",
+      "latest_title_zh": "EcoFlow 聖誕特賣提供 50% 電站折扣 + 獎金優惠，起價 229 美元，Lectric 電輔車 (e-Bike)最高折扣 822 美元，Segway 等",
+      "latest_date": "2026-12-09",
+      "latest_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWxjSy1hU3hJV18xNXV5akNxV3p3RFliTTJTTkxYR042X0owQ0tULW5EQVM2M1hFei1YR0tBTXR1WlR4TmdWRFN3QXoxZkFhYmlXckZTaVkyR0hCTEp6VDFzdVBJMU4xSjZhZ3NSMUNISHctM1hUWWlmNDBmTExlRnNvb19qbjBGZWtDc0E5cVdKRXgySk1aaEZzUUE?oc=5"
+    },
+    {
+      "id": "also",
+      "name": "Also",
+      "name_zh": "Also（Rivian 分拆）",
+      "segment": "電輔車／新創品牌",
+      "hq": "美國",
+      "url": "https://ridealso.com/",
+      "color": "#111827",
+      "count_7d": 0,
+      "count_prev_7d": 0,
+      "count_30d": 7,
+      "momentum": 0,
+      "top_event_type": "product",
+      "event_counts": {
+        "product": 5,
+        "expansion": 1,
+        "other": 1
+      },
+      "latest_title": "Rivian-Backed ALSO Hits Another Speed Bump, Pauses E-Bike Deliveries Over Software Issues Affecting Charging (UPDATED)",
+      "latest_title_zh": "Rivian 支持的公司也遇到了另一個障礙，因影響充電的軟體問題暫停了電輔車 (e-Bike)交付（已更新）",
+      "latest_date": "2026-11-20",
+      "latest_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUpPMGdrd0ZtUnNxNGR3bXJHUW9CZmxsY3ZwcGwxRW1zeWhrbnNOOTBmaUh6YmpwaEdsMGlvZmVRM1N4OXYzUFVNVXNJNnVac2hCYzB1eGNsTDhjVXhlWDVMTGp2ZXdNLTMxX1hLTm9saTV5LWl6MzV0NkNnRnhLQmtQVWpWRzlLb0pDM2Jld2xQY3JmdWpoMA?oc=5"
+    },
+    {
+      "id": "niu",
+      "name": "NIU",
+      "name_zh": "NIU 小牛電動",
+      "segment": "整車製造",
+      "hq": "中國",
+      "url": "https://www.niu.com/",
+      "color": "#d7000f",
+      "count_7d": 0,
+      "count_prev_7d": 0,
+      "count_30d": 7,
+      "momentum": 0,
+      "top_event_type": "finance",
+      "event_counts": {
+        "finance": 6,
+        "data": 1
+      },
+      "latest_title": "Niu Technologies: Mixed Read-Throughs From Q3 Performance And Q4 Outlook (Rating Downgrade)",
+      "latest_title_zh": "小牛科技：对第三季度业绩和第四季度展望的解读不一（评级下调）",
+      "latest_date": "2026-11-17",
+      "latest_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDRWQV90LUM4RnZ5TlJIQXZxZ0ZLV3pPcThrb3Izby1fTkdQaVd6RTNrWWctMVp5bTdmamdyRU9yYXBPTE1UZGZVS2dORnBKMXZlRXZNR3FxVlZ0WUxmTHRINmxDMUpCLUl1SGF4aEJpMG82ZzFfNFhpalhsYnBPbUdJeTZDUnVqZEtCUGF0LURfb1pBcFR1bVJGd252clc3TVRKNzd5czBwaEtob2RhbVQ4bk9GSVNyM24zZDJRTQ?oc=5"
+    },
+    {
+      "id": "dott",
+      "name": "Dott / Tier",
+      "name_zh": "Dott／Tier",
+      "segment": "共享營運商",
+      "hq": "荷蘭／德國",
+      "url": "https://ridedott.com/",
+      "color": "#00a8e8",
+      "count_7d": 0,
+      "count_prev_7d": 0,
+      "count_30d": 0,
+      "momentum": 0,
+      "top_event_type": null,
+      "event_counts": {},
+      "latest_title": "",
+      "latest_title_zh": "",
+      "latest_date": "",
+      "latest_url": ""
+    },
+    {
+      "id": "cowboy",
+      "name": "Cowboy",
+      "name_zh": "Cowboy",
+      "segment": "電輔車品牌",
+      "hq": "比利時",
+      "url": "https://cowboy.com/",
+      "color": "#ff5a36",
+      "count_7d": 0,
+      "count_prev_7d": 0,
+      "count_30d": 0,
+      "momentum": 0,
+      "top_event_type": null,
+      "event_counts": {},
+      "latest_title": "",
+      "latest_title_zh": "",
+      "latest_date": "",
+      "latest_url": ""
+    },
+    {
+      "id": "rad",
+      "name": "Rad Power Bikes",
+      "name_zh": "Rad Power Bikes",
+      "segment": "電輔車品牌",
+      "hq": "美國",
+      "url": "https://www.radpowerbikes.com/",
+      "color": "#f05a28",
+      "count_7d": 0,
+      "count_prev_7d": 0,
+      "count_30d": 0,
+      "momentum": 0,
+      "top_event_type": null,
+      "event_counts": {},
+      "latest_title": "",
+      "latest_title_zh": "",
+      "latest_date": "",
+      "latest_url": ""
+    }
+  ],
+  "direct_sources": [
+    {
+      "id": "micromobility_io_news",
+      "name": "Micromobility Industries Newsroom",
+      "url": "https://micromobility.io/news",
+      "fetched": 14,
+      "status": "ok",
+      "error": null,
+      "kept": 13
+    },
+    {
+      "id": "zagdaily",
+      "name": "Zag Daily",
+      "url": "https://zagdaily.com/",
+      "fetched": 6,
+      "status": "ok",
+      "error": null,
+      "kept": 5
+    }
+  ],
+  "brand_sources": [
+    {
+      "id": "lime",
+      "name": "Lime",
+      "fetched": 18,
+      "errors": 0,
+      "kept": 16
+    },
+    {
+      "id": "also",
+      "name": "Also",
+      "fetched": 10,
+      "errors": 0,
+      "kept": 7
+    },
+    {
+      "id": "voi",
+      "name": "Voi",
+      "fetched": 9,
+      "errors": 0,
+      "kept": 7
+    },
+    {
+      "id": "dott",
+      "name": "Dott / Tier",
+      "fetched": 6,
+      "errors": 0,
+      "kept": 0
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "fetched": 10,
+      "errors": 0,
+      "kept": 4
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "fetched": 9,
+      "errors": 0,
+      "kept": 3
+    },
+    {
+      "id": "lyft",
+      "name": "Lyft / Citi Bike",
+      "fetched": 10,
+      "errors": 0,
+      "kept": 12
+    },
+    {
+      "id": "segway",
+      "name": "Segway-Ninebot",
+      "fetched": 10,
+      "errors": 0,
+      "kept": 3
+    },
+    {
+      "id": "niu",
+      "name": "NIU",
+      "fetched": 10,
+      "errors": 0,
+      "kept": 7
+    },
+    {
+      "id": "gogoro",
+      "name": "Gogoro",
+      "fetched": 18,
+      "errors": 0,
+      "kept": 8
+    },
+    {
+      "id": "yadea",
+      "name": "Yadea",
+      "fetched": 10,
+      "errors": 0,
+      "kept": 9
+    },
+    {
+      "id": "vanmoof",
+      "name": "VanMoof",
+      "fetched": 9,
+      "errors": 0,
+      "kept": 5
+    },
+    {
+      "id": "cowboy",
+      "name": "Cowboy",
+      "fetched": 0,
+      "errors": 0,
+      "kept": 0
+    },
+    {
+      "id": "rad",
+      "name": "Rad Power Bikes",
+      "fetched": 10,
+      "errors": 0,
+      "kept": 0
+    }
+  ],
+  "excluded_topics_zh": "自動駕駛、Robotaxi、無人車、光達等非微型移動議題",
+  "items": [
+    {
+      "title": "South London council hits Lime, Forest and Voi with £500k bill over dumped e-bikes",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdV83LVFxWlJVX05EY1NnanJoOG9aUThfVFBOZnNFMkVWZDF6aFJaanA4RkttbHZtUG9MWUJNeHJhcmp2S29MZEJxZXREQXNmdGdNT3ZRcGNpZkhxbWY4NjFMMDNXUS14X2Q4NEJocWl5VmRVLXExeFctYmt3SGdiV251dm9YLWZWd3JNdFVSYzVid3U3MXc?oc=5",
+      "date": "2026-12-09",
+      "summary": "",
+      "publisher": "London Evening Standard",
+      "source_id": "brand:voi",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "voi"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "南倫敦議會因傾倒電輔車 (e-Bike)而向 Lime、Forest 和 Voi 罰款 50 萬英鎊",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Voi-commissioned study values its UK shared mobility services at £224m",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1JNMm9IZXhXOEdJRVl3YXAyenlLcG1iNFMtUURUUnhoTlJTZmw4Zjl1RmN3Y2Z2MjdIRkZSXzdpNkE1RFRhXzhVQnQxTXpPNlN0VnF3ejlPdHpsdDNwM3l1WVVYZENIMUFwRVBuamlWYUFubklKcDNFUjlFODNJeVphZW9ncnp2dDNHYWg4WFVfRkVMMFMweXZnRWV1Vlc5R05IVjVxR0k?oc=5",
+      "date": "2026-12-09",
+      "summary": "",
+      "publisher": "Zag Daily",
+      "source_id": "brand:voi",
+      "source_name": "Google News",
+      "brands": [
+        "voi"
+      ],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "Voi-commissioned study values its UK shared mobility services at £224m",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Sidewalk scooter concerns spark aldermen to delay Divvy contract vote",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWVkRjJmeHJseDZSUVZpNnNiNE5ISUVFYW5QYmZSUjZNYTZaRjdtSVNGelVqN0l5OFROclgxOUx3OFVZMzFBclluemJfNTRYem9hVFNGQS1CRUlfZGJzNXp0UV84RDgwMzNIbW9JaDZKcllERF9HcDhwMzZ6NlJ1RTNUTnpwQQ?oc=5",
+      "date": "2026-12-09",
+      "summary": "",
+      "publisher": "Chicago Tribune",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "人行道滑板車問題引發市議員推遲 Divvy 合約投票",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWxjSy1hU3hJV18xNXV5akNxV3p3RFliTTJTTkxYR042X0owQ0tULW5EQVM2M1hFei1YR0tBTXR1WlR4TmdWRFN3QXoxZkFhYmlXckZTaVkyR0hCTEp6VDFzdVBJMU4xSjZhZ3NSMUNISHctM1hUWWlmNDBmTExlRnNvb19qbjBGZWtDc0E5cVdKRXgySk1aaEZzUUE?oc=5",
+      "date": "2026-12-09",
+      "summary": "",
+      "publisher": "Electrek",
+      "source_id": "brand:segway",
+      "source_name": "Google News",
+      "brands": [
+        "segway"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "EcoFlow 聖誕特賣提供 50% 電站折扣 + 獎金優惠，起價 229 美元，Lectric 電輔車 (e-Bike)最高折扣 822 美元，Segway 等",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Gogoro 定速巡航開放舊車升級！支援車款、升級與使用方式一次看",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwYmtFOEZEWlFvalgtTFFmWXQ4alBtWmZhbHY0ZDZxNDFDMlVvNFFneExjSVZ3ZENmVGhRZGtiYWtYY2lWbE9Zdm43SU8?oc=5",
+      "date": "2026-12-09",
+      "summary": "",
+      "publisher": "蘋果仁",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "Gogoro 定速巡航開放舊車升級！支援車款、升級與使用方式一次看",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Banning E-Bikes Won't Fix Anything",
+      "url": "https://micromobility.io/news/banning-e-bikes-won-t-fix-anything",
+      "date": "2026-12-09",
+      "summary": "With New York City's council voting to prohibit Class 3 e-bikes, we explore why management is more important than an outright ban.",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "禁止電輔車 (e-Bike)並不能解決任何問題",
+      "summary_zh": "隨著紐約市議會投票禁止 3 級電輔車 (e-Bike)，我們探討了為什麼管理比徹底禁止更重要。",
+      "is_new": true
+    },
+    {
+      "title": "Vertical Aerospace agrees joint UK-EU certification framework for Valo",
+      "url": "https://zagdaily.com/zag-air/vertical-aerospace-agrees-joint-uk-eu-certification-framework-for-valo/",
+      "date": "2026-12-09",
+      "summary": "The UK Civil Aviation Authority and EASA have agreed a shared certification basis for Vertical Aerospace’s electric aircraft, setting out the requirements it must meet for UK certification and European validation. The po",
+      "publisher": "Zag Daily",
+      "source_id": "zagdaily",
+      "source_name": "Zag Daily",
+      "brands": [],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Vertical Aerospace 同意 Valo 的英國-歐盟聯合認證車架",
+      "summary_zh": "英國民航局和歐洲航空安全局已就垂直航空航天電動飛機的共同認證基礎達成一致，規定了其必須滿足英國認證和歐洲驗證的要求。寶",
+      "is_new": true
+    },
+    {
+      "title": "Citi Bike to cap e-bike fares for members",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3JZSUl3ZXo4TFFSWm9tQVlaaTg0UGVnOE5sRVQyNTBTU1Zlc0otNHFsVXpfa09KeU1UWWN3Ykx5RXZNNVljbE8yNDhkRVlSRURJRmlPdUV3VVZSdng4aHNCTFE0aVlqTU1uVFFNOGNKRnNmYTlyVk9tUHl4Z0sxRw?oc=5",
+      "date": "2026-12-08",
+      "summary": "",
+      "publisher": "The Ticker",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Citi Bike 限制會員電輔車 (e-Bike)費用",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "聯名款不加價！Gogoro EZZY 500 玩具總動員版超萌登場，補助後不到四萬、Gogoro玩樂總動員全台巡迴闖關拿好禮",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IU196TFlyUkxxa2o4dUdqNHhROVlnMWRZb0RmTmJobUIyTnlva2Q4Ulh2ZC00WHF3SnVjdjgxVWN6azdScGhPSVIxTWVxM0FDR2M0?oc=5",
+      "date": "2026-12-08",
+      "summary": "",
+      "publisher": "SUPERMOTO8",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "聯名款不加價！Gogoro EZZY 500 玩具總動員版超萌登場，補助後不到四萬、Gogoro玩樂總動員全台巡迴闖關拿好禮",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "How VanMoof is reimagining the sound of urban cycling",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkFTY05Qb1A2VzVPUmE4YTQzbGpnc0VzWjdvbU1GMHktNng5T1RDNy1JVXJwMDZmVVZhaUdIUXZpMlpNRU1RZzVqdm1yZFV6aEFINkhycVd3YXpqdUhPQ3ZUbDdBLU5acVpnRHBGUWtDYTdpWUhYMTF5UHdLbEhjb0xOaHZBUlY2MHA0U2tvVlhjb0FnOG5ESXRadFJmdFYwSGltMmw5bVBPSzFJRVVzTERWSUlqYXYteTRUSkhn?oc=5",
+      "date": "2026-12-08",
+      "summary": "",
+      "publisher": "Creative Review",
+      "source_id": "brand:vanmoof",
+      "source_name": "Google News",
+      "brands": [
+        "vanmoof"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "VanMoof 如何重新構想城市騎行的聲音",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "VanMoof raises S6 price by EUR 200 from January",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTg4aEpOQ3BrRzZBanZnS2RGR0k4a3hZNXowa0N1MU1qWGhzdlByc25LTU9LcGNPRlczbDRrbE5DQTVJOEVyUmRRNC1MVHlzbFlmWE9qYjdKWThTcjVPMl95eTJ4M050NnU2ZTNOVEM0YVFCTXhCWEFLbmFFVV9aM2VWbw?oc=5",
+      "date": "2026-12-08",
+      "summary": "",
+      "publisher": "Bike Europe",
+      "source_id": "brand:vanmoof",
+      "source_name": "Google News",
+      "brands": [
+        "vanmoof"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "VanMoof 從 1 月起將 S6 價格提高 200 歐元",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "NonStop: How Mi.City Wants to Turn Europe's Parcel Lockers Into Battery-Swapping Stations",
+      "url": "https://micromobility.io/news/nonstop-how-mi-city-wants-to-turn-europe-s-parcel-lockers-into-battery-swapping-stations",
+      "date": "2026-12-08",
+      "summary": "A dead battery shouldn't stop a courier. Let them swap it in about 30 seconds, on the route or close to home, and keep deliveries going. The secret? Parcel lockers.",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "NonStop: How Mi.City Wants to Turn Europe's Parcel Lockers Into Battery-Swapping Stations",
+      "summary_zh": "電池沒電不應該阻止快遞員。讓他們在大約 30 秒內在路上或在家附近更換它，並繼續送貨。秘密是什麼？包裹儲物櫃。",
+      "is_new": true
+    },
+    {
+      "title": "Scaling Shared Micromobility in 2026: What Actually Works Now? Micromobility Europe 2026",
+      "url": "https://micromobility.io/news/scaling-shared-micromobility-in-2026-what-actually-works-now-micromobility-europe-2026",
+      "date": "2026-12-08",
+      "summary": "Shared micromobility is entering a new phase, with profitability, sustainable financing and stronger city partnerships taking priority over rapid expansion. At Micromobility Europe 2026, leaders from Cooltra, SWING, Drop",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "2026 年擴展共享微交通：現在什麼有效？2026 年歐洲微型交通展覽會",
+      "summary_zh": "共享微出行正在進入一個新階段，獲利能力、永續融資和更強大的城市合作夥伴關係優先於快速擴張。在 Micromobility Europe 2026 上，來自 Cooltra、SWING、Drop 的領導者",
+      "is_new": false
+    },
+    {
+      "title": "Spin, Bird have pulled scooters from Minneapolis, other U.S. cities",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcHByQnJmbmw2T0dTVlJzTGt5QmRab2twcGRkX3M3aDhPSHNjTzU1TWdkS1lmLXVubS0wQVZNRzVSRVpmU1JxaWtvSjN6VHBQRmVPVVI2aTJxQ3dMMHltRHd3VEc4WUtPTmE4eW5oV1VsYUpkMzBlNFA5TlltM2o1ZE1Xck9IVHVqajZYcXlHcnlYT0FfakpjS09EcVdwNkx6Z2Y2YnBBMDlUTldWX3FCXzdKaTdOQ0dPNW5kVjR1MUxnWDJaX29MeDdjSQ?oc=5",
+      "date": "2026-12-07",
+      "summary": "",
+      "publisher": "Star Tribune",
+      "source_id": "brand:bird",
+      "source_name": "Google News",
+      "brands": [
+        "bird"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Spin、Bird 已從明尼阿波利斯和美國其他城市撤下滑板車",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Gogoro 2 Rumbler 打造新街頭風格",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRZjA4c2NJU1ZNcEJ1cHRHTEVkc190WHVwV3RROGFsa3NBckNFSGZXMXZHTFEwQVFXNVRjLTBDZWs5RDBuamVR0gFLQVVfeXFMTXdFb293dzRQU2g2RXgzZDFETmwzanF5c2tfNkZpb21fSFlhSXl2YU1mWE1YVy15LUdGRGY1UllRT3FWcy1sRUxSNkhv?oc=5",
+      "date": "2026-12-07",
+      "summary": "",
+      "publisher": "三立新聞",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "Gogoro 2 Rumbler 打造新街頭風格",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Gogoro EZZY 莫蘭迪新色「淺粉」、「灰藍」絕美上市！ 購車再享限時資費每月$168 起，打造輕鬆騎乘三大「心」級體驗，最低不到2 萬入手！ - SUPERMOTO8",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xajM5ZGItWjVUNkd3MWhJc2M0WnljUzd1TGRvMzlBb1hCZm9iTUNLR3Izd2NQcVBRX2IyMjkyVVBZNEhrRnV5OW5uXzlzZTVGcUVJ?oc=5",
+      "date": "2026-12-07",
+      "summary": "",
+      "publisher": "SUPERMOTO8 | 超級摩托幫",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "finance",
+      "lang": "zh-TW",
+      "title_zh": "Gogoro EZZY 莫蘭迪新色「淺粉」、「灰藍」絕美上市！ 購車再享限時資費每月$168 起，打造輕鬆騎乘三大「心」級體驗，最低不到2 萬入手！ - SUPERMOTO8",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Divvy Surpasses 7.5M Rides in Its Busiest Year Yet",
+      "url": "https://micromobility.io/news/divvy-surpasses-7-5m-rides-in-its-busiest-year-yet",
+      "date": "2026-12-07",
+      "summary": "London’s E-Scooter Trial Crosses 10M Journeys, Bergamo’s La BiGi Hits Record 26,912 Rides in October, NYC Council Approves Ban on Class III E-Bikes, and more...",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "safety",
+      "lang": "en",
+      "title_zh": "Divvy 迎來迄今為止最繁忙的一年，乘客量超過 750 萬次",
+      "summary_zh": "倫敦的電動滑板車試驗跨越 1000 萬次行程，貝加莫的 La BiGi 十月份創下 26,912 次騎行記錄，紐約市議會批准禁止 III 級電輔車 (e-Bike)，等等…",
+      "is_new": false
+    },
+    {
+      "title": "Getting Shared Micromobility Ready for Extreme Weather",
+      "url": "https://micromobility.io/news/getting-shared-micromobility-ready-for-extreme-weather",
+      "date": "2026-12-07",
+      "summary": "Veo's survey of over 2.6k riders shows how people use shared scooters and bikes in extreme heat, poor air quality and wildfire smoke, and points to five ways cities and operators can prepare before the next event.",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "為極端天氣準備共享微交通",
+      "summary_zh": "Veo 對超過 2600 名騎士進行的調查顯示了人們如何在極端炎熱、空氣品質差和野火煙霧的情況下使用共享滑板車和自行車，並指出了城市和營運商可以在下一次活動之前做好準備的五種方式。",
+      "is_new": false
+    },
+    {
+      "title": "Yadea exhibits products at the",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xZVBZaDh2TkpsRDdSeTYwLVowRzNIQ0xFQkRPY2RNc1ZLaHB5QVU1U0xyUjVuSThPeU4zVU9PVG9TWUtnSnJORV83c3RMMUhmbmc?oc=5",
+      "date": "2026-12-06",
+      "summary": "",
+      "publisher": "motorexpo.co.th",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "雅迪攜產品亮相",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Uber's Lime to bid against Lyft for NYC bike-share contract --Bloomberg (UBER:NYSE)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUVjOTMtZ2xxdGYxNkVOUmNieFhXVm5uWE9pdDJRa3lGS2JJRi12dkxSTFh6NmVBMENKMWhuOEdIMjhSZ3BnenRwZW5vRDlqWmNLdXNlVXZnRV92UXBHdmFGaVVZakhucmZfdUxQSU1lR0gza1pMX1VmNjg0NXh5V0xvc29tUmF4ZTVjSGxJcWdTc1NhWF96bnpYWjNuUHFvbUFUVEZuRE92bHc?oc=5",
+      "date": "2026-12-05",
+      "summary": "",
+      "publisher": "Seeking Alpha",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "lyft"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "Uber 旗下 Lime 將與 Lyft 競購紐約共享單車合約 - 彭博 (UBER:NYSE)",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "Uber-Backed Lime Eyes NYC Bike-Share Bid, Upping Lyft Rivalry",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQnFCTE50OFU2UGJvMm5laUttWW9VeDlGUldBQS1uTG1LWTVtZWYtOGdEaW0tSWZubzdPbzltM3lNeWVqcVZHQUNHZzh4dDlOQnl2dU5NdUNJTzdKOWtyUUdld1VCdTZ2amg1UHRSOWJTdlFxY1l3YmkySUlvdktnTHBaVW5vbFpiR2UyN0UzbWl4RlpV?oc=5",
+      "date": "2026-12-05",
+      "summary": "",
+      "publisher": "Yahoo Finance",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Uber 支持的 Lime 关注纽约市共享单车竞标，加剧 Lyft 竞争",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Gogoro Inc. Stock Price Today | GGR Live Chart & News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoSlFyd0VlNjFsc2gwd3JlNUlIdWZRbTVnNFpYLWl3dmhKSGFLc2N0cG9VMHRIZmg3RS1tRk9hTkdJQmUzb3MwSGwxWWpNejdSeVBsdjVBUEVzMlJ2Ml9N?oc=5",
+      "date": "2026-12-05",
+      "summary": "",
+      "publisher": "Traders Union",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "Gogoro Inc. 今日股價 | GGR 即時圖表與新聞",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Beryl report finds shared bikes and scooters taking a bigger role in daily travel",
+      "url": "https://zagdaily.com/micromobility/beryl-reports-rise-in-daily-use-as-riders-cite-parking-and-availability-barriers/",
+      "date": "2026-12-05",
+      "summary": "Nearly half of Beryl riders now use the shared micromobility service as their first choice for regular journeys, up from 41% in 2025, according to the operator’s 2026 Rider Report. The post Beryl report finds shared bike",
+      "publisher": "Zag Daily",
+      "source_id": "zagdaily",
+      "source_name": "Zag Daily",
+      "brands": [],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "Beryl report finds shared bikes and scooters taking a bigger role in daily travel",
+      "summary_zh": "根據該營運商的 2026 年乘客報告，近一半的 Beryl 乘客現在將共享微型出行服務作為常規出行的首選，而 2025 年這一比例為 41%。Beryl 後報告發現共享單車",
+      "is_new": false
+    },
+    {
+      "title": "Düsseldorf requires 15% pedelecs in Lime, Bolt and Voi fleets",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUs5aFdoMHpUZUFZa0FNeTNNZTF5ZWRYOWdtODF5U2VQSG9hdmZod21rLUJZbGtGdUVjZ0syUGl1SnF3QW9mSmFxV2lPaVRIOWU2X1NCUzhRYjBLUFE3X2x6Q0dWSEc1ZkFuNVpVSmtJb3ZkRFhaMGhfM1NLY1hScW42ZTdmTDJGWW5uSDJOZl8wTTQ?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "Bike Europe",
+      "source_id": "brand:voi",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "voi",
+        "bolt"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "杜塞爾多夫要求 Lime、Bolt 和 Voi 車隊中 15% 配備電輔車 (e-Bike)",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Divvy's Chicago Contract Extension Advances Despite Fierce Opposition From Competitor Lime",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaDhBRjdhS2U3WU9VMk55SnpNTHhGSXY4NDNGUVg2YW5Rb3lpTnlLek4yVnMzVk1IZDR3ZFVydFItWHNmSzRGdHpKTDhSN0tIejZJTEhFMUN6UEQ0YTR4MnZjdGRMbGw0b0RkcUNpRFBnNUVTSS1GSmQ1ak9xZTdMVmRNeDU1cVQyaTN3bWhtSy01d3dOY3NwaUgyeHB3QlJvR05fWS1oTkFWRXBBelVpMTdNR1ZoSmZTYjc3UzY1ZFVERHZkRVUza3dR?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "Block Club Chicago",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "lyft"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "儘管遭到競爭對手 Lime 的強烈反對，Divvy 的芝加哥合約續約仍取得進展",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "City panel advances Divvy contract that squeezes Lime - Chicago Sun-Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbC0ybDhqMmlqX3N4QWJfVkItb1VEZXBXMkN1QTcyVXU3VnJfVzBkZ1F6TUd2RXBXY3ROQS16ZWtuWUVfUjkzOG1MamVZV1Q1akVNWThldm4tMVVIX0dsYVhQa2diS2tRN1BvU1hMTVZrZ1RwUVhkdmVvNUdjc2hGTVhHZERyeTlISE5Ma0dMSHZvUXZUYjdyZ3JjQk56QTBzUUhWUG5mYVNMU3ZFWVJCTUlCYw?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "Chicago Sun-Times",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "lyft"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "市政府小組推進 Divvy 合同，擠壓 Lime - 芝加哥太陽時報",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Key City Panel Votes 9-4 to Extend Divvy Bike, Scooter Sharing Contract",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQktiYW1TOWFkYzNMNzBQWnQ3RDYyYU9KVnR3Z3R2YTMyOXgyUDBsUWZfRXdtUGlGZXM0aW5QRngzejdkRkJ1ZHZMejljS3lRNkdaOVZQYUpET19xMEVPa2kwN2wybG9LUVdNLWdKci02UldCYlY5YmNHTlNNS19EMzhZQ0lXaUJDSmlWeFNUeTAyTDFQWkktOWFwbTV2R2pHUUE?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "WTTW News",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "主要城市小组以 9 比 4 投票决定延长 Divvy 自行车、踏板车共享合同",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Chicago City Council panel backs contract extension for Lyft to operate Divvy bikes and scooters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTJkdXN4a2FCX3QtNlJ6RkhfR1E1Z2dIT2h3a295dE96elpXN09Udk85N0YzYjlUWFhGX0tYUUV3dUwyQ09Fb3l0QkFCbzBxZWI1U043d1dwWmZXakJyMVNMa3JmQ0RKZXhXdTV4aXNneDdlWjBMcUdPY3pRQ0w5WjdvR0RqUU8zZ281eDBCVGllZXB4b2R1SkVRa1EtV1pCRkFDcFJBSlU?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "CBS News",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "芝加哥市議會小組支持 Lyft 延長運營 Divvy 自行車和踏板車的合同",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "New York City is preparing to put Lyft’s Citi Bike contract out to bid",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGN1MTJCYzQ5NlNZRDc3aWVVaE0tQ3JNUEo1WG55c1ZXN2p5c05iRFgtUmxzZ2p0a3o3Q0V6UDRfaUZoYTlNeFZUWC10S1otZnBzNWdia3d5dFZuMjBJT3RfUWl4S3I3d2U3WjY4U3VCa2g3UUNRSWZYTnBsM0RuamNWLUw2M2tfQUpJ?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "Crain's New York Business",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "紐約市正準備競標 Lyft 的 Citi Bike 合約",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "《台中通》會員突破200萬 Gogoro、iPhone等你抽 | 青年日報",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MYXZRY29ORmNDSDRhc3JfUXRfVzYtMlZ0VFY1NFBZY1pqM1NMZkNKcjQxLXNfRzhtTkpDR2xxcVEwUnRjaXhYZ1lUSWtlNzlDU2pPdEl3?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "LINE TODAY",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "《台中通》會員突破200萬 Gogoro、iPhone等你抽 | 青年日報",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "《台中通》會員破200萬 Gogoro、iPhone等你抽",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSV96VTk1VUoxeGZiLVpPSXlxOXJOMEEwc09FVlQtM09adEtVeFg5Tl9YN1ZVWDdoS2xnVmxUWEE2cTF3M05VWU13MmVZWGhBa2tidHZRZ0hFaFgzT3VYRUNaeFFGTFJld2ZhUF8wclBaSU56dzB2V25HVm40RGpPNXZMTDhQNkRFVF9TaEIzUldyTGNnelp2VDV1UThaNlBTeW1wc09hMjVoME1ZTHRjcG9MSTlzMndSYzFIeWkyaWI3RWN3XzlDdDFoUVhWLU5rTllIQmNsUnllVG5RXzJwVTFVdw?oc=5",
+      "date": "2026-12-04",
+      "summary": "",
+      "publisher": "Yahoo新聞",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "《台中通》會員破200萬 Gogoro、iPhone等你抽",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Investigating E-Bike Helmet Regulations Across the Globe",
+      "url": "https://micromobility.io/news/investigating-e-bike-helmet-regulations-across-the-globe",
+      "date": "2026-12-04",
+      "summary": "Micromobility thrives on simplicity, yet varying helmet laws across cities and borders create friction for riders and operators alike. Discover how Europe and the U.S. regulate e-bike helmets, and why global unification ",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "safety",
+      "lang": "en",
+      "title_zh": "調查全球電輔車 (e-Bike)頭盔法規",
+      "summary_zh": "微型交通因簡單性而蓬勃發展，但不同城市和邊境的不同頭盔法規給騎手和操作員帶來了摩擦。了解歐洲和美國如何監管電輔車 (e-Bike)頭盔，以及全球統一的原因",
+      "is_new": false
+    },
+    {
+      "title": "US micromobility industry launches coalition to push for national standards",
+      "url": "https://zagdaily.com/micromobility/us-micromobility-industry-launches-coalition-to-push-for-national-standards/",
+      "date": "2026-12-04",
+      "summary": "The Micromobility Policy Coalition aims to bring manufacturers, operators and other industry players together to advocate for consistent device classifications and safety rules across the US. The post US micromobility in",
+      "publisher": "Zag Daily",
+      "source_id": "zagdaily",
+      "source_name": "Zag Daily",
+      "brands": [],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "美國微型交通產業成立聯盟推動國家標準",
+      "summary_zh": "微交通政策聯盟旨在將製造商、營運商和其他行業參與者聚集在一起，倡導全美一致的設備分類和安全規則。美國後的微交通",
+      "is_new": false
+    },
+    {
+      "title": "Bird set for global shutdown on 15 December",
+      "url": "https://zagdaily.com/micromobility/bird-set-for-global-shutdown-on-15-december/",
+      "date": "2026-12-04",
+      "summary": "Shared micromobility operator Bird has told staff that it will cease global operations on 15 December, according to sources inside the company and audio recordings of a meeting between executives and European employees. ",
+      "publisher": "Zag Daily",
+      "source_id": "zagdaily",
+      "source_name": "Zag Daily",
+      "brands": [],
+      "event_type": "expansion",
+      "lang": "en",
+      "title_zh": "Bird 將於 12 月 15 日全球關閉",
+      "summary_zh": "根據公司內部消息人士和高階主管與歐洲員工會議的錄音顯示，共享微行動營運商 Bird 已告訴員工，該公司將於 12 月 15 日停止全球營運。",
+      "is_new": false
+    },
+    {
+      "title": "Chicago City Council committee approves extension for Lyft to operate Divvy bikes, with opposition from scooter company Lime",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnlQb3ExSTRnMGJuamVycWdTVDc2TGZMZU5sUkliX1ZZVEt3QllZN0FWb3VDMFN4ajh4VThXOXpUY0dBcHphY3BZTkFnenlWXzRwN3d6Rnl5dENadlBSYURwMk5QN0lSaEhvNEJDczNjVVFKVi1PQi1MaHUzSW55cWhWbHAtZUstU1o4NVJQSUl5SGxSQUdublJzWHVmblAtQi1EZmw4RkpSREJJME9lUnlSYlVMOVpVdmtmMFNfUTkxNEZJYUIxU1FzTTdFZ9IB0wFBVV95cUxOYUk4NEhtX1Zqak1yRms2QXg0dVd6ZHpKYWFpYkZ1OEF2OFhpNE1LOW95YVRzcEg1U3ZxMlNseXdVYUQ4LUNuM0JSWUc0cUNzRktXYlR5aU1tbmdvSk9aRFhFVTZGOWFKd3hMbElEN3pYNUFJT2RzZkxMRnJvQ3lLdTBpWE1tMkFIYTVxbXdrTVg2TmI2ZTdkcFp4a1oxVEpNVEp4QXJtamNKS2FCZ1BnU0RYVURCcVktNHlDR1JUMnZYRDQzdFV5SmNWZXNIVS1MV1lB?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "ABC7 Chicago",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "lyft"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "芝加哥市議會委員會批准延長 Lyft 營運 Divvy 自行車的期限，但遭到踏板車公司 Lime 的反對",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Estonia's Bolt buys Bird and Spin scooter markets to vault into North America",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFlKbDREb2tDV3pWUlZINDE5VXZYSTZ5VDFxc28wb0FTVkwzOXNyblA3b2I3ZVZGcU01WEF4MjROV0pockZibXUxbmU3cHNuSnYwNFBDRVNZZGpWb0V3Zkxja2xpa0gxcjliaUcwWWluS25nOC1vRnA5VWlVVzRMUGNNMzZ5dnVVWkxmTkJoVk91Z0E?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Dealroom",
+      "source_id": "brand:bolt",
+      "source_name": "Google News",
+      "brands": [
+        "bolt",
+        "bird"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "愛沙尼亞 Bolt 收購 Bird 和 Spin 滑板車市場進軍北美",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "How to contact Lime Support",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXRHNmNmOV9SUTExQ05TVFpZQ3pLNkctbko4ai1TNV9aSXpPNS1LRjhHVEwxbUFxNDNLWTdCbXBVZFFGZWtkWGJzMFFuaHItTVNGNTZ5ZVkwQlRsb1B2THl4LWFjOG5lU3ByZThlZDB1OWdsQkZXNWNtdklPZTVhdEE5eC0?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Li.me",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "如何聯絡 Lime 支持",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "What is LimePrime?",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xc0lBQ3Q4cFlDUUhHZm9nejkwa2ZBYThLbHd5TF9EX0t2SUptUU9IelAyUEtsYmJKeXZYekJSMG56Zkc0V2x3Nm52NmF3cXRTQ0k2TThvTEpKWFVVb2JPQzdaa1ZLM1IzNHFNOFBVUFJpWDZ4bXMwNg?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Li.me",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "什麼是 LimePrime？",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Be 'respectful', Lime bike CEO tells riders",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13NGdkVElqajh6YVpSM1VFazl1LWVqdDNKcDRNNDJ0YmRsNl9YWlRWM0tmelhSdzlkN0JoOWZMNVhNODdhUVdoaXhGZXlBQ0d3ZnZSajlkTFFNalU?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "BBC",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Lime bike首席執行官告訴騎手要“尊重”",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Spin Ends California Service, Leaving Lime as SF’s Only Rental Scooter Operator",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX2kwYldhQTdLVlVtQlZ6cm1wa2xVZm5mS3YzY2Z2LV9CNUdUejdXRzNyWFlEaTViUXVqckRNdDVzSV9fblgwUFJuMWs2Y1pfZ1RTWkxOSzJOYVRYUUF2SFdtbnh1aUZJNmtLZzZ3Mjh6dHdzZ2MzQkkzeXZSUm4wTmVjVU9JWTJ5TlN2d3h2Y0x1MHNLNjRPUTM1S09wa01RRktfV1ZuUzJwRDg?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "SFist",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "expansion",
+      "lang": "en",
+      "title_zh": "Spin 終止加州服務，Lime 成為舊金山唯一的滑板車租賃業者",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Haverford police reports: $10K in fraud at Lawrence Hill; Segway stolen; $1,000 theft from home",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTjBvOTRnZTdxaUhPcmQ3YWgwWGRxTGpFZG5zM0xWcjhldFBYUGgtVHVHcXVOV2xHRHhvOGlZSFZyVnBpcGhrS0dkVkFFUVBEYTNZMUdLRzktaTJXcnVHN05QZy1oRGZhVzZhLVdxTk92dmhIdXJKRkdUaEVNLUs0QVl0MDFjQnVTR3NIZ255c3RzTFdxQ1RoNE84Q0E1NWFNOEM3V0ttR1RHUFlSMG53X0stbFBxeGRGVjJtMzhBcmh2bHF4Nm1B?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Delco Times",
+      "source_id": "brand:segway",
+      "source_name": "Google News",
+      "brands": [
+        "segway"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "哈佛德警方報告：勞倫斯山 (Lawrence Hill) 詐騙金額達 1 萬美元；賽格威被盜；家中被盜 1,000 美元",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "2026 年 11 月機車銷量排行｜買氣降溫、月減近16%！SYM 迪爵雙車稱霸、Gogoro 包辦電動車前六名 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNTWVQVHhHUUJ0VWJMZThfLUVOMFBycTNxOTM2eFZEcGFCYzZ5MklUbm5aOE9SU25RR0w5cTJvX1RvZXFrc25TM3BoVmJQTGFJYlRRbHIxZEFNdHBFUU53a01GSGQ1czB0VjVCdzdxQU9KMGZWWEVaaTB3blo2Z0sxN3FvNFZiOHBkXzk5cks4OGtnVmFDUUNMOG8yc2lTcS10RjVjOGI0Zm5FS1RqRU1oY0NWSW1uMUdsSU1rSGlQQzMydnlXakpUNW55T2l2SzJJT3p5cnBMNzUyYi1KaHNKT0FKdWRmeDg0NGtnekNRQmxZVUdkSjJfSEhUZ3FPUGpNSkNFSEVVWVMwOV9jNzd6UkZoNnByVHJYZGd6SEJpQ05nZDZjX25xZWRMenR0clN2THBMaS1Sc21LbzBtMnE1Y2NjVC1YMEF3OWxURWdVOUV0d3hsb2tkcldYX2VmXzBlZUV6bjgxeWR5TThxYVhsU1lNNXJPa1g1cm1hX0xhRTBqc2VsbTVPS3BZeks0U1NITUxyU3MyNHJyT1JfdUJ0RTRlaUZoZmVWak9pakwxRmhpbEVXbFlsSFlVTVFxZmgtbjBQcjRBS1JPMVNKVXdZblZVNllSUnlfZEdNaTN4TURKb2NCcjJTMXpsUmRJbWNZWXVUTFF4N21aNV9rRjNxUFdzSTlxUQ?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Yahoo - 汽機車",
+      "source_id": "brand:gogoro",
+      "source_name": "Google News",
+      "brands": [
+        "gogoro"
+      ],
+      "event_type": "other",
+      "lang": "zh-TW",
+      "title_zh": "2026 年 11 月機車銷量排行｜買氣降溫、月減近16%！SYM 迪爵雙車稱霸、Gogoro 包辦電動車前六名 - Yahoo",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "YADEA and Viettel Store open their first electric motorbike store.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFBWajFzZndlSUZ1eE9QVzFuNXMtUnNvcXRsQzQyYXhKUVBNNmQ0YXVTQnI2LWItalJleHFKNER1X0lmUHNrRjNQRlZ3S2lHRU1WeThNNkl1QU9tWEVNeTlxMjJCWWxjcGlRXzlsZ2tNY2dxTUJMTGV4Y08zQWF5YThKUm9VSnJoc3l1dXJrVk1vNUEx?oc=5",
+      "date": "2026-12-03",
+      "summary": "",
+      "publisher": "Vietnam.vn",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "YADEA 和 Viettel Store 開設了第一家電動摩托車商店。",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Europe's Bike Market After the Boom",
+      "url": "https://micromobility.io/news/europe-s-bike-market-after-the-boom",
+      "date": "2026-12-03",
+      "summary": "Europe's bike industry spent three years paying for the pandemic boom. Startups were rescued, a giant was broken up, and shops learned to live on repairs and leasing. At the end of 2026, sales are finally moving again.",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "繁榮之後的歐洲自行車市場",
+      "summary_zh": "歐洲的自行車產業花了三年時間為新冠疫情的繁榮付出代價。新創企業被拯救，巨頭被拆散，商店學會靠維修和租賃生存。2026年底，銷量終於再次回升。",
+      "is_new": false
+    },
+    {
+      "title": "Archer completes acquisition of Boeing’s Wisk, Insitu and SkyGrid",
+      "url": "https://zagdaily.com/zag-air/archer-completes-acquisition-of-boeings-wisk-insitu-and-skygrid/",
+      "date": "2026-12-03",
+      "summary": "Archer Aviation has completed its acquisition of three Boeing businesses, adding a defence operation generating more than $200m in annual revenue as it expands its aerospace portfolio. The post Archer completes acquisiti",
+      "publisher": "Zag Daily",
+      "source_id": "zagdaily",
+      "source_name": "Zag Daily",
+      "brands": [],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "Archer completes acquisition of Boeing’s Wisk, Insitu and SkyGrid",
+      "summary_zh": "Archer Aviation 已完成對波音三項業務的收購，並增加了一項國防業務，隨著其擴大航空航太產品組合，年收入超過 2 億美元。郵局Archer完成收購",
+      "is_new": false
+    },
+    {
+      "title": "Yadea Group Holdings (SEHK:1585) Stock Looks Fully Priced on Earnings",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGlHd3RxZUxPTnNPT3pMSkxTdTctNzdiUmJ2QkNURDRmTFIwT1BEV3BLZEhtd0JRdVRULV82cTV2dzZ4eXFTSXhzM1dYV0VjTlZPMTdFOXNGRlVkUFJuVFd6YXo2bVBhZnpzWEJrX0t4ZHRCdzI4UkJwbDFWZFQwaksycmZuYU9jX0Zqa2pkWjBlM29YV04waHJWWQ?oc=5",
+      "date": "2026-12-02",
+      "summary": "",
+      "publisher": "Yahoo Finance",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "雅迪集团控股（SEHK：1585）的股票看起来完全按照盈利定价",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Bolt to Acquire Bird and Spin Markets in North America",
+      "url": "https://micromobility.io/news/bolt-to-acquire-bird-and-spin-markets-in-north-america",
+      "date": "2026-12-02",
+      "summary": "Bolt has agreed to acquire selected Bird and Spin markets across North America, along with their rider apps and technology, subject to city approvals.",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [
+        "bird"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "Bolt to Acquire Bird and Spin Markets in North America",
+      "summary_zh": "Bolt 已同意收購北美選定的 Bird 和 Spin 市場及其騎手應用程式和技術，但須經市政府批准。",
+      "is_new": false
+    },
+    {
+      "title": "America Is Close to Its First Federal Battery Rule for E-Bikes and E-Scooters",
+      "url": "https://micromobility.io/news/america-is-close-to-its-first-federal-battery-rule-for-e-bikes-and-e-scooters",
+      "date": "2026-12-02",
+      "summary": "The US Consumer Product Safety Commission has proposed the first mandatory federal safety standard for lithium-ion batteries in e-bikes, e-scooters and similar products. What would it require, how did it get here, what w",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "safety",
+      "lang": "en",
+      "title_zh": "美國即將推出第一個針對電輔車 (e-Bike)和電動滑板車的聯邦電池規則",
+      "summary_zh": "美國消費品安全委員會提出了第一個針對電輔車 (e-Bike)、電動滑板車和類似產品中鋰離子電池的強制性聯邦安全標準。它需要什麼，它是如何到達這裡的，我們需要什麼？",
+      "is_new": false
+    },
+    {
+      "title": "Lime, Bolt and Voi Win Düsseldorf Contracts",
+      "url": "https://micromobility.io/news/lime-bolt-and-voi-win-dusseldorf-contracts",
+      "date": "2026-12-01",
+      "summary": "Brussels Tests Driverless Delivery Vans, Voi Wins New Oxfordshire E-Scooter and E-Bike Contract, Milan Plans 18k Shared Bikes in New Tender, and more...",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [
+        "lime",
+        "voi",
+        "bolt"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "Lime、Bolt 和 Voi 贏得杜塞爾多夫合約",
+      "summary_zh": "布魯塞爾測試無人駕駛送貨車、Voi 贏得牛津郡新電動滑板車和電輔車 (e-Bike)合約、米蘭計劃在新招標中投放 18,000 輛共享自行車等等…",
+      "is_new": false
+    },
+    {
+      "title": "Woman on Lime scooter critically injured; Tulsa driver arrested on aggravated DUI",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVR4S1JXQ3k1cHktVm54NFFrV3RSMlJZQjNyWWVxNUkwdjdvNHJJUzZieU9VdC1TaHNwek9FakJTcDY0ZGRydlk3RklOYmd4d3B4TWpQMGM0NjI2RTRBVXFhTnNfZTYyd2ZuRElHdDVqY3BGakFhRTRBT0hNblV1WTVmeEt0cTZuVkx4SFE1RGhrOFdSOGtjRlJrWnZuX1JrUlQtcWJpWXpYM2RXSUE?oc=5",
+      "date": "2026-12-01",
+      "summary": "",
+      "publisher": "KOKI FOX 23",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "safety",
+      "lang": "en",
+      "title_zh": "乘坐 Lime 摩托車的女子受重傷；塔爾薩司機因嚴重酒駕被捕",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Who Fixes the 2,500 Citi Bike Stations in New York City?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOVNwMENWLU1NbzVJNVk1YzZkODJSaHcydnczRlZBVjZWcXBsQWVJRnJ1OEZ3aS15cW1TRHBPNjk5X3lWX0wyOFNIREJTck13NFhfWUtHVHlNVGc4SWRfZHlsR0F5RXhrbHRRTW53LU5QRWhKVkRVR2U5NzNTWmR0c2NJNGNBeGFVRmc?oc=5",
+      "date": "2026-12-01",
+      "summary": "",
+      "publisher": "The New York Times",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "誰負責維修紐約市 2,500 個 Citi 自行車站？",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Hong Kong Stocks in Focus | Yadea Holdings (01585) rises over 4% in early trading; 3C certification accelerates industry consolidation, while new electric motorcycle models are expected to fill short-term supply gaps",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkpYVXAxMTVyVjBUZm9Fd1g0QWVMUC1KWHprd000cURWSUFxMHdmNUZ5ZmNIWUdtWDNFZlJFZFBaNnc1cXYwVkgtbFpFdWlCZU0xZlgyZFF1bWxVQTVudldOZjA2UlNLMnNDSXc0cDlrb2dGMm9ocTB0SUpCOTl0b2ZGbWRJbzdXa0VUTEhFRmdwcGp6VmZuWVQzZ3k3UHc3azc4?oc=5",
+      "date": "2026-12-01",
+      "summary": "",
+      "publisher": "Moomoo",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "焦點港股 |雅迪控股(01585)早盤升逾4%；3C 認證加速產業整合，電動摩托車新車型有望填補短期供應缺口",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "VanMoof S6 e-bike review",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUXVJSjl3Mm5YWjNTdGdLZ3VmOE91TjBVMUlKQXFTZVNrQTBzU04tbnBZajJhWkF1cHdhSkRYTmNSNjBPd2xNNjRQS2R2WXhZcTc5c2NxX1BsZ3V2Rkg2eGhBekNtbGYzcldmMjZBVlRLQQ?oc=5",
+      "date": "2026-12-01",
+      "summary": "",
+      "publisher": "Cycling Electric",
+      "source_id": "brand:vanmoof",
+      "source_name": "Google News",
+      "brands": [
+        "vanmoof"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "VanMoof S6 電輔車 (e-Bike)評測",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Milan Plans 18k Shared Bikes Under Its Next Sharing Notice",
+      "url": "https://micromobility.io/news/milan-plans-18k-shared-bikes-under-its-next-sharing-notice",
+      "date": "2026-12-01",
+      "summary": "Milan has approved guidelines for its next sharing notice: 24k shared vehicles, including 18k bikes and 6k e-scooters, plus new parking and performance rules.",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [],
+      "event_type": "safety",
+      "lang": "en",
+      "title_zh": "米蘭計劃在下一次共享通知中投放 18,000 輛共享單車",
+      "summary_zh": "米蘭已經批准了下一個共享通知的指導方針：24,000 輛共享車輛，包括 18,000 輛自行車和 6,000 輛電動滑板車，以及新的停車和性能規則。",
+      "is_new": false
+    },
+    {
+      "title": "Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHNFE0ajdkVHFNTU9SalNYU3dTaGhpYnRGcldCMk44MEVhaDJVVWNJMk9MR2NOOVNwNzZiWm5lbWRuMmpJWkdoWE14YUJqUEZzdEZDU0xvNUZhUW9hbGI2YmZhUXc2clBnUFo3UW9Yc1NUU1RYYWc?oc=5",
+      "date": "2026-11-30",
+      "summary": "",
+      "publisher": "Motorcycles Data",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "2026年荷蘭摩托車市場：Yamaha、雅迪和CF Moto引領成長，電動車銷量飆漲29.8%",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "From Smarter Fleets to Adaptive Networks: How AI Could Transform Micromobility, Anders Ivarsson, CTO, Voi Technology",
+      "url": "https://micromobility.io/news/from-smarter-fleets-to-adaptive-networks-how-ai-could-transform-micromobility-anders-ivarsson-cto-voi-technology",
+      "date": "2026-11-30",
+      "summary": "Voi CTO Anders Ivarsson explores how artificial intelligence is reshaping micromobility, from predictive maintenance and intelligent fleet rebalancing to rider behaviour analysis. He looks ahead to robotics, autonomous v",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [
+        "voi"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "從智慧車隊到自適應網路：人工智慧如何改變微型交通，Anders Ivarsson，Voi Technology 首席技術官",
+      "summary_zh": "Voi 技術長 Anders Ivarsson 探討了人工智慧如何重塑微型交通，從預測性維護和智慧車隊再平衡到騎士行為分析。他展望機器人技術、自動駕駛技術",
+      "is_new": false
+    },
+    {
+      "title": "Düsseldorf renews shared micromobility contracts for Lime, Bolt and Voi",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3FOaTZ3cmlUM0NTaFZyb3prRmdaT0V5bVp6RVFGSzI5QTZ0ZUI5T0lqTElmaUdKS0JTRzAyMkUxMjJxYUN6LW9PM3htVnNNLUlGWTc2MUw5SHN6cjd5Uk9TMHVLNDl2bFdXYkNGczBGNi16WUlCcDlCX0NBbnI5b2FuYng5MUphOVF5OVNuc0JBZ1VWNkU1dF9tR1hCZS13WkFXTVJRc3NfQQ?oc=5",
+      "date": "2026-11-28",
+      "summary": "",
+      "publisher": "Zag Daily",
+      "source_id": "brand:voi",
+      "source_name": "Google News",
+      "brands": [
+        "lime",
+        "voi",
+        "bolt"
+      ],
+      "event_type": "contract",
+      "lang": "en",
+      "title_zh": "杜塞爾多夫與 Lime、Bolt 和 Voi 續約共享微型交通合約",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Voi e-scooters and e-bikes set for expansion across Oxfordshire",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHZUSkx1X3R5eTlvQmV6RTZRUzlhWkhFZ3lxdzdIRHM0WkxJX1d1SWZaSzA5bm8zTXlqWGU3Z3lhOHVGQlhTWWdGZm1aNHAzUFRRdE1qS2l5WW45bVZIb0hnRmtIYnhsLTVlRFpwQmVIUTRoUW5WNnhtX25WNjFJUzF3RGVwTEM1cG1LcmVUYUlwdmRILTlJ?oc=5",
+      "date": "2026-11-28",
+      "summary": "",
+      "publisher": "Oxford Mail",
+      "source_id": "brand:voi",
+      "source_name": "Google News",
+      "brands": [
+        "voi"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Voi 電動滑板車和電輔車 (e-Bike)將在牛津郡擴張",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Designing Bikes People Love to Ride: The VanMoof Approach, Marjolein Deun, Micromobility Europe 2026",
+      "url": "https://micromobility.io/news/designing-bikes-people-love-to-ride-the-vanmoof-approach-marjolein-deun-micromobility-europe-2026",
+      "date": "2026-11-28",
+      "summary": "What makes a bicycle desirable? At Micromobility Europe 2026, Marjolein Deun, Industrial Design Lead at VanMoof, shared the company's approach to industrial design, exploring how clean silhouettes, custom components, int",
+      "publisher": "Micromobility Industries",
+      "source_id": "micromobility_io_news",
+      "source_name": "Micromobility Industries Newsroom",
+      "brands": [
+        "vanmoof"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Designing Bikes People Love to Ride: The VanMoof Approach, Marjolein Deun, Micromobility Europe 2026",
+      "summary_zh": "是什麼讓自行車如此受歡迎？在 Micromobility Europe 2026 上，VanMoof 工業設計主管 Marjolein Deun 分享了該公司的工業設計方法，探討了簡潔的輪廓、客製化組件、整合設計如何",
+      "is_new": false
+    },
+    {
+      "title": "Segway’s parent company designed a TRON Light Cycle with a roof and a recliner",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJrTHc2T2lHeGJWYlVQNVF3RXpndG9zSVljTXB5QUZjQmZ4QnFFY3RGRE9ITVRCZndZc21WbzRua0ppVGI2WDJWcXAwNWRaT2dTMGV3X2FJcFBDNU5LZXp3ZnlPaVVOWVYyd1d2b1RlRkxvRG1fc3JST3lqTmUwMVF1Zm4wcFY5aWZuc1VxX1ZObDVEVlIyb2xtdmU5aDE0VmczMFhRY0w1VFhZcEhoU19pUUhVX1hu0gG-AUFVX3lxTE9uR3ZaX3hTM0tSOHA5VDFtbnhBNFFQZjFrZjJPaGpiNFEydHJzVXotcEVoNnE3bDZuVW1RQ2hWQmpPcG4tWTRTNUdPaURxM2NxZGVaWXZ5eFQ5RHF2SDZZUXp5bUw0MGN5aDZ0cHdxdVpjYmV2emtIQ2Itd3ZuSFhBNGRfRE1iYmFybVg2SFFMdUJiUVV2a2RsNXFnVnpSaHVRY0hhS3BvNkVtYzl3V1BtbU05azlnSHBlNGpvaEE?oc=5",
+      "date": "2026-11-27",
+      "summary": "",
+      "publisher": "Yanko Design",
+      "source_id": "brand:segway",
+      "source_name": "Google News",
+      "brands": [
+        "segway"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Segway 的母公司設計了一款帶有車頂和躺椅的 TRON 輕型自行車",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Mamdani Freezes E-Bike Rates for Citi Bike Members at $3.65/Ride",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmwtbFllVE92YnRLUVZOaVpLZXdLcHJHa3RDUUNieVVaU19WclhQRWNXSnRXM3prTGUzVnpDaDBlNVg4RElrRFZnVkotd05HYjY1VWpRMVdKNmNNNnozZVlDbHZmNWFISG1VZnQweHZ5aVMwclVMM2EtTW1rTGh2LWRlclIwQVo4UXIxbFBzQUR5eFRFUm1YX2MyTXVueGlKbFJtNXBYTm1KNFZH?oc=5",
+      "date": "2026-11-25",
+      "summary": "",
+      "publisher": "WestSideSpirit.com",
+      "source_id": "brand:lyft",
+      "source_name": "Google News",
+      "brands": [
+        "lyft"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Mamdani 將 Citi Bike 會員的電輔車 (e-Bike)價格凍結為 3.65 美元/次",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Bon Bao & Yadea bring China’s commute-and-bao ritual to London this December",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmxkbGhxRGRQajF2aUowM3ltODJTejJQcEUwb0RwRFdTbDBQRVhGYVN3UlZpVVRoZV9hZUpqWUlyYzlkSnVhX1NjNFBPYk9kRnlVbkppRHFIOFBaSUFtZC1ZOXg5M1ZoRjgxSDFuVkdhN2VUY0xtUHo0bGxpUEl5aG5nQmIyS29POVhrRmVsMm9OcF9TT3RicFpTQ1pGMUU?oc=5",
+      "date": "2026-11-23",
+      "summary": "",
+      "publisher": "London TV",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Bon Bao 和 Yadea 今年 12 月將中國的通勤包儀式帶到倫敦",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian-Backed ALSO Hits Another Speed Bump, Pauses E-Bike Deliveries Over Software Issues Affecting Charging (UPDATED)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUpPMGdrd0ZtUnNxNGR3bXJHUW9CZmxsY3ZwcGwxRW1zeWhrbnNOOTBmaUh6YmpwaEdsMGlvZmVRM1N4OXYzUFVNVXNJNnVac2hCYzB1eGNsTDhjVXhlWDVMTGp2ZXdNLTMxX1hLTm9saTV5LWl6MzV0NkNnRnhLQmtQVWpWRzlLb0pDM2Jld2xQY3JmdWpoMA?oc=5",
+      "date": "2026-11-20",
+      "summary": "",
+      "publisher": "Yahoo Finance",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "Rivian 支持的公司也遇到了另一個障礙，因影響充電的軟體問題暫停了電輔車 (e-Bike)交付（已更新）",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian-Backed ALSO Hits Another Speed Bump, Pauses E-Bike Deliveries Over Software Issues Affecting Charg",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN1d5X3ZQd2dKTXBoOTliQl9iLXNCSnhPb1kwem1iSnhUS2I2ZjRCZ210ZTM1ZnpNbGlxXzRuaGpfTEpJNUdLeGhJQ2JSMUVrUVM0Wm5pcDRzMW5tbWEtdU1weXNISExlSFdsU0o1REEycVltS1RsUjNwQUZON0Fya2MyU2N5NVRyZ2Z4dmpNbzd6ekx2ekNoME1YQ3BDZ2RKbndITlNCYW1pOFZ3VmpNbHdEZzZKdFZFZWRiUWhDb19rNkgxX3Q5dEE0UVpZSHFCR2EwTjg5eS11RU11SV80Vms0aEhZTDhjRXFwdDktMkZwUQ?oc=5",
+      "date": "2026-11-20",
+      "summary": "",
+      "publisher": "Benzinga",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "Rivian 支持的公司也因影响充电的软件问题而暂停电动自行车交付",
+      "summary_zh": "",
+      "is_new": true
+    },
+    {
+      "title": "The road to carbon-free: Inside Lime's 2026 Sustainability Report",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1h3SGdnRUJwMFF4cVJMcVlVYVVNZjhYV3F2Rm5oSWZHS21Lc21ZcXJSVHRJTHZmLWdEUHVreTJzOHQzZ25tUW1HV21mYWI5WjdZUWhHbjU5c2p4Y1kxQ2lFZGxzVUhma21SQnJxdUVWT3NmWHBtOFNqY2EzcWpvYmNOMFFITDRpRGFTTGNyVQ?oc=5",
+      "date": "2026-11-19",
+      "summary": "",
+      "publisher": "Li.me",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "通往無碳之路：Lime 2026 年永續發展報告內幕",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian’s ALSO pauses high-tech e-bike deliveries over ‘software issues’ that we saw coming",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUt6SFQ4c1YxU2ttYTNDQlpuVGdjaHd0Tkpya01Sd3lEc2xFSi1Bd0JLV0kyal92RlAxR0FKcF9UODhseG45WWE2QWwzVWV5UzR5amt2Ylo0ZF9PRjJ0V1pwQlgxX3RCTWs4UEd6aEZieDZnbWN0dmFhOTdTWVppeGV2S3hZd1FFTVBNUmdYaUZlQ2E2bURoWHpiTjF1bjdlX3h6elJ4NkNGTjN0am51TUh2dDJJdnMzS0hn?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "Electrek",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "Rivian 也因我們看到的「軟體問題」而暫停了高科技電輔車 (e-Bike)的交付",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian spinoff Also pauses e-bike deliveries over battery and software bugs",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDFQUDhjSzh3clgyTXVtS1o4Q2hKWUpPNnd1RmptUnp1LWxrS0tNVm1GMmVnQUhENVc4cG1mcTd0MHdwTW5hUmEtVTdab01yU3JuZFFvNWxZaVdaZEtQQjlfb0VWa2lKQWpnSEdULXJ4YVB5cmpna294dG1xSnczNWVfVl9nOXF2UVpKMUNoUTc2ajBkVjBEenRWYXJ4NFBET205eFowY1B0R3BKa1YwU2NYZ1NHTWlN?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "The Verge",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "Rivian 衍生性商品也因電池和軟體錯誤而暫停電輔車 (e-Bike)交付",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian Spinoff ALSO Pauses TM-B E-Bike Shipments to Fix Charging Issues",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUo1TmhKenFJVkxocGRoMUJSaHp3Sl9NSkxUcFRRNmlBR1k3azZOOGJjN0tRZk5iSlFvS0NJLU9KeWw5SDBZYmdwVFFRSWx1VjZUT05LcERsdmo2YjZiM1pyUWp6cS14eGFGVkFwMVpULXRxNVVZN1NCa3MtRlJrdllvaHZ1d1Via3RsQXhUVVdUcmpZRHdyVjJZNUx3aE1LUmdndmQ3Y3JZR280TnFhWkZ0OA?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "Electric Vehicles",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "expansion",
+      "lang": "en",
+      "title_zh": "Rivian 分拆公司也暫停 TM-B 電輔車 (e-Bike)出貨以解決充電問題",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian spin-off Also Halts TM-B Deliveries Again as Charging Software Glitches Bite",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwUEtyclJsa0FFWWRXaURDMlNFUjdnLTRaQlZDMVJ2OURHc19hWDhFbFhZSmJwanIwWWZmUGNBOGZiMWNpeDNxcXp5NDNPSXRiQVhCemFrVEp2Wnd4YjdpVDUtNjk2Y1JoZmFfMldlRUhmVkNOaHc?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "BigGo Finance",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "由於充電軟體故障，Rivian 衍生產品也再次停止 TM-B 交付",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "BON BAO AND YADEA BRING CHINESE STREET FOOD AND ELECTRIC MOPEDS TO LONDON’S SOUTH BANK THIS DECEMBER!",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQlV2YndKeWhiX2FHLTFpbFNpX2wxVlAwYXp3bjRBSkxTd3VRaktFcnZhYWl1ZmEzcFktUnFVRkpMZ3I1akRrcDZEMkljRVAxcE1IQ3NGVWFMZTBzVThQMl80dFREdF9nRjY4Uk5hdlo0d0lJc0NBMVRfR0ZncjVCSi1YTHBzbTMzOWtrdXNSRFBDenlVay1nT3ZJUjNsQzZxcXYyOE9Mc0JmTmJwS2RlTktXQ1FnZkpTeFczbEp0TXFxUTBIbkxZ?oc=5",
+      "date": "2026-11-18",
+      "summary": "",
+      "publisher": "Verge Magazine",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "safety",
+      "lang": "en",
+      "title_zh": "Bon BAO 和雅迪今年 12 月將中國街頭美食和電動輔助車帶到倫敦南岸！",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Lime to Participate in Upcoming Investor Conferences | Tue, 11/17/2026 - 08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzlCNWgtNGNuZHRycG92Qkh4WGtzVTNjVGlzQWxqZVQ4QmlPVU1pSElxVEhjREtxVXY4TVpkNVRWZTdzZGpCS3ZDdGY5QlBOWk94cGdKUmV3UjRNQWEyUk9zQjhoRmozbzdZTUFrUVQ2MDdGdk5IeHZDaDFOTWpxaUFTOFJfUG82eWJKZ3Nva2otR3NTeGg0THQ3T3ZZSkJ1ZktKREFobVo?oc=5",
+      "date": "2026-11-17",
+      "summary": "",
+      "publisher": "Li.me",
+      "source_id": "brand:lime",
+      "source_name": "Google News",
+      "brands": [
+        "lime"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "Lime 将参加即将召开的投资者会议 |星期二, 11/17/2026 - 08:00",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Niu Technologies: Mixed Read-Throughs From Q3 Performance And Q4 Outlook (Rating Downgrade)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDRWQV90LUM4RnZ5TlJIQXZxZ0ZLV3pPcThrb3Izby1fTkdQaVd6RTNrWWctMVp5bTdmamdyRU9yYXBPTE1UZGZVS2dORnBKMXZlRXZNR3FxVlZ0WUxmTHRINmxDMUpCLUl1SGF4aEJpMG82ZzFfNFhpalhsYnBPbUdJeTZDUnVqZEtCUGF0LURfb1pBcFR1bVJGd252clc3TVRKNzd5czBwaEtob2RhbVQ4bk9GSVNyM24zZDJRTQ?oc=5",
+      "date": "2026-11-17",
+      "summary": "",
+      "publisher": "Seeking Alpha",
+      "source_id": "brand:niu",
+      "source_name": "Google News",
+      "brands": [
+        "niu"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "小牛科技：对第三季度业绩和第四季度展望的解读不一（评级下调）",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "YADEA Unveils New GT80 Electric Motorcycle",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92cE10bWtlX2VBNC02YjFKTEpJYzczTmE1Um9vVlcwMmY4cjc0ckN2QVZNenNtY19kU0hFUUFhTTE4UHg2Z29zZlJJUVIzUXlHdWJ1eW14U1hSZkJyZEtkUFNfLW5NWjFzbGNyMjQ0RHBIMmE3?oc=5",
+      "date": "2026-11-17",
+      "summary": "",
+      "publisher": "MEXICONOW",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "product",
+      "lang": "en",
+      "title_zh": "雅迪推出新款GT80电动摩托车",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Niu Technologies Announces Unaudited Third Quarter 2026 Financial Results",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekYxVVgxZUdBVFEwRnFaYzVqVGY3STRWVUxQenh2OGJWd1d0Z19SS2ExYmZwVjh1bEwwNGFuMzBmYl9lT0hqc2FDZ3Q3cjRDcUhpbGxfbDBMVDcyUmZTUGh2OXpYT0I1YUhuSUtsM2hpLVBzMEFYR3dTdWhYYUlMdlJTNjFKV3RfRHhvSzVSRnM3dTBPdkJHOFQ5aTFhUndIN1Ezc19LZklRN2s?oc=5",
+      "date": "2026-11-16",
+      "summary": "",
+      "publisher": "Yahoo Finance",
+      "source_id": "brand:niu",
+      "source_name": "Google News",
+      "brands": [
+        "niu"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "小牛科技公布未经审计的2026年第三季度财务业绩",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Earnings call transcript: Niu Technologies posts Q3 2026 revenue beat, EPS miss",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOG8tMjlTVlpfb2JsWFcyS2MyeFc4VjRWLTNlUXVhTFFwNDNFb1cxQV9CSXFPSlA5TXFzdmJjUm9CYWVGaDNYa1pMTWlPM3hCMTAzQVpBcEFpR0xaa3ZVSng4VnlZZVJ4dHR5YzhkampNSG96OXY5c2F2WHZDNzBVUGZZTWNwX1Jwb04zREUtU1EtZkxqZEJlcjJ4OEc5TWpOejJ3TUc4ekRXcUJpSEZnTkxEeXA5YVd0VC11Yk5SRTRfSjdhWHlKZVJDdEhrdw?oc=5",
+      "date": "2026-11-16",
+      "summary": "",
+      "publisher": "Investing.com",
+      "source_id": "brand:niu",
+      "source_name": "Google News",
+      "brands": [
+        "niu"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "財報電話會議紀錄：小牛科技公佈 2026 年第三季營收超出預期，每股盈餘低於預期",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "What's Going On With Niu Technologies Stock Monday? - Niu Techs (NASDAQ:NIU)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWW1SWHg5cXZKUmttY3lnT0dDcjBVdTdjUEJJT0VPMFphMHBWWGcwQzhaSHAwNWI5cFkyZFQwNmlsY0p4SmxRb0NLbVc2cE1aLWFEbzRsSnNiM0luZHV4anpXaEhnTHZSNGFCazZVWGJncnI3eXR2VF9teWY3dGZRalV1c2JDelpCRVBDM1NNSlFFTVBBQU96eU04eXItVndLRENhYnRULVdFUXF6YUlLbnpDeFV6NnhUeTVYUU92UkkxX2tYMVE?oc=5",
+      "date": "2026-11-16",
+      "summary": "",
+      "publisher": "Benzinga",
+      "source_id": "brand:niu",
+      "source_name": "Google News",
+      "brands": [
+        "niu"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "週一小牛科技的股票怎麼樣？- 小牛科技（納斯達克股票代碼：NIU）",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Niu Technologies reports RMB1.7bn Q3 revenue",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1lIV05FcW9sak9fN1NpbmRWbjlBTUdrQjBfYXJsRFlxMDBrS0c3cnFrbW95N25lM004N0xyQl9PSUNlcVptdXpENlRsY3hfSHF0UUowdlVxRDdBa3ROdTUzZFhYMGZwR0NCM013UEF6MUstOTE2dmV5NEpYQjBiaUhRelJkcW9zcFlLWUg5OUkwNzBGRWQxZXhaMmRMLVJtWFBDNHhONA?oc=5",
+      "date": "2026-11-16",
+      "summary": "",
+      "publisher": "grafa.com",
+      "source_id": "brand:niu",
+      "source_name": "Google News",
+      "brands": [
+        "niu"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "小牛科技公佈第三季營收 17 億元人民幣",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "NIU: Higher sales volume could not offset weaker unit revenue and margins, resulting in a Q3 loss",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNY0FCN2VhMG9jUnViV181YkxMVDEyZXRJV19CUC1QVzhuQjZXZ05BbjI0d1FDVGpWQkJhMTAwX0VoZTV5ckZlc2R1WldLSFlJZmFNbndLczdrUHBIS3AtZmJBWkFGLU5QYWZFTHB3aE9YeEFodHdsRFIyWFJEMDlhclhnSTZpSWRKTFpjTWMwSlp6YjdEYlZDN1g5ZGp3d09pelQ5aDlURUFuQ0t6ZWEyWjluZ2lMRm5yazI3SVkzSE1LOF9tZVhYSXJ3MV9KSmFNWnQwR3hCTGw1SG5sWDhZQllLRFMzNExSTm10MHdJVFFRWDNueUYtWXdTb1hmZ0lxTEl6c3d0V1l4Zw?oc=5",
+      "date": "2026-11-16",
+      "summary": "",
+      "publisher": "TradingView",
+      "source_id": "brand:niu",
+      "source_name": "Google News",
+      "brands": [
+        "niu"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "小牛電動：銷量增加無法抵銷單位營收和利潤率下降，導致第三季虧損",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Rivian's spinoff thinks America's $51,000 average car price creates an opening for e-bikes",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTm9mdGI0OHgxU3J6YW5BNENVVGhMMnBtN05YNm1zTDdRd211OUc2QjBMSWlyTFdoM19idVN4SkRHbXlDRWZKam5hczl3WDFrV1hTY1o3eVM5TUJ2SGlJUXRuY2FLN3pCM2dGcUFCUEdQOUV5dWc?oc=5",
+      "date": "2026-11-14",
+      "summary": "",
+      "publisher": "Business Insider",
+      "source_id": "brand:also",
+      "source_name": "Google News",
+      "brands": [
+        "also"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "Rivian 的子公司認為美國 51,000 美元的平均汽車價格為電輔車 (e-Bike)創造了機會",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "Why is Yadea stock sliding today? By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON05NODdyeDJMZC1jVWFZZHJzREZGdVpvM1lhdTZlalRqZmowY0F6VE13VjA0ZnhOaGRYbTZZNGRhS09ETFNuR01Pa3pKTFFyUnRxc1k4RjlWRDNSc0pOZmJQZ3ZSVkdhekllUmwyU2ltMk54aHJYV1VDbFk1RldCbHlQNWxZVFBsMDlUZ0ZWeDNVc29ZM2NWXw?oc=5",
+      "date": "2026-11-12",
+      "summary": "",
+      "publisher": "Investing.com UK",
+      "source_id": "brand:yadea",
+      "source_name": "Google News",
+      "brands": [
+        "yadea"
+      ],
+      "event_type": "finance",
+      "lang": "en",
+      "title_zh": "為什麼雅迪股價今天下跌？由 Investing.com 提供",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "VanMoof adds free range-aware navigation to its app",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcks0cVhGSU5XTk9MY0FsLUhadW56MHFKMFpsQ1hZUlZSN2x6eEhlTzIzUnRmMDFuM0xXQ090UFJZYUhPMnljOTdvaGdSUlBRaGF3SHV6dnRQcVRqQzA0eWxPOXo4WGpaTklxRDJuU1J4Y3lHUkoyblJyR0tYSFp1U1FrdmhZVllL?oc=5",
+      "date": "2026-11-11",
+      "summary": "",
+      "publisher": "Bike Europe",
+      "source_id": "brand:vanmoof",
+      "source_name": "Google News",
+      "brands": [
+        "vanmoof"
+      ],
+      "event_type": "other",
+      "lang": "en",
+      "title_zh": "VanMoof 在其應用程式中添加了免費的範圍感知導航",
+      "summary_zh": "",
+      "is_new": false
+    },
+    {
+      "title": "NIU Technologies (NIU.US) will release its financial report before the market opens on November 16.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdTX0c2bWZMS3M4M0xNQkJtZUxZNm1BbGRXbkNsZzNsaFNfN0hZTG9UOERZOXlKcHFWNTN1TG1HbFk4a2VhNFFhaGVzLWd3N1M4SEFIQm4xVFVMdHVhLW1NV1V2TTdkZmlBeU43SVN3eHFtQUVGLUxhbEljWXZkRW56M0J4TkpkX1RKZ0R0eFU4ZlkwMnYzTGlfT3FURjN1VUFGMG9sdDdFM3UxS2J5Qg?oc=5",
+      "date": "2026-11-10",
+      "summary": "",
+      "publisher": "Moomoo",
+      "source_id": "brand:niu",
+      "source_name": "Google News",
+      "brands": [
+        "niu"
+      ],
+      "event_type": "data",
+      "lang": "en",
+      "title_zh": "小牛电动 (NIU.US) 将于 11 月 16 日开盘前发布财务报告。",
+      "summary_zh": "",
+      "is_new": false
+    }
+  ]
+}

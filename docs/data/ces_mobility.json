@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-08",
-  "generated_at_utc": "2026-12-08T08:02:45+00:00",
-  "generated_at_cst": "2026-12-08 16:02 CST",
+  "date": "2026-12-09",
+  "generated_at_utc": "2026-12-09T07:28:43+00:00",
+  "generated_at_cst": "2026-12-09 15:28 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.94,
-  "total_directory_scanned": 4057,
+  "elapsed_sec": 11.79,
+  "total_directory_scanned": 4087,
   "counts": {
-    "total": 28,
+    "total": 29,
     "bicycle": 10,
-    "micromobility": 18,
-    "news_total": 10,
+    "micromobility": 19,
+    "news_total": 13,
     "by_subcategory": {
       "ebike_complete": 6,
       "bike_drive_kit": 2,
       "bike_tech_gear": 2,
       "emoto_offroad": 6,
       "escooter": 5,
-      "personal_mobility": 2,
+      "personal_mobility": 3,
       "mm_charging": 5
     }
   },
@@ -92,9 +92,9 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,057 家展商，篩選出 28 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,087 家展商，篩選出 29 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 10 家：涵蓋電助力自行車整車（6 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、CYPLORE 。",
-    "微型移動（Micro-mobility）共 18 家：涵蓋電摩與越野電車（6 家）、電動滑板車（5 家）、個人代步（2 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
+    "微型移動（Micro-mobility）共 19 家：涵蓋電摩與越野電車（6 家）、電動滑板車（5 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
   "exhibitors": [
     {
@@ -245,7 +245,7 @@
       "subcategory_color": "#9a3412",
       "description": "IMOTEK is a Taiwan-based sports-tech company specializing in AI-driven biomechanical analysis. We develop TEKFIT MANGO, a software-first motion coaching platform that turns a smartphone into a professional-grade sensor, making lab-grade running and cycling analysis accessible without proprietary hardware.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0014V00003Q1mBGQAZ",
-      "description_zh": "IMOTEK 是一家台灣運動科技公司，專門從事人工智慧驅動的生物力學分析。我们开发了 TEKFIT MANGO，这是一个软件优先的运动指导平台，可将智能手机转变为专业级传感器，无需专有硬件即可进行实验室级跑步和骑行分析。"
+      "description_zh": "IMOTEK 是一家台灣運動科技公司，專門從事人工智慧驅動的生物力學分析。我們開發了 TEKFIT MANGO，這是一個軟體優先的運動指導平台，可將智慧型手機轉變為專業級感測器，無需專有硬體即可進行實驗室級跑步和騎乘分析。"
     },
     {
       "id": "001Pp00002HnUQOIA3",
@@ -425,7 +425,7 @@
       "subcategory_color": "#0891b2",
       "description": "Founded in 2026, ONHILO is a smart personal mobility brand uniting people and techn ology. Through intuitive interaction, it aims to understand intent and extend human capability, making new possibilities feel natural. From daily journeys to spontaneous exploration, ONHILO empowers people to move freely and find joy in",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002JacPSIAZ",
-      "description_zh": "ONHILO成立於2026年，是一個將人與科技結合的智慧個人旅遊品牌。透過直觀的交互，它旨在理解意圖並擴展人類的能力，使新的可能性變得自然。從日常旅行到自發性探索，ONHILO 使人們能夠自由移動並在其中找到樂趣"
+      "description_zh": "ONHILO成立于2026年，是一个将人与技术结合起来的智能个人出行品牌。通过直观的交互，它旨在理解意图并扩展人类的能力，使新的可能性变得自然。從日常旅行到自發性探索，ONHILO 使人們能夠自由移動並在其中找到樂趣"
     },
     {
       "id": "0013A00001Qk0xFQAR",
@@ -440,7 +440,22 @@
       "subcategory_color": "#0891b2",
       "description": "CTD Technology Co., Ltd. providers of short-distance travel products and solutions. We specialize in the design, development and sales of intelligent hardware.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001Qk0xFQAR",
-      "description_zh": "CTD科技有限公司短程出行產品及解決方案供應商。我們專注於智慧硬體的設計、開發和銷售。"
+      "description_zh": "CTD科技有限公司短程出行產品及解決方案供應商。我们专注于智能硬件的设计、开发和销售。"
+    },
+    {
+      "id": "001Pp00001v7ks2IAA",
+      "name": "Shenzhen Xcanbot Co., Ltd.",
+      "booth": "55129",
+      "hall": "X",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "subcategory_icon": "⚡",
+      "subcategory_color": "#0891b2",
+      "description": "XCANBOT is a robotics company building smart personal mobility vehicles. Its award-winning flagship, Mate X, pairs 360° multi-sensor perception with assisted navigation, helping riders move confidently through everyday spaces while always staying in control.",
+      "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001v7ks2IAA",
+      "description_zh": "XCANBOT 是一家製造智慧個人移動車輛的機器人公司。其屡获殊荣的旗舰产品 Mate X 将 360° 多传感器感知与辅助导航相结合，帮助骑手在日常空间中自信地移动，同时始终保持控制。"
     },
     {
       "id": "001Pp000004Ht11IAC",
@@ -455,7 +470,7 @@
       "subcategory_color": "#7c3aed",
       "description": "EcoG is catalyzing the fast charging infrastructure for electric vehicles into a professionalized market. With its reference designs, charge controllers and control software, EcoG is already market leader with a market share of 15% and setting the Standard for DC Fast Charging.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp000004Ht11IAC",
-      "description_zh": "EcoG 正在推動電動車快速充電基礎設施進入專業化市場。憑藉其參考設計、充電控制器和控制軟體，EcoG 已成為市場領導者，佔據 15% 的市場份額，並制定了直流快速充電標準。"
+      "description_zh": "EcoG 正在推动电动汽车快速充电基础设施进入专业化市场。凭借其参考设计、充电控制器和控制软件，EcoG 已成为市场领导者，占据 15% 的市场份额，并制定了直流快速充电标准。"
     },
     {
       "id": "001Pp00000yuvxCIAQ",
@@ -470,7 +485,7 @@
       "subcategory_color": "#7c3aed",
       "description": "Flashpoint Safety Systems develops advanced early-warning and fire mitigation technologies for lithium-ion battery safety. By detecting battery electrolyte off-gassing before smoke or flames, Flashpoint helps protect people, property, and infrastructure across energy storage, micromobility, consumer devices, and indust",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00000yuvxCIAQ",
-      "description_zh": "Flashpoint Safety Systems 開發先進的預警和火災緩解技術，以確保鋰離子電池的安全。透過在冒煙或起火之前檢測電池電解質排氣，Flashpoint 有助於保護能源儲存、微移動、消費設備和工業領域的人員、財產和基礎設施"
+      "description_zh": "Flashpoint Safety Systems 开发先进的预警和火灾缓解技术，以确保锂离子电池的安全。通过在冒烟或起火之前检测电池电解质排气，Flashpoint 有助于保护能源存储、微移动、消费设备和工业领域的人员、财产和基础设施"
     },
     {
       "id": "001Pp00002SGCQfIAP",
@@ -520,6 +535,28 @@
   ],
   "news": [
     {
+      "title": "Grab Segway's Myon smart e-bike with $400 Xmas savings at $1,600, or other EVs at up to 55% off",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ3Q1dEJ6Nk9iT1JZTHVGR3hfbkNzNUpGUjFmUjU2VElSN0hEeDZ2cFZaSmcta3ROOVlBQ19IMHdBYmpGdHp4VV95T1RITzlrdGxSd0g0U3V0WDN1VFphT0V4bHRwand3MUtqMm9UYzl0SlBlbDB2cnlHNm90SlE5bg?oc=5",
+      "date": "2026-12-09",
+      "publisher": "9to5Toys",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "購買 Segway 的 Myon 智慧電輔車 (e-Bike)，聖誕節可節省 400 美元，僅需 1,600 美元；購買其他電輔車 (e-Bike)可享受高達 55% 的折扣"
+    },
+    {
+      "title": "TDK brings Physical AI to life at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRWZRUmJrOGw5THM4RkpuQXNUMHZkX2pXaDRXYjB0d253RnAzWFdxZmFpOXhxYXhSRnY3M3JrQVZ0UVBXRU1GRmwxNmlIRGl0cVNZdFdsRGZTQmdPR1NTZC15VnhVNUxG?oc=5",
+      "date": "2026-12-08",
+      "publisher": "TDK Corporation",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "TDK 在 CES 2027 上將實體 AI 變為現實"
+    },
+    {
       "title": "Fresh Off Its IFA 2026 Accessibility Win, Xcanbot Brings Its Full Mate Family of Smart Mobility Robots to CES 2027",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMjIxRGtSOHlRWV9QN2lMdDNuM0o0TVhYN3dOZnhGQ3pYM0ttMDdpQ3pCSGltUElkMEJCbHJ5MkNJeE85WmpmWm0xWUpPWmlUMFAwRzhkS1VDOWNjakQ1ZEtpbkNhdTR2WXVwMjRYWlczcnd2b2ViRTMyeEx1cDhqWWU5Tm1STmxJQ09Ocm9CTUlxeGM1UFBFbWZCVEFQc19YdThfeWZ5WmNRUVVJRDZ3VWotV2JRajJEUDY1dmFTN1dzQnN3S1FhM2phbjN0TXVWdUNlZFpvblM4N043a0x1VEFEcDUxTXM4dV81NXpmcHUxZWc3YXIzdnQ1bnF0cEJUMkE3dW5pQ2FJLU1ac1lUbVBqZ3dSZ9IBmwJBVV95cUxOaEFqZDFmWXpkaXhha054M19lN29oVHFvUFdqUTQ5a0RVNlZybGhSLXQ2cm94V0g3bjR5cVAxMnZLdnNlQ3ZEZWw4RldUVDF5SkFNUzY3TjMxVmNQS000RUN5b0RyNmNEUW9GWndoekFISXdENXIxeEFEYi1SR0xpZ0p3em50al9hVkVtVk9ZN19YakxRT3Z3TDBKV3lDN3hTbG9HWlhWYjduVm9qZ191Xy05R2NKRWFpWFkyd3JnYnFKelJRQ1M0ZmstSks4THNEM05mWThOUjRtQllkbkRiUHV1N3cyd0kzbUNIVERHaTB3R2RGZS16TnlPWlRKQVBVUkF2UHJHYTNJZ3RwcTN3RVlWQ0UwUFNpTnV3?oc=5",
       "date": "2026-11-16",
@@ -528,7 +565,18 @@
       "domain_zh": "微型移動",
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
-      "title_zh": "Xcanbot 剛在 IFA 2026 無障礙領域獲勝，攜全 Mate 系列智慧移動機器人亮相 CES 2027"
+      "title_zh": "Xcanbot 剛剛在 IFA 2026 無障礙領域獲勝，將其全系列智慧移動機器人帶到 CES 2027"
+    },
+    {
+      "title": "Segway Xyber Is a Spicy Off-Road e-Bike That Can Go 0-20mph in 2.7 Seconds",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BcjI1MEJhdFRJQnRJc014UzF0Ykc5cnhPRlVUOHM4SkZXbGthU216aGl5RHBUMGhsZFhuUDJnX2tuUXpKTVpQeVBRUi1RRFFkVW9OdXU5MHFlSHBsVEJiaVdLa3JFRDFZN1E?oc=5",
+      "date": "2026-11-13",
+      "publisher": "Man of Many",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Segway Xyber 是一款強勁的越野電輔車 (e-Bike)，可在 2.7 秒內從 0 加速到 20 英里/小時"
     },
     {
       "title": "Best of CES 2027: LG’s transparent OLED, wallpaper TV, and record-fast gaming monitor",
