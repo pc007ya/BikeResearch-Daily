@@ -1,4 +1,4 @@
-"""RSS + polite HTML crawler for the 10 target cycling intelligence sources."""
+"""RSS + polite HTML crawler for the 12 target cycling intelligence sources."""
 
 from __future__ import annotations
 
@@ -96,6 +96,22 @@ SOURCES: list[dict[str, str]] = [
         "feed_url": "https://www.bicyclecluster.com/sitemap-news.xml",
         "lang": "en",
         "focus": "B2B 自行車供應鏈・展會趨勢・OEM/ODM 與產業公開新聞",
+    },
+    {
+        "id": "mtb_guides",
+        "name": "MTB Guides",
+        "url": "https://mtb-guides.com/",
+        "feed_url": "https://mtb-guides.com/feed/",
+        "lang": "en",
+        "focus": "全球 MTB 林道指南・雪場 Bike Park 轉型與越野攻略",
+    },
+    {
+        "id": "ride_mtb",
+        "name": "Ride MTB",
+        "url": "https://www.ride-mtb.com/",
+        "feed_url": "https://www.ride-mtb.com/en/news",
+        "lang": "en",
+        "focus": "瑞士阿爾卑斯權威 MTB 媒體・下坡賽事・林道與產業評論",
     },
 ]
 
@@ -567,6 +583,59 @@ def _fetch_bicycle_cluster(source: dict[str, str], max_items: int = 12) -> list[
     return items
 
 
+def _fetch_ride_mtb(source: dict[str, str], max_items: int = 15) -> list[dict[str, Any]]:
+    """Fetch English MTB news cards from https://www.ride-mtb.com/en/news."""
+    resp = requests.get(source["feed_url"], headers=HEADERS, timeout=18)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    seen: set[str] = set()
+    items: list[dict[str, Any]] = []
+    now_iso = datetime.now(timezone.utc).isoformat()
+    for a in soup.find_all("a", href=True):
+        href = str(a["href"]).strip()
+        if "/en/news/" not in href or len(href) <= 12:
+            continue
+        full_url = urljoin("https://www.ride-mtb.com", href).split("?")[0].rstrip("/")
+        if full_url in seen:
+            continue
+        heading = a.find(["h1", "h2", "h3", "h4"])
+        raw_title = heading.get_text(" ", strip=True) if heading else a.get_text(" ", strip=True)
+        title = html.unescape(re.sub(r"\s+", " ", raw_title)).strip()
+        if len(title) < 12 or "subscription voucher" in title.lower():
+            continue
+        seen.add(full_url)
+        p_el = a.find("p")
+        summary = html.unescape(re.sub(r"\s+", " ", p_el.get_text(" ", strip=True)))[:400] if p_el else ""
+        img_el = a.find("img")
+        hero = ""
+        if img_el:
+            cand = str(img_el.get("src") or img_el.get("data-src") or "").strip()
+            if cand and not any(b in cand.lower() for b in BAD_IMG_PATTERNS):
+                hero = urljoin("https://www.ride-mtb.com", cand)
+        items.append(
+            {
+                "id": f"{source['id']}_{len(items):02d}",
+                "source_id": source["id"],
+                "source_name": source["name"],
+                "source_url": source["url"],
+                "source_lang": source["lang"],
+                "title": title[:180],
+                "url": full_url,
+                "published_at": now_iso,
+                "author": "Ride MTB",
+                "categories": ["Mountain Bike"],
+                "summary_raw": summary,
+                "full_text": f"{title} {summary}".strip(),
+                "content_html": "",
+                "images": [hero] if hero else [],
+                "hero_image": hero,
+            }
+        )
+        if len(items) >= max_items:
+            break
+    return items
+
+
 def fetch_source_feed(source: dict[str, str], max_items: int = 25) -> dict[str, Any]:
     """Fetch and normalize items from a single RSS feed (or custom HTML/JSON parser)."""
     started = time.time()
@@ -586,6 +655,8 @@ def fetch_source_feed(source: dict[str, str], max_items: int = 25) -> dict[str, 
             result["items"] = _fetch_flow_mtb(source, max_items=max_items)
         elif source["id"] == "bicycle_cluster":
             result["items"] = _fetch_bicycle_cluster(source, max_items=max_items)
+        elif source["id"] == "ride_mtb":
+            result["items"] = _fetch_ride_mtb(source, max_items=max_items)
         else:
             resp = requests.get(source["feed_url"], headers=HEADERS, timeout=18)
             resp.raise_for_status()

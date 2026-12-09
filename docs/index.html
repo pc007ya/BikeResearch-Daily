@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>全球自行車每日中文情報站 — 追蹤品牌、焦點、趨勢及熱門話題</title>
-  <meta name="description" content="全球自行車每日中文情報站：追蹤品牌、焦點、趨勢及熱門話題。每日自動爬取 Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike、Bicycle Cluster 十大媒體，統一翻譯為繁體中文並建構整車 3D 逆向模型，所有歷史資料永久保留。" />
+  <meta name="description" content="全球自行車每日中文情報站：追蹤品牌、焦點、趨勢及熱門話題。每日自動爬取 Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike、Bicycle Cluster、MTB Guides、Ride MTB 十二大媒體，統一翻譯為繁體中文並建構整車 3D 逆向模型，所有歷史資料永久保留。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3.0.1" />
+  <link rel="stylesheet" href="styles.css?v=3.1.0" />
   <script type="importmap">
     {
       "imports": {
@@ -23,6 +23,7 @@
     if (window.location.hash.startsWith("#sales")) document.body.dataset.page = "sales";
     else if (window.location.hash.startsWith("#seo")) document.body.dataset.page = "seo";
     else if (window.location.hash.startsWith("#demandmap")) document.body.dataset.page = "demandmap";
+    else if (window.location.hash.startsWith("#climate-mtb")) document.body.dataset.page = "climate-mtb";
     else if (window.location.hash.startsWith("#mm-daily")) document.body.dataset.page = "mm-daily";
     else if (window.location.hash.startsWith("#micromobility")) document.body.dataset.page = "micromobility";
     else if (window.location.hash.startsWith("#history")) document.body.dataset.page = "history";
@@ -33,7 +34,7 @@
         <nav class="top-page-tabs" id="top-page-tabs" aria-label="頂層分頁切換">
           <button class="top-page-tab active" data-page="daily">
             <span class="tab-dot"></span>每日情報與 3D 實驗室
-            <span class="tab-sub">十大媒體・配件佔比・3D 逆向</span>
+            <span class="tab-sub">十二大媒體・配件佔比・3D 逆向</span>
           </button>
           <button class="top-page-tab" data-page="sales">
             <span class="tab-dot sales"></span>全球銷售樞紐與地圖分析
@@ -46,6 +47,10 @@
           <button class="top-page-tab" data-page="demandmap">
             <span class="tab-dot demandmap"></span>DemandMap 需求地圖
             <span class="tab-sub">世界熱力圖・Key Spec・AI 洞察</span>
+          </button>
+          <button class="top-page-tab" data-page="climate-mtb">
+            <span class="tab-dot climate-mtb"></span>暖化雪場×下坡車
+            <span class="tab-sub">暖化敏感分析・日歐美商業模式</span>
           </button>
           <button class="top-page-tab" data-page="micromobility">
             <span class="tab-dot micromobility"></span>微型移動 SEO 趨勢
@@ -109,6 +114,14 @@
           <a href="#dm-trend-anchor">30 日搜尋走勢</a>
           <a href="#dm-spec-anchor">分類佔比與 Key Spec</a>
           <a href="#dm-insights-anchor">AI 市場洞察</a>
+        </nav>
+      </div>
+      <div class="masthead-controls climate-mtb-only hidden" id="climate-mtb-masthead-controls">
+        <nav class="nav-links" aria-label="暖化雪場×下坡車導覽">
+          <a href="#cm-sim-anchor">升溫敏感度模擬器</a>
+          <a href="#cm-keywords-anchor">六國關鍵字消長</a>
+          <a href="#cm-models-anchor">日歐美商業模式</a>
+          <a href="#cm-sources-anchor">核心文獻與報導</a>
         </nav>
       </div>
       <div class="masthead-controls micromobility-only hidden" id="micromobility-masthead-controls">
@@ -286,7 +299,7 @@
           <div class="filter-bar" id="article-filters">
             <input type="search" id="filter-search" class="filter-input" placeholder="搜尋中文標題、品牌、車款或賽事..." />
             <select id="filter-source" class="filter-select">
-              <option value="all">全部 10 大媒體</option>
+              <option value="all">全部 12 大媒體</option>
               <option value="bikerumor">Bikerumor（英文轉繁中）</option>
               <option value="pinkbike">Pinkbike（英文轉繁中）</option>
               <option value="cyclingnews">Cyclingnews（英文轉繁中）</option>
@@ -297,6 +310,8 @@
               <option value="tour_magazin">TOUR Magazin（英文轉繁中）</option>
               <option value="flow_mtb">Flow Mountain Bike（英文轉繁中）</option>
               <option value="bicycle_cluster">Bicycle Cluster（B2B 供應鏈公開新聞）</option>
+              <option value="mtb_guides">MTB Guides（全球林道與雪場 Bike Park）</option>
+              <option value="ride_mtb">Ride MTB（瑞士阿爾卑斯 MTB 雜誌）</option>
             </select>
             <select id="filter-bucket" class="filter-select">
               <option value="all">全部類別</option>
@@ -325,6 +340,8 @@
   <main class="container seo-only hidden" id="page-seo" aria-label="全球 SEO 關鍵字趨勢分析"></main>
 
   <main class="container demandmap-only hidden" id="page-demandmap" aria-label="DemandMap 產業需求地圖與關鍵字規格分析"></main>
+
+  <main class="container climate-mtb-only hidden" id="page-climate-mtb" aria-label="暖化雪場與下坡車關鍵字消長敏感分析"></main>
 
   <main class="container micromobility-only hidden" id="page-micromobility" aria-label="微型移動 SEO 關鍵字趨勢分析"></main>
 
@@ -355,17 +372,19 @@
   <footer class="site-footer">
     <div class="container site-footer-inner daily-only" id="footer-daily">
       <div class="footer-sources-row">
-        <strong>每日情報十大資料來源標註：</strong>
-        <a href="https://bikerumor.com/" target="_blank" rel="noopener">Bikerumor (bikerumor.com)</a>
-        <a href="https://www.pinkbike.com/" target="_blank" rel="noopener">Pinkbike (pinkbike.com)</a>
-        <a href="https://www.cyclingnews.com/" target="_blank" rel="noopener">Cyclingnews (cyclingnews.com)</a>
-        <a href="https://www.emtb-news.de/news/" target="_blank" rel="noopener">eMTB-News.de (emtb-news.de)</a>
-        <a href="https://ebike-mtb.com/en/" target="_blank" rel="noopener">E-MOUNTAINBIKE (ebike-mtb.com)</a>
-        <a href="https://road.cc/" target="_blank" rel="noopener">road.cc (road.cc)</a>
-        <a href="https://www.biketo.com/" target="_blank" rel="noopener">美騎網 Biketo (biketo.com)</a>
-        <a href="https://www.tour-magazin.de/en/" target="_blank" rel="noopener">TOUR Magazin (tour-magazin.de/en)</a>
-        <a href="https://flowmountainbike.com/" target="_blank" rel="noopener">Flow Mountain Bike (flowmountainbike.com)</a>
-        <a href="https://www.bicyclecluster.com/analytics" target="_blank" rel="noopener">Bicycle Cluster (bicyclecluster.com)</a>
+        <strong>每日情報十二大資料來源標註：</strong>
+        <a href="https://bikerumor.com/" target="_blank" rel="noopener">Bikerumor</a>
+        <a href="https://www.pinkbike.com/" target="_blank" rel="noopener">Pinkbike</a>
+        <a href="https://www.cyclingnews.com/" target="_blank" rel="noopener">Cyclingnews</a>
+        <a href="https://www.emtb-news.de/news/" target="_blank" rel="noopener">eMTB-News.de</a>
+        <a href="https://ebike-mtb.com/en/" target="_blank" rel="noopener">E-MOUNTAINBIKE</a>
+        <a href="https://road.cc/" target="_blank" rel="noopener">road.cc</a>
+        <a href="https://www.biketo.com/" target="_blank" rel="noopener">美騎網 Biketo</a>
+        <a href="https://www.tour-magazin.de/en/" target="_blank" rel="noopener">TOUR Magazin</a>
+        <a href="https://flowmountainbike.com/" target="_blank" rel="noopener">Flow Mountain Bike</a>
+        <a href="https://www.bicyclecluster.com/analytics" target="_blank" rel="noopener">Bicycle Cluster</a>
+        <a href="https://mtb-guides.com/" target="_blank" rel="noopener">MTB Guides</a>
+        <a href="https://www.ride-mtb.com/" target="_blank" rel="noopener">Ride MTB</a>
       </div>
       <div>
         全球自行車每日中文情報站 · 追蹤品牌、焦點、趨勢及熱門話題 · 每日 07:00 CST 自動更新並統一翻譯為繁體中文 · 歷史存檔永久保留 ·
@@ -449,10 +468,23 @@
         <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
     </div>
+    <div class="container site-footer-inner climate-mtb-only hidden" id="footer-climate-mtb">
+      <div class="footer-sources-row">
+        <strong>暖化雪場×下坡車核心資料來源：</strong>
+        <a href="https://www.birkie.com/2026/01/over-1600-us-ski-resorts-have-been-abandoned-now-many-are-being-reborn-as-mtb-trails/" target="_blank" rel="noopener">American Birkebeiner (2026)</a>
+        <a href="https://mtb-guides.com/is-mountain-biking-replacing-skiing/" target="_blank" rel="noopener">MTB Guides (2026)</a>
+        <a href="https://www.ride-mtb.com/" target="_blank" rel="noopener">Ride MTB</a>
+        <span>Google Autocomplete &amp; Wikimedia 六國即時消長數據</span>
+      </div>
+      <div>
+        天氣暖化：滑雪場轉型 vs Downhill 登山車關鍵字消長與敏感度分析 · 每日 07:00 CST 自動更新 ·
+        <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
     <div class="container site-footer-inner history-only hidden" id="footer-history">
       <div class="footer-sources-row">
         <strong>永久歷史資料庫收錄範圍：</strong>
-        <span>每日情報 JSON（十大媒體全中文）</span>
+        <span>每日情報 JSON（十二大媒體全中文）</span>
         <span>每日簡報 PPTX</span>
         <span>每週銷售市場快照</span>
         <span>每日自行車與微型移動 SEO／每日情報／每週五調研報告快照</span>
@@ -464,6 +496,6 @@
     </div>
   </footer>
 
-  <script type="module" src="app.js?v=3.0.1"></script>
+  <script type="module" src="app.js?v=3.1.0"></script>
 </body>
 </html>

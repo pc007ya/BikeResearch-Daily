@@ -30,19 +30,27 @@ class _FakeResp:
 class HistoryAndNineSourcesTests(unittest.TestCase):
     def test_nine_sources_configured(self):
         ids = [s["id"] for s in SOURCES]
-        self.assertEqual(len(SOURCES), 10)
+        self.assertEqual(len(SOURCES), 12)
         self.assertIn("tour_magazin", ids)
         self.assertIn("flow_mtb", ids)
         self.assertIn("bicycle_cluster", ids)
+        self.assertIn("mtb_guides", ids)
+        self.assertIn("ride_mtb", ids)
         tour = next(s for s in SOURCES if s["id"] == "tour_magazin")
         flow = next(s for s in SOURCES if s["id"] == "flow_mtb")
         bc = next(s for s in SOURCES if s["id"] == "bicycle_cluster")
+        mg = next(s for s in SOURCES if s["id"] == "mtb_guides")
+        rm = next(s for s in SOURCES if s["id"] == "ride_mtb")
         self.assertEqual(tour["url"], "https://www.tour-magazin.de/en/")
         self.assertEqual(flow["url"], "https://flowmountainbike.com/")
         self.assertEqual(bc["url"], "https://www.bicyclecluster.com/analytics")
+        self.assertEqual(mg["url"], "https://mtb-guides.com/")
+        self.assertEqual(rm["url"], "https://www.ride-mtb.com/")
         self.assertIn("TOUR Magazin", ALL_SOURCES_SHORT)
         self.assertIn("Flow Mountain Bike", ALL_SOURCES_SHORT)
         self.assertIn("Bicycle Cluster", ALL_SOURCES_SHORT)
+        self.assertIn("MTB Guides", ALL_SOURCES_SHORT)
+        self.assertIn("Ride MTB", ALL_SOURCES_SHORT)
 
     def test_tour_magazin_next_data_parser(self):
         next_payload = {

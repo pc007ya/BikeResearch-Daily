@@ -197,6 +197,20 @@ class TestMicromobilitySeo(unittest.TestCase):
         ai = dm.get("ai_insights", {})
         self.assertTrue(ai.get("trends") and ai.get("gaps_opportunities") and ai.get("actions"))
 
+    def test_climate_ski_mtb_json(self):
+        cm_path = DOCS_DIR / "data" / "climate_ski_mtb.json"
+        self.assertTrue(cm_path.exists())
+        cm = json.loads(cm_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(cm.get("markets", [])), 6)
+        self.assertEqual(len(cm.get("asia_japan_cases", [])), 3)
+        self.assertEqual(len(cm.get("global_business_pillars", [])), 4)
+        ref_urls = [r["url"] for r in cm.get("primary_references", [])]
+        self.assertTrue(any("birkie.com" in u for u in ref_urls))
+        self.assertTrue(any("mtb-guides.com/is-mountain-biking-replacing-skiing" in u for u in ref_urls))
+        partner_srcs = {p["source"] for p in cm.get("partner_articles", [])}
+        self.assertIn("MTB Guides", partner_srcs)
+        self.assertIn("Ride MTB", partner_srcs)
+
 
 if __name__ == "__main__":
     unittest.main()

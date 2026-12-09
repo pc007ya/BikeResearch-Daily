@@ -27,7 +27,7 @@ C_BORDER = RGBColor(0xD5, 0xD0, 0xC5)
 
 FONT_ZH = "Microsoft JhengHei"
 ALL_SOURCES_SHORT = (
-    "Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike、Bicycle Cluster"
+    "Bikerumor、Pinkbike、Cyclingnews、eMTB-News.de、E-MOUNTAINBIKE、road.cc、美騎網 Biketo、TOUR Magazin、Flow Mountain Bike、Bicycle Cluster、MTB Guides、Ride MTB"
 )
 
 

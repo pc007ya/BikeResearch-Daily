@@ -372,6 +372,13 @@ def run_pipeline(
     except Exception as exc:
         print(f"   ! Warning: DemandMap refresh failed (non-fatal): {exc}", file=sys.stderr)
 
+    # Refresh Climate Warming x Ski Resort vs Downhill MTB sensitivity tracker
+    try:
+        from pipeline.climate_ski_mtb import run_climate_ski_mtb
+        run_climate_ski_mtb(docs_dir)
+    except Exception as exc:
+        print(f"   ! Warning: Climate Ski vs MTB refresh failed (non-fatal): {exc}", file=sys.stderr)
+
     # Every Friday (CST weekday == 4), automatically generate the Weekly SEO Hot-Search Research Report
     try:
         if now_cst.weekday() == 4:

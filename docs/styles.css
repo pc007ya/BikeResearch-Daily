@@ -67,43 +67,57 @@ input {
 body[data-page="daily"] .sales-only,
 body[data-page="daily"] .seo-only,
 body[data-page="daily"] .demandmap-only,
+body[data-page="daily"] .climate-mtb-only,
 body[data-page="daily"] .micromobility-only,
 body[data-page="daily"] .mm-daily-only,
 body[data-page="daily"] .history-only,
 body[data-page="sales"] .daily-only,
 body[data-page="sales"] .seo-only,
 body[data-page="sales"] .demandmap-only,
+body[data-page="sales"] .climate-mtb-only,
 body[data-page="sales"] .micromobility-only,
 body[data-page="sales"] .mm-daily-only,
 body[data-page="sales"] .history-only,
 body[data-page="seo"] .daily-only,
 body[data-page="seo"] .sales-only,
 body[data-page="seo"] .demandmap-only,
+body[data-page="seo"] .climate-mtb-only,
 body[data-page="seo"] .micromobility-only,
 body[data-page="seo"] .mm-daily-only,
 body[data-page="seo"] .history-only,
 body[data-page="demandmap"] .daily-only,
 body[data-page="demandmap"] .sales-only,
 body[data-page="demandmap"] .seo-only,
+body[data-page="demandmap"] .climate-mtb-only,
 body[data-page="demandmap"] .micromobility-only,
 body[data-page="demandmap"] .mm-daily-only,
 body[data-page="demandmap"] .history-only,
+body[data-page="climate-mtb"] .daily-only,
+body[data-page="climate-mtb"] .sales-only,
+body[data-page="climate-mtb"] .seo-only,
+body[data-page="climate-mtb"] .demandmap-only,
+body[data-page="climate-mtb"] .micromobility-only,
+body[data-page="climate-mtb"] .mm-daily-only,
+body[data-page="climate-mtb"] .history-only,
 body[data-page="micromobility"] .daily-only,
 body[data-page="micromobility"] .sales-only,
 body[data-page="micromobility"] .seo-only,
 body[data-page="micromobility"] .demandmap-only,
+body[data-page="micromobility"] .climate-mtb-only,
 body[data-page="micromobility"] .mm-daily-only,
 body[data-page="micromobility"] .history-only,
 body[data-page="mm-daily"] .daily-only,
 body[data-page="mm-daily"] .sales-only,
 body[data-page="mm-daily"] .seo-only,
 body[data-page="mm-daily"] .demandmap-only,
+body[data-page="mm-daily"] .climate-mtb-only,
 body[data-page="mm-daily"] .micromobility-only,
 body[data-page="mm-daily"] .history-only,
 body[data-page="history"] .daily-only,
 body[data-page="history"] .sales-only,
 body[data-page="history"] .seo-only,
 body[data-page="history"] .demandmap-only,
+body[data-page="history"] .climate-mtb-only,
 body[data-page="history"] .micromobility-only,
 body[data-page="history"] .mm-daily-only {
   display: none !important;
@@ -4765,6 +4779,163 @@ main {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================================
+   Climate Warming x Ski Resorts vs Downhill MTB Sensitivity Dashboard
+   ========================================================================= */
+.top-page-tab .tab-dot.climate-mtb {
+  background: #d97706;
+}
+
+.cm-sim-badge {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(217, 119, 6, 0.12);
+  color: #92400e;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cm-sim-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 12px 0 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+}
+
+.cm-ctrl-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.cm-ctrl-box input[type="range"] {
+  width: 100%;
+  accent-color: #c84b28;
+}
+
+.cm-range-ticks {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10.5px;
+  color: var(--ink-muted);
+}
+
+.cm-sim-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.cm-sim-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.cm-metric-box {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+}
+
+.cm-m-lbl {
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+.cm-m-val {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+.cm-m-sub {
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.cm-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.cm-case-card {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+}
+
+.cm-case-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(200, 75, 40, 0.1);
+  color: #9a3412;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.cm-case-card ul {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.cm-formula-grid,
+.cm-refs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.cm-formula-card,
+.cm-ref-card {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.cm-ref-card:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+}
+
+@media (max-width: 1024px) {
+  .cm-sim-controls,
+  .cm-sim-grid,
+  .cm-cases-grid,
+  .cm-formula-grid,
+  .cm-refs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 
 

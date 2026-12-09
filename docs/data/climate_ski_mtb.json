@@ -1,0 +1,980 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at_utc": "2026-12-09T06:50:07+00:00",
+  "generated_at_cst": "2026-12-09 14:50 CST",
+  "window_7d": "2026-12-03 ～ 2026-12-09",
+  "window_30d": "2026-11-10 ～ 2026-12-09",
+  "date_keys_30d": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "kpis": {
+    "avg_mtb_to_ski_ratio_pct": 73.9,
+    "abandoned_us_ski_resorts": "1,600+",
+    "leogang_growth_note": "1.6萬 → 27萬（16.8×）",
+    "whistler_summer_impact": "$3,800 萬美元"
+  },
+  "markets": [
+    {
+      "iso2": "US",
+      "name_zh": "美國（洛磯山／美東）",
+      "short_zh": "美國",
+      "region": "americas",
+      "altitude_profile": "中低海拔美東雪場高風險（全美逾 1,600 座廢棄雪場）",
+      "ski_seed": "ski resort",
+      "mtb_seed": "downhill mountain biking bike park",
+      "ski_score_7d": 72.1,
+      "mtb_score_7d": 59.9,
+      "ski_wow_pct": 6.5,
+      "mtb_wow_pct": 10.1,
+      "ski_wiki_7d": 677,
+      "mtb_wiki_7d": 220,
+      "ski_news_7d": 18,
+      "mtb_news_7d": 15,
+      "mtb_to_ski_ratio_pct": 83.1,
+      "daily_30d_ski": [
+        46,
+        50,
+        54,
+        43,
+        43,
+        50,
+        61,
+        66,
+        63,
+        75,
+        83,
+        50,
+        50,
+        50,
+        55,
+        53,
+        60,
+        63,
+        45,
+        63,
+        55,
+        64,
+        56,
+        75,
+        59,
+        54,
+        65,
+        61,
+        62,
+        2
+      ],
+      "daily_30d_mtb": [
+        33,
+        28,
+        31,
+        25,
+        24,
+        22,
+        30,
+        33,
+        33,
+        49,
+        29,
+        23,
+        35,
+        53,
+        47,
+        34,
+        23,
+        33,
+        43,
+        49,
+        70,
+        64,
+        56,
+        33,
+        39,
+        28,
+        32,
+        28,
+        65,
+        5
+      ],
+      "ski_keywords": [
+        "ski resort near me",
+        "ski resort colorado",
+        "ski resort north carolina",
+        "ski resort in utah",
+        "ski resort west virginia"
+      ],
+      "mtb_keywords": [],
+      "ski_keywords_zh": [
+        {
+          "q": "ski resort near me",
+          "zh": "我附近的滑雪場"
+        },
+        {
+          "q": "ski resort colorado",
+          "zh": "科羅拉多滑雪勝地"
+        },
+        {
+          "q": "ski resort north carolina",
+          "zh": "北卡羅來納州滑雪勝地"
+        },
+        {
+          "q": "ski resort in utah",
+          "zh": "猶他州的滑雪勝地"
+        },
+        {
+          "q": "ski resort west virginia",
+          "zh": "西維吉尼亞州滑雪勝地"
+        }
+      ],
+      "mtb_keywords_zh": []
+    },
+    {
+      "iso2": "CA",
+      "name_zh": "加拿大（Whistler／BC）",
+      "short_zh": "加拿大",
+      "region": "americas",
+      "altitude_profile": "全球下坡聖地標竿（Whistler 夏季產值 $3,800 萬美元）",
+      "ski_seed": "ski resort canada",
+      "mtb_seed": "whistler bike park downhill mtb",
+      "ski_score_7d": 81.7,
+      "mtb_score_7d": 50.3,
+      "ski_wow_pct": 24.2,
+      "mtb_wow_pct": 5.2,
+      "ski_wiki_7d": 1734,
+      "mtb_wiki_7d": 604,
+      "ski_news_7d": 20,
+      "mtb_news_7d": 3,
+      "mtb_to_ski_ratio_pct": 61.6,
+      "daily_30d_ski": [
+        50,
+        44,
+        43,
+        63,
+        44,
+        46,
+        56,
+        62,
+        76,
+        53,
+        79,
+        54,
+        48,
+        52,
+        43,
+        68,
+        42,
+        67,
+        44,
+        47,
+        69,
+        78,
+        64,
+        72,
+        73,
+        51,
+        50,
+        93,
+        76,
+        28
+      ],
+      "daily_30d_mtb": [
+        100,
+        60,
+        55,
+        40,
+        41,
+        46,
+        65,
+        50,
+        50,
+        44,
+        54,
+        36,
+        44,
+        43,
+        43,
+        46,
+        47,
+        48,
+        25,
+        39,
+        51,
+        56,
+        45,
+        76,
+        35,
+        36,
+        40,
+        46,
+        45,
+        0
+      ],
+      "ski_keywords": [
+        "ski resort canada jobs",
+        "ski resort canada map",
+        "ski resort canada whistler",
+        "ski resort canada banff",
+        "ski resort canada east coast"
+      ],
+      "mtb_keywords": [],
+      "ski_keywords_zh": [
+        {
+          "q": "ski resort canada jobs",
+          "zh": "加拿大滑雪場工作"
+        },
+        {
+          "q": "ski resort canada map",
+          "zh": "加拿大滑雪勝地的地圖"
+        },
+        {
+          "q": "ski resort canada whistler",
+          "zh": "加拿大惠斯勒滑雪場"
+        },
+        {
+          "q": "ski resort canada banff",
+          "zh": "加拿大班夫滑雪場"
+        },
+        {
+          "q": "ski resort canada east coast",
+          "zh": "加拿大東海岸滑雪場"
+        }
+      ],
+      "mtb_keywords_zh": []
+    },
+    {
+      "iso2": "DE",
+      "name_zh": "德語阿爾卑斯（德／奧／瑞）",
+      "short_zh": "德奧瑞",
+      "region": "europe",
+      "altitude_profile": "Leogang UCI 世界盃標竿（年搭纜車 1.6 萬→27 萬人次）",
+      "ski_seed": "skigebiet",
+      "mtb_seed": "bikepark downhill mtb",
+      "ski_score_7d": 59.6,
+      "mtb_score_7d": 45.7,
+      "ski_wow_pct": 1.5,
+      "mtb_wow_pct": 42.4,
+      "ski_wiki_7d": 44,
+      "mtb_wiki_7d": 119,
+      "ski_news_7d": 23,
+      "mtb_news_7d": 8,
+      "mtb_to_ski_ratio_pct": 76.7,
+      "daily_30d_ski": [
+        19,
+        19,
+        5,
+        5,
+        32,
+        23,
+        24,
+        28,
+        51,
+        47,
+        26,
+        31,
+        63,
+        51,
+        50,
+        45,
+        42,
+        58,
+        78,
+        42,
+        26,
+        56,
+        36,
+        51,
+        58,
+        65,
+        82,
+        36,
+        15,
+        12
+      ],
+      "daily_30d_mtb": [
+        50,
+        22,
+        35,
+        24,
+        19,
+        17,
+        24,
+        26,
+        48,
+        39,
+        28,
+        30,
+        24,
+        52,
+        17,
+        32,
+        22,
+        33,
+        20,
+        7,
+        19,
+        24,
+        20,
+        54,
+        65,
+        40,
+        59,
+        46,
+        32,
+        0
+      ],
+      "ski_keywords": [
+        "skigebiet sölden",
+        "skigebiet willingen",
+        "skigebiet balderschwang",
+        "skigebiet wilder kaiser",
+        "skigebiet sudelfeld"
+      ],
+      "mtb_keywords": [],
+      "ski_keywords_zh": [
+        {
+          "q": "skigebiet sölden",
+          "zh": "索爾登滑雪區"
+        },
+        {
+          "q": "skigebiet willingen",
+          "zh": "斯基格比特維林"
+        },
+        {
+          "q": "skigebiet balderschwang",
+          "zh": "斯基格比特巴爾德施旺"
+        },
+        {
+          "q": "skigebiet wilder kaiser",
+          "zh": "斯基格比特·懷爾德·凱撒"
+        },
+        {
+          "q": "skigebiet sudelfeld",
+          "zh": "斯基格比特蘇德爾費爾德"
+        }
+      ],
+      "mtb_keywords_zh": []
+    },
+    {
+      "iso2": "FR",
+      "name_zh": "法國阿爾卑斯（太陽門／Les Gets）",
+      "short_zh": "法國",
+      "region": "europe",
+      "altitude_profile": "太陽門跨區聯票 5 座園區 128km（日票 €36／季票 €394）",
+      "ski_seed": "station de ski",
+      "mtb_seed": "bikepark vtt descente",
+      "ski_score_7d": 32.2,
+      "mtb_score_7d": 27.5,
+      "ski_wow_pct": 76.9,
+      "mtb_wow_pct": -2.8,
+      "ski_wiki_7d": 0,
+      "mtb_wiki_7d": 30,
+      "ski_news_7d": 23,
+      "mtb_news_7d": 2,
+      "mtb_to_ski_ratio_pct": 85.4,
+      "daily_30d_ski": [
+        10,
+        0,
+        5,
+        10,
+        0,
+        0,
+        10,
+        10,
+        5,
+        0,
+        5,
+        15,
+        10,
+        0,
+        5,
+        10,
+        5,
+        5,
+        0,
+        5,
+        15,
+        20,
+        15,
+        35,
+        25,
+        15,
+        15,
+        0,
+        10,
+        15
+      ],
+      "daily_30d_mtb": [
+        59,
+        47,
+        59,
+        24,
+        24,
+        35,
+        30,
+        65,
+        35,
+        24,
+        24,
+        29,
+        23,
+        47,
+        24,
+        47,
+        35,
+        41,
+        30,
+        35,
+        47,
+        18,
+        18,
+        41,
+        41,
+        35,
+        12,
+        12,
+        41,
+        0
+      ],
+      "ski_keywords": [
+        "station de ski pyrénées",
+        "station de ski alpes",
+        "station de ski familiale",
+        "station de ski autour de moi",
+        "station de ski jura"
+      ],
+      "mtb_keywords": [
+        "bike park vélo descente",
+        "bike park descente vtt",
+        "bike park vtt dh"
+      ],
+      "ski_keywords_zh": [
+        {
+          "q": "station de ski pyrénées",
+          "zh": "比利牛斯滑雪場"
+        },
+        {
+          "q": "station de ski alpes",
+          "zh": "阿爾卑斯滑雪站"
+        },
+        {
+          "q": "station de ski familiale",
+          "zh": "滑雪熟悉站"
+        },
+        {
+          "q": "station de ski autour de moi",
+          "zh": "我的滑雪汽車站"
+        },
+        {
+          "q": "station de ski jura",
+          "zh": "汝拉滑雪場"
+        }
+      ],
+      "mtb_keywords_zh": [
+        {
+          "q": "bike park vélo descente",
+          "zh": "自行車公園 velo 下降"
+        },
+        {
+          "q": "bike park descente vtt",
+          "zh": "自行車公園下降vtt"
+        },
+        {
+          "q": "bike park vtt dh",
+          "zh": "自行車公園 VTT DH"
+        }
+      ]
+    },
+    {
+      "iso2": "JP",
+      "name_zh": "日本（長野富士見／白馬／北海道）",
+      "short_zh": "日本",
+      "region": "apac",
+      "altitude_profile": "綠色季節避暑轉型（富士見 1,780m／白馬岩岳 ¥4,900 體驗票）",
+      "ski_seed": "スキー場",
+      "mtb_seed": "マウンテンバイク ダウンヒル バイクパーク",
+      "ski_score_7d": 83.0,
+      "mtb_score_7d": 38.6,
+      "ski_wow_pct": 12.3,
+      "mtb_wow_pct": -6.5,
+      "ski_wiki_7d": 136,
+      "mtb_wiki_7d": 143,
+      "ski_news_7d": 34,
+      "mtb_news_7d": 2,
+      "mtb_to_ski_ratio_pct": 46.5,
+      "daily_30d_ski": [
+        26,
+        23,
+        18,
+        29,
+        14,
+        12,
+        27,
+        21,
+        20,
+        28,
+        17,
+        31,
+        57,
+        53,
+        65,
+        32,
+        29,
+        61,
+        38,
+        25,
+        48,
+        46,
+        36,
+        19,
+        53,
+        26,
+        46,
+        59,
+        33,
+        6
+      ],
+      "daily_30d_mtb": [
+        45,
+        41,
+        76,
+        33,
+        26,
+        54,
+        32,
+        42,
+        47,
+        55,
+        35,
+        45,
+        59,
+        54,
+        41,
+        54,
+        38,
+        32,
+        27,
+        30,
+        38,
+        42,
+        30,
+        60,
+        32,
+        28,
+        77,
+        30,
+        33,
+        0
+      ],
+      "ski_keywords": [
+        "スキー場 オープン",
+        "スキー場 積雪",
+        "スキー場 天気",
+        "スキー場 カオナシ",
+        "スキー場 関東"
+      ],
+      "mtb_keywords": [],
+      "ski_keywords_zh": [
+        {
+          "q": "スキー場 オープン",
+          "zh": "滑雪場開放"
+        },
+        {
+          "q": "スキー場 積雪",
+          "zh": "滑雪場降雪"
+        },
+        {
+          "q": "スキー場 天気",
+          "zh": "滑雪場天氣"
+        },
+        {
+          "q": "スキー場 カオナシ",
+          "zh": "高梨滑雪場"
+        },
+        {
+          "q": "スキー場 関東",
+          "zh": "關東滑雪場"
+        }
+      ],
+      "mtb_keywords_zh": []
+    },
+    {
+      "iso2": "AU",
+      "name_zh": "澳洲（雪山／塔斯馬尼亞）",
+      "short_zh": "澳洲",
+      "region": "apac",
+      "altitude_profile": "南半球雪季高度敏感，Thredbo／Maydena 夏季下坡強勢成長",
+      "ski_seed": "ski resort australia",
+      "mtb_seed": "mtb bike park australia",
+      "ski_score_7d": 43.1,
+      "mtb_score_7d": 38.9,
+      "ski_wow_pct": 2.1,
+      "mtb_wow_pct": -6.9,
+      "ski_wiki_7d": 397,
+      "mtb_wiki_7d": 220,
+      "ski_news_7d": 0,
+      "mtb_news_7d": 0,
+      "mtb_to_ski_ratio_pct": 90.3,
+      "daily_30d_ski": [
+        26,
+        26,
+        25,
+        27,
+        41,
+        29,
+        35,
+        23,
+        34,
+        36,
+        23,
+        26,
+        25,
+        34,
+        29,
+        35,
+        31,
+        27,
+        31,
+        44,
+        36,
+        33,
+        28,
+        25,
+        34,
+        36,
+        40,
+        44,
+        65,
+        0
+      ],
+      "daily_30d_mtb": [
+        18,
+        23,
+        31,
+        25,
+        24,
+        22,
+        30,
+        28,
+        28,
+        29,
+        24,
+        23,
+        35,
+        38,
+        42,
+        29,
+        23,
+        23,
+        38,
+        49,
+        65,
+        59,
+        36,
+        23,
+        34,
+        18,
+        27,
+        23,
+        30,
+        0
+      ],
+      "ski_keywords": [
+        "ski resort australia jobs",
+        "ski resort australia map",
+        "ski resort australia perisher",
+        "ski resorts australia nsw",
+        "ski resorts australia victoria"
+      ],
+      "mtb_keywords": [],
+      "ski_keywords_zh": [
+        {
+          "q": "ski resort australia jobs",
+          "zh": "澳洲滑雪場工作"
+        },
+        {
+          "q": "ski resort australia map",
+          "zh": "滑雪勝地澳洲地圖"
+        },
+        {
+          "q": "ski resort australia perisher",
+          "zh": "澳洲佩里舍滑雪場"
+        },
+        {
+          "q": "ski resorts australia nsw",
+          "zh": "澳洲 新南威爾斯 滑雪勝地"
+        },
+        {
+          "q": "ski resorts australia victoria",
+          "zh": "滑雪場 澳洲 維多利亞"
+        }
+      ],
+      "mtb_keywords_zh": []
+    }
+  ],
+  "primary_references": [
+    {
+      "title": "Over 1,600 US ski resorts have been abandoned. Now, many are being reborn as MTB trails",
+      "title_zh": "全美超過 1,600 座滑雪場已廢棄，如今正大量重生為登山車林道",
+      "source": "American Birkebeiner (birkie.com)",
+      "date": "2026-01",
+      "url": "https://www.birkie.com/2026/01/over-1600-us-ski-resorts-have-been-abandoned-now-many-are-being-reborn-as-mtb-trails/",
+      "takeaway_zh": "受氣候暖化、降雪不穩與小型雪場營運成本攀升影響，全美累計逾 1,600 座滑雪場停業，越來越多場域改建為全年無雪期可騎乘的 MTB 越野林道與下坡公園。"
+    },
+    {
+      "title": "Is Mountain Biking Replacing Skiing? The Big Shift (2026)",
+      "title_zh": "登山車正在取代滑雪嗎？2026 雪場轉型大趨勢深度解析",
+      "source": "MTB Guides (mtb-guides.com)",
+      "date": "2026",
+      "url": "https://mtb-guides.com/is-mountain-biking-replacing-skiing/",
+      "takeaway_zh": "剖析滑雪季縮短如何促使阿爾卑斯與北美雪場將纜車資產全面導入夏季 Bike Park，並比較裝備門檻、氣候韌性與全年現金流結構。"
+    }
+  ],
+  "asia_japan_cases": [
+    {
+      "name": "長野縣・富士見麗景度假村（Fujimi Panorama Resort）",
+      "tag": "日本最大級下坡基地",
+      "elevation": "山頂 1,780m（箱型纜車 Gondola）",
+      "strategy": "避暑觀光 ＋ 初階技能分流",
+      "highlights": [
+        "無雪期（4 月底～11 月中）營運全日本規模最大登山車公園，箱型纜車直載人車上山頂。",
+        "除進階下坡道外，特設 Skill-up Area 與初學者全套護具租賃套票，降低入門門檻。",
+        "結合入笠山健行、高山花卉與溫泉，吸引東京首都圈（JR 特急約 2 小時）週末家庭客群。"
+      ]
+    },
+    {
+      "name": "長野縣・白馬山谷（Hakuba Iwatake MTB Park & Hakuba 47）",
+      "tag": "多雪場聯合轉型",
+      "elevation": "白馬岩岳山頂景觀平台",
+      "strategy": "低價體驗票 ＋ 網美地標留客",
+      "highlights": [
+        "世界級車道團隊打造下坡與 Pump Track（土坡曲道），推出含 2 小時租車、安全帽與初級纜車的 Trial Pass（約 ¥4,900）。",
+        "山頂打造 Hakuba Mountain Harbor 網美咖啡廳，讓不騎車的同行家屬也能消費，破解單車客小眾痛點。"
+      ]
+    },
+    {
+      "name": "北海道・二世古（Niseko）與安比高原",
+      "tag": "粉雪聖地夏季延伸",
+      "elevation": "國際高消費避暑度假區",
+      "strategy": "e-MTB 奢華戶外導覽",
+      "highlights": [
+        "鎖定歐美與亞洲高消費觀光客，將夏季單車定位為高爾夫、泛舟、健行之外的奢華戶外選配。",
+        "大量引進 e-MTB（電動登山車）導覽團，讓無運動基礎遊客也能輕鬆體驗林道。"
+      ]
+    }
+  ],
+  "global_business_pillars": [
+    {
+      "pillar": "1. 纜車通票金融化與跨區聯盟",
+      "mechanism": "仿效冬季 Epic Pass，推出夏季單車季票與跨山頭聯票，鎖定高頻率重度玩家並提前鎖定現金流。",
+      "benchmark": "法國 Les Gets 太陽門（Portes du Soleil）跨國雪區：串聯 5 座 Bike Park、128 公里車道，單日票約 €36、季票 €394。"
+    },
+    {
+      "pillar": "2. 頂級賽事行銷（IP 帶動觀光）",
+      "mechanism": "主辦世界級極限單車賽事，透過全球轉播建立「朝聖地」地位，吸引全球車友於非賽事期間前來朝聖。",
+      "benchmark": "奧地利 EPIC Bikepark Leogang：長年主辦 UCI 世界盃下坡賽，年搭乘人次從 1.6 萬成長至單季 27 萬人次（16.8×）。"
+    },
+    {
+      "pillar": "3. 全年齡分級漏斗與品牌租賃",
+      "mechanism": "與車廠（Giant、Specialized 等）合作設立官方租賃試乘中心，從 5 歲兒童區（Kid Zone）涵蓋至職業級賽道。",
+      "benchmark": "加拿大 Whistler Blackcomb：年投入逾 $20 萬美元維運車道，夏季單車與節慶創造 $3,800 萬美元經濟產值，過夜客均消 $655。"
+    },
+    {
+      "pillar": "4. 延長「雙季節」房地產與住宿收益",
+      "mechanism": "以 Bike Park 填補夏季飯店與度假木屋空置期，實現「冬滑夏騎」雙旺季，直接推升村內商業與不動產租金報酬。",
+      "benchmark": "法國 Les Gets、義大利 Paganella 出現明顯「雙季節置產族」，帶動餐飲、單車維修店與夏季住宿營收全面翻倍。"
+    }
+  ],
+  "success_formula": [
+    {
+      "title": "極低前期 CAPEX，但高持續維運 OPEX（Trail Crew 修路隊）",
+      "detail": "現有冬季纜車無需重建，前期資本支出極低；但泥土車道受暴雨沖刷極易損壞，必須聘請專職修路隊每日養護，這也是高票價與高回訪率的護城河。"
+    },
+    {
+      "title": "「1 個重度玩家 ＋ 3 個陪同家屬」家庭客單放大公式",
+      "detail": "單靠硬核下坡車手無法養活大型度假村，必須搭配山頂景觀餐廳、兒童滑步車區與 e-MTB 親子林道，將單人極限運動轉化為高客單價家庭度假消費。"
+    }
+  ],
+  "news_wire": [
+    {
+      "title": "After 15 Years, a California Ski Resort’s Summer Bike Park Is Closing",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LUXZEdFFaVDRJTUk1eTBHWTFkU0RfMHhFOGdpMEhqRVRoa3EyTW9WUWxZLVdFRHBHY2l2SnNHNGthNE5xRll1STFlSW1sRi10angyS08xcE9tbE5fUGM4aUVQVlpqbWZRNGc?oc=5",
+      "date": "2026-06-16",
+      "source": "POWDER Magazine",
+      "title_zh": "15 年後，加州滑雪勝地的夏季自行車公園即將關閉"
+    },
+    {
+      "title": "Shift Your Bike Park Perspective",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBacjlRdktMeTFOY1ViRlhHaXpnM2t1SVd4UC1fRzJBaVBJd2s5d2tHMGEtRl9xSC1sSmswY0R1SGdjTnA2SGh0LUExZUNzOHEtWGh3OWFOZEhNWVNMX015X29SUWV3dThO?oc=5",
+      "date": "2026-09-23",
+      "source": "SAM Magazine",
+      "title_zh": "改變您的自行車公園視角"
+    },
+    {
+      "title": "Nakiska Ski Area aims to be Alberta’s newest destination for mountain biking",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWJMMGI2U2hHby1zQVNLUU5RWlhzTXVwV2dGUUk4SThpbXM2Vll1dFMzZDJkWGtVNUw1YzNnOE12UHQ3cUFORWdxNFkwaVNCMnM4LU9fYUJTdHhCb0IyTGpqSjNOSUhJd3otdlVvZm43WjRSb2JtZ2VFWThGcVFqZ0JDWHpkVUpVNnB5NWhEanFvZHc5X3VNaE9QVHBjZFBJZXN5ZUhTdGIzb2dCbDJXYjRrd01TdHc?oc=5",
+      "date": "2026-10-27",
+      "source": "Singletracks Mountain Bike News",
+      "title_zh": "納基斯卡滑雪場旨在成為艾伯塔省最新的登山車 (MTB)目的地"
+    },
+    {
+      "title": "Steamboat Ski Resort’s bike park expected to close Oct. 4",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFJEQWg0QkZ3X0h3SExuWmFFSVA0N2lfYjRTZFN1bzk4YTgyclZtM1NKbmRrSThTWko4WDZabVRvbHZUeUdIV3ZaZ0cxVElQLVgzdUlaTkE3LUF0UHR3c3Y2N2tXTnhiMUcwTWRiUEwtbkRTMFV3SWROcUNHNzdtdTFHdjViWEY2a21GWmM3emktcEUxalJr?oc=5",
+      "date": "2026-09-30",
+      "source": "SteamboatToday.com",
+      "title_zh": "斯廷博特滑雪場的自行車公園預計將於 10 月 4 日關閉"
+    },
+    {
+      "title": "New bike park, more Sunset Socials highlights of Snowbasin’s summer schedule - Standard-Examiner",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUNzaWlBRmRhaWlfdmZPcDBYSTFaTjlRLUpOT21ESUFyazBUeTdhYkJEY21WNkpiWVZYUWhVcWV5eUhCVHZQODVJSEZnSE40UFd6UVcybWZIZ1loZmQ0TVF6QVRwNXo1cTBJX0JneUh2NFgwczJHenpnclB5MjVfQnZnU2xiZlNYZUVQN2ZCYXlmTXlfY25NajRVTnk1Mk5BT1JTZHRnRVc0UnY1X1BEZnF1d0VkN1pyYUgxS0dNbVdzZTByTjdibXoyaHRodw?oc=5",
+      "date": "2026-06-17",
+      "source": "Standard-Examiner",
+      "title_zh": "新的自行車公園，Snowbasin 夏季日程的更多日落社交活動亮點 - Standard-Examiner"
+    },
+    {
+      "title": "As Snow Seasons Shrink, Your Favorite Ski Resorts Might Be Better in the Summer",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0w1ajJiMThrWngxaU11Mm55ZWN1LXhSb2ZYaW5hdDYwQjExLUF3NWhZQ1JkNHFXeExGRFhnaVJzakVtWWR6UjMzanZIS1k5T3lWTVZ1OXJvaVFOMlNBN1JHdmZnZW9fMFNRNW9LbUxqUGtEa3dDV3hhTFZnV2VjczlJY3MyWlFkYmVRR18ybklla1dJcHFnNldpNUxFeGlyay1VN21JeWMzUTYyWGFFWHlqOA?oc=5",
+      "date": "2026-08-07",
+      "source": "Outside Magazine",
+      "title_zh": "隨著雪季縮短，您最喜歡的滑雪勝地在夏季可能會更好"
+    },
+    {
+      "title": "British Columbia Ski Resort Bringing Back Lift-Served Mountain Biking",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGF5S09xMkF0eDRvamh5ZG1iZnFKRDAxMUN6ekU4WjRiRDkyd0VGRVR0UnBVdWtOUzRBc3JsaEEzR2VldVFncEd4V19yQkVXNjVPMHRIaWlJamJqREpGMHZPSE9nWUstSWI2b3NLbEZaWlpFaTRRUDB0eTdqSjVraERzNA?oc=5",
+      "date": "2026-08-17",
+      "source": "Unofficial Networks",
+      "title_zh": "不列顛哥倫比亞省滑雪勝地恢復升降機登山車 (MTB)服務"
+    },
+    {
+      "title": "Sipapu ski area proposes major 915-acre expansion",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdW9jN0hLSVRzSDJTdTdMMXhwV1hiYmhjNUdobmhKelZUejN4cEZNNEN3ZDVNQXZwRDZkb3FzR2ZUZ25UZW4yb0hrbUp0VGIxbnJwUU1lbVRsckFKc3AyaWs5MTFaOEs0V3FlcUhoVU9XX1QzdW9WRUJXQ2QwbUtRckRCWU1lOXZSX3pQcHdkRkJ2aENXdmhwbWpYTDZ0NTJZaXpoRHVrZE93QWNuSW1ScWIyOF9hY0l0ODBMTkhhWFQ4ZENiVHhud0JSNGxRZVJNT2FBTw?oc=5",
+      "date": "2026-11-05",
+      "source": "The Taos News",
+      "title_zh": "Sipapu滑雪場擬擴建915英畝"
+    },
+    {
+      "title": "Why little has happened with the Rib Mountain Master Park plan",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQllFdjFqTkktMWVSNnVaRXlrcTlBYk1uMHMzVGZQSnc2bzU0cWIxS2xiUjUyeTNCOEoyd3gyVkM0ZmlLMFlHTzVxaVFHZTBBdFRUT2lqaUlKS0xodkdwQ204WmZVMDJma3dxRE5xODB4NDg0Y3dUbFdiN0RiY2VBRA?oc=5",
+      "date": "2026-07-21",
+      "source": "The Wausonian",
+      "title_zh": "為什麼肋骨山主公園計劃幾乎沒有進展"
+    },
+    {
+      "title": "This Maine Ski Area Is For Sale",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FZjIxV1JIUzVNdlMydFdJSGZJanJaMVFHTnN3U25tUHIxRDE1MGxYUGlJMGNRLUU3S1dBUnlWYWMtTDhvTDhVRkR3OWNtdXBpaUVqZnV4S0NMOEQ3WXQtNWRRMmw0Q0w2VFpr?oc=5",
+      "date": "2026-08-28",
+      "source": "Northeast Explorer",
+      "title_zh": "這個緬因州滑雪場正在出售"
+    }
+  ],
+  "partner_articles": [
+    {
+      "source": "MTB Guides",
+      "source_url": "https://mtb-guides.com/",
+      "title": "Moab Mountain Biking: Slickrock, Whole Enchilada and Guided Rides",
+      "url": "https://mtb-guides.com/moab-mountain-biking-guide/",
+      "date": "2026-12-01",
+      "title_zh": "摩押登山車：Slickrock、Whole Enchilada 和導覽騎行"
+    },
+    {
+      "source": "MTB Guides",
+      "source_url": "https://mtb-guides.com/",
+      "title": "Gift Ideas for Mountain Bikers: 5 Experiences Better Than Gear",
+      "url": "https://mtb-guides.com/gift-ideas-for-mountain-bikers/",
+      "date": "2026-11-24",
+      "title_zh": "山區騎乘者的禮物創意：5 種比裝備更好的體驗"
+    },
+    {
+      "source": "MTB Guides",
+      "source_url": "https://mtb-guides.com/",
+      "title": "Mountain Biking in Finale Ligure: Trails, Seasons and Guide Tips",
+      "url": "https://mtb-guides.com/mountain-biking-in-finale-ligure/",
+      "date": "2026-11-17",
+      "title_zh": "菲納萊利古雷登山車 (MTB)：步道、季節和指南提示"
+    },
+    {
+      "source": "MTB Guides",
+      "source_url": "https://mtb-guides.com/",
+      "title": "Winter Mountain Biking in Europe: 7 Sunny Places to Ride",
+      "url": "https://mtb-guides.com/winter-mountain-biking-in-europe/",
+      "date": "2026-11-10",
+      "title_zh": "歐洲冬季登山車：7 個陽光明媚的騎乘地點"
+    },
+    {
+      "source": "MTB Guides",
+      "source_url": "https://mtb-guides.com/",
+      "title": "Mountain Biking Villages: 4 Hidden Places Trails Brought Back to Life",
+      "url": "https://mtb-guides.com/mountain-biking-villages/",
+      "date": "2026-11-03",
+      "title_zh": "登山車 (MTB)村：4 個隱藏地點小徑煥然一新"
+    },
+    {
+      "source": "Ride MTB",
+      "source_url": "https://www.ride-mtb.com/",
+      "title": "These professional mountain bikers are turning their backs on the World Cup",
+      "url": "https://www.ride-mtb.com/en/news/these-professional-mountain-bikers-are-turning-their-backs-on-the-world-cup",
+      "date": "2026-12-09",
+      "title_zh": "這些職業登山車 (MTB)手正在背棄世界杯"
+    },
+    {
+      "source": "Ride MTB",
+      "source_url": "https://www.ride-mtb.com/",
+      "title": "Majority in Favor of Open Trails in Aargau—But Now Hunters and Forest Owners Are Weighing In",
+      "url": "https://www.ride-mtb.com/en/news/majority-in-favor-of-open-trails-in-aargau-but-now-hunters-and-forest-owners-are-weighing-in",
+      "date": "2026-12-09",
+      "title_zh": "大多數人贊成在阿爾高開闢開放步道——但現在獵人和森林所有者正在權衡"
+    },
+    {
+      "source": "Ride MTB",
+      "source_url": "https://www.ride-mtb.com/",
+      "title": "Transition Zone at a Height of Eight Meters: How to Switch Bikes While Doing a Backflip",
+      "url": "https://www.ride-mtb.com/en/news/transition-zone-at-a-height-of-eight-meters-how-to-switch-bikes-while-doing-a-backflip",
+      "date": "2026-12-09",
+      "title_zh": "八公尺高度的過渡區：後空翻時如何切換自行車"
+    },
+    {
+      "source": "Ride MTB",
+      "source_url": "https://www.ride-mtb.com/",
+      "title": "Bike Revolution Says Goodbye for Now",
+      "url": "https://www.ride-mtb.com/en/news/bike-revolution-says-goodbye-for-now",
+      "date": "2026-12-09",
+      "title_zh": "自行車革命現在說再見"
+    },
+    {
+      "source": "Ride MTB",
+      "source_url": "https://www.ride-mtb.com/",
+      "title": "Scott Gets the Pope on a Bike; Abus Celebrates the Folding Lock",
+      "url": "https://www.ride-mtb.com/en/news/scott-gets-the-pope-on-a-bike-abus-celebrates-the-folding-lock",
+      "date": "2026-12-09",
+      "title_zh": "斯科特騎著自行車去見教皇；Abus 慶祝折疊鎖"
+    }
+  ]
+}
