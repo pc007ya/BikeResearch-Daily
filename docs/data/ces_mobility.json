@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-09",
-  "generated_at_utc": "2026-12-09T07:28:43+00:00",
-  "generated_at_cst": "2026-12-09 15:28 CST",
+  "date": "2026-12-10",
+  "generated_at_utc": "2026-12-10T11:03:15+00:00",
+  "generated_at_cst": "2026-12-10 19:03 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 11.79,
-  "total_directory_scanned": 4087,
+  "elapsed_sec": 5.03,
+  "total_directory_scanned": 4113,
   "counts": {
-    "total": 29,
-    "bicycle": 10,
+    "total": 30,
+    "bicycle": 11,
     "micromobility": 19,
-    "news_total": 13,
+    "news_total": 16,
     "by_subcategory": {
-      "ebike_complete": 6,
+      "ebike_complete": 7,
       "bike_drive_kit": 2,
       "bike_tech_gear": 2,
       "emoto_offroad": 6,
@@ -92,8 +92,8 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,087 家展商，篩選出 29 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
-    "自行車／電輔車（Bicycle）共 10 家：涵蓋電助力自行車整車（6 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、CYPLORE 。",
+    "CES 2027 官方展商名錄實測掃描 4,113 家展商，篩選出 30 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "自行車／電輔車（Bicycle）共 11 家：涵蓋電助力自行車整車（7 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、Zhengzho。",
     "微型移動（Micro-mobility）共 19 家：涵蓋電摩與越野電車（6 家）、電動滑板車（5 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
   "exhibitors": [
@@ -186,6 +186,21 @@
       "description": "Many people want to continue participating in the activities they enjoy as they age. Velotric is a mobility technology company whose electric bikes and trikes use low step-through frames, upright seating and a beginner mode to make riding easier.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002Z7Z8lIAF",
       "description_zh": "許多人希望隨著年齡的增長繼續參加他們喜歡的活動。Velotric 是一家移动技术公司，其电动自行车和三轮车采用低跨式车架、直立座椅和初学者模式，使骑行更加轻松。"
+    },
+    {
+      "id": "001Pp00002YumTbIAJ",
+      "name": "Zhengzhou DYU Technology Co., Ltd.,",
+      "booth": "15916",
+      "hall": "A",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "subcategory_icon": "🚲",
+      "subcategory_color": "#c84b28",
+      "description": "Founded in 2013, brand launched in 2016, DYU is a global light electric mobility company making city travel simpler and more accessible. In over 60 countries across Europe, North America and Australia, DYU offers folding, urban, fat-tire and new cargo e-bikes. Design-driven, DYU delivers reliable, innovative solutions ",
+      "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002YumTbIAJ",
+      "description_zh": "大魚成立於2013年，品牌於2016年推出，是全球輕型電動旅遊公司，讓城市更簡單方便。DYU 在歐洲、北美和澳洲的 60 多個國家提供折疊電輔車 (e-Bike)、城市電輔車 (e-Bike)、寬胎電輔車 (e-Bike)和新型貨運電輔車 (e-Bike)。DYU 以設計為驅動，提供可靠、創新的解決方案"
     },
     {
       "id": "001Pp00002X1vUuIAJ",
@@ -535,6 +550,39 @@
   ],
   "news": [
     {
+      "title": "Daughter Calls for More Traffic Enforcement After E-Scooter Near-Miss at Las Vegas School Exit",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWVueDJXQVJ5Vk5XaDYyMHdJend0Y3o3UnF0UWo0NmNYX3UtQzYwWElLT1pmLXBlN05ZUjdWNEJBemxhY3FQNDBBaklGNDJKUlNfVGlwM0NHR0dJb1BSaUU0QlVadWM2aUdCQ1hDOEhNV25QVnBNeFVhdzNra1ZRcWhSQjdZRlhXczJBb05Mc0UxZ19FYnZMRDVvTUprU2d0?oc=5",
+      "date": "2026-12-10",
+      "publisher": "Wisevoter",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "escooter",
+      "subcategory_zh": "電動滑板車",
+      "title_zh": "電動滑板車在拉斯維加斯學校出口險些發生事故後，女兒呼籲加強交通執法"
+    },
+    {
+      "title": "GameSir Will Show Five New Ultra Flagship Controllers at CES 2027 in Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU09wVVNua3FaZjd3R1ZtcExRUGJVWGFVNjEzR3BCVTlwM1VqbUlnM0N1RkxEREprRWhLeE85dnB0UGg2TmJUQ2pTX0tYRFZNNW9HdURUYWtwSGkyLTBYeVhYUUJCVk9SOU5CSGZENVFHM0pNZk9vSjRQcE5JWDdiSjJPZTk4a0QzMEVpTU5nLUZpWGM?oc=5",
+      "date": "2026-12-10",
+      "publisher": "Wisevoter",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "GameSir 將在拉斯維加斯 CES 2027 上展示五款全新超旗艦控制器"
+    },
+    {
+      "title": "Pioneer and GPU Audio to Demo Multi-Zone In-Car Audio at CES 2027 in Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb21aX05ZRDZGUUFjWkh2Vkt3RFdhdVB2TmdURS1tM3hGb3F3MHFCYlgtc0poZEhjQ0xJaThBMGNJX1dISXZGTER6YlVXZlB6Mm02TmpoMHlrLWI2akU4cG1HOG5DbkVYaFNocnlZSW9ESWZqWDVQRTFJNjNlMU5HbnNxTjJDbWtmNGJUaTRQREVxMWJDMEE1VXd1UHhOd2RpUFBfOQ?oc=5",
+      "date": "2026-12-10",
+      "publisher": "Wisevoter",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "Pioneer 與 GPU Audio 將在拉斯維加斯 CES 2027 上展示多區域車用音頻"
+    },
+    {
       "title": "Grab Segway's Myon smart e-bike with $400 Xmas savings at $1,600, or other EVs at up to 55% off",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ3Q1dEJ6Nk9iT1JZTHVGR3hfbkNzNUpGUjFmUjU2VElSN0hEeDZ2cFZaSmcta3ROOVlBQ19IMHdBYmpGdHp4VV95T1RITzlrdGxSd0g0U3V0WDN1VFphT0V4bHRwand3MUtqMm9UYzl0SlBlbDB2cnlHNm90SlE5bg?oc=5",
       "date": "2026-12-09",
@@ -544,6 +592,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "購買 Segway 的 Myon 智慧電輔車 (e-Bike)，聖誕節可節省 400 美元，僅需 1,600 美元；購買其他電輔車 (e-Bike)可享受高達 55% 的折扣"
+    },
+    {
+      "title": "TDK Shows Physical AI Technology and Solutions: CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54WmFHNGw0bDh2bThveDRwUnJYVzVDcDl5S2RlSG0xcE1YUFBhTTlOLVdUTzNaa3pMSWUtNG5NSklSQzNyQnlwdE91YlMwd3FUcXA1bUxZNmFDWnpkcTlCRjBKeW1BNmYwR3RPZzc5VE9fVk50djNXOHpGcw?oc=5",
+      "date": "2026-12-09",
+      "publisher": "Bisinfotech",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "TDK 展示實體 AI 技術和解決方案：CES 2027"
     },
     {
       "title": "TDK brings Physical AI to life at CES 2027",
@@ -558,9 +617,9 @@
     },
     {
       "title": "Fresh Off Its IFA 2026 Accessibility Win, Xcanbot Brings Its Full Mate Family of Smart Mobility Robots to CES 2027",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMjIxRGtSOHlRWV9QN2lMdDNuM0o0TVhYN3dOZnhGQ3pYM0ttMDdpQ3pCSGltUElkMEJCbHJ5MkNJeE85WmpmWm0xWUpPWmlUMFAwRzhkS1VDOWNjakQ1ZEtpbkNhdTR2WXVwMjRYWlczcnd2b2ViRTMyeEx1cDhqWWU5Tm1STmxJQ09Ocm9CTUlxeGM1UFBFbWZCVEFQc19YdThfeWZ5WmNRUVVJRDZ3VWotV2JRajJEUDY1dmFTN1dzQnN3S1FhM2phbjN0TXVWdUNlZFpvblM4N043a0x1VEFEcDUxTXM4dV81NXpmcHUxZWc3YXIzdnQ1bnF0cEJUMkE3dW5pQ2FJLU1ac1lUbVBqZ3dSZ9IBmwJBVV95cUxOaEFqZDFmWXpkaXhha054M19lN29oVHFvUFdqUTQ5a0RVNlZybGhSLXQ2cm94V0g3bjR5cVAxMnZLdnNlQ3ZEZWw4RldUVDF5SkFNUzY3TjMxVmNQS000RUN5b0RyNmNEUW9GWndoekFISXdENXIxeEFEYi1SR0xpZ0p3em50al9hVkVtVk9ZN19YakxRT3Z3TDBKV3lDN3hTbG9HWlhWYjduVm9qZ191Xy05R2NKRWFpWFkyd3JnYnFKelJRQ1M0ZmstSks4THNEM05mWThOUjRtQllkbkRiUHV1N3cyd0kzbUNIVERHaTB3R2RGZS16TnlPWlRKQVBVUkF2UHJHYTNJZ3RwcTN3RVlWQ0UwUFNpTnV3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSkY1QkZIOU1reWRwN3ROM0c2bDdQa19hYmdzUDk0eWRjaHpVQjIxQk9BUzZqbkNMSUwxNHV4WVVfa0wxSk9EWklWajRfdTVnQVE0Rm00T0hsREdfU2lWUEVrQzcwMnEtb2RJQmlqMEFxRDY2eHhYVUJSaVdxeTJRaE1IWjUzYkRDSVk2RUFNY0VkczExOHJkQ284N0IyN2o4QzYxZ2x1bHFWQm0yc0lFOHIybGpTVEFJODQ4TDNnUnRKNzJYRF9OX0hGNlN3dm5nQVUtaEhwc3VCRlo1T0V1VE4wQ3R2X2xrbmlPOHQxbW9ucEx5LWx0dFRMSG1MNGJlRkdmeWdVVDFoUEV1UWxTdHpheTFHZw?oc=5",
       "date": "2026-11-16",
-      "publisher": "The Manila Times",
+      "publisher": "WBOC TV",
       "domain": "micromobility",
       "domain_zh": "微型移動",
       "subcategory": "personal_mobility",
@@ -577,17 +636,6 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway Xyber 是一款強勁的越野電輔車 (e-Bike)，可在 2.7 秒內從 0 加速到 20 英里/小時"
-    },
-    {
-      "title": "Best of CES 2027: LG’s transparent OLED, wallpaper TV, and record-fast gaming monitor",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQVRtRUVaMjJxTmo5LU5wTWxrS3lPSXpaTnAzYmRzQm96S3UxdVBsVk9yTXJ4dkFYaDhIdnV1Slp5b3ZYak1mS1Fzc0pQUnpHNVhrcEs2VC1wVFVQWENuWmhJUXNPV293ekpXOEhjN1FnM0pZZFRxMFRkTFZRZDlyRmZ4WmpCSHp6NDRqU3hjcVNDQVNSMkttSV9qRnliUkc4blZxNjB6cy15Ynh5anBZRVF6aVRnSEYtQUtN?oc=5",
-      "date": "2026-11-09",
-      "publisher": "The Gadgeteer",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "CES 2027 精選：LG 透明 OLED、桌布電視和創紀錄的遊戲顯示器"
     },
     {
       "title": "Bluetti Apex 200 2,560Wh power station exclusive $1,044 in Early Black Friday deals, Velotric e-bikes up to $760 off, Segway, more",
