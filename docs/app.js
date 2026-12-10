@@ -744,6 +744,7 @@ function selectBike(slug) {
   `;
 
   renderGeometryTab(bike);
+  renderSpecsTab(bike);
   renderQaTab(bike);
 }
 
@@ -806,6 +807,136 @@ function renderGeometryTab(bike) {
       </table>
     </div>
   `;
+}
+
+function renderSpecsTab(bike) {
+  const container = document.getElementById("wbtab-specs");
+  if (!container) return;
+  const specs = bike.specs || {};
+  const comps = bike.components || {};
+  const geo = bike.geometry_resolved || {};
+
+  const FULL_SPEC_FIELDS = [
+    { key: "motor", comp: "motor", label: "搭配電機（Motor / Drive Unit）", group: "電輔動力", fallback: bike.is_ebike ? null : "純人力車款（無電機）" },
+    { key: "torque", label: "最大扭力（Torque）", group: "電輔動力" },
+    { key: "battery", label: "電池容量（Battery）", group: "電輔動力" },
+    { key: "display", label: "控制器／顯示器（Display）", group: "電輔動力" },
+    { key: "drivetrain", comp: "drivetrain", label: "變速套件（Drivetrain / Groupset）", group: "傳動系統" },
+    { key: "cassette", label: "飛輪（Cassette）", group: "傳動系統" },
+    { key: "crankset", label: "曲柄／大盤（Crankset）", group: "傳動系統" },
+    { key: "fork", comp: "fork", label: "前叉（Fork）", group: "避震系統" },
+    { key: "travel_front", label: "前避震行程（Front Travel）", group: "避震系統", fallback: geo.travel_front_mm ? `${geo.travel_front_mm} mm` : null },
+    { key: "rear_shock", comp: "rear_shock", label: "後避震（Rear Shock）", group: "避震系統" },
+    { key: "travel_rear", label: "後避震行程（Rear Travel）", group: "避震系統", fallback: geo.travel_rear_mm ? `${geo.travel_rear_mm} mm` : null },
+    { key: "brakes", comp: "brakes", label: "煞車系統（Brakes）", group: "制動與輪組" },
+    { key: "wheels", comp: "wheels", label: "輪組（Wheelset）", group: "制動與輪組" },
+    { key: "tires", comp: "tires", label: "輪胎（Tires）", group: "制動與輪組" },
+    { key: "wheel_size", label: "輪徑規格（Wheel Size）", group: "制動與輪組" },
+    { key: "tire_clearance", label: "最大胎寬容許（Tire Clearance）", group: "制動與輪組" },
+    { key: "frame_material", label: "車架材質（Frame）", group: "車架與座艙" },
+    { key: "seatpost", label: "座管／伸縮座管（Seatpost / Dropper）", group: "車架與座艙" },
+    { key: "handlebar", label: "車把／把組（Handlebar / Cockpit）", group: "車架與座艙" },
+    { key: "stem", label: "龍頭（Stem）", group: "車架與座艙" },
+    { key: "saddle", label: "坐墊（Saddle）", group: "車架與座艙" },
+    { key: "weight", label: "整車重量（Weight）", group: "重量與售價" },
+    { key: "max_weight", label: "最大系統承重（Max System Weight）", group: "重量與售價" },
+    { key: "price", label: "建議售價 MSRP（Price）", group: "重量與售價" },
+  ];
+
+  const detailRows = FULL_SPEC_FIELDS.map((f) => {
+    const rawVal = specs[f.key] || (f.comp && comps[f.comp]?.model) || "";
+    const val = rawVal || f.fallback || "";
+    const brandTag = f.comp && comps[f.comp]?.brand ? `<span class="badge badge-comp">${esc(comps[f.comp].brand)}</span>` : "";
+    const statusBadge = rawVal
+      ? '<span class="badge badge-measured">規格表／原文萃取</span>'
+      : f.fallback
+        ? '<span class="badge badge-neutral">依車型推導</span>'
+        : '<span class="badge badge-inferred">原文未揭露</span>';
+    return `
+      <tr>
+        <td style="width:100px;color:var(--ink-muted);font-size:11.5px;">${esc(f.group)}</td>
+        <td style="width:230px;"><strong>${esc(f.label)}</strong></td>
+        <td class="${f.key === "price" || f.key === "weight" || f.key === "torque" ? "mono" : ""}">
+          ${val ? `<strong>${esc(val)}</strong>` : '<span style="color:var(--ink-muted);">—</span>'}
+          ${brandTag ? ` ${brandTag}` : ""}
+        </td>
+        <td style="width:140px;">${statusBadge}</td>
+      </tr>`;
+  }).join("");
+
+  const allBikes = currentReport?.complete_bikes || [];
+  const compareRows = allBikes
+    .map((b, idx) => {
+      const sp = b.specs || {};
+      const cp = b.components || {};
+      const isCur = b.slug === bike.slug;
+      const motorVal = sp.motor || cp.motor?.brand || (b.is_ebike ? "電輔" : "純人力");
+      const driveVal = sp.drivetrain || cp.drivetrain?.model || cp.drivetrain?.brand || "—";
+      const forkVal = sp.fork || cp.fork?.model || cp.fork?.brand || "—";
+      const shockVal = sp.rear_shock || cp.rear_shock?.model || cp.rear_shock?.brand || "—";
+      const weightVal = sp.weight || "—";
+      const priceVal = sp.price || "—";
+      return `
+        <tr class="${isCur ? "pivot-selected-row" : ""}" data-pick-bike-idx="${idx}" style="cursor:pointer;">
+          <td><strong>${esc(b.brand)}</strong> ${esc(b.model_name)}</td>
+          <td>${esc(motorVal)}</td>
+          <td>${esc(driveVal)}</td>
+          <td>${esc(forkVal)}</td>
+          <td>${esc(shockVal)}</td>
+          <td class="mono">${esc(weightVal)}</td>
+          <td class="mono"><strong>${esc(priceVal)}</strong></td>
+        </tr>`;
+    })
+    .join("");
+
+  container.innerHTML = `
+    <h4 class="sub-heading">本車完整規格明細：${esc(bike.brand)} ${esc(bike.model_name)}</h4>
+    <div class="table-wrap" style="margin-bottom:22px;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>分組</th>
+            <th>規格項目</th>
+            <th>配置規格與品牌</th>
+            <th>資料狀態</th>
+          </tr>
+        </thead>
+        <tbody>${detailRows}</tbody>
+      </table>
+    </div>
+
+    ${
+      allBikes.length > 1
+        ? `
+      <h4 class="sub-heading">當日全部整車規格橫向對照表（點擊任一列可切換 3D 與規格）</h4>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>車款</th>
+              <th>搭配電機</th>
+              <th>變速套件</th>
+              <th>前叉</th>
+              <th>後避震</th>
+              <th>重量</th>
+              <th>價格 MSRP</th>
+            </tr>
+          </thead>
+          <tbody>${compareRows}</tbody>
+        </table>
+      </div>`
+        : ""
+    }
+  `;
+
+  container.querySelectorAll("[data-pick-bike-idx]").forEach((tr) => {
+    tr.addEventListener("click", () => {
+      const idx = Number(tr.dataset.pickBikeIdx);
+      if (!Number.isNaN(idx) && idx !== activeBikeIdx) {
+        selectBike(idx);
+      }
+    });
+  });
 }
 
 function renderQaTab(bike) {
@@ -1370,6 +1501,7 @@ function bindStaticControls() {
       btn.classList.add("active");
       const target = btn.dataset.wbtab;
       document.getElementById("wbtab-geometry").classList.toggle("hidden", target !== "geometry");
+      document.getElementById("wbtab-specs")?.classList.toggle("hidden", target !== "specs");
       document.getElementById("wbtab-qa").classList.toggle("hidden", target !== "qa");
     });
   });

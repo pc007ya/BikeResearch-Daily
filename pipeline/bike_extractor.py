@@ -340,27 +340,45 @@ def parse_spec_blocks(soup: BeautifulSoup, full_text: str) -> dict[str, str]:
             tokens = [t.strip() for t in txt.split("|") if t.strip()]
             key_labels = {
                 "motor": "motor",
+                "drive unit": "motor",
+                "motor system": "motor",
+                "e-bike system": "motor",
                 "antrieb": "motor",
                 "battery": "battery",
                 "akku": "battery",
                 "display": "display",
                 "fork": "fork",
+                "front suspension": "fork",
                 "federgabel": "fork",
                 "gabel": "fork",
                 "rear shock": "rear_shock",
                 "shock": "rear_shock",
+                "rear suspension": "rear_shock",
                 "dämpfer": "rear_shock",
                 "seatpost": "seatpost",
+                "dropper": "seatpost",
+                "dropper post": "seatpost",
                 "sattelstütze": "seatpost",
+                "saddle": "saddle",
+                "sattel": "saddle",
                 "brakes": "brakes",
+                "brake": "brakes",
                 "bremsen": "brakes",
                 "bremse": "brakes",
                 "drivetrain": "drivetrain",
+                "groupset": "drivetrain",
+                "shifting": "drivetrain",
+                "rear derailleur": "drivetrain",
                 "schaltung": "drivetrain",
                 "schaltwerk": "drivetrain",
+                "cassette": "cassette",
+                "crankset": "crankset",
+                "cranks": "crankset",
                 "stem": "stem",
                 "vorbau": "stem",
                 "handlebar": "handlebar",
+                "bars": "handlebar",
+                "cockpit": "handlebar",
                 "lenker": "handlebar",
                 "wheelset": "wheels",
                 "wheels": "wheels",
@@ -369,9 +387,14 @@ def parse_spec_blocks(soup: BeautifulSoup, full_text: str) -> dict[str, str]:
                 "tires": "tires",
                 "tyres": "tires",
                 "reifen": "tires",
+                "frame": "frame_material",
+                "rahmen": "frame_material",
                 "weight": "weight",
                 "gewicht": "weight",
                 "price": "price",
+                "msrp": "price",
+                "rrp": "price",
+                "retail price": "price",
                 "preis": "price",
                 "max. system weight": "max_weight",
             }
@@ -397,9 +420,40 @@ def parse_spec_blocks(soup: BeautifulSoup, full_text: str) -> dict[str, str]:
             if len(specs) >= 4:
                 break
 
+    # 1b. Parse standard 2-column HTML spec tables (<tr><th>Key</th><td>Val</td></tr>) & <dl> lists
+    _table_key_map = {
+        "motor": "motor", "drive unit": "motor", "antrieb": "motor",
+        "battery": "battery", "akku": "battery", "display": "display",
+        "fork": "fork", "federgabel": "fork", "gabel": "fork",
+        "rear shock": "rear_shock", "shock": "rear_shock", "dämpfer": "rear_shock",
+        "drivetrain": "drivetrain", "groupset": "drivetrain", "rear derailleur": "drivetrain", "schaltung": "drivetrain",
+        "cassette": "cassette", "crankset": "crankset",
+        "brakes": "brakes", "bremsen": "brakes",
+        "wheels": "wheels", "wheelset": "wheels", "laufräder": "wheels",
+        "tires": "tires", "tyres": "tires", "reifen": "tires",
+        "seatpost": "seatpost", "dropper": "seatpost", "dropper post": "seatpost", "sattelstütze": "seatpost",
+        "handlebar": "handlebar", "cockpit": "handlebar", "stem": "stem", "saddle": "saddle",
+        "frame": "frame_material", "weight": "weight", "gewicht": "weight",
+        "price": "price", "msrp": "price", "rrp": "price", "preis": "price",
+    }
+    for tbl in soup.find_all("table"):
+        for tr in tbl.find_all("tr"):
+            cells = tr.find_all(["th", "td"])
+            if len(cells) == 2:
+                k_raw = re.sub(r"\s+", " ", cells[0].get_text(" ", strip=True)).lower().rstrip(":")
+                v_raw = re.sub(r"\s+", " ", cells[1].get_text(" ", strip=True)).strip()
+                dest = _table_key_map.get(k_raw)
+                if dest and v_raw and dest not in specs and len(v_raw) <= 140:
+                    specs[dest] = v_raw
+
     # 2. Text regex fallbacks for Bikerumor / Pinkbike / eMTB-News / road.cc
     if "price" not in specs:
-        m = re.search(r"((?:USD\s*)?\$[\d,]+(?:\.\d{2})?|€\s*[\d,.]+|[\d,.]+\s*€|£[\d,]+)", full_text)
+        m_msrp = re.search(
+            r"(?:MSRP|RRP|retail\s+price|priced\s+at|price\s*[:of]*)\s*[:of]*\s*((?:USD\s*)?\$[\d,]+(?:\.\d{2})?|€\s*[\d,.]+|[\d,.]+\s*€|£[\d,]+)",
+            full_text,
+            re.I,
+        )
+        m = m_msrp or re.search(r"((?:USD\s*)?\$[\d,]+(?:\.\d{2})?|€\s*[\d,.]+|[\d,.]+\s*€|£[\d,]+)", full_text)
         if m:
             specs["price"] = m.group(1).strip()
 
