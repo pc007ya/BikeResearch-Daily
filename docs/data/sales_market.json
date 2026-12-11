@@ -1,7 +1,7 @@
 {
   "meta": {
     "title_zh": "全球主要市場自行車與電輔車銷售統計（2023–2025）",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-11",
     "unit_base": "thousand_units",
     "display_unit_zh": "萬台",
     "currency": "EUR",
@@ -33,15 +33,15 @@
     "weekly_sync": {
       "schedule_cron_utc": "0 0 * * 5",
       "schedule_zh": "每週五 08:00 CST 自動撈取更新",
-      "last_synced_at_cst": "2026-12-04 21:14 CST",
-      "next_friday_cst": "2026-12-11 08:00 CST",
+      "last_synced_at_cst": "2026-12-11 22:18 CST",
+      "next_friday_cst": "2026-12-18 08:00 CST",
       "sources_status": [
         {
           "id": "bike_europe_gnews",
           "name": "Bike Europe（歐洲產業貿易誌）",
           "status": "ok",
           "fetched": 100,
-          "matched": 11
+          "matched": 8
         },
         {
           "id": "brain_rss",
@@ -54,26 +54,80 @@
           "id": "brain_sales_gnews",
           "name": "北美市場與進口統計 (BRAIN / PeopleForBikes)",
           "status": "ok",
-          "fetched": 28,
-          "matched": 21
+          "fetched": 41,
+          "matched": 25
         },
         {
           "id": "eu_assoc_gnews",
           "name": "歐洲各國公會銷售報告 (ZIV/USC/RAI/AMBE/ANCMA/Traxio/VSSÖ)",
           "status": "ok",
-          "fetched": 41,
-          "matched": 16
+          "fetched": 38,
+          "matched": 14
         },
         {
           "id": "apac_sales_gnews",
           "name": "亞太市場與台灣出口快訊 (TBA/JBPI/BIA/CBA)",
           "status": "ok",
-          "fetched": 8,
-          "matched": 4
+          "fetched": 20,
+          "matched": 9
         }
       ],
-      "live_matched_count": 47,
+      "live_matched_count": 49,
       "latest_bulletins": [
+        {
+          "title": "Perception is reality? NJ e-bike retailers' sales dive because of new law",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm81UzQyQ0Z0V1M5bHU3bWFhbVNMbzdENDIwNGdUYUJvMEVwZkZvdk4ybnZZRUVGQVBIVzRVRUdlZEVtdEw3eGQ3UFZMWXA3SVpabmhESHZUTjd0WTR5V2g3MW0xZkJUSEgzYzlFVDd3RS1YY2V5Ulc1MHROVjlnT0xYRUx6SFRNTXdKXzdhQ3RFY1hsRHRSdDYxb0gzeGpnRE9nZUpjRTBPeTRtemJlM3pjM2FFUzVFNUEyZGtRTQ?oc=5",
+          "date": "2026-12-10",
+          "source_name": "Bicycle Retailer & Industry News",
+          "region": "americas",
+          "country_iso2": null,
+          "country_zh": null,
+          "categories": [
+            "ebike"
+          ],
+          "metrics": [],
+          "title_zh": "感知就是現實？新法導致新澤西州電輔車 (e-Bike)零售商銷量大幅下降"
+        },
+        {
+          "title": "Second life for lease bikes creates new market in Belgium",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenNKdktMbEdJaVlMdC1ZWThCTnBnRUxvUmU4dzl5R1hyMHZzWWo4VFFPREhpeEhFdU5IclhZQlZKdk1sYk5QeHhEMHpRN2p1Snc3UEZCSDNMcUhjTFJlNTBZa2FyNjMyOHJ2MUFobXhtLVFQenVscVV1Wnl3M21qbGJpRWltTkpBaTB3VHh4VDI?oc=5",
+          "date": "2026-12-09",
+          "source_name": "Bike Europe",
+          "region": "europe",
+          "country_iso2": "BE",
+          "country_zh": "比利時",
+          "categories": [],
+          "metrics": [],
+          "title_zh": "租賃自行車的第二次生命在比利時創造新市場"
+        },
+        {
+          "title": "China's Shanghai Phoenix to supply US IBD market with value-priced line",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXzBpRkhKajJtai16ZE5EbVVLQTdwSEMxcHA3aEdJZXRxd2FKamRlVVR4cmdZTTd4d21ud1VrQWtVaVlYcU8wSjdCdDJ2SGVHOXdfT3JodkJFMHFrT2htMzh0Nl9iNVdJWjZfdC1IZ2kyMmdKZEF1MmRNTXBRLTJ5R054bWx1UWpHZ0ZXMXAzZV9fcXdmNEU2akw2WXdhbUlxakNaVVl4MlIwQ0FHcFF4UlljdWo2dlhQeTFz?oc=5",
+          "date": "2026-12-09",
+          "source_name": "Bicycle Retailer & Industry News",
+          "region": "apac",
+          "country_iso2": "CN",
+          "country_zh": "中國",
+          "categories": [],
+          "metrics": [],
+          "title_zh": "中國上海鳳凰將為美國IBD市場提供超值線路"
+        },
+        {
+          "title": "Taiwan's e-bike exports fall 20% as aftermarket leads recovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPajVjNlhLckN4ZHEyOVpiY0x5N2xzQnFsRFV4OGtiUEJLbjhhTU9iWXdyOUpmNkpHTW1sM2lUa2ZfWHBDUk1BQ0c2SHRKU1c4amhNU1ExVkV6ckRXZGlqSU04dHkyR2tmS0J0YTNONlVXZXBlOEU5cjlXVUZCM1hKaDNrd20ybEg0clJKaXFGdkJZMzEy?oc=5",
+          "date": "2026-12-07",
+          "source_name": "Bike Europe",
+          "region": "apac",
+          "country_iso2": "TW",
+          "country_zh": "台灣",
+          "categories": [
+            "ebike"
+          ],
+          "metrics": [
+            "20%"
+          ],
+          "title_zh": "售後市場引領復甦 台灣電輔車 (e-Bike)出口下降20%"
+        },
         {
           "title": "Halfords posts 40% e-bike growth as cycling revenue reaches GBP 224.1mln",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBydHFUZ0xiTXpvRUtZcWF2QnpvbTA3QjJKZ0FKczlVdnh3RTBOaTBIRmpWYnNfdEdWN3l5QUpjX1dLQk5rblJwMDRpWnFKOC04VWhWX0JWalNTR0x4OXhEV2JGSGRVbUd5c2x5b3ljUUFHTHFMT3hxY3p3?oc=5",
@@ -143,16 +197,42 @@
           "title_zh": "2026 年自行車產業貿易與關稅更新"
         },
         {
+          "title": "Tern ZE Expands and Establishes Own Sales Team",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX09hRzQ1TXpaZHhYb0lIQlk1cjZTeDh3Q1RMejY5QXlXY1RuYldGWTRUam0tMno5cTFmdjc2ZGlncDdFaHF0TE1OZ09uV1dpUjFSYTZwUU9mazhGVFRJMDc0RzVLcS03Nm5UY3h5M0ZHeWRsczN4NEVJZ2NZclhlblhJQ3YzeDU3WDROWkpvMGxxbFQ0RC1PeXFsdGNPenUtOFg3d3dn?oc=5",
+          "date": "2026-11-23",
+          "source_name": "Bicycle Retailer & Industry News",
+          "region": "americas",
+          "country_iso2": null,
+          "country_zh": null,
+          "categories": [],
+          "metrics": [],
+          "title_zh": "Tern ZE 擴大並建立自己的銷售團隊"
+        },
+        {
+          "title": "Bike shops should emphasize education, training for e-bike holiday sales, group says",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRDFpVFJyT2o0ckIwTmt6dTM4c09jVVp0M01fS1BIT2JPQW9iS1pGQm90dkFqRHU0TWlnSzhlVTRScHRtS1pYY0VsZXduekdRajlodUZ2OXB5dC1haHJ1QTUyTy05TkJWaFQ5bzhsbzR1N1h0NDhFYVU0WVR4XzVKSGFFa1JURE0yekprWVFtUFZRRXY1b29tVUZENDNXaS1PNEp6bDlmVm0wMDAyNzAxZnMtTUVPOXA3cmlWMkc4UW1LNWZRTEE?oc=5",
+          "date": "2026-11-20",
+          "source_name": "Bicycle Retailer & Industry News",
+          "region": "americas",
+          "country_iso2": null,
+          "country_zh": null,
+          "categories": [
+            "ebike"
+          ],
+          "metrics": [],
+          "title_zh": "該組織表示，自行車店應強調電輔車 (e-Bike)假日銷售的教育和培訓"
+        },
+        {
           "title": "Capital Market Darling to Bankruptcy Restructuring in 4 Years: What Went Wrong With the Bicycle Business?",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OemhSaTdaN2NxTy0tN090QTB2dnZjS3BVUDRXZXE2NThvdjhJd2V4empPbk5DV3ZsNkpFMlpRM19CUXZFYldYZkxrbXI2QmNFZzhv?oc=5",
-          "date": "2026-11-19",
+          "date": "2026-11-18",
           "source_name": "36Kr",
           "region": "europe",
           "country_iso2": null,
           "country_zh": null,
           "categories": [],
           "metrics": [],
-          "title_zh": "Capital Market Darling to Bankruptcy Restructuring in 4 Years: What Went Wrong With the Bicycle Business?"
+          "title_zh": "資本市場寵兒4年破產重組：自行車業務到底出了什麼問題？"
         },
         {
           "title": "Amflow enters urban e-bike market with in-house automatic hub",
@@ -196,89 +276,6 @@
             "43%"
           ],
           "title_zh": "Leatt 第三季營收成長 43%，創 4 年來新高"
-        },
-        {
-          "title": "BRAIN Q&A: Trek's John Burke bets on growth",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGtBOTY5b1pfcWVaMXByNzhkZF9aMmVXaG0tenR2OFlUTXBKeFpDQUdHdHVqT2hkdmNlT1h4WndYVHdDczVsV1dpRmM1LWpIY19FMHprMWZ1dGVzV1RTTnhuaHNFdUpZREtlQjFtbks4am9HSXRUeWdPSlFERHVCd2FpODd5YTRocUJqS0NyRmtzdnJkVUZVMQ?oc=5",
-          "date": "2026-11-13",
-          "source_name": "Bicycle Retailer & Industry News",
-          "region": "americas",
-          "country_iso2": "US",
-          "country_zh": "美國",
-          "categories": [],
-          "metrics": [],
-          "title_zh": "BRAIN 問答：Trek 的 John Burke 押注於成長"
-        },
-        {
-          "title": "Bike24 Q3 revenue passes EUR 100mln for first time, up 30%",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbFZYTm1kLUo3OU5sVmNzV1hySmpVUzVtaURfa3NfQ3liZXl0b3BEb0ZXNHV4bm1Bdms5bHZfa1lvNXB5UXBVRS1QNmtVRzlDQXpXc3lCaWV2LUJGY3RxMmxoTUJ0V0d0cEpZN2M2WVp3YU9nT2IxNGVn?oc=5",
-          "date": "2026-11-12",
-          "source_name": "Bike Europe",
-          "region": "europe",
-          "country_iso2": "DE",
-          "country_zh": "德國",
-          "categories": [],
-          "metrics": [
-            "30%"
-          ],
-          "title_zh": "Bike24 第三季營收首度突破 1 億歐元，成長 30%"
-        },
-        {
-          "title": "Giant lifts Q3 operating profit 29% on full-price own-brand sales",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BVVkwa0p0ZjQ2SUszUVN4TmFaY3l5cTREb2UwY3pRWlc5OE9rSFhLWF9DWTIyWWZaRDd6Um0xU3hFNXBWdDVXNjloWGk5b1lDX1RpRmlDbWRUTnFQdnJmQWpjVmhFSmtYaGlZMV9NNVM?oc=5",
-          "date": "2026-11-09",
-          "source_name": "Bike Europe",
-          "region": "europe",
-          "country_iso2": null,
-          "country_zh": null,
-          "categories": [],
-          "metrics": [
-            "29%"
-          ],
-          "title_zh": "捷安特第三季營業利潤因全價自有品牌銷售而成長 29%"
-        },
-        {
-          "title": "Giant Group revenue up 6% year-to-date",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWExwaTZxdEZScU1TT1BlLWxHQ3pBcmFVXzN2aWY2LUYxZy0wZjluazdKQlpEMTNQWF81TWxkSGpDclZ0QW1lOXkzR243aGtNWlRxd1N4akNJSnVLcE5aM1BQRFJpR3hqWEhIeTYwanJGTlBiX0tDbkdVWHpfaEJLbVNMai1QMUg3VXhVeFFSTjVZTUVj?oc=5",
-          "date": "2026-11-09",
-          "source_name": "Bicycle Retailer & Industry News",
-          "region": "apac",
-          "country_iso2": "TW",
-          "country_zh": "台灣",
-          "categories": [],
-          "metrics": [
-            "6%"
-          ],
-          "title_zh": "巨人集團今年迄今營收成長6%"
-        },
-        {
-          "title": "Honda enters premium e-MTB market with Rotwild-developed RN0",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aQmQ0Njg0YjN5MzFLZkE1eENqX2hvOUZ1a0RJOEtoaDNSQ0lRTTJxbEl2QjkwR1pFSHhkdnNmVG8xZGpHMVZhbXJBYjV0SHdDam9YX3BRSlltRnYxQ1AtaVRVRQ?oc=5",
-          "date": "2026-11-09",
-          "source_name": "Bike Europe",
-          "region": "europe",
-          "country_iso2": null,
-          "country_zh": null,
-          "categories": [
-            "ebike",
-            "mtb"
-          ],
-          "metrics": [],
-          "title_zh": "本田憑藉 Rotwild 開發的 RN0 進入高端電輔越野車 (e-MTB)市場"
-        },
-        {
-          "title": "Fox Factory sales fall 10.1% on Marucci sale and bike destocking",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQenlFeTdfU3Q0cmp0OWRQMU1pLUlvVldMaE5xR0kyWHhkd0N2UXFFR2wtbzFXV0ZJbVZadTVSemJ3ODBNQktmeWd3YXI2bmtQUDJwZ1J0TXZ6LW1pUWl5NUlOQ242dEdDY2swMVVjOWZVaFhCem9uYXVfS1Bmbmh4VUNFSXkxelNNekZPQnRmMDZIY1VxRVo1Zw?oc=5",
-          "date": "2026-11-06",
-          "source_name": "Bike Europe",
-          "region": "americas",
-          "country_iso2": "US",
-          "country_zh": "美國",
-          "categories": [],
-          "metrics": [
-            "10.1%"
-          ],
-          "title_zh": "由於 Marucci 促銷和自行車庫存減少，Fox Factory 銷售額下降 10.1%"
         }
       ]
     }
