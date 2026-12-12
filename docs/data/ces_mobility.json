@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-11",
-  "generated_at_utc": "2026-12-11T11:56:11+00:00",
-  "generated_at_cst": "2026-12-11 19:56 CST",
+  "date": "2026-12-12",
+  "generated_at_utc": "2026-12-12T12:07:52+00:00",
+  "generated_at_cst": "2026-12-12 20:07 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 7.49,
-  "total_directory_scanned": 4169,
+  "elapsed_sec": 2.52,
+  "total_directory_scanned": 4196,
   "counts": {
     "total": 30,
     "bicycle": 11,
     "micromobility": 19,
-    "news_total": 13,
+    "news_total": 12,
     "by_subcategory": {
       "ebike_complete": 7,
       "bike_drive_kit": 2,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,169 家展商，篩選出 30 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,196 家展商，篩選出 30 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 11 家：涵蓋電助力自行車整車（7 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、Zhengzho。",
     "微型移動（Micro-mobility）共 19 家：涵蓋電摩與越野電車（6 家）、電動滑板車（5 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -669,17 +669,6 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway 推出 MUXI Pro 貨運電輔車 (e-Bike)"
-    },
-    {
-      "title": "I rode Volkswagen's ‘world’s safest e-bike’ at IFA 2026 — I love the glasses and radar, but the helmet looks a bit silly doesn’t it",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUTRrWFJrNzBiWjMzRmpLdm1KUjQ2eTBOZXlJVFh1U0ZhMjA4eWFjNU5XbEwxQkpvOXVHdVhmQW1ua3prdS1Ua3ZjbVRGejhRQm1kQlVvZnFVV0lPLUVGbXBJd0pLb0VCSXVnTS05TUN6V0syb3UxVjk3VmlONG8xNmFDOEpGaE0xS1BnWkxxX1poc0tldkpFVHpBLUJJNVFaUzliZjgtNWlaSlBkNDRQZUxSbVRfeEswM0s5bHdQU01nTUZnVXpBYUwwdWNUSEJ1TEhTRmtBczVzeWxXSFVrc0p5VHN0QkMzeXNqbENNenJPcDl2ZXJRSnpGRy1kU2M?oc=5",
-      "date": "2026-09-12",
-      "publisher": "TechRadar",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "我在 IFA 2026 上騎著大眾汽車的「世界上最安全的電輔車 (e-Bike)」——我喜歡它的眼鏡和雷達，但頭盔看起來有點傻，不是嗎？"
     },
     {
       "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
