@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-12",
-  "generated_at_utc": "2026-12-12T12:07:52+00:00",
-  "generated_at_cst": "2026-12-12 20:07 CST",
+  "date": "2026-12-13",
+  "generated_at_utc": "2026-12-13T09:55:04+00:00",
+  "generated_at_cst": "2026-12-13 17:55 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 2.52,
-  "total_directory_scanned": 4196,
+  "elapsed_sec": 3.95,
+  "total_directory_scanned": 4267,
   "counts": {
     "total": 30,
     "bicycle": 11,
     "micromobility": 19,
-    "news_total": 12,
+    "news_total": 13,
     "by_subcategory": {
       "ebike_complete": 7,
       "bike_drive_kit": 2,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,196 家展商，篩選出 30 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,267 家展商，篩選出 30 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 11 家：涵蓋電助力自行車整車（7 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、Zhengzho。",
     "微型移動（Micro-mobility）共 19 家：涵蓋電摩與越野電車（6 家）、電動滑板車（5 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -658,6 +658,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway Xyber Air 簡介：多功能電輔車 (e-Bike)革命"
+    },
+    {
+      "title": "Segway Muxi Pro Cargo E-Bike Brings 9-Speed Auto-Shifting and Front Suspension",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lWkt3TTh2XzY1UXl3N0w4TVNra0hHSVpiQkVtUVJsdTFQWXFldndDUFVRWU9tRjZUQ0JfR1VjYmhKZTJkU3h2NEdGS3ZFTGZwbTQwZHcteU5kS1pXdFZUSGlDeDhXRTFpbnJqUVdwNA?oc=5",
+      "date": "2026-09-23",
+      "publisher": "Techaeris",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Segway Muxi Pro 貨運電輔車 (e-Bike)配備 9 速自排變速箱和前懸吊"
     },
     {
       "title": "Segway Launches MUXI Pro Cargo e-Bike",
