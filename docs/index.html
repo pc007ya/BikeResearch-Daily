@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3.1.0" />
+  <link rel="stylesheet" href="styles.css?v=3.2.0" />
   <script type="importmap">
     {
       "imports": {
@@ -24,6 +24,7 @@
     else if (window.location.hash.startsWith("#seo")) document.body.dataset.page = "seo";
     else if (window.location.hash.startsWith("#demandmap")) document.body.dataset.page = "demandmap";
     else if (window.location.hash.startsWith("#climate-mtb")) document.body.dataset.page = "climate-mtb";
+    else if (window.location.hash.startsWith("#youtube")) document.body.dataset.page = "youtube";
     else if (window.location.hash.startsWith("#mm-daily")) document.body.dataset.page = "mm-daily";
     else if (window.location.hash.startsWith("#micromobility")) document.body.dataset.page = "micromobility";
     else if (window.location.hash.startsWith("#history")) document.body.dataset.page = "history";
@@ -51,6 +52,10 @@
           <button class="top-page-tab" data-page="climate-mtb">
             <span class="tab-dot climate-mtb"></span>暖化雪場×下坡車
             <span class="tab-sub">暖化敏感分析・日歐美商業模式</span>
+          </button>
+          <button class="top-page-tab" data-page="youtube">
+            <span class="tab-dot youtube"></span>YOUTUBE分析
+            <span class="tab-sub">六頻道對照・Giant改版・原創歌曲</span>
           </button>
           <button class="top-page-tab" data-page="micromobility">
             <span class="tab-dot micromobility"></span>微型移動 SEO 趨勢
@@ -122,6 +127,15 @@
           <a href="#cm-keywords-anchor">六國關鍵字消長</a>
           <a href="#cm-models-anchor">日歐美商業模式</a>
           <a href="#cm-sources-anchor">核心文獻與報導</a>
+        </nav>
+      </div>
+      <div class="masthead-controls youtube-only hidden" id="youtube-masthead-controls">
+        <nav class="nav-links" aria-label="YOUTUBE分析導覽">
+          <a href="#yt-overview-anchor">六頻道數據對照</a>
+          <a href="#yt-diagnosis-anchor">SEO・架構・受眾</a>
+          <a href="#yt-strategy-anchor">Giant 改版與標題手術</a>
+          <a href="#yt-song-anchor">品牌歌曲×年輕女性</a>
+          <a href="#yt-roadmap-anchor">90 天路線圖與 KPI</a>
         </nav>
       </div>
       <div class="masthead-controls micromobility-only hidden" id="micromobility-masthead-controls">
@@ -345,6 +359,8 @@
 
   <main class="container climate-mtb-only hidden" id="page-climate-mtb" aria-label="暖化雪場與下坡車關鍵字消長敏感分析"></main>
 
+  <main class="container youtube-only hidden" id="page-youtube" aria-label="YOUTUBE分析"></main>
+
   <main class="container micromobility-only hidden" id="page-micromobility" aria-label="微型移動 SEO 關鍵字趨勢分析"></main>
 
   <main class="container mm-daily-only hidden" id="page-mm-daily" aria-label="微型移動每日情報"></main>
@@ -483,6 +499,18 @@
         <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
       </div>
     </div>
+    <div class="container site-footer-inner youtube-only hidden" id="footer-youtube">
+      <div class="footer-sources-row">
+        <strong>YOUTUBE分析資料來源：</strong>
+        <span>Market_ANAYLSIS 頻道熱門頁截圖</span>
+        <span>YouTube 官方頻道即時頁面 (Specialized / Canyon / Trek / Amflow / Giant 全球與台灣)</span>
+        <span>DataReportal 2026 YouTube 全球受眾基準</span>
+      </div>
+      <div>
+        YOUTUBE分析：六頻道競品對照 × Giant 雙軌改版 × 品牌原創歌曲年輕與女性破圈企劃 ·
+        <a href="https://github.com/pc007ya/BikeResearch-Daily" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
     <div class="container site-footer-inner history-only hidden" id="footer-history">
       <div class="footer-sources-row">
         <strong>永久歷史資料庫收錄範圍：</strong>
@@ -498,6 +526,6 @@
     </div>
   </footer>
 
-  <script type="module" src="app.js?v=3.2.0"></script>
+  <script type="module" src="app.js?v=3.3.0"></script>
 </body>
 </html>

@@ -170,13 +170,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
           ? "demandmap"
           : page === "climate-mtb"
             ? "climate-mtb"
-            : page === "micromobility"
-              ? "micromobility"
-              : page === "mm-daily"
-                ? "mm-daily"
-                : page === "history"
-                  ? "history"
-                  : "daily";
+            : page === "youtube"
+              ? "youtube"
+              : page === "micromobility"
+                ? "micromobility"
+                : page === "mm-daily"
+                  ? "mm-daily"
+                  : page === "history"
+                    ? "history"
+                    : "daily";
   activeTopPage = next;
   document.body.dataset.page = next;
 
@@ -184,6 +186,7 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   const seoMain = document.getElementById("page-seo");
   const demandMain = document.getElementById("page-demandmap");
   const climateMain = document.getElementById("page-climate-mtb");
+  const youtubeMain = document.getElementById("page-youtube");
   const mmMain = document.getElementById("page-micromobility");
   const mmDailyMain = document.getElementById("page-mm-daily");
   const historyMain = document.getElementById("page-history");
@@ -211,6 +214,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   document.querySelectorAll(".climate-mtb-only").forEach((el) => {
     el.classList.toggle("hidden", next !== "climate-mtb");
   });
+  document.querySelectorAll(".youtube-only").forEach((el) => {
+    el.classList.toggle("hidden", next !== "youtube");
+  });
   document.querySelectorAll(".micromobility-only").forEach((el) => {
     el.classList.toggle("hidden", next !== "micromobility");
   });
@@ -235,13 +241,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
             ? "DemandMap 全球需求地圖與關鍵字規格分析"
             : next === "climate-mtb"
               ? "天氣暖化：滑雪場轉型 vs Downhill 登山車敏感度分析"
-              : next === "micromobility"
-                ? "微型移動（Micro-mobility）SEO 關鍵字趨勢分析"
-                : next === "mm-daily"
-                  ? "微型移動每日情報（全球大品牌動向）"
-                  : next === "history"
-                    ? "全球自行車永久歷史資料庫"
-                    : "全球自行車每日中文情報站";
+              : next === "youtube"
+                ? "YOUTUBE分析：自行車品牌頻道對照與 Giant 改版策略"
+                : next === "micromobility"
+                  ? "微型移動（Micro-mobility）SEO 關鍵字趨勢分析"
+                  : next === "mm-daily"
+                    ? "微型移動每日情報（全球大品牌動向）"
+                    : next === "history"
+                      ? "全球自行車永久歷史資料庫"
+                      : "全球自行車每日中文情報站";
   }
   if (subEl) {
     subEl.textContent =
@@ -253,13 +261,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
             ? "世界需求熱力圖・各國分類熱表・30日走勢・Top 10 Key Spec 規格分析・AI 市場洞察"
             : next === "climate-mtb"
               ? "升溫敏感度模擬・六國 Ski vs Downhill MTB 關鍵字消長・日本 vs 歐美雪場 Bike Park 商業模式"
-              : next === "micromobility"
-                ? "電動滑板車・都會電輔・輕型電摩・共享運具・PEV｜整合八大微型移動媒體與社群熱議"
-                : next === "mm-daily"
-                  ? "Lime・Also（Rivian 分拆）・Micromobility.io Newsroom・Zag Daily 與 14 大品牌動向（已排除自動駕駛）"
-                  : next === "history"
-                    ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
-                    : "追蹤品牌、焦點、趨勢及熱門話題（十二大媒體・永久封存）";
+              : next === "youtube"
+                ? "六頻道數據對照・SEO 與受眾診斷・雙軌改版藍圖・品牌原創歌曲年輕與女性破圈企劃"
+                : next === "micromobility"
+                  ? "電動滑板車・都會電輔・輕型電摩・共享運具・PEV｜整合八大微型移動媒體與社群熱議"
+                  : next === "mm-daily"
+                    ? "Lime・Also（Rivian 分拆）・Micromobility.io Newsroom・Zag Daily 與 14 大品牌動向（已排除自動駕駛）"
+                    : next === "history"
+                      ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
+                      : "追蹤品牌、焦點、趨勢及熱門話題（十二大媒體・永久封存）";
   }
   if (statusEl) {
     statusEl.textContent =
@@ -271,13 +281,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
             ? "模式：DemandMap 需求地圖與 Key Spec 關鍵字規格分析"
             : next === "climate-mtb"
               ? "模式：天氣暖化雪場轉型 × Downhill MTB 敏感度分析"
-              : next === "micromobility"
-                ? "模式：微型移動 SEO 趨勢與八大媒體社群脈動"
-                : next === "mm-daily"
-                  ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌・CES 2027）"
-                  : next === "history"
-                    ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
-                    : "模式：每日產業情報與 3D 逆向實驗室（十二大媒體）";
+              : next === "youtube"
+                ? "模式：YOUTUBE分析（六頻道對照 × Giant 改版 × 原創歌曲）"
+                : next === "micromobility"
+                  ? "模式：微型移動 SEO 趨勢與八大媒體社群脈動"
+                  : next === "mm-daily"
+                    ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌・CES 2027）"
+                    : next === "history"
+                      ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
+                      : "模式：每日產業情報與 3D 逆向實驗室（十二大媒體）";
   }
 
   if (updateHash) {
@@ -290,13 +302,15 @@ async function switchTopPage(page, { updateHash = true } = {}) {
             ? "#demandmap"
             : next === "climate-mtb"
               ? "#climate-mtb"
-              : next === "micromobility"
-                ? "#micromobility"
-                : next === "mm-daily"
-                  ? "#mm-daily"
-                  : next === "history"
-                    ? "#history"
-                    : "#daily";
+              : next === "youtube"
+                ? "#youtube"
+                : next === "micromobility"
+                  ? "#micromobility"
+                  : next === "mm-daily"
+                    ? "#mm-daily"
+                    : next === "history"
+                      ? "#history"
+                      : "#daily";
     if (window.location.hash !== targetHash) {
       history.replaceState(null, "", targetHash);
     }
@@ -314,6 +328,9 @@ async function switchTopPage(page, { updateHash = true } = {}) {
   } else if (next === "climate-mtb" && climateMain) {
     const mod = await import("./climate_mtb_dashboard.js?v=3.1.0");
     await mod.mountClimateMtbDashboard(climateMain);
+  } else if (next === "youtube" && youtubeMain) {
+    const mod = await import("./youtube_analysis_dashboard.js?v=3.3.0");
+    await mod.mountYoutubeAnalysisDashboard(youtubeMain);
   } else if (next === "micromobility" && mmMain) {
     const mod = await import("./micromobility_seo_dashboard.js?v=2.8.0");
     await mod.mountMicromobilitySeoDashboard(mmMain);
@@ -345,6 +362,8 @@ async function init() {
       switchTopPage("demandmap", { updateHash: false });
     } else if (window.location.hash === "#climate-mtb") {
       switchTopPage("climate-mtb", { updateHash: false });
+    } else if (window.location.hash === "#youtube") {
+      switchTopPage("youtube", { updateHash: false });
     } else if (window.location.hash === "#mm-daily") {
       switchTopPage("mm-daily", { updateHash: false });
     } else if (window.location.hash === "#micromobility") {
@@ -364,6 +383,8 @@ async function init() {
     switchTopPage("demandmap", { updateHash: false });
   } else if (window.location.hash.startsWith("#climate-mtb")) {
     switchTopPage("climate-mtb", { updateHash: false });
+  } else if (window.location.hash.startsWith("#youtube")) {
+    switchTopPage("youtube", { updateHash: false });
   } else if (window.location.hash.startsWith("#mm-daily")) {
     switchTopPage("mm-daily", { updateHash: false });
   } else if (window.location.hash.startsWith("#micromobility")) {
