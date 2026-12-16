@@ -1,11 +1,11 @@
 """Parametric Bike Studio — Blender 4.x Import, Cyclorama & Multi-View QA Render Script.
 
-Model      : eMTB-News-Wandkalender 2027 (emtb-news-emtb-news-wandkalender-2027)
-GLB SHA256 : 888f1356b80a87f61eb14e7e250e296f019a25bde2ecd6474947df4140a00ca3
+Model      : E-MTB-Video (emtb-news-e-mtb-video)
+GLB SHA256 : d35d837f991d72d7f092902c67a48f1a959849673f67f92cc9953d104895997a
 Geometry   : WB=1257.0mm | Reach=475.0mm | Stack=632.0mm | HTA=64.5deg | STA=77.5deg
 
 Usage:
-    blender -b --python emtb-news-emtb-news-wandkalender-2027_blender_rebuild.py -- --glb emtb-news-emtb-news-wandkalender-2027.glb --out ./renders_emtb-news-emtb-news-wandkalender-2027
+    blender -b --python emtb-news-e-mtb-video_blender_rebuild.py -- --glb emtb-news-e-mtb-video.glb --out ./renders_emtb-news-e-mtb-video
 """
 
 import argparse, hashlib, json, sys
@@ -13,14 +13,14 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-EXPECTED_SHA256 = "888f1356b80a87f61eb14e7e250e296f019a25bde2ecd6474947df4140a00ca3"
+EXPECTED_SHA256 = "d35d837f991d72d7f092902c67a48f1a959849673f67f92cc9953d104895997a"
 
 
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
     p = argparse.ArgumentParser()
-    p.add_argument("--glb", default="emtb-news-emtb-news-wandkalender-2027.glb")
-    p.add_argument("--out", default="./renders_emtb-news-emtb-news-wandkalender-2027")
+    p.add_argument("--glb", default="emtb-news-e-mtb-video.glb")
+    p.add_argument("--out", default="./renders_emtb-news-e-mtb-video")
     p.add_argument("--samples", type=int, default=32)
     return p.parse_args(argv)
 
@@ -108,8 +108,8 @@ def main():
         scene.render.filepath = str(out_dir / f"{name}.png")
         bpy.ops.render.render(write_still=True)
 
-    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "emtb-news-emtb-news-wandkalender-2027_studio.blend"))
-    print(json.dumps({"status": "ok", "model": "emtb-news-emtb-news-wandkalender-2027", "sha256": actual_sha}))
+    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "emtb-news-e-mtb-video_studio.blend"))
+    print(json.dumps({"status": "ok", "model": "emtb-news-e-mtb-video", "sha256": actual_sha}))
 
 
 if __name__ == "__main__":

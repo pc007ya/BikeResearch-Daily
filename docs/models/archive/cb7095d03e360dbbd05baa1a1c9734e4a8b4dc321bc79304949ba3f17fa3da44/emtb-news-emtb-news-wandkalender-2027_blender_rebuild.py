@@ -1,11 +1,11 @@
 """Parametric Bike Studio — Blender 4.x Import, Cyclorama & Multi-View QA Render Script.
 
-Model      : E-MTB-Video (emtb-news-e-mtb-video)
-GLB SHA256 : 2ae776358793ff5d24dabe24eecfdcb69ca46b1bd617e240c3fde5630fb094c4
+Model      : eMTB-News-Wandkalender 2027 (emtb-news-emtb-news-wandkalender-2027)
+GLB SHA256 : dd0b8122ec098144aabe19761ec179e55673817472c7a9238b681aa05723cb1c
 Geometry   : WB=1257.0mm | Reach=475.0mm | Stack=632.0mm | HTA=64.5deg | STA=77.5deg
 
 Usage:
-    blender -b --python emtb-news-e-mtb-video_blender_rebuild.py -- --glb emtb-news-e-mtb-video.glb --out ./renders_emtb-news-e-mtb-video
+    blender -b --python emtb-news-emtb-news-wandkalender-2027_blender_rebuild.py -- --glb emtb-news-emtb-news-wandkalender-2027.glb --out ./renders_emtb-news-emtb-news-wandkalender-2027
 """
 
 import argparse, hashlib, json, sys
@@ -13,14 +13,14 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-EXPECTED_SHA256 = "2ae776358793ff5d24dabe24eecfdcb69ca46b1bd617e240c3fde5630fb094c4"
+EXPECTED_SHA256 = "dd0b8122ec098144aabe19761ec179e55673817472c7a9238b681aa05723cb1c"
 
 
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
     p = argparse.ArgumentParser()
-    p.add_argument("--glb", default="emtb-news-e-mtb-video.glb")
-    p.add_argument("--out", default="./renders_emtb-news-e-mtb-video")
+    p.add_argument("--glb", default="emtb-news-emtb-news-wandkalender-2027.glb")
+    p.add_argument("--out", default="./renders_emtb-news-emtb-news-wandkalender-2027")
     p.add_argument("--samples", type=int, default=32)
     return p.parse_args(argv)
 
@@ -108,8 +108,8 @@ def main():
         scene.render.filepath = str(out_dir / f"{name}.png")
         bpy.ops.render.render(write_still=True)
 
-    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "emtb-news-e-mtb-video_studio.blend"))
-    print(json.dumps({"status": "ok", "model": "emtb-news-e-mtb-video", "sha256": actual_sha}))
+    bpy.ops.wm.save_as_mainfile(filepath=str(out_dir / "emtb-news-emtb-news-wandkalender-2027_studio.blend"))
+    print(json.dumps({"status": "ok", "model": "emtb-news-emtb-news-wandkalender-2027", "sha256": actual_sha}))
 
 
 if __name__ == "__main__":

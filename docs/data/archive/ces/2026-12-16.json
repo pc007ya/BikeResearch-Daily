@@ -2,18 +2,18 @@
   "schema_version": 1,
   "edition": "CES 2027",
   "date": "2026-12-16",
-  "generated_at_utc": "2026-12-15T16:26:38+00:00",
-  "generated_at_cst": "2026-12-16 00:26 CST",
+  "generated_at_utc": "2026-12-16T10:05:13+00:00",
+  "generated_at_cst": "2026-12-16 18:05 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 8.17,
+  "elapsed_sec": 5.7,
   "total_directory_scanned": 4314,
   "counts": {
     "total": 31,
     "bicycle": 11,
     "micromobility": 20,
-    "news_total": 17,
+    "news_total": 19,
     "by_subcategory": {
       "ebike_complete": 7,
       "bike_drive_kit": 2,
@@ -565,6 +565,17 @@
   ],
   "news": [
     {
+      "title": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2dGRk0tLUluS3d0Y3RJS1pfVk10ZEpkMjlEZU9UWXNDU29oay02ZjNSRzJqTjU0bEUwX3RJb2JDZFV2WkdJTTlHSUdKMFhtUWZFT3pQaURhdnpuUkhXTC1oMm56WFRuWXlkcERUTGdHc1ZZeWpDLVVOblJyeWpURnVQRTlpZFJYSC1mRGZTYk1EbmxlVVBKRUd5QkllZGI2ZDRnclczVVN3WUkxTC1EN09qWks3ZFoyeUpwT0NTWmxWN1dFMk1BVlhPbUlmcmk4V1ZtVTNkT3lWUU8yejFJVWFuaC0yMXdCX0RWZlZibWdKX1pfZl9EU1Jn?oc=5",
+      "date": "2026-12-16",
+      "publisher": "Bergen Record",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "安全無標籤衝擊：SWFT 首次亮相 CES，推出經 UL 認證、美國支持的電輔車 (e-Bike)，起價為 399 美元"
+    },
+    {
       "title": "Grab Segway's Myon smart e-bike with $400 Xmas savings at $1,600, or other EVs at up to 55% off",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ3Q1dEJ6Nk9iT1JZTHVGR3hfbkNzNUpGUjFmUjU2VElSN0hEeDZ2cFZaSmcta3ROOVlBQ19IMHdBYmpGdHp4VV95T1RITzlrdGxSd0g0U3V0WDN1VFphT0V4bHRwand3MUtqMm9UYzl0SlBlbDB2cnlHNm90SlE5bg?oc=5",
       "date": "2026-12-09",
@@ -739,6 +750,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "ENGWE 電輔車 (e-Bike)品牌 Robin van Persie 擔任全球大使"
+    },
+    {
+      "title": "I rode Volkswagen's ‘world’s safest e-bike’ at IFA 2026 — I love the glasses and radar, but the helmet looks a bit silly doesn’t it",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUTRrWFJrNzBiWjMzRmpLdm1KUjQ2eTBOZXlJVFh1U0ZhMjA4eWFjNU5XbEwxQkpvOXVHdVhmQW1ua3prdS1Ua3ZjbVRGejhRQm1kQlVvZnFVV0lPLUVGbXBJd0pLb0VCSXVnTS05TUN6V0syb3UxVjk3VmlONG8xNmFDOEpGaE0xS1BnWkxxX1poc0tldkpFVHpBLUJJNVFaUzliZjgtNWlaSlBkNDRQZUxSbVRfeEswM0s5bHdQU01nTUZnVXpBYUwwdWNUSEJ1TEhTRmtBczVzeWxXSFVrc0p5VHN0QkMzeXNqbENNenJPcDl2ZXJRSnpGRy1kU2M?oc=5",
+      "date": "2026-09-12",
+      "publisher": "TechRadar",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "我在 IFA 2026 上騎著大眾汽車的「世界上最安全的電輔車 (e-Bike)」——我喜歡它的眼鏡和雷達，但頭盔看起來有點傻，不是嗎？"
     },
     {
       "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
