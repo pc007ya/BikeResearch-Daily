@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T10:05:13+00:00",
-  "generated_at_cst": "2026-12-16 18:05 CST",
+  "date": "2026-12-17",
+  "generated_at_utc": "2026-12-17T02:59:15+00:00",
+  "generated_at_cst": "2026-12-17 10:59 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 5.7,
-  "total_directory_scanned": 4314,
+  "elapsed_sec": 5.0,
+  "total_directory_scanned": 4349,
   "counts": {
     "total": 31,
     "bicycle": 11,
     "micromobility": 20,
-    "news_total": 19,
+    "news_total": 17,
     "by_subcategory": {
       "ebike_complete": 7,
       "bike_drive_kit": 2,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,314 家展商，篩選出 31 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,349 家展商，篩選出 31 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 11 家：涵蓋電助力自行車整車（7 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、Zhengzho。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -587,17 +587,6 @@
       "title_zh": "購買 Segway 的 Myon 智慧電輔車 (e-Bike)，聖誕節可節省 400 美元，僅需 1,600 美元；購買其他電輔車 (e-Bike)可享受高達 55% 的折扣"
     },
     {
-      "title": "TDK Shows Physical AI Technology and Solutions: CES 2027",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54WmFHNGw0bDh2bThveDRwUnJYVzVDcDl5S2RlSG0xcE1YUFBhTTlOLVdUTzNaa3pMSWUtNG5NSklSQzNyQnlwdE91YlMwd3FUcXA1bUxZNmFDWnpkcTlCRjBKeW1BNmYwR3RPZzc5VE9fVk50djNXOHpGcw?oc=5",
-      "date": "2026-12-09",
-      "publisher": "Bisinfotech",
-      "domain": "micromobility",
-      "domain_zh": "微型移動",
-      "subcategory": "personal_mobility",
-      "subcategory_zh": "個人代步／PEV",
-      "title_zh": "TDK 展示實體 AI 技術和解決方案：CES 2027"
-    },
-    {
       "title": "TDK brings Physical AI to life at CES 2027",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRWZRUmJrOGw5THM4RkpuQXNUMHZkX2pXaDRXYjB0d253RnAzWFdxZmFpOXhxYXhSRnY3M3JrQVZ0UVBXRU1GRmwxNmlIRGl0cVNZdFdsRGZTQmdPR1NTZC15VnhVNUxG?oc=5",
       "date": "2026-12-08",
@@ -686,28 +675,6 @@
       "title_zh": "加拿大最好的電輔車 (e-Bike)品牌以及在哪裡購買"
     },
     {
-      "title": "The Best Electric Bikes for City Commuting in 2026",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aR3FaMXZxS3FlWVQ2aEE5UDd6eXdza0pBUHFIOHRGSjc1NjR1XzBvekRpdlBuZWdEVF9JanlCYUVkVTVuYTZaSi0wU0xhWWY1b1hIbkNLam5QTm5KSFpVd1ZPVC1ORlVIcUhYOHBRckNoT1hMWUF5djViWQ?oc=5",
-      "date": "2026-10-20",
-      "publisher": "stupidDOPE",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "2026 年最適合城市通勤的電輔車 (e-Bike)"
-    },
-    {
-      "title": "Introducing Segway Xyber Air: The Versatile E-Bike Revolution",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2V5QmNuOUpTVzF1THZLTHRPUXlrTzNXX3BJRk9NdE1WV0F5YXRPdk9iOUl4RkVOblNsMVRBSjZQSjBxR1FfaFQ0bktoUEVDX3NUVTNJMTBsX3NNQ015V3FfNTF5TjRYQUVCZDZoVE1zUDlIZ0lyMUo1ci1FUGV6SDBOMmtpakdwRHJSN294UE1OaXFDLXNGdHV1c2xRbFpJNG56SWZDcDNTUzB3WkJhS2hiVQ?oc=5",
-      "date": "2026-10-13",
-      "publisher": "AndroidGuys",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Segway Xyber Air 簡介：多功能電輔車 (e-Bike)革命"
-    },
-    {
       "title": "SUPER73-M1D Special Edition Supercharges E-Bike Lineup With 2 Racing Colorways",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTQ256SGwxT244Qk1rM00tN3luWWU0TlZBOUFCcnZyS1hpbTdxMDllT1F1eTZMWlNoY25Pakc1TTRUSHVyRW90enFXTGM4cXNaaHFFUnJ6UEo2VUNQYUprTmtJRWpneUozSDdzRUJ6WEM0bk1HSzdPWjJJRlNsSWM?oc=5",
       "date": "2026-09-25",
@@ -772,6 +739,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "2026 年最佳電輔車 (e-Bike)品牌：12 家公司上榜"
+    },
+    {
+      "title": "Mercedes-AMG PETRONAS F1 E-Bikes Arrive in India; Price Starts from Rs 4.20 Lakh",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTlJRHpONER3bjJ2SHh3ejY3UlNQbEVuQUtRRUcxVDlTSHBhRHRLQjNmZDlYcEZFaGFROHR4aTl3YUc4d2FiWS1ZMVduTHlmZFVSc1lLMkotZjB2ZVNBR1BKdEo5bXJ1aW9KWmdaN1o3ZDl5TWowc1RPMkhUTUJUcGlPU2k4MFFMeGxyRzMtNlJmVHN6NVYyamM0UjczM1QweGlpUDR4SU9zVDY4T1lpWFY2QUxDSktfNVZTMF9NNFg?oc=5",
+      "date": "2026-09-03",
+      "publisher": "autoX",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Mercedes-AMG PETRONAS F1 E-Bikes Arrive in India; Price Starts from Rs 4.20 Lakh"
     }
   ]
 }
