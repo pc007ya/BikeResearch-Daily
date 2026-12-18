@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T02:59:15+00:00",
-  "generated_at_cst": "2026-12-17 10:59 CST",
+  "date": "2026-12-18",
+  "generated_at_utc": "2026-12-18T01:56:27+00:00",
+  "generated_at_cst": "2026-12-18 09:56 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 5.0,
-  "total_directory_scanned": 4349,
+  "elapsed_sec": 6.73,
+  "total_directory_scanned": 4375,
   "counts": {
-    "total": 31,
-    "bicycle": 11,
+    "total": 32,
+    "bicycle": 12,
     "micromobility": 20,
-    "news_total": 17,
+    "news_total": 19,
     "by_subcategory": {
-      "ebike_complete": 7,
+      "ebike_complete": 8,
       "bike_drive_kit": 2,
       "bike_tech_gear": 2,
       "emoto_offroad": 6,
@@ -92,8 +92,8 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,349 家展商，篩選出 31 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
-    "自行車／電輔車（Bicycle）共 11 家：涵蓋電助力自行車整車（7 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Hitway、KeneBike、Sharp Audio、Velotric、Zhengzho。",
+    "CES 2027 官方展商名錄實測掃描 4,375 家展商，篩選出 32 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "自行車／電輔車（Bicycle）共 12 家：涵蓋電助力自行車整車（8 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Sharp Audio、Velotric。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
   "exhibitors": [
@@ -126,6 +126,21 @@
       "description": "Canadian ENVO Drive Systems is presenting a different approach: UPT, a common electric architecture supporting more than 18 purpose-built vehicle configurations for personal transportation, cargo and delivery, agriculture, landscaping, municipal work, accessibility, recreation, resorts and other specialized application",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0014V00003wZHeTQAW",
       "description_zh": "加拿大 ENVO Drive Systems 提出了一種不同的方法：UPT，這是一種通用電氣架構，支援超過 18 種專用車輛配置，適用於個人交通、貨物和送貨、農業、景觀美化、市政工作、無障礙、娛樂、度假村和其他專業應用"
+    },
+    {
+      "id": "0013A00001ZVbqYQAT",
+      "name": "Go power",
+      "booth": "16116",
+      "hall": "A",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "subcategory_icon": "🚲",
+      "subcategory_color": "#c84b28",
+      "description": "Go Power designs electric bikes, e-scooters and kids' ride-ons that make everyday travel effortless and fun. Built for city streets and off-road paths, our foldable, lightweight models blend performance, reliability and thoughtful design. Trusted by 100,000+ riders across the US and Canada, we support a more sustainabl",
+      "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001ZVbqYQAT",
+      "description_zh": "Go Power 設計電輔車 (e-Bike)、電動滑板車和兒童騎乘設施，讓日常旅行變得輕鬆有趣。我們的可折疊輕型車型專為城市街道和越野道路而設計，融合了性能、可靠性和周到的設計。我們受到美國和加拿大 100,000 多名騎手的信賴，並支持更永續的發展"
     },
     {
       "id": "001Pp00002JhoX5IAJ",
@@ -565,6 +580,17 @@
   ],
   "news": [
     {
+      "title": "850bhp BMW Electric M3 Coming To CES 2027 On 6th January",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmRDOTVLc2VZaXBpcG94dFNPXzFINFF1WV95bk40U0xKSGEtam1CZlI0UV85Q3lCMmlHZFllc2J3cUY2XzZ6eHhsZFRwU1o2VXEzY1N3SU1TR0g3eGgwRkNYSWdWbTVPbzczbWthUVVUSF8zWXJtT3huS2dTaFNiS1o3LVpheWdzNzFhdFJ6VE5TMzAwWG9ZZnhkVGjSAaQBQVVfeXFMTWVpYW0yY0tNRW5RaTNydHd0ZzYyMWhUS3dINzMyRkRKc1RhVnhud0tBcjhKbWhNSFZVYjRpQnVuemk3OTdfYlZ5ejM1UWNZdURLcEpISms1Sm9FQ3dvak92UDBFT2ZsQlVVaWNTcDVFaFZ3TURHNWcydkVZS2ttVUc1WV90bDhscmZSWmFSSTZxVWw2b0lJQUtxWXREcUdSQlNOM2E?oc=5",
+      "date": "2026-12-17",
+      "publisher": "CarAndBike",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "850bhp BMW電動 M3 將於 1 月 6 日亮相 CES 2027"
+    },
+    {
       "title": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2dGRk0tLUluS3d0Y3RJS1pfVk10ZEpkMjlEZU9UWXNDU29oay02ZjNSRzJqTjU0bEUwX3RJb2JDZFV2WkdJTTlHSUdKMFhtUWZFT3pQaURhdnpuUkhXTC1oMm56WFRuWXlkcERUTGdHc1ZZeWpDLVVOblJyeWpURnVQRTlpZFJYSC1mRGZTYk1EbmxlVVBKRUd5QkllZGI2ZDRnclczVVN3WUkxTC1EN09qWks3ZFoyeUpwT0NTWmxWN1dFMk1BVlhPbUlmcmk4V1ZtVTNkT3lWUU8yejFJVWFuaC0yMXdCX0RWZlZibWdKX1pfZl9EU1Jn?oc=5",
       "date": "2026-12-16",
@@ -664,15 +690,37 @@
       "title_zh": "史丹佛大學研究發現電輔車 (e-Bike)和電動滑板車使兒童腦損傷風險增加一倍"
     },
     {
-      "title": "The Best E-Bike Brands in Canada, and Where to Buy Them",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rcFUtc2JCbktRUWZtR2xuaDFsaGtibDNBYW1wUG1Ha3cxOXZVd09sUnZDaEd1aW9HcGRDd2ZuR1hnTnFVMHZ4Mnp2N0k3QXpOLVVpbmRrejVqS2YzWkkwc0VvUGIwZw?oc=5",
-      "date": "2026-10-29",
-      "publisher": "Rider Guide",
+      "title": "New study reports dramatic rise in electric bike injury rates",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXIwb2RxOEgzOGNNbHVfOHpDNkw5czZEWk5wUWZCeDAtRXZZYWM5Z0lkejZhNTNVZVdMQkM2NENoRFV4bnNWVnJXVmh5NzNTX3o1ZEdzTW0xdHc4c3A4WDh4ZlhMeGt2QTBaRnVOZHh1TDlpNEl5RkhxTWwtVjJwSk9xajJBdzB5Z3NEaXI3dDBRZ3F5a2NPU0RUb2hwYlhYSVlWdDNMWUlmckdyT2dlc1RtODlqdw?oc=5",
+      "date": "2026-10-21",
+      "publisher": "Bicycle Retailer & Industry News",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "加拿大最好的電輔車 (e-Bike)品牌以及在哪裡購買"
+      "title_zh": "新研究報告電輔車 (e-Bike)受傷率急遽上升"
+    },
+    {
+      "title": "NBDA calls for changes to NJ e-bike law",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUVGdVk4TE1vN0ZFalNQaktOQzM1N1p2MkZMU3lDVFFBNm1PN25ac0FIN0F3b1NUaVhGV3RmRmdRM3dsUFJyYUdiRmJSMTJhNlpNSlNscUpMVUtPLW1vTjMwSVg3SVljWUR3NWhwWlViMXcySG85dmIwX2h4ejZ6Rzl5SGVuMXZTcDNkTGpQNTlkb1lWbmdtdThTLXVBR29lYU52elZBM1Ezd29uV3U2ZXo2N2lSM3NLb0tv?oc=5",
+      "date": "2026-10-20",
+      "publisher": "Bicycle Retailer & Industry News",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "NBDA 呼籲修改新澤西州電輔車 (e-Bike)法"
+    },
+    {
+      "title": "e-SPRINTO G1 Electric Scooter Launched; Prices Start At Rs. 89,999",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05KTXp2MzBFMUZJaHRQMFlvYUxMbEdnc1A4VkhEZ2dRTnJCOFY0MGlDNG9aYlVkWjdrYTlFWHRxMG9ENjRmSGRLdXg0MEo2SnZrZVZxZUZvN2N1a2xWaGl2RTlkVlpyM2NFX0VFSk1XU2w1UG5pRXBqY1JyQzE1SkZXQzFlUGVJczBOSVFpcGJvcUtkdllUcHFmX1hjNm9LRnJMN9IBrAFBVV95cUxPZzByd3FpcWNnUkwtNmVqSVlTSGs0UVZoampkSjcwaFFQNFBTUUlwdUV1bGpGX1ZCeUE1ZTlTSTNBdXVPWWlTTHg5WWE2Tm9ZVVJvTmZYaG9nQlI5RGdGMlRBc2JtWnFfeWx2dk14eFlkR1lrNG1XclhORWlpX1N6SElpWlJEeXZRekpCcmEzOC1aNWxVSEJqRWhVZjNsNWhabWltRkZod3ZDb0Ft?oc=5",
+      "date": "2026-10-13",
+      "publisher": "CarAndBike",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "escooter",
+      "subcategory_zh": "電動滑板車",
+      "title_zh": "e-SPRINTO G1電動滑板車上市；價格從盧比起。89,999"
     },
     {
       "title": "SUPER73-M1D Special Edition Supercharges E-Bike Lineup With 2 Racing Colorways",
@@ -739,17 +787,6 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "2026 年最佳電輔車 (e-Bike)品牌：12 家公司上榜"
-    },
-    {
-      "title": "Mercedes-AMG PETRONAS F1 E-Bikes Arrive in India; Price Starts from Rs 4.20 Lakh",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTlJRHpONER3bjJ2SHh3ejY3UlNQbEVuQUtRRUcxVDlTSHBhRHRLQjNmZDlYcEZFaGFROHR4aTl3YUc4d2FiWS1ZMVduTHlmZFVSc1lLMkotZjB2ZVNBR1BKdEo5bXJ1aW9KWmdaN1o3ZDl5TWowc1RPMkhUTUJUcGlPU2k4MFFMeGxyRzMtNlJmVHN6NVYyamM0UjczM1QweGlpUDR4SU9zVDY4T1lpWFY2QUxDSktfNVZTMF9NNFg?oc=5",
-      "date": "2026-09-03",
-      "publisher": "autoX",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Mercedes-AMG PETRONAS F1 E-Bikes Arrive in India; Price Starts from Rs 4.20 Lakh"
     }
   ]
 }
