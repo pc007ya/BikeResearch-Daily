@@ -1,7 +1,7 @@
 {
   "meta": {
     "title_zh": "全球主要市場自行車與電輔車銷售統計（2023–2025）",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-18",
     "unit_base": "thousand_units",
     "display_unit_zh": "萬台",
     "currency": "EUR",
@@ -33,15 +33,15 @@
     "weekly_sync": {
       "schedule_cron_utc": "0 0 * * 5",
       "schedule_zh": "每週五 08:00 CST 自動撈取更新",
-      "last_synced_at_cst": "2026-12-11 22:18 CST",
-      "next_friday_cst": "2026-12-18 08:00 CST",
+      "last_synced_at_cst": "2026-12-18 12:39 CST",
+      "next_friday_cst": "2026-12-25 08:00 CST",
       "sources_status": [
         {
           "id": "bike_europe_gnews",
           "name": "Bike Europe（歐洲產業貿易誌）",
-          "status": "ok",
-          "fetched": 100,
-          "matched": 8
+          "status": "http_503",
+          "fetched": 0,
+          "matched": 0
         },
         {
           "id": "brain_rss",
@@ -53,26 +53,26 @@
         {
           "id": "brain_sales_gnews",
           "name": "北美市場與進口統計 (BRAIN / PeopleForBikes)",
-          "status": "ok",
-          "fetched": 41,
-          "matched": 25
+          "status": "http_503",
+          "fetched": 0,
+          "matched": 0
         },
         {
           "id": "eu_assoc_gnews",
           "name": "歐洲各國公會銷售報告 (ZIV/USC/RAI/AMBE/ANCMA/Traxio/VSSÖ)",
-          "status": "ok",
-          "fetched": 38,
-          "matched": 14
+          "status": "http_503",
+          "fetched": 0,
+          "matched": 0
         },
         {
           "id": "apac_sales_gnews",
           "name": "亞太市場與台灣出口快訊 (TBA/JBPI/BIA/CBA)",
-          "status": "ok",
-          "fetched": 20,
-          "matched": 9
+          "status": "http_503",
+          "fetched": 0,
+          "matched": 0
         }
       ],
-      "live_matched_count": 49,
+      "live_matched_count": 0,
       "latest_bulletins": [
         {
           "title": "Perception is reality? NJ e-bike retailers' sales dive because of new law",
