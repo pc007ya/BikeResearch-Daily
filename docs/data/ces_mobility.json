@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T01:56:27+00:00",
-  "generated_at_cst": "2026-12-18 09:56 CST",
+  "date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T01:52:32+00:00",
+  "generated_at_cst": "2026-12-19 09:52 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 6.73,
-  "total_directory_scanned": 4375,
+  "elapsed_sec": 11.32,
+  "total_directory_scanned": 4389,
   "counts": {
     "total": 32,
     "bicycle": 12,
     "micromobility": 20,
-    "news_total": 19,
+    "news_total": 20,
     "by_subcategory": {
       "ebike_complete": 8,
       "bike_drive_kit": 2,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,375 家展商，篩選出 32 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,389 家展商，篩選出 32 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 12 家：涵蓋電助力自行車整車（8 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Sharp Audio、Velotric。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -110,7 +110,7 @@
       "subcategory_color": "#c84b28",
       "description": "C-STAR was established in 2000, Since 2016, we have been committed to electric off-road bicycles, electric city bicycles, electric scooters and related accessories. Our reputation in the industry has continued to rise, and we have designed and developed a series of products for short-distance transportation and shared ",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013000001KYVDHAA5",
-      "description_zh": "C-STAR成立於2000年，自2016年以來，我們一直致力於電動越野車、電動城市自行車、電動滑板車及相關配件。我們在業界的聲譽不斷上升，設計開發了一系列短途運輸和共享產品"
+      "description_zh": "C-STAR成立于2000年，自2016年以来，我们一直致力于电动越野自行车、电动城市自行车、电动滑板车及相关配件。我们在行业中的声誉不断上升，设计开发了一系列短途运输和共享产品"
     },
     {
       "id": "0014V00003wZHeTQAW",
@@ -125,7 +125,7 @@
       "subcategory_color": "#c84b28",
       "description": "Canadian ENVO Drive Systems is presenting a different approach: UPT, a common electric architecture supporting more than 18 purpose-built vehicle configurations for personal transportation, cargo and delivery, agriculture, landscaping, municipal work, accessibility, recreation, resorts and other specialized application",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0014V00003wZHeTQAW",
-      "description_zh": "加拿大 ENVO Drive Systems 提出了一種不同的方法：UPT，這是一種通用電氣架構，支援超過 18 種專用車輛配置，適用於個人交通、貨物和送貨、農業、景觀美化、市政工作、無障礙、娛樂、度假村和其他專業應用"
+      "description_zh": "加拿大 ENVO Drive Systems 提出了一种不同的方法：UPT，这是一种通用电气架构，支持超过 18 种专用车辆配置，适用于个人交通、货物和送货、农业、景观美化、市政工作、无障碍、娱乐、度假村和其他专业应用"
     },
     {
       "id": "0013A00001ZVbqYQAT",
@@ -155,7 +155,7 @@
       "subcategory_color": "#c84b28",
       "description": "Founded with a vision for e-mobility, we have evolved into a leading global manufacturer over the past decade.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002JhoX5IAJ",
-      "description_zh": "我們懷著電動車的願景而成立，在過去十年中已發展成為全球領先的製造商。"
+      "description_zh": "我们怀着电动汽车的愿景而成立，在过去十年中已发展成为全球领先的制造商。"
     },
     {
       "id": "001Pp000028YlyFIAS",
@@ -275,7 +275,7 @@
       "subcategory_color": "#9a3412",
       "description": "IMOTEK is a Taiwan-based sports-tech company specializing in AI-driven biomechanical analysis. We develop TEKFIT MANGO, a software-first motion coaching platform that turns a smartphone into a professional-grade sensor, making lab-grade running and cycling analysis accessible without proprietary hardware.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0014V00003Q1mBGQAZ",
-      "description_zh": "IMOTEK 是一家台灣運動科技公司，專門從事人工智慧驅動的生物力學分析。我們開發了 TEKFIT MANGO，這是一個軟體優先的運動指導平台，可將智慧型手機轉變為專業級感測器，無需專有硬體即可進行實驗室級跑步和騎乘分析。"
+      "description_zh": "IMOTEK 是一家台湾体育科技公司，专门从事人工智能驱动的生物力学分析。我们开发了 TEKFIT MANGO，这是一个软件优先的运动指导平台，可将智能手机转变为专业级传感器，无需专有硬件即可进行实验室级跑步和骑行分析。"
     },
     {
       "id": "001Pp00002HnUQOIA3",
@@ -290,7 +290,7 @@
       "subcategory_color": "#0e7490",
       "description": "GR1T designs and engineers electric motorcycles for urban and suburban riders in Italy's Motor Valley. Each bike delivers precision engineering, sharp design, and performance you can feel. GR1T was founded on the belief that electric motorcycles can be powerful, stylish, and thrilling. Pushing boundaries and opening ne",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002HnUQOIA3",
-      "description_zh": "GR1T 為義大利汽車谷的城市和郊區騎士設計和製造電動摩托車。每輛自行車都提供精密的工程、銳利的設計和您可以感受到的性能。GR1T 的創立基於這樣的信念：電動摩托車可以強大、時尚且令人興奮。突破界限，開放新領域"
+      "description_zh": "GR1T 為義大利汽車谷的城市和郊區騎士設計和製造電動摩托車。每輛自行車都提供精密的工程、銳利的設計和您可以感受到的性能。GR1T 的创立基于这样的信念：电动摩托车可以强大、时尚且令人兴奋。突破界限，開放新領域"
     },
     {
       "id": "001Pp00002VuB9DIAV",
@@ -470,7 +470,7 @@
       "subcategory_color": "#0891b2",
       "description": "Founded in 2026, ONHILO is a smart personal mobility brand uniting people and techn ology. Through intuitive interaction, it aims to understand intent and extend human capability, making new possibilities feel natural. From daily journeys to spontaneous exploration, ONHILO empowers people to move freely and find joy in",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002JacPSIAZ",
-      "description_zh": "ONHILO成立于2026年，是一个将人与技术结合起来的智能个人出行品牌。通过直观的交互，它旨在理解意图并扩展人类的能力，使新的可能性变得自然。從日常旅行到自發性探索，ONHILO 使人們能夠自由移動並在其中找到樂趣"
+      "description_zh": "ONHILO成立於2026年，是一個將人與科技結合的智慧個人旅遊品牌。透過直觀的交互，它旨在理解意圖並擴展人類的能力，使新的可能性變得自然。從日常旅行到自發性探索，ONHILO 使人們能夠自由移動並在其中找到樂趣"
     },
     {
       "id": "0013A00001Qk0xFQAR",
@@ -485,7 +485,7 @@
       "subcategory_color": "#0891b2",
       "description": "CTD Technology Co., Ltd. providers of short-distance travel products and solutions. We specialize in the design, development and sales of intelligent hardware.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001Qk0xFQAR",
-      "description_zh": "CTD科技有限公司短程出行產品及解決方案供應商。我们专注于智能硬件的设计、开发和销售。"
+      "description_zh": "CTD科技有限公司短程出行產品及解決方案供應商。我們專注於智慧硬體的設計、開發和銷售。"
     },
     {
       "id": "001Pp00001v7ks2IAA",
@@ -500,7 +500,7 @@
       "subcategory_color": "#0891b2",
       "description": "XCANBOT is a robotics company building smart personal mobility vehicles. Its award-winning flagship, Mate X, pairs 360° multi-sensor perception with assisted navigation, helping riders move confidently through everyday spaces while always staying in control.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001v7ks2IAA",
-      "description_zh": "XCANBOT 是一家製造智慧個人移動車輛的機器人公司。其屡获殊荣的旗舰产品 Mate X 将 360° 多传感器感知与辅助导航相结合，帮助骑手在日常空间中自信地移动，同时始终保持控制。"
+      "description_zh": "XCANBOT 是一家製造智慧個人移動車輛的機器人公司。其屢獲殊榮的旗艦產品 Mate X 將 360° 多感測器感知與輔助導航相結合，幫助騎士在日常空間中自信地移動，同時始終保持控制。"
     },
     {
       "id": "001Pp000004Ht11IAC",
@@ -515,7 +515,7 @@
       "subcategory_color": "#7c3aed",
       "description": "EcoG is catalyzing the fast charging infrastructure for electric vehicles into a professionalized market. With its reference designs, charge controllers and control software, EcoG is already market leader with a market share of 15% and setting the Standard for DC Fast Charging.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp000004Ht11IAC",
-      "description_zh": "EcoG 正在推动电动汽车快速充电基础设施进入专业化市场。凭借其参考设计、充电控制器和控制软件，EcoG 已成为市场领导者，占据 15% 的市场份额，并制定了直流快速充电标准。"
+      "description_zh": "EcoG 正在推動電動車快速充電基礎設施進入專業化市場。憑藉其參考設計、充電控制器和控制軟體，EcoG 已成為市場領導者，佔據 15% 的市場份額，並制定了直流快速充電標準。"
     },
     {
       "id": "001Pp00000yuvxCIAQ",
@@ -530,7 +530,7 @@
       "subcategory_color": "#7c3aed",
       "description": "Flashpoint Safety Systems develops advanced early-warning and fire mitigation technologies for lithium-ion battery safety. By detecting battery electrolyte off-gassing before smoke or flames, Flashpoint helps protect people, property, and infrastructure across energy storage, micromobility, consumer devices, and indust",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00000yuvxCIAQ",
-      "description_zh": "Flashpoint Safety Systems 开发先进的预警和火灾缓解技术，以确保锂离子电池的安全。通过在冒烟或起火之前检测电池电解质排气，Flashpoint 有助于保护能源存储、微移动、消费设备和工业领域的人员、财产和基础设施"
+      "description_zh": "Flashpoint Safety Systems 開發先進的預警和火災緩解技術，以確保鋰離子電池的安全。透過在冒煙或起火之前檢測電池電解質排氣，Flashpoint 有助於保護能源儲存、微移動、消費設備和工業領域的人員、財產和基礎設施"
     },
     {
       "id": "001Pp00002SGCQfIAP",
@@ -592,14 +592,25 @@
     },
     {
       "title": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2dGRk0tLUluS3d0Y3RJS1pfVk10ZEpkMjlEZU9UWXNDU29oay02ZjNSRzJqTjU0bEUwX3RJb2JDZFV2WkdJTTlHSUdKMFhtUWZFT3pQaURhdnpuUkhXTC1oMm56WFRuWXlkcERUTGdHc1ZZeWpDLVVOblJyeWpURnVQRTlpZFJYSC1mRGZTYk1EbmxlVVBKRUd5QkllZGI2ZDRnclczVVN3WUkxTC1EN09qWks3ZFoyeUpwT0NTWmxWN1dFMk1BVlhPbUlmcmk4V1ZtVTNkT3lWUU8yejFJVWFuaC0yMXdCX0RWZlZibWdKX1pfZl9EU1Jn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSWZwZ0h1U0syME9Hcjl4ejZFY1NvV1dNYTl2dk1rQ1dfU1ppeTctY1I1WTBEZzFKVjdCbDBCS3dDTzhIRTNReEwzM2pfOUo0NzNSc056bFlZRkpEbm8xNm1HdXd5cHNmTVpfZG5rc196WWJlWlVGekxpX3J2VnZQeHhjYmlnTklxTXpGTEkwMTktX1lnSXJjZlNBUG5xSUktVmZJYlNpdkdFZGtUbVpGQUN0Rjl4TDQ0YXBpTlNuN0xuV2I5cXRDbzgxN243Vk9TRGtOZnA4V0tGYmVnY1I2NDFIa3cxWnV2MkFQcElvYUNXZw?oc=5",
       "date": "2026-12-16",
-      "publisher": "Bergen Record",
+      "publisher": "Detroit Free Press",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "安全無標籤衝擊：SWFT 首次亮相 CES，推出經 UL 認證、美國支持的電輔車 (e-Bike)，起價為 399 美元"
+    },
+    {
+      "title": "Perception is reality? NJ e-bike retailers' sales dive because of new law",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm81UzQyQ0Z0V1M5bHU3bWFhbVNMbzdENDIwNGdUYUJvMEVwZkZvdk4ybnZZRUVGQVBIVzRVRUdlZEVtdEw3eGQ3UFZMWXA3SVpabmhESHZUTjd0WTR5V2g3MW0xZkJUSEgzYzlFVDd3RS1YY2V5Ulc1MHROVjlnT0xYRUx6SFRNTXdKXzdhQ3RFY1hsRHRSdDYxb0gzeGpnRE9nZUpjRTBPeTRtemJlM3pjM2FFUzVFNUEyZGtRTQ?oc=5",
+      "date": "2026-12-10",
+      "publisher": "Bicycle Retailer & Industry News",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "感知就是現實？新法導致新澤西州電輔車 (e-Bike)零售商銷量大幅下降"
     },
     {
       "title": "Grab Segway's Myon smart e-bike with $400 Xmas savings at $1,600, or other EVs at up to 55% off",
@@ -624,15 +635,15 @@
       "title_zh": "TDK 在 CES 2027 上將實體 AI 變為現實"
     },
     {
-      "title": "Review Acer CES 2026: Veriton, displays and WiFi 7",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHUwQU5XNEtLMTlBZ0ZpVGVXa3VvOVFBelVrY01CYXdST0REdUtSNjJ0VXVMSEZkTkhSQXhiM2toNDZWdjlsVHBDajl3VlNhN0VQMjNVR2pRbFBQTjJOcUN6ZjcySEEwOE1YNWhtYXRITG44Mkp2M05yb1BwcnM5UDNsTE8?oc=5",
-      "date": "2026-12-01",
-      "publisher": "WINMAG Pro",
-      "domain": "micromobility",
-      "domain_zh": "微型移動",
-      "subcategory": "personal_mobility",
-      "subcategory_zh": "個人代步／PEV",
-      "title_zh": "回顧宏碁 CES 2026：Veriton、顯示器和 WiFi 7"
+      "title": "BLM considers opening more Class 1 e-bike access in Colorado River Valley",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1JxQTUwMkdFc0Z1R3J3NExYZFlYaEFrTGdxOVZITlEybEoybHhfYjl2dlYySGcwc2QyWXlJdldJeUNzUE1VRnNHWG1mNXVYb1NUbzhxX24tVFNqaVpnWVBFWUUtcmtCTjFfSUlqeHJ3czduMi12aXFYSTNOU0ZtSXBxNVNCU3YtT3kxbDI5eV9wNVE3bEdENUVqeXlMY1pVUUFFMzVUWjVVaVlHMUwydXA4Y0UxcTBTWk9SZkRfWjV0dXZ6RGc?oc=5",
+      "date": "2026-11-16",
+      "publisher": "Bicycle Retailer & Industry News",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "BLM 考慮在科羅拉多河谷開放更多 1 級電輔車 (e-Bike)通道"
     },
     {
       "title": "Fresh Off Its IFA 2026 Accessibility Win, Xcanbot Brings Its Full Mate Family of Smart Mobility Robots to CES 2027",
@@ -643,7 +654,7 @@
       "domain_zh": "微型移動",
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
-      "title_zh": "Xcanbot 剛剛在 IFA 2026 無障礙領域獲勝，將其全系列智慧移動機器人帶到 CES 2027"
+      "title_zh": "Xcanbot 剛在 IFA 2026 無障礙領域獲勝，攜全 Mate 系列智慧移動機器人亮相 CES 2027"
     },
     {
       "title": "Bluetti Apex 200 2,560Wh power station exclusive $1,044 in Early Black Friday deals, Velotric e-bikes up to $760 off, Segway, more",
@@ -679,6 +690,17 @@
       "title_zh": "SoundHound AI（納斯達克股票代碼：SOUN）瞄準量產規模推廣，語音副駕駛進入 20 個國家的電動摩托車市場"
     },
     {
+      "title": "ENGWE Electric Bikes Get Major Discounts, With Savings of Up to $400 on the Eagle and M20 3.0",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vUTMxTXpMVmhabmkwMUVGRU96U05rUjF4aHhwLWJ1TER4ZlA0cGxhTUJMbGxqZUo0T2ZsRHM0TlFrc2V6WEE4ampJcTg?oc=5",
+      "date": "2026-11-04",
+      "publisher": "AndroidGuys",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "ENGWE 電輔車 (e-Bike)大幅折扣，Eagle 和 M20 3.0 最高可節省 400 美元"
+    },
+    {
       "title": "Stanford Study Finds E-Bikes and E-Scooters Double Child Brain Injury Risk",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lNUR1dDFITjFkWTdKd0tBZDJZMmdFczF6WlNjRGZhaUd6RG1pdFRtMnBibXhtNWttNG91WXhMR3pkQzY4RjU2UHZlTnR0M2RORG5ndQ?oc=5",
       "date": "2026-11-03",
@@ -712,15 +734,26 @@
       "title_zh": "NBDA 呼籲修改新澤西州電輔車 (e-Bike)法"
     },
     {
-      "title": "e-SPRINTO G1 Electric Scooter Launched; Prices Start At Rs. 89,999",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05KTXp2MzBFMUZJaHRQMFlvYUxMbEdnc1A4VkhEZ2dRTnJCOFY0MGlDNG9aYlVkWjdrYTlFWHRxMG9ENjRmSGRLdXg0MEo2SnZrZVZxZUZvN2N1a2xWaGl2RTlkVlpyM2NFX0VFSk1XU2w1UG5pRXBqY1JyQzE1SkZXQzFlUGVJczBOSVFpcGJvcUtkdllUcHFmX1hjNm9LRnJMN9IBrAFBVV95cUxPZzByd3FpcWNnUkwtNmVqSVlTSGs0UVZoampkSjcwaFFQNFBTUUlwdUV1bGpGX1ZCeUE1ZTlTSTNBdXVPWWlTTHg5WWE2Tm9ZVVJvTmZYaG9nQlI5RGdGMlRBc2JtWnFfeWx2dk14eFlkR1lrNG1XclhORWlpX1N6SElpWlJEeXZRekpCcmEzOC1aNWxVSEJqRWhVZjNsNWhabWltRkZod3ZDb0Ft?oc=5",
-      "date": "2026-10-13",
-      "publisher": "CarAndBike",
+      "title": "e-Sprinto Launches Its First Consumer-Focused Electric Scooter 'G1' At Rs 89,999",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnZuWFJvdnZjMHVlNTllcG55eXdCc2ZhVF9NY2pzQWgzdTNpeVZFdllXdnhScmE3ZEY2MjhpM1F2WExQWkVwcENRNjN4dmVGRlBPY1JqUFhGSkk0Mnd4RUNqZU1TUWRuYjF4ZmotcnZub3hKaEd0R3lYR1ItUWxrTDVYZlRGMUdXdjZPbFNnZU1rX3BzSkxqTDliYTJFSE52ZGZBQzdrbG54ZDQtVl9tQ0FGcXc5RVpE?oc=5",
+      "date": "2026-10-14",
+      "publisher": "BW Auto World",
       "domain": "micromobility",
       "domain_zh": "微型移動",
       "subcategory": "escooter",
       "subcategory_zh": "電動滑板車",
-      "title_zh": "e-SPRINTO G1電動滑板車上市；價格從盧比起。89,999"
+      "title_zh": "e-Sprinto 推出首款面向消費者的電動滑板車“G1”，售價 89,999 盧比"
+    },
+    {
+      "title": "Sony Is Skipping CES 2027 for the First Time Since 1967",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3daVUNoQUNOZ0FHYWtGeGZaZlVsSGZqN3dUazJZanpIdjdMVG1qN0pTWXdLV3BmdGQwUnN1ZHlxcW5ZeC1ycUpQaTZLRGZOUENXejBXQmNVRlhrZ0FYa1NDbVhDa3Uya2ZtMFFObzd1THRxdUtkMmtKeVNFZThyVGpmVmtHSWRjZC1SZw?oc=5",
+      "date": "2026-09-28",
+      "publisher": "Gadget Review",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "索尼自 1967 年以來首次缺席 CES 2027"
     },
     {
       "title": "SUPER73-M1D Special Edition Supercharges E-Bike Lineup With 2 Racing Colorways",
@@ -754,28 +787,6 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway 推出 MUXI Pro 貨運電輔車 (e-Bike)"
-    },
-    {
-      "title": "ENGWE E-Bike Brand Lands Robin van Persie as Global Ambassador",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fM2FFcHJQRlZ5S2hvTTE2dmU5TUszcFU0aGtmRnJ0Yk1NUHBWSEZ2WTZDSFBBa0d2aG9pNmVza21tV2JwRS12VldwNDRodDFQUWVKUWJYeThGUy1PUUpDeVd6VEVOSnl2a2t0WnBJeVlxd3cwRTBYaQ?oc=5",
-      "date": "2026-09-17",
-      "publisher": "Techaeris",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "ENGWE 電輔車 (e-Bike)品牌 Robin van Persie 擔任全球大使"
-    },
-    {
-      "title": "I rode Volkswagen's ‘world’s safest e-bike’ at IFA 2026 — I love the glasses and radar, but the helmet looks a bit silly doesn’t it",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUTRrWFJrNzBiWjMzRmpLdm1KUjQ2eTBOZXlJVFh1U0ZhMjA4eWFjNU5XbEwxQkpvOXVHdVhmQW1ua3prdS1Ua3ZjbVRGejhRQm1kQlVvZnFVV0lPLUVGbXBJd0pLb0VCSXVnTS05TUN6V0syb3UxVjk3VmlONG8xNmFDOEpGaE0xS1BnWkxxX1poc0tldkpFVHpBLUJJNVFaUzliZjgtNWlaSlBkNDRQZUxSbVRfeEswM0s5bHdQU01nTUZnVXpBYUwwdWNUSEJ1TEhTRmtBczVzeWxXSFVrc0p5VHN0QkMzeXNqbENNenJPcDl2ZXJRSnpGRy1kU2M?oc=5",
-      "date": "2026-09-12",
-      "publisher": "TechRadar",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "我在 IFA 2026 上騎著大眾汽車的「世界上最安全的電輔車 (e-Bike)」——我喜歡它的眼鏡和雷達，但頭盔看起來有點傻，不是嗎？"
     },
     {
       "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
