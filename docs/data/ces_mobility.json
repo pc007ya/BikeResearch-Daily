@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-19",
-  "generated_at_utc": "2026-12-19T01:52:32+00:00",
-  "generated_at_cst": "2026-12-19 09:52 CST",
+  "date": "2026-12-20",
+  "generated_at_utc": "2026-12-20T01:40:38+00:00",
+  "generated_at_cst": "2026-12-20 09:40 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 11.32,
-  "total_directory_scanned": 4389,
+  "elapsed_sec": 3.81,
+  "total_directory_scanned": 4434,
   "counts": {
     "total": 32,
     "bicycle": 12,
     "micromobility": 20,
-    "news_total": 20,
+    "news_total": 21,
     "by_subcategory": {
       "ebike_complete": 8,
       "bike_drive_kit": 2,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,389 家展商，篩選出 32 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,434 家展商，篩選出 32 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 12 家：涵蓋電助力自行車整車（8 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Sharp Audio、Velotric。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -579,6 +579,17 @@
     }
   ],
   "news": [
+    {
+      "title": "P3 and Hush Cycles Bring the Future of Mobility on Two Wheels to CES 2027 Using Android Automotive OS - Daytona Beach News-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVWxRQ0tiTW9qY0hDTy12MmlIT0Fta0w2d2dzWHBDbDljcEt6R0diVlVOSzNYSUJzYXROai1SUW9UVEx5bUFWVTh3WmxWd1JFMDhDeEtCU1ZzeXFHRWxnYjM5S0JJSWY5aUJvb2Q5dDBpU2dPQktDbHphRzg0YlZGaHh2MHY2MTV3VE9peS1mWWpVWUJqeURLb1VLRDdmVk9TN2hEUzFDVjVLNFlwX0JLdFY3Q0g3TXZGalhBYnhBSXhQV0UyS3lEMXBiX0F0Y2pROW10RUFpVFdqT0hNT2paZUhPcVF6TEhtMVhtUnBGd0J2M3VNS2Jn?oc=5",
+      "date": "2026-12-18",
+      "publisher": "Daytona Beach News-Journal",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "P3 和 Hush Cycles 使用 Android 汽車作業系統為 CES 2027 帶來兩輪移動出行的未來 - Daytona Beach News-Journal"
+    },
     {
       "title": "850bhp BMW Electric M3 Coming To CES 2027 On 6th January",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmRDOTVLc2VZaXBpcG94dFNPXzFINFF1WV95bk40U0xKSGEtam1CZlI0UV85Q3lCMmlHZFllc2J3cUY2XzZ6eHhsZFRwU1o2VXEzY1N3SU1TR0g3eGgwRkNYSWdWbTVPbzczbWthUVVUSF8zWXJtT3huS2dTaFNiS1o3LVpheWdzNzFhdFJ6VE5TMzAwWG9ZZnhkVGjSAaQBQVVfeXFMTWVpYW0yY0tNRW5RaTNydHd0ZzYyMWhUS3dINzMyRkRKc1RhVnhud0tBcjhKbWhNSFZVYjRpQnVuemk3OTdfYlZ5ejM1UWNZdURLcEpISms1Sm9FQ3dvak92UDBFT2ZsQlVVaWNTcDVFaFZ3TURHNWcydkVZS2ttVUc1WV90bDhscmZSWmFSSTZxVWw2b0lJQUtxWXREcUdSQlNOM2E?oc=5",
