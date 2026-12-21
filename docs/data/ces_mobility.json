@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-20",
-  "generated_at_utc": "2026-12-20T01:40:38+00:00",
-  "generated_at_cst": "2026-12-20 09:40 CST",
+  "date": "2026-12-21",
+  "generated_at_utc": "2026-12-21T01:49:21+00:00",
+  "generated_at_cst": "2026-12-21 09:49 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 3.81,
+  "elapsed_sec": 4.17,
   "total_directory_scanned": 4434,
   "counts": {
     "total": 32,
     "bicycle": 12,
     "micromobility": 20,
-    "news_total": 21,
+    "news_total": 23,
     "by_subcategory": {
       "ebike_complete": 8,
       "bike_drive_kit": 2,
@@ -723,6 +723,17 @@
       "title_zh": "史丹佛大學研究發現電輔車 (e-Bike)和電動滑板車使兒童腦損傷風險增加一倍"
     },
     {
+      "title": "NJ State House hosting e-bike demo, education day for policy makers",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY0ZkT1Z3MWduelFvSWxUcG8zR29ZT29wLWRhUzJ1Z3MtTk11VE0zeThnN2t6WE1rRFdjRDNHUXp0NHZHcE5IeDZXREo0NkhhM1RlbGYwbjRtM2JFSXRjUVBvWWszbEhDN2NZLUlXdEZrRk43dFRrTGpPVlJYMy1kdFl3UlgzVkxuVTRZaG1qZGIwckRYSVpyVk51b3MzMGFnNEI2WkZ6WU55Uzd4VU9BQkh4MUYwa0hsekIw?oc=5",
+      "date": "2026-10-23",
+      "publisher": "Bicycle Retailer & Industry News",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "新澤西州議會大廈為政策制定者舉辦電輔車 (e-Bike)演示和教育日活動"
+    },
+    {
       "title": "New study reports dramatic rise in electric bike injury rates",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXIwb2RxOEgzOGNNbHVfOHpDNkw5czZEWk5wUWZCeDAtRXZZYWM5Z0lkejZhNTNVZVdMQkM2NENoRFV4bnNWVnJXVmh5NzNTX3o1ZEdzTW0xdHc4c3A4WDh4ZlhMeGt2QTBaRnVOZHh1TDlpNEl5RkhxTWwtVjJwSk9xajJBdzB5Z3NEaXI3dDBRZ3F5a2NPU0RUb2hwYlhYSVlWdDNMWUlmckdyT2dlc1RtODlqdw?oc=5",
       "date": "2026-10-21",
@@ -754,6 +765,17 @@
       "subcategory": "escooter",
       "subcategory_zh": "電動滑板車",
       "title_zh": "e-Sprinto 推出首款面向消費者的電動滑板車“G1”，售價 89,999 盧比"
+    },
+    {
+      "title": "Ultraviolette To Launch Shockwave Electric Motorcycle In Q1 2027 With New 100V Architecture",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSWppQXQ1THdUNnBxZnRZTTNkUHZibEdjeXlHeVNOUXpiaUwxS3o4VHpLOHJrcjB4OUlueUtkekJuSlJGTG5udkpxdkF0dFNlR0xxYXQzaXFnVG1wMEV5SWpfZmRvX1pxQkxGUWtVV2dxNXYzd01qMzJ4a2ZBU3JlZnBaT19QRGVmVWdUakhDTl9zci1QTlpUOVBmVnNHa2lBRFhNbzJqMVlvNUZQM0MxNk5tenN5STVVRW1vSlBCeFFndk5uVDRpQ2Fn?oc=5",
+      "date": "2026-10-06",
+      "publisher": "BW Auto World",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "emoto_offroad",
+      "subcategory_zh": "電摩與越野電車",
+      "title_zh": "Ultraviolette 將於 2027 年第一季推出採用全新 100V 架構的 Shockwave 電動摩托車"
     },
     {
       "title": "Sony Is Skipping CES 2027 for the First Time Since 1967",
@@ -789,17 +811,6 @@
       "title_zh": "Segway Muxi Pro 貨運電輔車 (e-Bike)配備 9 速自排變速箱和前懸吊"
     },
     {
-      "title": "Segway Launches MUXI Pro Cargo e-Bike",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SYjNjaHV4SlpFdzVORmFfWmZFdm14YUJpR0NLWFN5WmN0aUFYeUpqLVhtQmVFTGVsd2o2S2RGSERlRjB5bXNsMlMtWEZWNjlGbWlNS1NVNzRnUVFMTGRfb0pGS3c2eWhIeE9KVlcwOA?oc=5",
-      "date": "2026-09-17",
-      "publisher": "Motorcycle & Powersports News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Segway 推出 MUXI Pro 貨運電輔車 (e-Bike)"
-    },
-    {
       "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16Qnc1Ullsd3dPMjJ2aUFMbnNQNnBvSXBfWnkyVHY0Q0xKaFhIMlZ2R29GWVl0TXJYc0Zsd0ZnTHRtVjZBMU1sUWhGRzQtZE1UQ1dsM2pfazc2RlVLblNxN1Npd3hJazRkbE1Ycg?oc=5",
       "date": "2026-09-08",
@@ -809,6 +820,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "2026 年最佳電輔車 (e-Bike)品牌：12 家公司上榜"
+    },
+    {
+      "title": "Acer Launches Predator ES Thunder Pro Electric Scooter with 70km Range",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTVldC1CcFNGc2F6QllJZFMzTmVLbl9FYndqcWljdDVmaFVUU1V1WjdwUVZ6OTlkR3JUUUx2ek05ek94S1UybXZjcm9HOWVGeXNnbHFXYTM1c2dFSTlNeF81SHNLYkpmZE1RcG9HR25IUG1xVXBkQ0M1cnBRV1RxZDhYQU41YTdOWWpqckFhTnZDa1QtSFo4TkRzNDRndw?oc=5",
+      "date": "2026-09-03",
+      "publisher": "ShiftDelete.Net",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "escooter",
+      "subcategory_zh": "電動滑板車",
+      "title_zh": "宏碁推出 Predator ES Thunder Pro 電動滑板車 續航里程 70 公里"
     }
   ]
 }
