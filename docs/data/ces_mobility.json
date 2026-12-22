@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-21",
-  "generated_at_utc": "2026-12-21T01:49:21+00:00",
-  "generated_at_cst": "2026-12-21 09:49 CST",
+  "date": "2026-12-22",
+  "generated_at_utc": "2026-12-22T03:42:54+00:00",
+  "generated_at_cst": "2026-12-22 11:42 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.17,
+  "elapsed_sec": 8.67,
   "total_directory_scanned": 4434,
   "counts": {
-    "total": 32,
-    "bicycle": 12,
+    "total": 33,
+    "bicycle": 13,
     "micromobility": 20,
-    "news_total": 23,
+    "news_total": 24,
     "by_subcategory": {
-      "ebike_complete": 8,
+      "ebike_complete": 9,
       "bike_drive_kit": 2,
       "bike_tech_gear": 2,
       "emoto_offroad": 6,
@@ -92,8 +92,8 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,434 家展商，篩選出 32 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
-    "自行車／電輔車（Bicycle）共 12 家：涵蓋電助力自行車整車（8 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Sharp Audio、Velotric。",
+    "CES 2027 官方展商名錄實測掃描 4,434 家展商，篩選出 33 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "自行車／電輔車（Bicycle）共 13 家：涵蓋電助力自行車整車（9 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Linky Innovation Srl。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
   "exhibitors": [
@@ -173,6 +173,21 @@
       "description_zh": "KENE 是一個創新的電動車品牌，重新定義了電動兩輪車。在專有製造和內部研發的支持下，KENE 提供高性能電動摩托車、電輔車 (e-Bike)和智慧城市移動解決方案。我們為現代通勤和越野刺激打造可持續的遊樂設施。歡迎經銷商聯繫"
     },
     {
+      "id": "0013A00001VLdBzQAL",
+      "name": "Linky Innovation Srl",
+      "booth": "61201",
+      "hall": "M",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "subcategory_icon": "🚲",
+      "subcategory_color": "#c84b28",
+      "description": "Linky is the world’s only foldable electric longboard. Its folding system is patented in Europe, the USA and China. Unlike e-bikes and scooters, it folds in 3 seconds and fits in your backpack: no parking, no locks. Just 14.3 lb (6.5 kg), 14 miles (22 km) of range and the thrill of surfing the city. Designed and made i",
+      "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001VLdBzQAL",
+      "description_zh": "Linky 是世界上唯一可折疊的電動長板。其折疊系統已在歐洲、美國和中國獲得專利。與電輔車 (e-Bike)和踏板車不同，它可在 3 秒內折疊並放入背包中：無需停車，無需上鎖。僅 14.3 磅（6.5 公斤），航程 14 英里（22 公里），讓您盡情享受城市衝浪的快感。設計並製造了我"
+    },
+    {
       "id": "0013A00001QEELjQAP",
       "name": "Sharp Audio",
       "booth": "24148",
@@ -215,7 +230,7 @@
       "subcategory_color": "#c84b28",
       "description": "Founded in 2013, brand launched in 2016, DYU is a global light electric mobility company making city travel simpler and more accessible. In over 60 countries across Europe, North America and Australia, DYU offers folding, urban, fat-tire and new cargo e-bikes. Design-driven, DYU delivers reliable, innovative solutions ",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002YumTbIAJ",
-      "description_zh": "大魚成立於2013年，品牌於2016年推出，是全球輕型電動旅遊公司，讓城市更簡單方便。DYU 在歐洲、北美和澳洲的 60 多個國家提供折疊電輔車 (e-Bike)、城市電輔車 (e-Bike)、寬胎電輔車 (e-Bike)和新型貨運電輔車 (e-Bike)。DYU 以設計為驅動，提供可靠、創新的解決方案"
+      "description_zh": "大魚成立於2013年，品牌於2016年推出，是全球輕電動旅遊公司，讓城市更簡單方便。DYU 在歐洲、北美和澳洲的 60 多個國家提供折疊電輔車 (e-Bike)、城市電輔車 (e-Bike)、寬胎電輔車 (e-Bike)和新型貨運電輔車 (e-Bike)。DYU 以設計為驅動，提供可靠、創新的解決方案"
     },
     {
       "id": "001Pp00002X1vUuIAJ",
@@ -245,7 +260,7 @@
       "subcategory_color": "#d97706",
       "description": "Kamingo is a sport technology company dedicated to developing intelligent solutions that make cycling more flexible, accessible, and enjoyable. The company raised over US$1.8 million on Kickstarter from more than 4,000 backers and was recognized as a CES 2026 Innovation Awards Honoree.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002X3miQIAR",
-      "description_zh": "Kamingo 是一家運動科技公司，致力於開發智慧解決方案，讓騎乘變得更加靈活、便利和愉快。該公司在 Kickstarter 上從 4,000 多名支持者那裡籌集了超過 180 萬美元，並被公認為 CES 2026 創新獎獲獎者。"
+      "description_zh": "Kamingo 是一家运动科技公司，致力于开发智能解决方案，让骑行变得更加灵活、便捷和愉快。该公司在 Kickstarter 上从 4,000 多名支持者那里筹集了超过 180 万美元，并被公认为 CES 2026 创新奖获奖者。"
     },
     {
       "id": "001Pp00002HKd41IAD",
@@ -320,7 +335,7 @@
       "subcategory_color": "#0e7490",
       "description": "Tewamoto is an innovative new energy powersports company developing next-generation electric vehicles for off-road and multi-terrain mobility. By combining advanced technology, powerful performance, and modern design, Tewamoto is redefining the electric powersports experience.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp000029NDMQIA4",
-      "description_zh": "Tewamoto 是一家創新新能源動力運動公司，致力於開發用於越野和多地形移動的下一代電動車。透過將先進技術、強大性能和現代設計相結合，Tewamoto 正在重新定義電動動力運動體驗。"
+      "description_zh": "Tewamoto 是一家创新型新能源动力运动公司，致力于开发用于越野和多地形移动的下一代电动汽车。通过将先进技术、强大性能和现代设计相结合，Tewamoto 正在重新定义电动动力运动体验。"
     },
     {
       "id": "001Pp00002QHCiRIAX",
@@ -393,9 +408,9 @@
       "subcategory_zh": "電動滑板車",
       "subcategory_icon": "🛴",
       "subcategory_color": "#0284c7",
-      "description": "Apollo Scooters Booth + Shenzhen Z.S.F. Technology Co is a leading high-tech enterprise from China specializing in the development and manufacturing of electric scooters and mobility solutions. With years of expertise in advanced engineering and a commitment to quality, ZSF offers a wide range of customizable products.",
+      "description": "Headquartered in California with Silicon Valley roots, GrandSight specializes in AI-powered consumer hardware, AI toys, and AI-enabled collectibles. In partnership with G-Cycle, GrandSight combines AI technology, product innovation, and U.S. market expertise to bring smarter, more engaging consumer products to North Am",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013000001KaMZQAA3",
-      "description_zh": "阿波羅滑板車展位+深圳Z.S.F.科技公司是中國領先的專注於電動滑板車及出行解決方案研發和製造的高新技術企業。憑藉多年在先進工程領域的專業知識和對品質的承諾，ZSF 提供廣泛的可客製化產品。"
+      "description_zh": "GrandSight 总部位于加利福尼亚州，根源于硅谷，专注于人工智能消费硬件、人工智能玩具和人工智能收藏品。GrandSight 與 G-Cycle 合作，將人工智慧技術、產品創新和美國市場專業知識相結合，為北美帶來更聰明、更具吸引力的消費性產品"
     },
     {
       "id": "0013A00001TNDtMQAX",
@@ -545,7 +560,7 @@
       "subcategory_color": "#7c3aed",
       "description": "Pumpkin Co., Ltd. is a leading provider of electric commercial vehicle charging solutions in South Korea, specializing in charger development and manufacturing, charging infrastructure construction, operation, monitoring, and maintenance. The company delivers integrated charging management systems and 24/7 remote suppo",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002SGCQfIAP",
-      "description_zh": "Pumpkin Co., Ltd.是韓國領先的電動商用車充電解決方案供應商，專門從事充電器研發製造、充電基礎設施建設、營運、監控和維護。該公司提供整合充電管理系統和 24/7 遠端支持"
+      "description_zh": "Pumpkin Co., Ltd.是韓國領先的電動商用車充電解決方案供應商，專門從事充電器研發製造、充電基礎設施建設、營運、監控和維護。该公司提供集成充电管理系统和 24/7 远程支持"
     },
     {
       "id": "001Pp00000nspZPIAY",
@@ -580,6 +595,17 @@
   ],
   "news": [
     {
+      "title": "CES 2027 AI Theme Recap: Jensen Huang Sets the Tone – The Era for AI to Prove Its Real-World Value",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kSzI1bF9GZm0tbHFnZENlLU1PUlpMeVNzOHJxcU1xRU9JRUJ5dXcwaVUwV0R4aE5PdDVCeTVpRkNOcFRRSUd6Yjc1c1BTT3RkOENv?oc=5",
+      "date": "2026-12-21",
+      "publisher": "36Kr",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "CES 2027人工智慧主題回顧：黃仁勳定調－人工智慧證明現實價值的時代"
+    },
+    {
       "title": "P3 and Hush Cycles Bring the Future of Mobility on Two Wheels to CES 2027 Using Android Automotive OS - Daytona Beach News-Journal",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVWxRQ0tiTW9qY0hDTy12MmlIT0Fta0w2d2dzWHBDbDljcEt6R0diVlVOSzNYSUJzYXROai1SUW9UVEx5bUFWVTh3WmxWd1JFMDhDeEtCU1ZzeXFHRWxnYjM5S0JJSWY5aUJvb2Q5dDBpU2dPQktDbHphRzg0YlZGaHh2MHY2MTV3VE9peS1mWWpVWUJqeURLb1VLRDdmVk9TN2hEUzFDVjVLNFlwX0JLdFY3Q0g3TXZGalhBYnhBSXhQV0UyS3lEMXBiX0F0Y2pROW10RUFpVFdqT0hNT2paZUhPcVF6TEhtMVhtUnBGd0J2M3VNS2Jn?oc=5",
       "date": "2026-12-18",
@@ -613,6 +639,17 @@
       "title_zh": "安全無標籤衝擊：SWFT 首次亮相 CES，推出經 UL 認證、美國支持的電輔車 (e-Bike)，起價為 399 美元"
     },
     {
+      "title": "ASUS ROG to unveil next-generation gaming products at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNam80OVVlRlgxUmJtendNcnB1TmFqZEJsS3NiVl9Ic3J2ZXBZN29uakVNUzVUdUdQWldMQ1lDTHRSTVNQZmFVcXhIZFQxQk95ZFZoNUVFa2xaVndFMkpDMWxxRC13VDdHZVZKTXZ2WnVVY2pxdXBieDB0ak03a1hvQlpwRVgtV0xDWS1ETTBxNjJRTkN4Szg2ektENHVSSG5aS3p3bGU2ZC1ySlE?oc=5",
+      "date": "2026-12-14",
+      "publisher": "YugaTech",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "華碩 ROG 將在 CES 2027 上推出下一代遊戲產品"
+    },
+    {
       "title": "Perception is reality? NJ e-bike retailers' sales dive because of new law",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm81UzQyQ0Z0V1M5bHU3bWFhbVNMbzdENDIwNGdUYUJvMEVwZkZvdk4ybnZZRUVGQVBIVzRVRUdlZEVtdEw3eGQ3UFZMWXA3SVpabmhESHZUTjd0WTR5V2g3MW0xZkJUSEgzYzlFVDd3RS1YY2V5Ulc1MHROVjlnT0xYRUx6SFRNTXdKXzdhQ3RFY1hsRHRSdDYxb0gzeGpnRE9nZUpjRTBPeTRtemJlM3pjM2FFUzVFNUEyZGtRTQ?oc=5",
       "date": "2026-12-10",
@@ -633,6 +670,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "購買 Segway 的 Myon 智慧電輔車 (e-Bike)，聖誕節可節省 400 美元，僅需 1,600 美元；購買其他電輔車 (e-Bike)可享受高達 55% 的折扣"
+    },
+    {
+      "title": "TDK Shows Physical AI Technology and Solutions: CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54WmFHNGw0bDh2bThveDRwUnJYVzVDcDl5S2RlSG0xcE1YUFBhTTlOLVdUTzNaa3pMSWUtNG5NSklSQzNyQnlwdE91YlMwd3FUcXA1bUxZNmFDWnpkcTlCRjBKeW1BNmYwR3RPZzc5VE9fVk50djNXOHpGcw?oc=5",
+      "date": "2026-12-09",
+      "publisher": "Bisinfotech",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "TDK 展示實體 AI 技術和解決方案：CES 2027"
     },
     {
       "title": "TDK brings Physical AI to life at CES 2027",
@@ -723,6 +771,17 @@
       "title_zh": "史丹佛大學研究發現電輔車 (e-Bike)和電動滑板車使兒童腦損傷風險增加一倍"
     },
     {
+      "title": "The Best E-Bike Brands in Canada, and Where to Buy Them",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rcFUtc2JCbktRUWZtR2xuaDFsaGtibDNBYW1wUG1Ha3cxOXZVd09sUnZDaEd1aW9HcGRDd2ZuR1hnTnFVMHZ4Mnp2N0k3QXpOLVVpbmRrejVqS2YzWkkwc0VvUGIwZw?oc=5",
+      "date": "2026-10-29",
+      "publisher": "Rider Guide",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "加拿大最好的電輔車 (e-Bike)品牌以及在哪裡購買"
+    },
+    {
       "title": "NJ State House hosting e-bike demo, education day for policy makers",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY0ZkT1Z3MWduelFvSWxUcG8zR29ZT29wLWRhUzJ1Z3MtTk11VE0zeThnN2t6WE1rRFdjRDNHUXp0NHZHcE5IeDZXREo0NkhhM1RlbGYwbjRtM2JFSXRjUVBvWWszbEhDN2NZLUlXdEZrRk43dFRrTGpPVlJYMy1kdFl3UlgzVkxuVTRZaG1qZGIwckRYSVpyVk51b3MzMGFnNEI2WkZ6WU55Uzd4VU9BQkh4MUYwa0hsekIw?oc=5",
       "date": "2026-10-23",
@@ -789,48 +848,15 @@
       "title_zh": "索尼自 1967 年以來首次缺席 CES 2027"
     },
     {
-      "title": "SUPER73-M1D Special Edition Supercharges E-Bike Lineup With 2 Racing Colorways",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTQ256SGwxT244Qk1rM00tN3luWWU0TlZBOUFCcnZyS1hpbTdxMDllT1F1eTZMWlNoY25Pakc1TTRUSHVyRW90enFXTGM4cXNaaHFFUnJ6UEo2VUNQYUprTmtJRWpneUozSDdzRUJ6WEM0bk1HSzdPWjJJRlNsSWM?oc=5",
-      "date": "2026-09-25",
-      "publisher": "Techaeris",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "SUPER73-M1D 特別版為電輔車 (e-Bike)陣容增添了 2 種賽車配色"
-    },
-    {
-      "title": "Segway Muxi Pro Cargo E-Bike Brings 9-Speed Auto-Shifting and Front Suspension",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lWkt3TTh2XzY1UXl3N0w4TVNra0hHSVpiQkVtUVJsdTFQWXFldndDUFVRWU9tRjZUQ0JfR1VjYmhKZTJkU3h2NEdGS3ZFTGZwbTQwZHcteU5kS1pXdFZUSGlDeDhXRTFpbnJqUVdwNA?oc=5",
-      "date": "2026-09-23",
-      "publisher": "Techaeris",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Segway Muxi Pro 貨運電輔車 (e-Bike)配備 9 速自排變速箱和前懸吊"
-    },
-    {
-      "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16Qnc1Ullsd3dPMjJ2aUFMbnNQNnBvSXBfWnkyVHY0Q0xKaFhIMlZ2R29GWVl0TXJYc0Zsd0ZnTHRtVjZBMU1sUWhGRzQtZE1UQ1dsM2pfazc2RlVLblNxN1Npd3hJazRkbE1Ycg?oc=5",
-      "date": "2026-09-08",
-      "publisher": "Rider Guide",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "2026 年最佳電輔車 (e-Bike)品牌：12 家公司上榜"
-    },
-    {
-      "title": "Acer Launches Predator ES Thunder Pro Electric Scooter with 70km Range",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTVldC1CcFNGc2F6QllJZFMzTmVLbl9FYndqcWljdDVmaFVUU1V1WjdwUVZ6OTlkR3JUUUx2ek05ek94S1UybXZjcm9HOWVGeXNnbHFXYTM1c2dFSTlNeF81SHNLYkpmZE1RcG9HR25IUG1xVXBkQ0M1cnBRV1RxZDhYQU41YTdOWWpqckFhTnZDa1QtSFo4TkRzNDRndw?oc=5",
-      "date": "2026-09-03",
-      "publisher": "ShiftDelete.Net",
+      "title": "BGauss Launches C12 MaxR Electric Scooter With 178 Km Range",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGpqS2MxTUxWV2RYUzFTMEpqMWtNUTlKVEpjT3RYS2pRUi1idklvUGlxTjZ1MXZ0ZGdaUUg2T3NncGlYMWwxaWR4ODFCQXVKS0Vibzc3SU0zc3dTRGZ4THdzTUlzUTF1Nm1ZcWw3QmZOdElTUE13U1l1Q21NV3owUm1hVWk4c0xNVGNzS21EVFd4eWhkWnVvTVpBT3hZQVk?oc=5",
+      "date": "2026-09-10",
+      "publisher": "BW Auto World",
       "domain": "micromobility",
       "domain_zh": "微型移動",
       "subcategory": "escooter",
       "subcategory_zh": "電動滑板車",
-      "title_zh": "宏碁推出 Predator ES Thunder Pro 電動滑板車 續航里程 70 公里"
+      "title_zh": "BGauss推出C12 MaxR電動滑板車，續航里程178公里"
     }
   ]
 }
