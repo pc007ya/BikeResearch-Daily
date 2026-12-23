@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T03:42:54+00:00",
-  "generated_at_cst": "2026-12-22 11:42 CST",
+  "date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T03:05:19+00:00",
+  "generated_at_cst": "2026-12-23 11:05 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 8.67,
-  "total_directory_scanned": 4434,
+  "elapsed_sec": 7.85,
+  "total_directory_scanned": 4459,
   "counts": {
     "total": 33,
     "bicycle": 13,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,434 家展商，篩選出 33 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,459 家展商，篩選出 33 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 13 家：涵蓋電助力自行車整車（9 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Linky Innovation Srl。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -595,6 +595,17 @@
   ],
   "news": [
     {
+      "title": "DYU to Showcase Four NEW Products at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWI4Yi1CaDlmOWpSNm9GMGtGTU1zM2d3NWJPbUxtLThlWTR3cjFPV1MwSW04dUxLNlU1ejBMSEdnWndLNG5RbDdWZXkzMWVocjhtU0pQaW9DU3RLYUdobDNDaVJzcXZjYllYMWxzNS05cVZJNEliRnc2LVVUQmlLdGljR1pkWUc5c3hfX05LVmdfNzNac0pxQk51bVNYbk03Z0VF?oc=5",
+      "date": "2026-12-23",
+      "publisher": "The Detroit News",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "DYU to Showcase Four NEW Products at CES 2027"
+    },
+    {
       "title": "CES 2027 AI Theme Recap: Jensen Huang Sets the Tone – The Era for AI to Prove Its Real-World Value",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kSzI1bF9GZm0tbHFnZENlLU1PUlpMeVNzOHJxcU1xRU9JRUJ5dXcwaVUwV0R4aE5PdDVCeTVpRkNOcFRRSUd6Yjc1c1BTT3RkOENv?oc=5",
       "date": "2026-12-21",
@@ -617,21 +628,10 @@
       "title_zh": "P3 和 Hush Cycles 使用 Android 汽車作業系統為 CES 2027 帶來兩輪移動出行的未來 - Daytona Beach News-Journal"
     },
     {
-      "title": "850bhp BMW Electric M3 Coming To CES 2027 On 6th January",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmRDOTVLc2VZaXBpcG94dFNPXzFINFF1WV95bk40U0xKSGEtam1CZlI0UV85Q3lCMmlHZFllc2J3cUY2XzZ6eHhsZFRwU1o2VXEzY1N3SU1TR0g3eGgwRkNYSWdWbTVPbzczbWthUVVUSF8zWXJtT3huS2dTaFNiS1o3LVpheWdzNzFhdFJ6VE5TMzAwWG9ZZnhkVGjSAaQBQVVfeXFMTWVpYW0yY0tNRW5RaTNydHd0ZzYyMWhUS3dINzMyRkRKc1RhVnhud0tBcjhKbWhNSFZVYjRpQnVuemk3OTdfYlZ5ejM1UWNZdURLcEpISms1Sm9FQ3dvak92UDBFT2ZsQlVVaWNTcDVFaFZ3TURHNWcydkVZS2ttVUc1WV90bDhscmZSWmFSSTZxVWw2b0lJQUtxWXREcUdSQlNOM2E?oc=5",
-      "date": "2026-12-17",
-      "publisher": "CarAndBike",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "850bhp BMW電動 M3 將於 1 月 6 日亮相 CES 2027"
-    },
-    {
       "title": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSWZwZ0h1U0syME9Hcjl4ejZFY1NvV1dNYTl2dk1rQ1dfU1ppeTctY1I1WTBEZzFKVjdCbDBCS3dDTzhIRTNReEwzM2pfOUo0NzNSc056bFlZRkpEbm8xNm1HdXd5cHNmTVpfZG5rc196WWJlWlVGekxpX3J2VnZQeHhjYmlnTklxTXpGTEkwMTktX1lnSXJjZlNBUG5xSUktVmZJYlNpdkdFZGtUbVpGQUN0Rjl4TDQ0YXBpTlNuN0xuV2I5cXRDbzgxN243Vk9TRGtOZnA4V0tGYmVnY1I2NDFIa3cxWnV2MkFQcElvYUNXZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYkVWc0cycVl6RzBEeWEyY0Ewb1owZ3lYbndlY1UwVGVXemlQMTNSVkhySzRoVEtHendSV3pqWTA1Z2c3NVFfU2Jqcmdyb09mbmVIVWNKSmN5UmRlOG9sNGFZdnI0Yk9rSm5hTEtqOGhWVk5tdHF3eWJNZ3M3TkxwcFhHU1J6Wlk5ckVxR3pTOE9Od3l4SXJBbk96WHpWb0w5Rlkxcklia000ejl2d0dFWWNVOU5qVl9TaEVOdk03NlBfLVB2VkFzZnBkdFFfTVJpLWM0OFFrbzRna1ZQVmozNTE4YUl1V2tkVk5NZ3ZaMld3MFJDZ1FwRVhGWkU?oc=5",
       "date": "2026-12-16",
-      "publisher": "Detroit Free Press",
+      "publisher": "Akron Beacon Journal",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
@@ -639,15 +639,15 @@
       "title_zh": "安全無標籤衝擊：SWFT 首次亮相 CES，推出經 UL 認證、美國支持的電輔車 (e-Bike)，起價為 399 美元"
     },
     {
-      "title": "ASUS ROG to unveil next-generation gaming products at CES 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNam80OVVlRlgxUmJtendNcnB1TmFqZEJsS3NiVl9Ic3J2ZXBZN29uakVNUzVUdUdQWldMQ1lDTHRSTVNQZmFVcXhIZFQxQk95ZFZoNUVFa2xaVndFMkpDMWxxRC13VDdHZVZKTXZ2WnVVY2pxdXBieDB0ak03a1hvQlpwRVgtV0xDWS1ETTBxNjJRTkN4Szg2ektENHVSSG5aS3p3bGU2ZC1ySlE?oc=5",
-      "date": "2026-12-14",
+      "title": "Motorola teases passport-style Razr foldable: to launch on January at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVFotNGVfWTB2alVZbFpWS3pIWkdRYV9jN0VIRmxSREEwNE9kbHM0VEtKVXFxRjBGeGhGSW9OOERrZEJQTGhmREhhVTBzMVJEMUJmbjF2MENFajA2bG41b05DUkJhV3BxNTczTExoS3ExLXI1TFhDdnd6RWZHUjdCaFhUZW5NNG5xT2Y0Rw?oc=5",
+      "date": "2026-12-16",
       "publisher": "YugaTech",
       "domain": "micromobility",
       "domain_zh": "微型移動",
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
-      "title_zh": "華碩 ROG 將在 CES 2027 上推出下一代遊戲產品"
+      "title_zh": "Motorola teases passport-style Razr foldable: to launch on January at CES 2027"
     },
     {
       "title": "Perception is reality? NJ e-bike retailers' sales dive because of new law",
@@ -683,6 +683,17 @@
       "title_zh": "TDK 展示實體 AI 技術和解決方案：CES 2027"
     },
     {
+      "title": "Walmart’s Electric Bike Is Perfect for Casual Riders, and It Can Reach Speeds Up to 20 MPH",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtb1VwdnhWME1tRTNhaGYwb29kN1JLZ21Oenl3T2dFZnNGRzVqOVA0LVM0bzFScWYtSXhXcWtRbGRIS1VCMUhSZGlaMGZSNUtHRzZvdzFvVUo3UFF6eDlYX3lMNnVlTVZHQlo5SA?oc=5",
+      "date": "2026-12-08",
+      "publisher": "Autoblog",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Walmart’s Electric Bike Is Perfect for Casual Riders, and It Can Reach Speeds Up to 20 MPH"
+    },
+    {
       "title": "TDK brings Physical AI to life at CES 2027",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRWZRUmJrOGw5THM4RkpuQXNUMHZkX2pXaDRXYjB0d253RnAzWFdxZmFpOXhxYXhSRnY3M3JrQVZ0UVBXRU1GRmwxNmlIRGl0cVNZdFdsRGZTQmdPR1NTZC15VnhVNUxG?oc=5",
       "date": "2026-12-08",
@@ -692,6 +703,17 @@
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
       "title_zh": "TDK 在 CES 2027 上將實體 AI 變為現實"
+    },
+    {
+      "title": "Walmart’s ‘Fun to Ride’ Electric Bike Is on Sale for Almost 60% Off",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CMDN4NjVRb3YtaVRKdERQR0tXOXRuOGYyd19XMVJNVlZ2Q3FtRXhjRmtFcWN0WnpQMXVTY3d1UzE5S1VmSGg1bkdOejMtaEdzN05veFcyNmVTX2ItZlFTb1Rlak1CNW41U3dKVWcxcFZkd3o1a2tHaDRB?oc=5",
+      "date": "2026-11-29",
+      "publisher": "Autoblog",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Walmart’s ‘Fun to Ride’ Electric Bike Is on Sale for Almost 60% Off"
     },
     {
       "title": "BLM considers opening more Class 1 e-bike access in Colorado River Valley",
@@ -714,6 +736,28 @@
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
       "title_zh": "Xcanbot 剛在 IFA 2026 無障礙領域獲勝，攜全 Mate 系列智慧移動機器人亮相 CES 2027"
+    },
+    {
+      "title": "Walmart Has an Electric Bike That Can Go Up to 35 Miles on a Single Charge for 53% Off",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHloZjVGXzZmTVlXRVJsSjUySTloSG5vVVJ0WmlkMGF5N0tZRW5aZkplQzg1V3FtLWFFRWhWLWpjZUViRWFrSURTU3N1WlBwQnc4cTFqTms4UmRyTDgteFBBVTFraVF6a3RNaElNSDlUaXo1SXlxTE9VYUpPZy1ranpEa09SNTZmSVliSg?oc=5",
+      "date": "2026-11-14",
+      "publisher": "Autoblog",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Walmart Has an Electric Bike That Can Go Up to 35 Miles on a Single Charge for 53% Off"
+    },
+    {
+      "title": "Walmart’s ‘Easy to Ride’ Electric Bike With a 40-Mile Range Is Now 47% Off",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVJnb2oxZFBlNDBiblpJckNUeVNQOEEwR2lQNWxzYTl1VjRpam01Zmg2U3gyYkZ4S3c2NzNKb3k1N3RxcDBkRElqRk1Pb3dycVFxN2xOUV9NVDhFWWx4aVA0UU5KaDVCTVdYRlFON1JBRVJjNnJzZzMwZkZxYkRoZWQtNkgxeGdYYTl6Q1JlN3I?oc=5",
+      "date": "2026-11-11",
+      "publisher": "Autoblog",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Walmart’s ‘Easy to Ride’ Electric Bike With a 40-Mile Range Is Now 47% Off"
     },
     {
       "title": "Bluetti Apex 200 2,560Wh power station exclusive $1,044 in Early Black Friday deals, Velotric e-bikes up to $760 off, Segway, more",
@@ -749,48 +793,26 @@
       "title_zh": "SoundHound AI（納斯達克股票代碼：SOUN）瞄準量產規模推廣，語音副駕駛進入 20 個國家的電動摩托車市場"
     },
     {
-      "title": "ENGWE Electric Bikes Get Major Discounts, With Savings of Up to $400 on the Eagle and M20 3.0",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vUTMxTXpMVmhabmkwMUVGRU96U05rUjF4aHhwLWJ1TER4ZlA0cGxhTUJMbGxqZUo0T2ZsRHM0TlFrc2V6WEE4ampJcTg?oc=5",
-      "date": "2026-11-04",
-      "publisher": "AndroidGuys",
+      "title": "Walmart Is Selling an Electric Bike for Nearly 50% Off, and Shoppers Say It’s a ‘Beast’",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY0oxVHYxWXBIWjVTOUxvbWpobjJDMXZwNlJWQjRGOHM1QjdQdktFZE1zYXlTLXpMSV9uWlVKNzMzSU1qLVRIMzBfcGJXdFRRVU1vdDB1a2c0dEluVEhfYmdKZ0NRUmFiN2YxcUoxcWQ2SkozRlN6a1VUY0JmVy05cjdIV29QMllYYmkybDRn?oc=5",
+      "date": "2026-11-02",
+      "publisher": "Autoblog",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "ENGWE 電輔車 (e-Bike)大幅折扣，Eagle 和 M20 3.0 最高可節省 400 美元"
+      "title_zh": "Walmart Is Selling an Electric Bike for Nearly 50% Off, and Shoppers Say It’s a ‘Beast’"
     },
     {
-      "title": "Stanford Study Finds E-Bikes and E-Scooters Double Child Brain Injury Risk",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lNUR1dDFITjFkWTdKd0tBZDJZMmdFczF6WlNjRGZhaUd6RG1pdFRtMnBibXhtNWttNG91WXhMR3pkQzY4RjU2UHZlTnR0M2RORG5ndQ?oc=5",
-      "date": "2026-11-03",
-      "publisher": "DongA Science",
+      "title": "Walmart Is Selling an Electric Bike for 52% Off, and It Has ‘Plenty of Power’",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjRpall3UGMwTlFIQW5CQ3RscXFJVmJxTVJnTDlOclNQVnRGOEdxM3ZvRWJlUXA1Zkh3N2hiV0Jqb3VRWVFaRmFrYjhIZ2tRN1FoVzdxUFdMdVBBazJkZHl2clpZcDBZRFBra0Q4bzZDRmdJeVNMeTQ0Yk5hTFBqYVZiWHN2QWJIRmJobUM1TWd4Q3lqaTd5eg?oc=5",
+      "date": "2026-10-26",
+      "publisher": "Autoblog",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "史丹佛大學研究發現電輔車 (e-Bike)和電動滑板車使兒童腦損傷風險增加一倍"
-    },
-    {
-      "title": "The Best E-Bike Brands in Canada, and Where to Buy Them",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rcFUtc2JCbktRUWZtR2xuaDFsaGtibDNBYW1wUG1Ha3cxOXZVd09sUnZDaEd1aW9HcGRDd2ZuR1hnTnFVMHZ4Mnp2N0k3QXpOLVVpbmRrejVqS2YzWkkwc0VvUGIwZw?oc=5",
-      "date": "2026-10-29",
-      "publisher": "Rider Guide",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "加拿大最好的電輔車 (e-Bike)品牌以及在哪裡購買"
-    },
-    {
-      "title": "NJ State House hosting e-bike demo, education day for policy makers",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY0ZkT1Z3MWduelFvSWxUcG8zR29ZT29wLWRhUzJ1Z3MtTk11VE0zeThnN2t6WE1rRFdjRDNHUXp0NHZHcE5IeDZXREo0NkhhM1RlbGYwbjRtM2JFSXRjUVBvWWszbEhDN2NZLUlXdEZrRk43dFRrTGpPVlJYMy1kdFl3UlgzVkxuVTRZaG1qZGIwckRYSVpyVk51b3MzMGFnNEI2WkZ6WU55Uzd4VU9BQkh4MUYwa0hsekIw?oc=5",
-      "date": "2026-10-23",
-      "publisher": "Bicycle Retailer & Industry News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "新澤西州議會大廈為政策制定者舉辦電輔車 (e-Bike)演示和教育日活動"
+      "title_zh": "Walmart Is Selling an Electric Bike for 52% Off, and It Has ‘Plenty of Power’"
     },
     {
       "title": "New study reports dramatic rise in electric bike injury rates",
@@ -815,15 +837,15 @@
       "title_zh": "NBDA 呼籲修改新澤西州電輔車 (e-Bike)法"
     },
     {
-      "title": "e-Sprinto Launches Its First Consumer-Focused Electric Scooter 'G1' At Rs 89,999",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnZuWFJvdnZjMHVlNTllcG55eXdCc2ZhVF9NY2pzQWgzdTNpeVZFdllXdnhScmE3ZEY2MjhpM1F2WExQWkVwcENRNjN4dmVGRlBPY1JqUFhGSkk0Mnd4RUNqZU1TUWRuYjF4ZmotcnZub3hKaEd0R3lYR1ItUWxrTDVYZlRGMUdXdjZPbFNnZU1rX3BzSkxqTDliYTJFSE52ZGZBQzdrbG54ZDQtVl9tQ0FGcXc5RVpE?oc=5",
-      "date": "2026-10-14",
-      "publisher": "BW Auto World",
-      "domain": "micromobility",
-      "domain_zh": "微型移動",
-      "subcategory": "escooter",
-      "subcategory_zh": "電動滑板車",
-      "title_zh": "e-Sprinto 推出首款面向消費者的電動滑板車“G1”，售價 89,999 盧比"
+      "title": "Walmart’s ‘Comfortable to Ride’ Electric Bike Is 51% Off",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlZpV2lGOVF6aTBBNHRGWG1yd3ZSRlNIZ05uVzBwaW1ZMGVBRmxTRDFCcXlBb2VCRnpUdUY5SFduMzNwVThzUzljV29EcVhRd2V3cWQ1WDhBWnhPa3JpRENqN1BQTUZ0NE5CWjFUQzRDMml3M3o2VHdnRHhuUGxrb1Ftb2lEaDJv?oc=5",
+      "date": "2026-10-09",
+      "publisher": "Autoblog",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "Walmart’s ‘Comfortable to Ride’ Electric Bike Is 51% Off"
     },
     {
       "title": "Ultraviolette To Launch Shockwave Electric Motorcycle In Q1 2027 With New 100V Architecture",
@@ -835,28 +857,6 @@
       "subcategory": "emoto_offroad",
       "subcategory_zh": "電摩與越野電車",
       "title_zh": "Ultraviolette 將於 2027 年第一季推出採用全新 100V 架構的 Shockwave 電動摩托車"
-    },
-    {
-      "title": "Sony Is Skipping CES 2027 for the First Time Since 1967",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3daVUNoQUNOZ0FHYWtGeGZaZlVsSGZqN3dUazJZanpIdjdMVG1qN0pTWXdLV3BmdGQwUnN1ZHlxcW5ZeC1ycUpQaTZLRGZOUENXejBXQmNVRlhrZ0FYa1NDbVhDa3Uya2ZtMFFObzd1THRxdUtkMmtKeVNFZThyVGpmVmtHSWRjZC1SZw?oc=5",
-      "date": "2026-09-28",
-      "publisher": "Gadget Review",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "索尼自 1967 年以來首次缺席 CES 2027"
-    },
-    {
-      "title": "BGauss Launches C12 MaxR Electric Scooter With 178 Km Range",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGpqS2MxTUxWV2RYUzFTMEpqMWtNUTlKVEpjT3RYS2pRUi1idklvUGlxTjZ1MXZ0ZGdaUUg2T3NncGlYMWwxaWR4ODFCQXVKS0Vibzc3SU0zc3dTRGZ4THdzTUlzUTF1Nm1ZcWw3QmZOdElTUE13U1l1Q21NV3owUm1hVWk4c0xNVGNzS21EVFd4eWhkWnVvTVpBT3hZQVk?oc=5",
-      "date": "2026-09-10",
-      "publisher": "BW Auto World",
-      "domain": "micromobility",
-      "domain_zh": "微型移動",
-      "subcategory": "escooter",
-      "subcategory_zh": "電動滑板車",
-      "title_zh": "BGauss推出C12 MaxR電動滑板車，續航里程178公里"
     }
   ]
 }
