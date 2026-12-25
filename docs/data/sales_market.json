@@ -1,7 +1,7 @@
 {
   "meta": {
     "title_zh": "全球主要市場自行車與電輔車銷售統計（2023–2025）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-25",
     "unit_base": "thousand_units",
     "display_unit_zh": "萬台",
     "currency": "EUR",
@@ -33,60 +33,156 @@
     "weekly_sync": {
       "schedule_cron_utc": "0 0 * * 5",
       "schedule_zh": "每週五 08:00 CST 自動撈取更新",
-      "last_synced_at_cst": "2026-12-18 12:39 CST",
-      "next_friday_cst": "2026-12-25 08:00 CST",
+      "last_synced_at_cst": "2026-12-25 13:13 CST",
+      "next_friday_cst": "2027-01-01 08:00 CST",
       "sources_status": [
         {
           "id": "bike_europe_gnews",
           "name": "Bike Europe（歐洲產業貿易誌）",
-          "status": "http_503",
-          "fetched": 0,
-          "matched": 0
+          "status": "ok",
+          "fetched": 100,
+          "matched": 10
         },
         {
           "id": "brain_rss",
           "name": "Bicycle Retailer (BRAIN)",
           "status": "ok",
           "fetched": 10,
-          "matched": 0
+          "matched": 1
         },
         {
           "id": "brain_sales_gnews",
           "name": "北美市場與進口統計 (BRAIN / PeopleForBikes)",
-          "status": "http_503",
-          "fetched": 0,
-          "matched": 0
+          "status": "ok",
+          "fetched": 60,
+          "matched": 22
         },
         {
           "id": "eu_assoc_gnews",
           "name": "歐洲各國公會銷售報告 (ZIV/USC/RAI/AMBE/ANCMA/Traxio/VSSÖ)",
-          "status": "http_503",
-          "fetched": 0,
-          "matched": 0
+          "status": "ok",
+          "fetched": 29,
+          "matched": 15
         },
         {
           "id": "apac_sales_gnews",
           "name": "亞太市場與台灣出口快訊 (TBA/JBPI/BIA/CBA)",
-          "status": "http_503",
-          "fetched": 0,
-          "matched": 0
+          "status": "ok",
+          "fetched": 9,
+          "matched": 5
         }
       ],
-      "live_matched_count": 0,
+      "live_matched_count": 48,
       "latest_bulletins": [
         {
-          "title": "Perception is reality? NJ e-bike retailers' sales dive because of new law",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm81UzQyQ0Z0V1M5bHU3bWFhbVNMbzdENDIwNGdUYUJvMEVwZkZvdk4ybnZZRUVGQVBIVzRVRUdlZEVtdEw3eGQ3UFZMWXA3SVpabmhESHZUTjd0WTR5V2g3MW0xZkJUSEgzYzlFVDd3RS1YY2V5Ulc1MHROVjlnT0xYRUx6SFRNTXdKXzdhQ3RFY1hsRHRSdDYxb0gzeGpnRE9nZUpjRTBPeTRtemJlM3pjM2FFUzVFNUEyZGtRTQ?oc=5",
-          "date": "2026-12-10",
+          "title": "Shenzhen China Bicycle Company (Holdings) Co., Ltd. Class A Market Cap – SZSE:000017",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTeDNiYkVjOUxZSVBJNnJneU00R1FPeEFmd3lBNnhvZ2V2dWJISlFaNHFVclU2NU5SdEtmNm4zeWJseGJxSWd2cUwtTjBNZGFPVXQtN0J5U04wb1pxYnBQYjFvaGVITFlKakh0MHdqVlZ3U0tTYmYwTEdR?oc=5",
+          "date": "2026-12-24",
+          "source_name": "TradingView",
+          "region": "apac",
+          "country_iso2": "CN",
+          "country_zh": "中國",
+          "categories": [],
+          "metrics": [],
+          "title_zh": "深圳中華自行車（控股）有限公司 A 類市值 – 深交所：000017"
+        },
+        {
+          "title": "Which 2026 industry news affected you the most?",
+          "url": "https://www.bicycleretailer.com/surveys/which-2026-industry-news-affected-you-most",
+          "date": "2026-12-23",
+          "source_name": "Bicycle Retailer (BRAIN)",
+          "region": "apac",
+          "country_iso2": "TW",
+          "country_zh": "台灣",
+          "categories": [],
+          "metrics": [],
+          "title_zh": "2026年哪些產業新聞對您影響最大？"
+        },
+        {
+          "title": "Aventon plans seven-strong field sales team for Germany and Austria",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00aERjTGhNMm1XeE9XNmh2MnNDWndqNkpOdjV1TUQ4c2trNGpDcGJIR1c3SWZ3ODk1V1poVkx3cVBCYVNlYlQ2QVA3NUlQUU5ZclVCUGlqclZqTWdtWjlHRnVxdTZhVDV4Q2ZkSlRMcHN0aTJTak9JSXBR?oc=5",
+          "date": "2026-12-22",
+          "source_name": "Bike Europe",
+          "region": "europe",
+          "country_iso2": "DE",
+          "country_zh": "德國",
+          "categories": [],
+          "metrics": [],
+          "title_zh": "雅文頓計劃為德國和奧地利組建七名現場銷售團隊"
+        },
+        {
+          "title": "European Used Bike Market Report Reveals Resale Data and Trends",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnFLX2p0X1RxQ185WlI2NjBFTmt4c1B1LUpQejRTWVNtVXFQVVplNV9zVWRPeEM3elFqYXMxMDBRTlk0NkZQUlN4bWowSmxSQ0M0NW56SG9qR2t3X09pdFZDOFdOdjBiTElDMEJFNlVidTZpRnlXbU5FRWRDSGJzcUJUdFNCVm41VXA4Wg?oc=5",
+          "date": "2026-12-19",
+          "source_name": "Bike Biz",
+          "region": "europe",
+          "country_iso2": null,
+          "country_zh": null,
+          "categories": [],
+          "metrics": [],
+          "title_zh": "歐洲二手自行車市場報告揭示轉售數據和趨勢"
+        },
+        {
+          "title": "US lifts import restrictions on Giant Group",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOG1USlRmVEo3Mzktc3NDd3RmcFpqMXg3MUVqNGNTWlIyU1Nqb0Q5bDE3NmtPVVA3TUZ2TkpxZlJINW11ajkzV1RTUkJ6X1VGN0VaZ1NtM1VXcTNqMU5zbTQyaGtJSFZKY1lSTmF1X09lUENLaFp0dk5OZDNPT0RzTkQ2R29LZmlyT3hXSWlYS0dkMXNqbTRhLXoxM2lrZw?oc=5",
+          "date": "2026-12-16",
           "source_name": "Bicycle Retailer & Industry News",
+          "region": "apac",
+          "country_iso2": "TW",
+          "country_zh": "台灣",
+          "categories": [],
+          "metrics": [],
+          "title_zh": "美國解除對巨人集團的進口限制"
+        },
+        {
+          "title": "2026 Bike Industry Trade and Tariff Updates",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZmh6bW1WUy12S2RJTVhUSE9aMDdQRkYtZmhhUFJSaklEaDBrdDl1eFJuand6RExvc242S3BteUFMcVlkMFRIMElzZm1WRFFEZFg1Zmx6S0NkemVWWWJSRDRmYTVZWmlKdHVTTWlvUTVPR3hhTkduOQ?oc=5",
+          "date": "2026-12-16",
+          "source_name": "PeopleForBikes",
           "region": "americas",
+          "country_iso2": "US",
+          "country_zh": "美國",
+          "categories": [],
+          "metrics": [],
+          "title_zh": "2026 年自行車產業貿易與關稅更新"
+        },
+        {
+          "title": "Electric Bike Sales launches WattMatch marketplace for used e-bikes",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5ejBUeko4UDFJUFpmTmpRUXVMQm9CTkR4ME10QVhUZW9nVDI5WVN2X1JKdjBKMkc0QjRDbHJLWDhYNDJzUHo2cjBzU19xYXRQanBIVGNPV3djaUQ2SWt4ZHIwa0hGOExacWhxS0ptSWFSS0NTT0RhYkdR?oc=5",
+          "date": "2026-12-16",
+          "source_name": "Bike Europe",
+          "region": "europe",
           "country_iso2": null,
           "country_zh": null,
           "categories": [
             "ebike"
           ],
           "metrics": [],
-          "title_zh": "感知就是現實？新法導致新澤西州電輔車 (e-Bike)零售商銷量大幅下降"
+          "title_zh": "Electric Bike Sales 推出 WattMatch 二手電輔車 (e-Bike)市場"
+        },
+        {
+          "title": "Donkey Republic moves to Nasdaq main market at cost of DKK 5.5mln",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2NTZDFvbDB4bnp3Zzg0Q3lJa201TFlOV1lqOGkxdXVpOENEYVpkVHVQaXBoa01GdldGZWlZcEEyZnZJeTJpNXZSRHBfNHdDd09XdXk3Q0xjc2VoQ2Njd2NEZzQtY25qcGRnSXQ5eVlRX0hnSXVsR1pfaXByZ1Y5YQ?oc=5",
+          "date": "2026-12-14",
+          "source_name": "Bike Europe",
+          "region": "europe",
+          "country_iso2": null,
+          "country_zh": null,
+          "categories": [],
+          "metrics": [],
+          "title_zh": "Donkey Republic 耗資 550 萬丹麥克朗登陸納斯達克主要市場"
+        },
+        {
+          "title": "November revenue up for Giant, KMC, Ideal",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnc4MlFLZ2hDOFp6S2FMSFlvTXZqV3NqRWt0c3Nlc0ppcFJNY1VfeG95WTZaNmhOdW9DQ2NSS202T1lNRzNHMW82MFowWGV5ZHdsdENoeUNQeWR2U2E3a0NocWxhTDlwQUFfZE9vZnBRUTFnVzRobFdpMzlJb0hnUEJiSnZzZldzcUxUYm1WZW9lLXM?oc=5",
+          "date": "2026-12-10",
+          "source_name": "Bicycle Retailer & Industry News",
+          "region": "americas",
+          "country_iso2": null,
+          "country_zh": null,
+          "categories": [],
+          "metrics": [],
+          "title_zh": "Giant、KMC、Ideal 11 月營收成長"
         },
         {
           "title": "Second life for lease bikes creates new market in Belgium",
@@ -103,7 +199,7 @@
         {
           "title": "China's Shanghai Phoenix to supply US IBD market with value-priced line",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXzBpRkhKajJtai16ZE5EbVVLQTdwSEMxcHA3aEdJZXRxd2FKamRlVVR4cmdZTTd4d21ud1VrQWtVaVlYcU8wSjdCdDJ2SGVHOXdfT3JodkJFMHFrT2htMzh0Nl9iNVdJWjZfdC1IZ2kyMmdKZEF1MmRNTXBRLTJ5R054bWx1UWpHZ0ZXMXAzZV9fcXdmNEU2akw2WXdhbUlxakNaVVl4MlIwQ0FHcFF4UlljdWo2dlhQeTFz?oc=5",
-          "date": "2026-12-09",
+          "date": "2026-12-08",
           "source_name": "Bicycle Retailer & Industry News",
           "region": "apac",
           "country_iso2": "CN",
@@ -169,113 +265,6 @@
           ],
           "metrics": [],
           "title_zh": "德國電輔車 (e-Bike)品牌 Kumo Bikes 透過 Bikebrands 進入荷蘭市場"
-        },
-        {
-          "title": "Drop Mobility's Fietsfonds targets 100,000 essential workers with EUR 1,250 e-bike",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGRNY0xNSG5rblBmMTJYMW40RFNvRXVXZFByV2hqWGlpd3Etdk5CbG91cngtcGVfTG9uZ29ZLUpabGR6VXpnTHJLcHo1TXpaTmRMQjJsN3I5b3gtaWd6UF9MbGthbENxSWtsc3Fld0V3dGR1aVFzOUtVTHp1WFg5MUp0QW9IaC02cHU3TFdLMldUQWw1ODQtZnlPYTJrTTB4R3dBS3ZDNkctaFRH?oc=5",
-          "date": "2026-11-26",
-          "source_name": "Bike Europe",
-          "region": "europe",
-          "country_iso2": null,
-          "country_zh": null,
-          "categories": [
-            "ebike"
-          ],
-          "metrics": [],
-          "title_zh": "Drop Mobility 的 Fietsfonds 目標是為 10 萬名重要工作人員提供價值 1,250 歐元的電輔車 (e-Bike)"
-        },
-        {
-          "title": "2026 Bike Industry Trade and Tariff Updates",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZmh6bW1WUy12S2RJTVhUSE9aMDdQRkYtZmhhUFJSaklEaDBrdDl1eFJuand6RExvc242S3BteUFMcVlkMFRIMElzZm1WRFFEZFg1Zmx6S0NkemVWWWJSRDRmYTVZWmlKdHVTTWlvUTVPR3hhTkduOQ?oc=5",
-          "date": "2026-11-25",
-          "source_name": "PeopleForBikes",
-          "region": "americas",
-          "country_iso2": "US",
-          "country_zh": "美國",
-          "categories": [],
-          "metrics": [],
-          "title_zh": "2026 年自行車產業貿易與關稅更新"
-        },
-        {
-          "title": "Tern ZE Expands and Establishes Own Sales Team",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX09hRzQ1TXpaZHhYb0lIQlk1cjZTeDh3Q1RMejY5QXlXY1RuYldGWTRUam0tMno5cTFmdjc2ZGlncDdFaHF0TE1OZ09uV1dpUjFSYTZwUU9mazhGVFRJMDc0RzVLcS03Nm5UY3h5M0ZHeWRsczN4NEVJZ2NZclhlblhJQ3YzeDU3WDROWkpvMGxxbFQ0RC1PeXFsdGNPenUtOFg3d3dn?oc=5",
-          "date": "2026-11-23",
-          "source_name": "Bicycle Retailer & Industry News",
-          "region": "americas",
-          "country_iso2": null,
-          "country_zh": null,
-          "categories": [],
-          "metrics": [],
-          "title_zh": "Tern ZE 擴大並建立自己的銷售團隊"
-        },
-        {
-          "title": "Bike shops should emphasize education, training for e-bike holiday sales, group says",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRDFpVFJyT2o0ckIwTmt6dTM4c09jVVp0M01fS1BIT2JPQW9iS1pGQm90dkFqRHU0TWlnSzhlVTRScHRtS1pYY0VsZXduekdRajlodUZ2OXB5dC1haHJ1QTUyTy05TkJWaFQ5bzhsbzR1N1h0NDhFYVU0WVR4XzVKSGFFa1JURE0yekprWVFtUFZRRXY1b29tVUZENDNXaS1PNEp6bDlmVm0wMDAyNzAxZnMtTUVPOXA3cmlWMkc4UW1LNWZRTEE?oc=5",
-          "date": "2026-11-20",
-          "source_name": "Bicycle Retailer & Industry News",
-          "region": "americas",
-          "country_iso2": null,
-          "country_zh": null,
-          "categories": [
-            "ebike"
-          ],
-          "metrics": [],
-          "title_zh": "該組織表示，自行車店應強調電輔車 (e-Bike)假日銷售的教育和培訓"
-        },
-        {
-          "title": "Capital Market Darling to Bankruptcy Restructuring in 4 Years: What Went Wrong With the Bicycle Business?",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OemhSaTdaN2NxTy0tN090QTB2dnZjS3BVUDRXZXE2NThvdjhJd2V4empPbk5DV3ZsNkpFMlpRM19CUXZFYldYZkxrbXI2QmNFZzhv?oc=5",
-          "date": "2026-11-18",
-          "source_name": "36Kr",
-          "region": "europe",
-          "country_iso2": null,
-          "country_zh": null,
-          "categories": [],
-          "metrics": [],
-          "title_zh": "資本市場寵兒4年破產重組：自行車業務到底出了什麼問題？"
-        },
-        {
-          "title": "Amflow enters urban e-bike market with in-house automatic hub",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEZVNDR2tGemN6ckpRMHNuMDVpVGt5dHFtMGIwdjQzXzVteXpYTjV3T1dhSGtZVVF1STdhdmN2RGZQWm9sQmJQVWpxSTJnMGQ4M1lHUU1PdFFYVmszREVIQk1uSTczT1k3bXpqeG9rQ2xvdDh2?oc=5",
-          "date": "2026-11-17",
-          "source_name": "Bike Europe",
-          "region": "apac",
-          "country_iso2": "CN",
-          "country_zh": "中國",
-          "categories": [
-            "ebike",
-            "city"
-          ],
-          "metrics": [],
-          "title_zh": "Amflow 憑藉內部自動輪轂進入城市電輔車 (e-Bike)市場"
-        },
-        {
-          "title": "German bike industry cuts jobs as 2025 revenue falls 7% to EUR 25.2bn",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3h1eGV5eW0yejNFTHBiT2JsZEJERXlhSFFDdlY1QWowVkdMYnMtRVJseFZUUXo5QzJZU2hTb1FfX0otd3JpWENLUVByT29lRWg0ZTRNZHpJdW13dk1Kbk5RWlRZWlNBNmY0VG5JNVR3eEtGRXhtNU10TnNfSG83Mw?oc=5",
-          "date": "2026-11-16",
-          "source_name": "Bike Europe",
-          "region": "europe",
-          "country_iso2": "DE",
-          "country_zh": "德國",
-          "categories": [],
-          "metrics": [
-            "7%"
-          ],
-          "title_zh": "德國自行車產業裁員 2025 年營收下降 7% 至 252 億歐元"
-        },
-        {
-          "title": "Leatt Q3 revenue increases 43%, highest in 4 years",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUnBOMHZUcjVSX3FkTC1fYXBvVHo0ZkVfaEQ4c1hsQzhwczhfNGV3aDVYTk9INndZWHZJYUg5bVlkMnJDMDlGUm5uTW9Jd254RWdOVE5jLTNTMnlsNVhLVWRPVnYxZEN1Vko0MU1LXzNfOXZ4SXBjS1BoUllCS05XNkczeVlSRThMWGZINFh3dlpsU2VnTllJc3g4N3BuTGMtaUM3MQ?oc=5",
-          "date": "2026-11-13",
-          "source_name": "Bicycle Retailer & Industry News",
-          "region": "americas",
-          "country_iso2": null,
-          "country_zh": null,
-          "categories": [],
-          "metrics": [
-            "43%"
-          ],
-          "title_zh": "Leatt 第三季營收成長 43%，創 4 年來新高"
         }
       ]
     }
