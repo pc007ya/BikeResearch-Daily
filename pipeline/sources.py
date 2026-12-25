@@ -1,4 +1,4 @@
-"""RSS + polite HTML crawler for the 12 target cycling intelligence sources."""
+"""RSS + polite HTML crawler for the 13 target cycling intelligence sources."""
 
 from __future__ import annotations
 
@@ -112,6 +112,14 @@ SOURCES: list[dict[str, str]] = [
         "feed_url": "https://www.ride-mtb.com/en/news",
         "lang": "en",
         "focus": "瑞士阿爾卑斯權威 MTB 媒體・下坡賽事・林道與產業評論",
+    },
+    {
+        "id": "bicycle_retailer",
+        "name": "Bicycle Retailer",
+        "url": "https://www.bicycleretailer.com/",
+        "feed_url": "https://www.bicycleretailer.com/rss.xml",
+        "lang": "en",
+        "focus": "北美自行車產業商業動態・零售通路・關稅、併購與財報",
     },
 ]
 

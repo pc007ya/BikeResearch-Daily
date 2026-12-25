@@ -269,7 +269,7 @@ async function switchTopPage(page, { updateHash = true } = {}) {
                     ? "Lime・Also（Rivian 分拆）・Micromobility.io Newsroom・Zag Daily 與 14 大品牌動向（已排除自動駕駛）"
                     : next === "history"
                       ? "舊資料全面不刪除｜超過 60 天日報 JSON、PPTX 簡報、每週銷售與每日 SEO 永久歸檔檢索"
-                      : "追蹤品牌、焦點、趨勢及熱門話題（十二大媒體・永久封存）";
+                      : "追蹤品牌、焦點、趨勢及熱門話題（十三大媒體・永久封存）";
   }
   if (statusEl) {
     statusEl.textContent =
@@ -289,7 +289,7 @@ async function switchTopPage(page, { updateHash = true } = {}) {
                     ? "模式：微型移動每日品牌情報（Lime・Also・14 大品牌・CES 2027）"
                     : next === "history"
                       ? "模式：永久歷史資料庫（≥ 60 天歸檔檢索）"
-                      : "模式：每日產業情報與 3D 逆向實驗室（十二大媒體）";
+                      : "模式：每日產業情報與 3D 逆向實驗室（十三大媒體）";
   }
 
   if (updateHash) {
