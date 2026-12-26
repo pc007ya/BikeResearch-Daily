@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-25",
-  "generated_at_utc": "2026-12-25T02:55:38+00:00",
-  "generated_at_cst": "2026-12-25 10:55 CST",
+  "date": "2026-12-26",
+  "generated_at_utc": "2026-12-26T02:45:57+00:00",
+  "generated_at_cst": "2026-12-26 10:45 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.78,
-  "total_directory_scanned": 4503,
+  "elapsed_sec": 7.5,
+  "total_directory_scanned": 4527,
   "counts": {
     "total": 33,
     "bicycle": 13,
     "micromobility": 20,
-    "news_total": 24,
+    "news_total": 8,
     "by_subcategory": {
       "ebike_complete": 9,
       "bike_drive_kit": 2,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,503 家展商，篩選出 33 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,527 家展商，篩選出 33 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 13 家：涵蓋電助力自行車整車（9 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Linky Innovation Srl。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -365,7 +365,7 @@
       "subcategory_color": "#0e7490",
       "description": "Wuxi Yologo Intelligent Technology is an integrated high-speed electric motorcycle company specializing in design, R&D, sales, and branding. Focused on the export market, we deliver high-performance two-wheel electric motorcycles built for speed, reliability, and style.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002PPGIJIA5",
-      "description_zh": "無錫優洛智慧科技是一家集設計、研發、銷售、品牌為一體的綜合性高速電動摩托車公司。我們專注於出口市場，提供速度、可靠性和時尚的高性能兩輪電動摩托車。"
+      "description_zh": "無錫優洛智慧科技是一家集設計、研發、銷售、品牌為一體的綜合性高速電動摩托車公司。我們專注於出口市場，提供專為速度、可靠性和風格打造的高性能兩輪電動摩托車。"
     },
     {
       "id": "001Pp00001QM95FIAT",
@@ -440,7 +440,7 @@
       "subcategory_color": "#0284c7",
       "description": "YKCHIC has been professionally manufacturing e-mobility products since 2005. Products including Electric scooter, Hoverboard, ATV and Dirt Bikes. Factory has passed ISO9001, BSCI, SMETA and products gained UL, CE, EPA, CPSC certifications. With R&D department, YKCHIC continuously release new products with registered pa",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001ehgpvQAA",
-      "description_zh": "YKCHIC自2005年以來一直專業生產電動車產品。產品包括電動滑板車、懸浮滑板、全地形車和越野車。工廠已通過ISO9001、BSCI、SMETA，產品獲得UL、CE、EPA、CPSC認證。YKCHIC設有研發部門，並不斷推出註冊專利的新產品"
+      "description_zh": "YKCHIC自2005年以來一直專業生產電動車產品。產品包括電動滑板車、懸浮滑板、全地形車和越野車。工廠已通過ISO9001、BSCI、SMETA，產品獲得UL、CE、EPA、CPSC認證。YKCHIC設有研發部門，並持續推出註冊商標的新產品"
     },
     {
       "id": "001Pp00001MWW67IAH",
@@ -595,37 +595,15 @@
   ],
   "news": [
     {
-      "title": "Kamingo’s 3kg Electric Bike Conversion System Promises Up to 50km of Range",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZlhyQ08tWkowNGtQOHlRNDBwTHhsLTZyZkVnZ0VxQ21DakhkNW9HZHpLWTNtVHp4alJvWU0ybVNYTzFROVVsUWZqYVFCWmdiSWNJZHB2US12NkpXZFRidWpmZEIyV2Y5RExOaGd5RmFYRHlNTVVkY1VwaW56T2h0dEJFRWJ1Z1lJUjYwZWlLeV9pdWlOaWlxdnRtWjJGZjY4QnREbWRR?oc=5",
-      "date": "2026-12-24",
-      "publisher": "AndroidGuys",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "bike_drive_kit",
-      "subcategory_zh": "電輔動力／轉換套件",
-      "title_zh": "Kamingo 的 3kg 電輔車 (e-Bike)轉換系統預計將實現長達 50 公里的續航里程"
-    },
-    {
       "title": "DYU to Showcase Four NEW Products at CES 2027",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWI4Yi1CaDlmOWpSNm9GMGtGTU1zM2d3NWJPbUxtLThlWTR3cjFPV1MwSW04dUxLNlU1ejBMSEdnWndLNG5RbDdWZXkzMWVocjhtU0pQaW9DU3RLYUdobDNDaVJzcXZjYllYMWxzNS05cVZJNEliRnc2LVVUQmlLdGljR1pkWUc5c3hfX05LVmdfNzNac0pxQk51bVNYbk03Z0VF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0l2UnpFamhsYThUSmZoWUhEWENkWWZfdGMtaXpnbUhqNUR5T0dKMFQ4VGVWSGN3WDJtdTJFNGFvMWgtVWRYLXM2WTJCVFo0WGFvRkhNWVdTUnZ0cXlQNnp5eHZKT0U4cklIMXl3ZGdTLXJtUEpoelFHbFVSQnlDN1BNS3NfNTBUTXY5WTNCekFKOWhvM2pUUzdMSkNnSmhHS1ZkNENOY3A?oc=5",
       "date": "2026-12-23",
-      "publisher": "The Detroit News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
+      "publisher": "Oshkosh Northwestern",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
       "title_zh": "大魚將在 CES 2027 展示四款新產品"
-    },
-    {
-      "title": "Asus ROG Reveals Five OLED Gaming Monitors for CES 2027",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEI5cmlRallFLXVrUEFLTkR0NTFLTmxfbE96SDIzQl82RVI2NEFSb2hLX0tPc25ob194QXVuN3ZQVzZsZXptWUsyRGx1NDdjUG53R2poR2hlemhHTXZ4RzN0YVBJWE51bUhhbHY2OFAxLS1YdGdsWGJCczRGXzJ0cDBHQTNDNW01Y0E0OA?oc=5",
-      "date": "2026-12-23",
-      "publisher": "Gadget Review",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "華碩 ROG 在 CES 2027 上推出五款 OLED 遊戲顯示器"
     },
     {
       "title": "CES 2027 AI Theme Recap: Jensen Huang Sets the Tone – The Era for AI to Prove Its Real-World Value",
@@ -639,59 +617,15 @@
       "title_zh": "CES 2027人工智慧主題回顧：黃仁勳定調－人工智慧證明現實價值的時代"
     },
     {
-      "title": "850bhp BMW Electric M3 Coming To CES 2027 On 6th January",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmRDOTVLc2VZaXBpcG94dFNPXzFINFF1WV95bk40U0xKSGEtam1CZlI0UV85Q3lCMmlHZFllc2J3cUY2XzZ6eHhsZFRwU1o2VXEzY1N3SU1TR0g3eGgwRkNYSWdWbTVPbzczbWthUVVUSF8zWXJtT3huS2dTaFNiS1o3LVpheWdzNzFhdFJ6VE5TMzAwWG9ZZnhkVGjSAaQBQVVfeXFMTWVpYW0yY0tNRW5RaTNydHd0ZzYyMWhUS3dINzMyRkRKc1RhVnhud0tBcjhKbWhNSFZVYjRpQnVuemk3OTdfYlZ5ejM1UWNZdURLcEpISms1Sm9FQ3dvak92UDBFT2ZsQlVVaWNTcDVFaFZ3TURHNWcydkVZS2ttVUc1WV90bDhscmZSWmFSSTZxVWw2b0lJQUtxWXREcUdSQlNOM2E?oc=5",
-      "date": "2026-12-17",
-      "publisher": "CarAndBike",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "850bhp BMW電動 M3 將於 1 月 6 日亮相 CES 2027"
-    },
-    {
-      "title": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbXhQY1R0anlQX0FkTFg5VXl2R1RCQlE3TFUtOGdmaXh2S3lpRGZDUkRZSXVPX1dfVVBBaUdtRklvMWN5d1BKYnJMZF9GazlkWWJ3YjFNVHBzSVl5NV85d2xKb2ptRDdSNVQ0TGdBbXFKUEZuRVRQbUNhaEY0M3JYbUN0MFpxMDY5MTNkTDhrY0tlZHl4UWZER09UNkNCc2VOU2xfcWNVeUc5TEo3OTMwaFg4WGxMWkRFWUJ5aVlGXzZveDQ4VnV5MHROVWhPZVd0RWZ0STB4bVhtWkpYS1loQzZXMDdWMlBoaXZ6cEJFM29yOU5Q?oc=5",
-      "date": "2026-12-16",
-      "publisher": "St. Cloud Times",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "安全無標籤衝擊：SWFT 首次亮相 CES，推出經 UL 認證、美國支持的電輔車 (e-Bike)，起價為 399 美元"
-    },
-    {
       "title": "Black Dog Venture Partners to Host Investors and Innovators During CES 2027",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXp5RUw1Vy01RFFLREN5WVpPNmZlb3FDWmRpdWg1N3NjNWZLNFdBdWJMNnplTDdGYndLN1BMcEo1bzBuN3c2aUFEemg0QVVPQU9mdGJWendfbjVZMXh5SWt1SHA0VFVkZ0xobU9YbzUtNkZKTno4ZUktbmgwOEtDOFJfdmVLbl9lc0RhckgwRkhPZW9KZTVMVllTODNOTGVhQUVJcFdwZXBJd2hsQ1BPTVpjdU5wZThoUDVHaXZzaVhoYTRBWlE?oc=5",
       "date": "2026-12-11",
       "publisher": "USA Today",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
       "title_zh": "Black Dog Venture Partners 將在 CES 2027 期間接待投資者和創新者"
-    },
-    {
-      "title": "Perception is reality? NJ e-bike retailers' sales dive because of new law",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm81UzQyQ0Z0V1M5bHU3bWFhbVNMbzdENDIwNGdUYUJvMEVwZkZvdk4ybnZZRUVGQVBIVzRVRUdlZEVtdEw3eGQ3UFZMWXA3SVpabmhESHZUTjd0WTR5V2g3MW0xZkJUSEgzYzlFVDd3RS1YY2V5Ulc1MHROVjlnT0xYRUx6SFRNTXdKXzdhQ3RFY1hsRHRSdDYxb0gzeGpnRE9nZUpjRTBPeTRtemJlM3pjM2FFUzVFNUEyZGtRTQ?oc=5",
-      "date": "2026-12-10",
-      "publisher": "Bicycle Retailer & Industry News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "感知就是現實？新法導致新澤西州電輔車 (e-Bike)零售商銷量大幅下降"
-    },
-    {
-      "title": "Grab Segway's Myon smart e-bike with $400 Xmas savings at $1,600, or other EVs at up to 55% off",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ3Q1dEJ6Nk9iT1JZTHVGR3hfbkNzNUpGUjFmUjU2VElSN0hEeDZ2cFZaSmcta3ROOVlBQ19IMHdBYmpGdHp4VV95T1RITzlrdGxSd0g0U3V0WDN1VFphT0V4bHRwand3MUtqMm9UYzl0SlBlbDB2cnlHNm90SlE5bg?oc=5",
-      "date": "2026-12-09",
-      "publisher": "9to5Toys",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "購買 Segway 的 Myon 智慧電輔車 (e-Bike)，聖誕節可節省 400 美元，僅需 1,600 美元；購買其他電輔車 (e-Bike)可享受高達 55% 的折扣"
     },
     {
       "title": "TDK Shows Physical AI Technology and Solutions: CES 2027",
@@ -716,17 +650,6 @@
       "title_zh": "TDK 在 CES 2027 上將實體 AI 變為現實"
     },
     {
-      "title": "BLM considers opening more Class 1 e-bike access in Colorado River Valley",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1JxQTUwMkdFc0Z1R3J3NExYZFlYaEFrTGdxOVZITlEybEoybHhfYjl2dlYySGcwc2QyWXlJdldJeUNzUE1VRnNHWG1mNXVYb1NUbzhxX24tVFNqaVpnWVBFWUUtcmtCTjFfSUlqeHJ3czduMi12aXFYSTNOU0ZtSXBxNVNCU3YtT3kxbDI5eV9wNVE3bEdENUVqeXlMY1pVUUFFMzVUWjVVaVlHMUwydXA4Y0UxcTBTWk9SZkRfWjV0dXZ6RGc?oc=5",
-      "date": "2026-11-16",
-      "publisher": "Bicycle Retailer & Industry News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "BLM 考慮在科羅拉多河谷開放更多 1 級電輔車 (e-Bike)通道"
-    },
-    {
       "title": "Fresh Off Its IFA 2026 Accessibility Win, Xcanbot Brings Its Full Mate Family of Smart Mobility Robots to CES 2027",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSkY1QkZIOU1reWRwN3ROM0c2bDdQa19hYmdzUDk0eWRjaHpVQjIxQk9BUzZqbkNMSUwxNHV4WVVfa0wxSk9EWklWajRfdTVnQVE0Rm00T0hsREdfU2lWUEVrQzcwMnEtb2RJQmlqMEFxRDY2eHhYVUJSaVdxeTJRaE1IWjUzYkRDSVk2RUFNY0VkczExOHJkQ284N0IyN2o4QzYxZ2x1bHFWQm0yc0lFOHIybGpTVEFJODQ4TDNnUnRKNzJYRF9OX0hGNlN3dm5nQVUtaEhwc3VCRlo1T0V1VE4wQ3R2X2xrbmlPOHQxbW9ucEx5LWx0dFRMSG1MNGJlRkdmeWdVVDFoUEV1UWxTdHpheTFHZw?oc=5",
       "date": "2026-11-16",
@@ -736,28 +659,6 @@
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
       "title_zh": "Xcanbot 剛在 IFA 2026 無障礙領域獲勝，攜全 Mate 系列智慧移動機器人亮相 CES 2027"
-    },
-    {
-      "title": "Bluetti Apex 200 2,560Wh power station exclusive $1,044 in Early Black Friday deals, Velotric e-bikes up to $760 off, Segway, more",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEFkdVRmOFdoeFpwcGZDdU83b0o0UTRSUHhmSDc5X0JTdDdlV0tLa1lEdkx5ZjloZ1FleVpHWHdOeUZlMVRMQlJfOHlBelFmUndaNW5uVFpqSmtNbnV0MDFfMkNYbUV5am9CYmVoU2FBb3p2T2pldDNYdFI0VWRsRlFaRzVBOE9OUEJETlFlN2hzUUF4SjdScmpETWJCUXdVWUhIVlJMeVRSQVhkZVlveQ?oc=5",
-      "date": "2026-11-06",
-      "publisher": "Electrek",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Bluetti Apex 200 2,560Wh 發電站在黑色星期五早期優惠中獨家優惠 1,044 美元，Velotric 電輔車 (e-Bike)最高優惠 760 美元，Segway 等"
-    },
-    {
-      "title": "Score up to $1,100 early Black Friday savings on three Segway EVs: Myon smart e-bike hits $1,600 ($400 off), more from $650",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdkZWZHo1ejU1eGRmZDZfLUhHM1pncW9DczBvdkMxSU14VzVkYzlDb3J3Z2tFN1dVa0xCVjIza0RHUXlPcEN2bEJfVWhfcXhvbjVkWDBVMl9VeWJaeU0tVU10OUNPbHRQbUUtd0xZWFlLN1hhdkI4S09JSmVpaFN4N1J3?oc=5",
-      "date": "2026-11-05",
-      "publisher": "9to5Toys",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "黑色星期五提前購買三輛 Segway 電動車可節省高達 1,100 美元：Myon 智慧電輔車 (e-Bike)售價 1,600 美元（優惠 400 美元），650 美元起更多"
     },
     {
       "title": "SoundHound AI (NASDAQ: SOUN) Targets Production-Scale Rollout As Voice Co-Pilot Reaches 20-Country Electric Motorcycle Market",
@@ -771,50 +672,6 @@
       "title_zh": "SoundHound AI（納斯達克股票代碼：SOUN）瞄準量產規模推廣，語音副駕駛進入 20 個國家的電動摩托車市場"
     },
     {
-      "title": "New study reports dramatic rise in electric bike injury rates",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXIwb2RxOEgzOGNNbHVfOHpDNkw5czZEWk5wUWZCeDAtRXZZYWM5Z0lkejZhNTNVZVdMQkM2NENoRFV4bnNWVnJXVmh5NzNTX3o1ZEdzTW0xdHc4c3A4WDh4ZlhMeGt2QTBaRnVOZHh1TDlpNEl5RkhxTWwtVjJwSk9xajJBdzB5Z3NEaXI3dDBRZ3F5a2NPU0RUb2hwYlhYSVlWdDNMWUlmckdyT2dlc1RtODlqdw?oc=5",
-      "date": "2026-10-21",
-      "publisher": "Bicycle Retailer & Industry News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "新研究報告電輔車 (e-Bike)受傷率急遽上升"
-    },
-    {
-      "title": "NBDA calls for changes to NJ e-bike law",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUVGdVk4TE1vN0ZFalNQaktOQzM1N1p2MkZMU3lDVFFBNm1PN25ac0FIN0F3b1NUaVhGV3RmRmdRM3dsUFJyYUdiRmJSMTJhNlpNSlNscUpMVUtPLW1vTjMwSVg3SVljWUR3NWhwWlViMXcySG85dmIwX2h4ejZ6Rzl5SGVuMXZTcDNkTGpQNTlkb1lWbmdtdThTLXVBR29lYU52elZBM1Ezd29uV3U2ZXo2N2lSM3NLb0tv?oc=5",
-      "date": "2026-10-20",
-      "publisher": "Bicycle Retailer & Industry News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "NBDA 呼籲修改新澤西州電輔車 (e-Bike)法"
-    },
-    {
-      "title": "Best budget electric bikes we've tested for outdoor adventures",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lSkRJTjlMZ0lBUVJoNDUxYXZrWi03VlE1em56Z3pKUEdaWFhwbHlHbzFSM2pFVGVGeXAtUTdpQWEybFhPdl9QbjlXTmpjVFhQU2VnQVd3SkNKVHBpYVNLbVpMZjZMZFpla1VMcVBORUU?oc=5",
-      "date": "2026-10-19",
-      "publisher": "Tom's Guide",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "我們測試過的適合戶外探險的最佳預算電輔車 (e-Bike)"
-    },
-    {
-      "title": "Introducing Segway Xyber Air: The Versatile E-Bike Revolution",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2V5QmNuOUpTVzF1THZLTHRPUXlrTzNXX3BJRk9NdE1WV0F5YXRPdk9iOUl4RkVOblNsMVRBSjZQSjBxR1FfaFQ0bktoUEVDX3NUVTNJMTBsX3NNQ015V3FfNTF5TjRYQUVCZDZoVE1zUDlIZ0lyMUo1ci1FUGV6SDBOMmtpakdwRHJSN294UE1OaXFDLXNGdHV1c2xRbFpJNG56SWZDcDNTUzB3WkJhS2hiVQ?oc=5",
-      "date": "2026-10-13",
-      "publisher": "AndroidGuys",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Segway Xyber Air 簡介：多功能電輔車 (e-Bike)革命"
-    },
-    {
       "title": "e-SPRINTO to Enter B2C Electric Two-Wheeler Segment with G1 Family Scooter on October 13",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWdja0lKR0R6Z05rUExaS2h4QnBwR3lCZVVlVWNKV0M2dWJJNTlrcGx5Rm9hc2pTb0Q4THJVZG5Pd1h1amtsaVkzWFVBbXRPZjlydThjeGo1cmtDWXpYdVk5LW15aXg1YlVlMUJjaVgwNEQ5TW5QcHFVN3BFQ05EaGxHbVBNR2xqcnJ6ZFhUVng3YnlEcm5KMXBGM1FMcFNBaGtLU19SWGVfbjJFU1pKWC1rN3VIMGM4?oc=5",
       "date": "2026-10-07",
@@ -824,39 +681,6 @@
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
       "title_zh": "e-SPRINTO 將於 10 月 13 日推出 G1 家庭滑板車進軍 B2C 電動兩輪車領域"
-    },
-    {
-      "title": "Sony Is Skipping CES 2027 for the First Time Since 1967",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3daVUNoQUNOZ0FHYWtGeGZaZlVsSGZqN3dUazJZanpIdjdMVG1qN0pTWXdLV3BmdGQwUnN1ZHlxcW5ZeC1ycUpQaTZLRGZOUENXejBXQmNVRlhrZ0FYa1NDbVhDa3Uya2ZtMFFObzd1THRxdUtkMmtKeVNFZThyVGpmVmtHSWRjZC1SZw?oc=5",
-      "date": "2026-09-28",
-      "publisher": "Gadget Review",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "索尼自 1967 年以來首次缺席 CES 2027"
-    },
-    {
-      "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16Qnc1Ullsd3dPMjJ2aUFMbnNQNnBvSXBfWnkyVHY0Q0xKaFhIMlZ2R29GWVl0TXJYc0Zsd0ZnTHRtVjZBMU1sUWhGRzQtZE1UQ1dsM2pfazc2RlVLblNxN1Npd3hJazRkbE1Ycg?oc=5",
-      "date": "2026-09-08",
-      "publisher": "Rider Guide",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "2026 年最佳電輔車 (e-Bike)品牌：12 家公司上榜"
-    },
-    {
-      "title": "Cruise Around With Walmart’s Electric Bike, Now on Sale for 49% Off",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaW1RM1VxVkZGUHFoc1RkaTd3VFdxNV85dkxuWnAyRkw3bkRYM2V2b0JyMzVKLUFNeHktTzRNbHZvTDRBejZYQnY2c1hwODUxTHZ2d2Zzd3hDMWtGcDVFQ2pnWTVFcmpmNjNuZjQ4dmVoeTRKTFpPNUVpdlB4ZTdnWWNSZnl6M3M0UFpzcWgyMzFhZHYxWVg1bmU2X0o?oc=5",
-      "date": "2026-09-05",
-      "publisher": "Autoblog",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "騎著沃爾瑪電輔車 (e-Bike)環遊世界，現特價 49%"
     }
   ]
 }
