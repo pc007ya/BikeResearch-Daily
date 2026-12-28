@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-27",
-  "generated_at_utc": "2026-12-27T02:13:52+00:00",
-  "generated_at_cst": "2026-12-27 10:13 CST",
+  "date": "2026-12-28",
+  "generated_at_utc": "2026-12-28T02:39:19+00:00",
+  "generated_at_cst": "2026-12-28 10:39 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.93,
+  "elapsed_sec": 4.17,
   "total_directory_scanned": 4527,
   "counts": {
     "total": 33,
     "bicycle": 13,
     "micromobility": 20,
-    "news_total": 24,
+    "news_total": 23,
     "by_subcategory": {
       "ebike_complete": 9,
       "bike_drive_kit": 2,
@@ -628,17 +628,6 @@
       "title_zh": "華碩 ROG 在 CES 2027 上推出五款 OLED 遊戲顯示器"
     },
     {
-      "title": "CES 2027 AI Theme Recap: Jensen Huang Sets the Tone – The Era for AI to Prove Its Real-World Value",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kSzI1bF9GZm0tbHFnZENlLU1PUlpMeVNzOHJxcU1xRU9JRUJ5dXcwaVUwV0R4aE5PdDVCeTVpRkNOcFRRSUd6Yjc1c1BTT3RkOENv?oc=5",
-      "date": "2026-12-21",
-      "publisher": "36Kr",
-      "domain": "micromobility",
-      "domain_zh": "微型移動",
-      "subcategory": "personal_mobility",
-      "subcategory_zh": "個人代步／PEV",
-      "title_zh": "CES 2027人工智慧主題回顧：黃仁勳定調－人工智慧證明現實價值的時代"
-    },
-    {
       "title": "P3 and Hush Cycles Bring the Future of Mobility on Two Wheels to CES 2027 Using Android Automotive OS",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbFBqYmJnWDRXVjI0RjQ0WkFzU1F5aGxmczFZbUFtUXpEcldzT0VsWG9ic3FDZm0weTkyT3hvRGdadnJsZ1NuS2xVUVo3MndDWGNsWTJPd3IzTC1iMjE3YlVGeVQ0SlBUUEc5a0Z5SzFWMjkwbTVjQXBXb3JUUmQzY1ZsclRmNnFlTUMwalVqLUpMMnQtOXhCWmFGOGJ0M3ViU2lZalhSV1FuVmxuMVg0SlRKbWJsc0FDWHVfd01XWFBXQzJQRnhBTTI0TEg4MWd2eWdQNlV6Skc5TjRTRWplaElxWDRkZUUyelNrTVBPbll6bV9XeEZR?oc=5",
       "date": "2026-12-18",
@@ -662,9 +651,9 @@
     },
     {
       "title": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbXhQY1R0anlQX0FkTFg5VXl2R1RCQlE3TFUtOGdmaXh2S3lpRGZDUkRZSXVPX1dfVVBBaUdtRklvMWN5d1BKYnJMZF9GazlkWWJ3YjFNVHBzSVl5NV85d2xKb2ptRDdSNVQ0TGdBbXFKUEZuRVRQbUNhaEY0M3JYbUN0MFpxMDY5MTNkTDhrY0tlZHl4UWZER09UNkNCc2VOU2xfcWNVeUc5TEo3OTMwaFg4WGxMWkRFWUJ5aVlGXzZveDQ4VnV5MHROVWhPZVd0RWZ0STB4bVhtWkpYS1loQzZXMDdWMlBoaXZ6cEJFM29yOU5Q?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSWZwZ0h1U0syME9Hcjl4ejZFY1NvV1dNYTl2dk1rQ1dfU1ppeTctY1I1WTBEZzFKVjdCbDBCS3dDTzhIRTNReEwzM2pfOUo0NzNSc056bFlZRkpEbm8xNm1HdXd5cHNmTVpfZG5rc196WWJlWlVGekxpX3J2VnZQeHhjYmlnTklxTXpGTEkwMTktX1lnSXJjZlNBUG5xSUktVmZJYlNpdkdFZGtUbVpGQUN0Rjl4TDQ0YXBpTlNuN0xuV2I5cXRDbzgxN243Vk9TRGtOZnA4V0tGYmVnY1I2NDFIa3cxWnV2MkFQcElvYUNXZw?oc=5",
       "date": "2026-12-16",
-      "publisher": "St. Cloud Times",
+      "publisher": "Detroit Free Press",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
@@ -725,6 +714,17 @@
       "subcategory": "personal_mobility",
       "subcategory_zh": "個人代步／PEV",
       "title_zh": "TDK 在 CES 2027 上將實體 AI 變為現實"
+    },
+    {
+      "title": "Black Friday warning: That cheap e-bike could cost you your house",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEduak5haEloSFNvc1VjREFNZHNDZFladC1WNzNWQ1B2UUhYRy1OdW1OU2M3UVJXUzkyLWJ4cGJtek9HNmNQQ2RhcTdvel9jNHhfUHZjNmk3VmFZeFpDSklUM3pOb3FZSWhTbjJtQk5WSjZNejRYM0FkMy1LRnRXaWJjWkVUS2tJT0phQ2wtb9IBlAFBVV95cUxNRURybGl2ZTJyNU9BZ3FoRFBCdVZ0Nlg2WUczNmh6WGZkNWJKc0tJMHI2dlpUY3pidkxxNjl2RHhhVDVLOHFjYjVzMVA2cVdMdVZhdmk3bzhSd0JrcUFBV2JmbTZ1R2VKa0JSQlpXYmh2RE5Yb3QwSWpuYjZsZ09mUmkwemVjdG1HdlNRN3RqeGs3Ym0t?oc=5",
+      "date": "2026-11-26",
+      "publisher": "EFTM",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "黑色星期五警告：廉價電輔車 (e-Bike)可能會讓你丟掉房子"
     },
     {
       "title": "Fresh Off Its IFA 2026 Accessibility Win, Xcanbot Brings Its Full Mate Family of Smart Mobility Robots to CES 2027",
@@ -835,17 +835,6 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway 推出 MUXI Pro 貨運電輔車 (e-Bike) - CES"
-    },
-    {
-      "title": "Segway MUXI Pro Cargo E-Bike Adds Auto-Shifting, Suspension, and a 28 MPH Top Speed",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTFOWlBmRjh1Ulp1R2kzdm1jVnBEUEpFS3BOMW84WmVBTnRrejVWcEllYWkwTTBUMGx1MlE1QUlpcjgxM1B0UUhjTk04MEFlbVdoVmZKdUNHT0xFc1VjSlR2Z1hlVWdNZFlHZlFuNDQ4SU8yc3htSlVYQlQtbGVXR0dnMFN5OHI5a2lGdmlFb2FhWXpWRkVRcy05NzVHRDN1aVpvRnVMamg4UDktNVNKMw?oc=5",
-      "date": "2026-09-15",
-      "publisher": "AndroidGuys",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Segway MUXI Pro 貨運電輔車 (e-Bike)增加了自動變速、懸吊和 28 英里/小時的最高速度"
     },
     {
       "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
