@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-28",
-  "generated_at_utc": "2026-12-28T02:39:19+00:00",
-  "generated_at_cst": "2026-12-28 10:39 CST",
+  "date": "2026-12-29",
+  "generated_at_utc": "2026-12-29T04:35:04+00:00",
+  "generated_at_cst": "2026-12-29 12:35 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.17,
+  "elapsed_sec": 7.92,
   "total_directory_scanned": 4527,
   "counts": {
     "total": 33,
     "bicycle": 13,
     "micromobility": 20,
-    "news_total": 23,
+    "news_total": 24,
     "by_subcategory": {
       "ebike_complete": 9,
       "bike_drive_kit": 2,
@@ -483,9 +483,9 @@
       "subcategory_zh": "個人代步／PEV",
       "subcategory_icon": "⚡",
       "subcategory_color": "#0891b2",
-      "description": "Founded in 2026, ONHILO is a smart personal mobility brand uniting people and techn ology. Through intuitive interaction, it aims to understand intent and extend human capability, making new possibilities feel natural. From daily journeys to spontaneous exploration, ONHILO empowers people to move freely and find joy in",
+      "description": "ONHILO is a wearable robotics company based in Shenzhen, China. Centered on the seamless integration of human movement and robotics, it develops intelligent hardware and power systems that respond to the body, making technology a natural extension of the body for everyday mobility and exploration.",
       "url": "https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002JacPSIAZ",
-      "description_zh": "ONHILO成立於2026年，是一個將人與科技結合的智慧個人旅遊品牌。透過直觀的交互，它旨在理解意圖並擴展人類的能力，使新的可能性變得自然。從日常旅行到自發性探索，ONHILO 使人們能夠自由移動並在其中找到樂趣"
+      "description_zh": "ONHILO 是一家總部位於中國深圳的可穿戴機器人公司。它以人體運動和機器人技術的無縫集成為中心，開發對身體做出反應的智慧硬體和動力系統，使技術成為身體日常移動和探索的自然延伸。"
     },
     {
       "id": "0013A00001Qk0xFQAR",
@@ -595,6 +595,17 @@
   ],
   "news": [
     {
+      "title": "Asus Quietly Drops “Next-Generation” From CES 2027 ROG Lab Graphics Copy—Cooling Speculation Ahead of January 5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFRud0M5VHR2NlB6TngzU1RUMUp6NE8wZGFaNjZWOG5kb1lDRHFxUXQ3WkFSeXdNemtKREVVclR2OXc3VnZ2UnVpTzlXVU42aFloTmRaU21XT0NPdFRBeUNOV2lkak5hel80ZmgwYk5Dd0pzOVVzOTNlZ09mQ3FObjQ2TlR5Q3hoeHNaQ3VoMVU1bjh4RUV1bi14MG82QjdtUDI1TDJhLXNHZy1jWUlSSUdCeUJzOEFIMUJVSDctc3NCbWdONmxpRWg2TFA1VUtfOGU4Uw?oc=5",
+      "date": "2026-12-29",
+      "publisher": "Gadget Review",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "華碩悄悄從 CES 2027 ROG 實驗室圖形副本中刪除「下一代」——1 月 5 日之前的猜測降溫"
+    },
+    {
       "title": "Kamingo’s 3kg Electric Bike Conversion System Promises Up to 50km of Range",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZlhyQ08tWkowNGtQOHlRNDBwTHhsLTZyZkVnZ0VxQ21DakhkNW9HZHpLWTNtVHp4alJvWU0ybVNYTzFROVVsUWZqYVFCWmdiSWNJZHB2US12NkpXZFRidWpmZEIyV2Y5RExOaGd5RmFYRHlNTVVkY1VwaW56T2h0dEJFRWJ1Z1lJUjYwZWlLeV9pdWlOaWlxdnRtWjJGZjY4QnREbWRR?oc=5",
       "date": "2026-12-24",
@@ -628,17 +639,6 @@
       "title_zh": "華碩 ROG 在 CES 2027 上推出五款 OLED 遊戲顯示器"
     },
     {
-      "title": "P3 and Hush Cycles Bring the Future of Mobility on Two Wheels to CES 2027 Using Android Automotive OS",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbFBqYmJnWDRXVjI0RjQ0WkFzU1F5aGxmczFZbUFtUXpEcldzT0VsWG9ic3FDZm0weTkyT3hvRGdadnJsZ1NuS2xVUVo3MndDWGNsWTJPd3IzTC1iMjE3YlVGeVQ0SlBUUEc5a0Z5SzFWMjkwbTVjQXBXb3JUUmQzY1ZsclRmNnFlTUMwalVqLUpMMnQtOXhCWmFGOGJ0M3ViU2lZalhSV1FuVmxuMVg0SlRKbWJsc0FDWHVfd01XWFBXQzJQRnhBTTI0TEg4MWd2eWdQNlV6Skc5TjRTRWplaElxWDRkZUUyelNrTVBPbll6bV9XeEZR?oc=5",
-      "date": "2026-12-18",
-      "publisher": "Palm Beach Daily News",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "P3 和 Hush Cycles 使用 Android 汽車作業系統為 CES 2027 帶來兩輪移動出行的未來"
-    },
-    {
       "title": "850bhp BMW Electric M3 Coming To CES 2027 On 6th January",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmRDOTVLc2VZaXBpcG94dFNPXzFINFF1WV95bk40U0xKSGEtam1CZlI0UV85Q3lCMmlHZFllc2J3cUY2XzZ6eHhsZFRwU1o2VXEzY1N3SU1TR0g3eGgwRkNYSWdWbTVPbzczbWthUVVUSF8zWXJtT3huS2dTaFNiS1o3LVpheWdzNzFhdFJ6VE5TMzAwWG9ZZnhkVGjSAaQBQVVfeXFMTWVpYW0yY0tNRW5RaTNydHd0ZzYyMWhUS3dINzMyRkRKc1RhVnhud0tBcjhKbWhNSFZVYjRpQnVuemk3OTdfYlZ5ejM1UWNZdURLcEpISms1Sm9FQ3dvak92UDBFT2ZsQlVVaWNTcDVFaFZ3TURHNWcydkVZS2ttVUc1WV90bDhscmZSWmFSSTZxVWw2b0lJQUtxWXREcUdSQlNOM2E?oc=5",
       "date": "2026-12-17",
@@ -651,9 +651,9 @@
     },
     {
       "title": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSWZwZ0h1U0syME9Hcjl4ejZFY1NvV1dNYTl2dk1rQ1dfU1ppeTctY1I1WTBEZzFKVjdCbDBCS3dDTzhIRTNReEwzM2pfOUo0NzNSc056bFlZRkpEbm8xNm1HdXd5cHNmTVpfZG5rc196WWJlWlVGekxpX3J2VnZQeHhjYmlnTklxTXpGTEkwMTktX1lnSXJjZlNBUG5xSUktVmZJYlNpdkdFZGtUbVpGQUN0Rjl4TDQ0YXBpTlNuN0xuV2I5cXRDbzgxN243Vk9TRGtOZnA4V0tGYmVnY1I2NDFIa3cxWnV2MkFQcElvYUNXZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2dGRk0tLUluS3d0Y3RJS1pfVk10ZEpkMjlEZU9UWXNDU29oay02ZjNSRzJqTjU0bEUwX3RJb2JDZFV2WkdJTTlHSUdKMFhtUWZFT3pQaURhdnpuUkhXTC1oMm56WFRuWXlkcERUTGdHc1ZZeWpDLVVOblJyeWpURnVQRTlpZFJYSC1mRGZTYk1EbmxlVVBKRUd5QkllZGI2ZDRnclczVVN3WUkxTC1EN09qWks3ZFoyeUpwT0NTWmxWN1dFMk1BVlhPbUlmcmk4V1ZtVTNkT3lWUU8yejFJVWFuaC0yMXdCX0RWZlZibWdKX1pfZl9EU1Jn?oc=5",
       "date": "2026-12-16",
-      "publisher": "Detroit Free Press",
+      "publisher": "Bergen Record",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
@@ -760,17 +760,6 @@
       "title_zh": "SoundHound AI（納斯達克股票代碼：SOUN）瞄準量產規模推廣，語音副駕駛進入 20 個國家的電動摩托車市場"
     },
     {
-      "title": "ENGWE Electric Bikes Get Major Discounts, With Savings of Up to $400 on the Eagle and M20 3.0",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vUTMxTXpMVmhabmkwMUVGRU96U05rUjF4aHhwLWJ1TER4ZlA0cGxhTUJMbGxqZUo0T2ZsRHM0TlFrc2V6WEE4ampJcTg?oc=5",
-      "date": "2026-11-04",
-      "publisher": "AndroidGuys",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "ENGWE 電輔車 (e-Bike)大幅折扣，Eagle 和 M20 3.0 最高可節省 400 美元"
-    },
-    {
       "title": "Stanford Study Finds E-Bikes and E-Scooters Double Child Brain Injury Risk",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lNUR1dDFITjFkWTdKd0tBZDJZMmdFczF6WlNjRGZhaUd6RG1pdFRtMnBibXhtNWttNG91WXhMR3pkQzY4RjU2UHZlTnR0M2RORG5ndQ?oc=5",
       "date": "2026-11-03",
@@ -780,6 +769,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "史丹佛大學研究發現電輔車 (e-Bike)和電動滑板車使兒童腦損傷風險增加一倍"
+    },
+    {
+      "title": "New study reports dramatic rise in electric bike injury rates",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXIwb2RxOEgzOGNNbHVfOHpDNkw5czZEWk5wUWZCeDAtRXZZYWM5Z0lkejZhNTNVZVdMQkM2NENoRFV4bnNWVnJXVmh5NzNTX3o1ZEdzTW0xdHc4c3A4WDh4ZlhMeGt2QTBaRnVOZHh1TDlpNEl5RkhxTWwtVjJwSk9xajJBdzB5Z3NEaXI3dDBRZ3F5a2NPU0RUb2hwYlhYSVlWdDNMWUlmckdyT2dlc1RtODlqdw?oc=5",
+      "date": "2026-10-21",
+      "publisher": "Bicycle Retailer & Industry News",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "新研究報告電輔車 (e-Bike)受傷率急遽上升"
     },
     {
       "title": "NBDA calls for changes to NJ e-bike law",
@@ -835,6 +835,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway 推出 MUXI Pro 貨運電輔車 (e-Bike) - CES"
+    },
+    {
+      "title": "SUPER73-M1D Special Edition Supercharges E-Bike Lineup With 2 Racing Colorways",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTQ256SGwxT244Qk1rM00tN3luWWU0TlZBOUFCcnZyS1hpbTdxMDllT1F1eTZMWlNoY25Pakc1TTRUSHVyRW90enFXTGM4cXNaaHFFUnJ6UEo2VUNQYUprTmtJRWpneUozSDdzRUJ6WEM0bk1HSzdPWjJJRlNsSWM?oc=5",
+      "date": "2026-09-25",
+      "publisher": "Techaeris",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "SUPER73-M1D 特別版為電輔車 (e-Bike)陣容增添了 2 種賽車配色"
     },
     {
       "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
