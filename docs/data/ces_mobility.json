@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "edition": "CES 2027",
-  "date": "2026-12-30",
-  "generated_at_utc": "2026-12-30T03:16:24+00:00",
-  "generated_at_cst": "2026-12-30 11:16 CST",
+  "date": "2026-12-31",
+  "generated_at_utc": "2026-12-31T03:23:08+00:00",
+  "generated_at_cst": "2026-12-31 11:23 CST",
   "source_url": "https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm?featured=false",
   "status": "ok",
   "error": null,
-  "elapsed_sec": 4.47,
-  "total_directory_scanned": 4536,
+  "elapsed_sec": 4.18,
+  "total_directory_scanned": 4551,
   "counts": {
     "total": 33,
     "bicycle": 13,
     "micromobility": 20,
-    "news_total": 20,
+    "news_total": 24,
     "by_subcategory": {
       "ebike_complete": 9,
       "bike_drive_kit": 2,
@@ -92,7 +92,7 @@
     }
   ],
   "summary_lines": [
-    "CES 2027 官方展商名錄實測掃描 4,536 家展商，篩選出 33 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
+    "CES 2027 官方展商名錄實測掃描 4,551 家展商，篩選出 33 家二輪／個人移動與充電相關展商（已排除自動駕駛、Robotaxi 與一般 3C 攤位）。",
     "自行車／電輔車（Bicycle）共 13 家：涵蓋電助力自行車整車（9 家）、電輔動力轉換套件（2 家）與智慧配件感測（2 家），代表廠商含 C-Star Industrial Limited、Envo Drive Systems、Go power、Hitway、KeneBike、Linky Innovation Srl。",
     "微型移動（Micro-mobility）共 20 家：涵蓋電摩與越野電車（6 家）、電動滑板車（6 家）、個人代步（3 家）與充電安全（5 家），代表廠商含 GR1T Motorcycles GmbH、Hangzhou Kumoshi Technology Co., Ltd、Inmotion Technologies Co., Ltd.。"
   ],
@@ -595,6 +595,50 @@
   ],
   "news": [
     {
+      "title": "Arnold Schwarzenegger was spotted riding an e-bike at 79. Is this the future of active aging?",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOUdQRlZGWmI3c082d0pOY3lVV2FMMWdnR2ZPamlCVURmQUVFYUIyWUJxVmc5TTY3cDlwLUpKamc0cGRJOEtFT3VicFN2UlpXN0gxZWNpc3V3S0tZbVNpd3dMLS1BaFdkcjEtWHp2c0F6ZHk1WDFKV0JfejNZS3VKOEx1a2FTcl9LQmZBYW5qRURYT01kdDk3TTRBbXVYczRMNDlzU3FnTE9sN19yb2ZTVW5pS0JIUEh4bW0zc2hLRTlHdw?oc=5",
+      "date": "2026-12-31",
+      "publisher": "TechNode",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "阿諾史瓦辛格 (Arnold Schwarzenegger) 79 歲高齡被拍到騎電輔車 (e-Bike)。這是積極老化的未來嗎？"
+    },
+    {
+      "title": "Samsung Is Bringing Six New Odyssey Gaming Monitors to CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQUpfbTVuVGRjLXFLNWpQWTVyUVY3ZlUxN1NnVW1mVXJNUkNxc1M5clVaSWQxZkNBQlRrN1UwbDlmSElFZ0hhakZHT3dIY2pVa28zQ2twLUVhUlFkVzlHeUNxbVRMWW44cVNmbk1DZFc0RHBIS1NmSkstYmV1aDl0VEFQeE9pcGxJMWlUcU9Qd2J1YVg3VW9j?oc=5",
+      "date": "2026-12-31",
+      "publisher": "Gadget Review",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "三星將在 CES 2027 上推出六款全新 Odyssey 遊戲顯示器"
+    },
+    {
+      "title": "SWFT Targets Retail Expansion With Affordable E-Mobility Lineup At CES 2027 - CES",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM1FDMEl0dGViNEVybThhUlhyVjdkZ2w3YTZxUms1RW02a0hQcUZJZUpsT0Z4aUNjdEF5YnVzdDRLdHFDak9KdDRLR3FfbmhQTlhCYjBuTjR2NmNhNUZ4Rk56elM1QnZubGhybktvNzhHdEtrYVBqelNFWnFaU2xWQ1RTNmowSkpFTG5uWVdCNlEydlJqVnVYVG8zWi13ZkdUWUx0S25PbjlrU2ZCaHpKb0hCeDhDWVpDWjJWNg?oc=5",
+      "date": "2026-12-30",
+      "publisher": "CES | Twice",
+      "domain": "bicycle",
+      "domain_zh": "自行車／電輔車",
+      "subcategory": "ebike_complete",
+      "subcategory_zh": "電助力自行車／整車",
+      "title_zh": "SWFT 在 CES 2027 上以經濟實惠的電動車陣容拓展零售業務 - CES"
+    },
+    {
+      "title": "Niron to show iron nitride EV traction motor at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUFpMGRHNlMyVk5Cd081WGxRLWV4VDN0QWpYamo5cy1zSW1KX2hKeXVFQmhTc1BhYWM1LVlGdDBHa1puVkEtZXFvOFNHR2ZyeWJONjJialBYOWFjclIxUTc5VkhKeFNEbE14MzJQX3JzZk5LTkxzSHJJY1ZhbjZRUy1OZld1SE15ZkVMcU9vZk5maFlERzVIeTZ3?oc=5",
+      "date": "2026-12-30",
+      "publisher": "Automotive World",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "Niron 將在 CES 2027 上展示氮化鐵電動汽車牽引電機"
+    },
+    {
       "title": "Asus Quietly Drops “Next-Generation” From CES 2027 ROG Lab Graphics Copy—Cooling Speculation Ahead of January 5",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFRud0M5VHR2NlB6TngzU1RUMUp6NE8wZGFaNjZWOG5kb1lDRHFxUXQ3WkFSeXdNemtKREVVclR2OXc3VnZ2UnVpTzlXVU42aFloTmRaU21XT0NPdFRBeUNOV2lkak5hel80ZmgwYk5Dd0pzOVVzOTNlZ09mQ3FObjQ2TlR5Q3hoeHNaQ3VoMVU1bjh4RUV1bi14MG82QjdtUDI1TDJhLXNHZy1jWUlSSUdCeUJzOEFIMUJVSDctc3NCbWdONmxpRWg2TFA1VUtfOGU4Uw?oc=5",
       "date": "2026-12-29",
@@ -618,9 +662,9 @@
     },
     {
       "title": "DYU to Showcase Four NEW Products at CES 2027",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWI4Yi1CaDlmOWpSNm9GMGtGTU1zM2d3NWJPbUxtLThlWTR3cjFPV1MwSW04dUxLNlU1ejBMSEdnWndLNG5RbDdWZXkzMWVocjhtU0pQaW9DU3RLYUdobDNDaVJzcXZjYllYMWxzNS05cVZJNEliRnc2LVVUQmlLdGljR1pkWUc5c3hfX05LVmdfNzNac0pxQk51bVNYbk03Z0VF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0l2UnpFamhsYThUSmZoWUhEWENkWWZfdGMtaXpnbUhqNUR5T0dKMFQ4VGVWSGN3WDJtdTJFNGFvMWgtVWRYLXM2WTJCVFo0WGFvRkhNWVdTUnZ0cXlQNnp5eHZKT0U4cklIMXl3ZGdTLXJtUEpoelFHbFVSQnlDN1BNS3NfNTBUTXY5WTNCekFKOWhvM2pUUzdMSkNnSmhHS1ZkNENOY3A?oc=5",
       "date": "2026-12-23",
-      "publisher": "The Detroit News",
+      "publisher": "Oshkosh Northwestern",
       "domain": "bicycle",
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
@@ -636,18 +680,7 @@
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "DYU Publishes Grocery Load Calculator for the C3 Folding E-Bike"
-    },
-    {
-      "title": "Asus ROG Reveals Five OLED Gaming Monitors for CES 2027",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEI5cmlRallFLXVrUEFLTkR0NTFLTmxfbE96SDIzQl82RVI2NEFSb2hLX0tPc25ob194QXVuN3ZQVzZsZXptWUsyRGx1NDdjUG53R2poR2hlemhHTXZ4RzN0YVBJWE51bUhhbHY2OFAxLS1YdGdsWGJCczRGXzJ0cDBHQTNDNW01Y0E0OA?oc=5",
-      "date": "2026-12-23",
-      "publisher": "Gadget Review",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "華碩 ROG 在 CES 2027 上推出五款 OLED 遊戲顯示器"
+      "title_zh": "大魚發表C3折疊電輔車 (e-Bike)的雜貨負載計算器"
     },
     {
       "title": "850bhp BMW Electric M3 Coming To CES 2027 On 6th January",
@@ -669,7 +702,7 @@
       "domain_zh": "自行車／電輔車",
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "Safety Without the Sticker Shock: SWFT Makes Its CES Debut with UL-Certified, U.S.-Backed E-Bikes Starting at $399 - Sarasota Herald-Tribune"
+      "title_zh": "安全無標籤衝擊：SWFT 首次亮相 CES，推出經 UL 認證、美國支持的電輔車 (e-Bike)，起價 399 美元 - 薩拉索塔先驅論壇報"
     },
     {
       "title": "Black Dog Venture Partners to Host Investors and Innovators During CES 2027",
@@ -692,6 +725,17 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "感知就是現實？新法導致新澤西州電輔車 (e-Bike)零售商銷量大幅下降"
+    },
+    {
+      "title": "TDK Shows Physical AI Technology and Solutions: CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54WmFHNGw0bDh2bThveDRwUnJYVzVDcDl5S2RlSG0xcE1YUFBhTTlOLVdUTzNaa3pMSWUtNG5NSklSQzNyQnlwdE91YlMwd3FUcXA1bUxZNmFDWnpkcTlCRjBKeW1BNmYwR3RPZzc5VE9fVk50djNXOHpGcw?oc=5",
+      "date": "2026-12-09",
+      "publisher": "Bisinfotech",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "personal_mobility",
+      "subcategory_zh": "個人代步／PEV",
+      "title_zh": "TDK 展示實體 AI 技術和解決方案：CES 2027"
     },
     {
       "title": "Grab Segway's Myon smart e-bike with $400 Xmas savings at $1,600, or other EVs at up to 55% off",
@@ -771,6 +815,17 @@
       "title_zh": "e-SPRINTO 將於 10 月 13 日推出 G1 家庭滑板車進軍 B2C 電動兩輪車領域"
     },
     {
+      "title": "e-Sprinto To Launch A New High-Speed Electric Scooter In October",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1lWZnhXSWtuT0UzQzg2Q2gzbnNpN1VtZ1VIRjd4akRySldON2dfcW5sbDMxV0xDR19mMVJyMUlHQW5Wdm01WWlCc2tHRUNqRm5EZE94bi0xRm5SdUo0TDdYQTBhLV8zTzBSeXVGem9sLUpGZnhHc2pBM1FENmZmd1RBRHFlaUdfeURhWGxDYmQ2NWtfQnd0aGJxT2xCNUlUMG80UEhn?oc=5",
+      "date": "2026-10-01",
+      "publisher": "BW Auto World",
+      "domain": "micromobility",
+      "domain_zh": "微型移動",
+      "subcategory": "escooter",
+      "subcategory_zh": "電動滑板車",
+      "title_zh": "e-Sprinto 將於 10 月推出新款高速電動滑板車"
+    },
+    {
       "title": "Sony Is Skipping CES 2027 for the First Time Since 1967",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3daVUNoQUNOZ0FHYWtGeGZaZlVsSGZqN3dUazJZanpIdjdMVG1qN0pTWXdLV3BmdGQwUnN1ZHlxcW5ZeC1ycUpQaTZLRGZOUENXejBXQmNVRlhrZ0FYa1NDbVhDa3Uya2ZtMFFObzd1THRxdUtkMmtKeVNFZThyVGpmVmtHSWRjZC1SZw?oc=5",
       "date": "2026-09-28",
@@ -802,17 +857,6 @@
       "subcategory": "ebike_complete",
       "subcategory_zh": "電助力自行車／整車",
       "title_zh": "Segway MUXI Pro 貨運電輔車 (e-Bike)增加了自動變速、懸吊和 28 英里/小時的最高速度"
-    },
-    {
-      "title": "Best Electric Bike Brands of 2026: 12 Companies Ranked",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16Qnc1Ullsd3dPMjJ2aUFMbnNQNnBvSXBfWnkyVHY0Q0xKaFhIMlZ2R29GWVl0TXJYc0Zsd0ZnTHRtVjZBMU1sUWhGRzQtZE1UQ1dsM2pfazc2RlVLblNxN1Npd3hJazRkbE1Ycg?oc=5",
-      "date": "2026-09-08",
-      "publisher": "Rider Guide",
-      "domain": "bicycle",
-      "domain_zh": "自行車／電輔車",
-      "subcategory": "ebike_complete",
-      "subcategory_zh": "電助力自行車／整車",
-      "title_zh": "2026 年最佳電輔車 (e-Bike)品牌：12 家公司上榜"
     }
   ]
 }
