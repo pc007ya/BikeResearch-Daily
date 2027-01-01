@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "updated_at_cst": "2027-01-01 11:31 CST",
+  "updated_at_cst": "2027-01-01 13:57 CST",
   "reference_date": "2027-01-01",
   "archive_threshold_days": 60,
   "cutoff_date_60d": "2026-11-02",
@@ -10,7 +10,7 @@
     "daily_over_60d": 0,
     "daily_recent": 38,
     "pptx_total": 38,
-    "sales_total": 5,
+    "sales_total": 6,
     "sales_over_60d": 0,
     "seo_total": 32,
     "seo_over_60d": 0,
@@ -1896,6 +1896,23 @@
     }
   ],
   "sales": [
+    {
+      "type": "sales",
+      "date": "2027-01-01",
+      "year_month": "2027-01",
+      "age_days": 0,
+      "is_over_60d": false,
+      "file": "data/archive/sales/2027-01-01.json",
+      "last_synced_at_cst": "2027-01-01 13:57 CST",
+      "countries_count": 15,
+      "bulletins_count": 15,
+      "headline_preview": [
+        "猶他州 UCI 登山車世界系列賽的世博空間開始銷售",
+        "Sparta 開放經銷商預訂，三款新電輔車 (e-Bike)將於 2027 年第二季推出",
+        "由於新車銷售落後，自行車零售商朝日將獲利預測下調一半以上"
+      ],
+      "search_text": "2027-01-01 | 2027-01 | 全球主要市場自行車與電輔車銷售統計（2023–2025） | 德國 | DE | 法國 | FR | 英國 | GB | 義大利 | IT | 西班牙 | ES | 荷蘭 | NL | 比利時 | BE | 奧地利 | AT | 瑞士 | CH | 美國 | US | 加拿大 | CA | 中國 | CN | 日本 | JP | 澳洲 | AU | 台灣 | TW | 猶他州 UCI 登山車世界系列賽的世博空間開始銷售 | Expo space sales begin for Utah's UCI MTB World Series race | Bicycle Retailer & Industry News | Sparta 開放經銷商預訂，三款新電輔車 (e-Bike)將於 2027 年第二季推出 | Sparta opens dealer pre-orders, with three new e-bikes due in Q2 2027 | Bike Europe | 由於新車銷售落後，自行車零售商朝日將獲利預測下調一半以上 | Bicycle retailer Asahi more than halves profit forecast as new-bike sales lag | Tokyo Brief | 2026年哪些產業新聞對您影響最大？ | Which 2026 industry news affected you the most? | Bicycle Retailer (BRAIN) | 雅文頓計劃為德國和奧地利組建七名現場銷售團隊 | Aventon plans seven-strong field sales team for Germany and Austria | 2026 年自行車產業貿易與關稅更新 | 2026 Bike Industry Trade and Tariff Updates | PeopleForBikes | 美國解除對巨人集團的進口限制 | US lifts import restrictions on Giant Group | Electric Bike Sales 推出 WattMatch 二手電輔車 (e-Bike)市場 | Electric Bike Sales launches WattMatch marketplace for used e-bikes | Donkey Republic 耗資 550 萬丹麥克朗登陸納斯達克主要市場 | Donkey Republic moves to Nasdaq main market at cost of DKK 5.5mln | 租賃自行車的第二次生命在比利時創造新市場 | Second life for lease bikes creates new market in Belgium | 中國上海鳳凰將為美國IBD市場提供超值線路 | China's Shanghai Phoenix to supply US IBD market with value-priced line | 售後市場引領復甦 台灣電輔車 (e-Bike)出口下降20% | Taiwan's e-bike exports fall 20% as aftermarket leads recovery | 資本市場寵兒4年破產重組：自行車業務到底出了什麼問題？ | Capital Market Darling to Bankruptcy Restructuring in 4 Years: What Went Wrong With the Bicycle Business? | 36Kr | 德國自行車產業裁員 2025 年營收下降 7% 至 252 億歐元 | German bike industry cuts jobs as 2025 revenue falls 7% to EUR 25.2bn | Leatt 第三季營收成長 43%，創 4 年來新高 | Leatt Q3 revenue increases 43%, highest in 4 years"
+    },
     {
       "type": "sales",
       "date": "2026-12-25",
